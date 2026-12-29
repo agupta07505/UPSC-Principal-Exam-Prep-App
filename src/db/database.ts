@@ -9,9 +9,21 @@ import {
   type Notebook,
   type SavedQuestionRecord,
 } from '../types/schema';
-import { INITIAL_FOLDERS, INITIAL_NOTEBOOKS } from '../data/samplePapers';
 import { OFFICIAL_EXAM_INFO } from '../data/syllabus';
 import type { QuestionRef } from '../services/scoring';
+
+const SAMPLE_NOTEBOOK_IDS = [
+  'nb-sample-high-yield',
+  'nb-sample-gfr-ccs',
+  'nb-sample-nep-pedagogy',
+];
+
+const SAMPLE_FOLDER_IDS = [
+  'folder-policies',
+  'folder-gfr',
+  'folder-ccs',
+  'folder-pedagogy',
+];
 
 class UPSCPrepNotesDB extends Dexie {
   notebooks!: Table<Notebook, string>;
@@ -80,20 +92,43 @@ export async function initializeDatabase(): Promise<void> {
     });
   }
 
-  const notebookCount = await db.notebooks.count();
-  const folderCount = await db.folders.count();
-  if (notebookCount === 0 && folderCount === 0) {
-    await db.folders.bulkPut(INITIAL_FOLDERS);
-    await db.notebooks.bulkPut(INITIAL_NOTEBOOKS);
-  } else {
-    // Keep existing sample notebook copy aligned with English-only mode
-    const sample1 = await db.notebooks.get('nb-sample-high-yield');
-    if (sample1?.subtitle?.includes('Bilingual')) {
-      await db.notebooks.put({
-        ...sample1,
-        subtitle: sample1.subtitle.replace('Bilingual', 'English'),
-        examConfig: { ...sample1.examConfig, bilingual: false },
-      });
+  // Remove any previously seeded sample notebooks, folders, and related records
+  const allNotebooks = await db.notebooks.toArray();
+  const sampleIds = new Set(
+    allNotebooks
+      .filter((nb) => nb.isSample || SAMPLE_NOTEBOOK_IDS.includes(nb.id))
+      .map((nb) => nb.id)
+  );
+  for (const id of SAMPLE_NOTEBOOK_IDS) sampleIds.add(id);
+
+  for (const id of sampleIds) {
+    await db.notebooks.delete(id);
+    await db.savedQuestions.where('notebookId').equals(id).delete();
+    await db.mistakes.where('notebookId').equals(id).delete();
+    await db.attempts.where('notebookId').equals(id).delete();
+    await db.inProgress.where('notebookId').equals(id).delete();
+  }
+
+  for (const fId of SAMPLE_FOLDER_IDS) {
+    const insideCount = await db.notebooks.where('folderId').equals(fId).count();
+    if (insideCount === 0) {
+      await db.folders.delete(fId);
+    }
+  }
+
+  // Also clear any leftover custom-drill sessions/attempts from deleted sample questions
+  const validNotebookIds = new Set((await db.notebooks.toArray()).map((n) => n.id));
+  for (const prog of await db.inProgress.toArray()) {
+    const hasMissing = prog.questionRefs.some((r) => !validNotebookIds.has(r.notebookId));
+    if (hasMissing) await db.inProgress.delete(prog.id);
+  }
+  for (const att of await db.attempts.toArray()) {
+    if (
+      att.isMistakeRetry ||
+      (att.notebookId === 'custom-drill' && !validNotebookIds.has(att.notebookId)) ||
+      (att.questionSnapshots ?? []).some((r) => sampleIds.has(r.notebookId))
+    ) {
+      await db.attempts.delete(att.id);
     }
   }
 

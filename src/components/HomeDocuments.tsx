@@ -464,11 +464,14 @@ export function HomeDocuments({
               <Sparkles className="h-7 w-7" />
             </div>
             <h2 className="mt-4 text-[17px] font-semibold text-slate-900">
-              {currentFolder ? 'This folder is empty' : 'No matching documents'}
+              {currentFolder
+                ? 'This folder is empty'
+                : query || onlyStarred
+                  ? 'No matching documents'
+                  : 'No notebooks yet'}
             </h2>
             <p className="mt-1 max-w-sm text-[13.5px] text-slate-500">
-              Upload reference material to generate a 100-question notebook, import a
-              JSON paper, or move an existing paper into this folder.
+              Upload reference material to generate questions, or import a paper JSON.
             </p>
             <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5">
               <button
