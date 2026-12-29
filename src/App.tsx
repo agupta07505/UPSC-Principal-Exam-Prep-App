@@ -1,17 +1,16 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import {
-  ImportPaperPayloadSchema,
-  type AppSettings,
-  type ExamAttempt,
-  type ExamMode,
-  type Folder,
-  type InProgressSession,
-  type LanguageView,
-  type MistakeRecord,
-  type NavSection,
-  type Notebook,
-  type SavedQuestionRecord,
+import type {
+  AppSettings,
+  ExamAttempt,
+  ExamMode,
+  Folder,
+  InProgressSession,
+  MistakeRecord,
+  NavSection,
+  Notebook,
+  SavedQuestionRecord,
 } from './types/schema';
+import { ImportPaperPayloadSchema } from './types/schema';
 import {
   db,
   DEFAULT_SETTINGS,
@@ -45,7 +44,6 @@ import {
   NewFolderModal,
   NewNotebookModal,
   RenameModal,
-  WelcomeNameModal,
 } from './components/NewItemModals';
 
 function downloadJsonFile(fileName: string, content: string) {
@@ -266,7 +264,7 @@ export default function App() {
           Math.max(10, parsed.data.questions.length),
         marksPerQuestion: parsed.data.examConfig?.marksPerQuestion ?? 3,
         negativeFraction: parsed.data.examConfig?.negativeFraction ?? 1 / 3,
-        bilingual: parsed.data.examConfig?.bilingual ?? true,
+        bilingual: false,
       },
       questions: parsed.data.questions.map((q, idx) => ({
         ...q,
@@ -359,9 +357,7 @@ export default function App() {
   };
 
   const handleStartSession = async (config: {
-    studentName: string;
     mode: ExamMode;
-    language: LanguageView;
     shuffle: boolean;
     durationMinutes: number;
     marksPerQuestion: number;
@@ -369,17 +365,6 @@ export default function App() {
   }) => {
     if (!setupState) return;
     const nb = setupState.notebook;
-
-    // Persist student name for future papers
-    if (config.studentName !== settings.studentName || !settings.hasOnboardedName) {
-      const updated = {
-        ...settings,
-        studentName: config.studentName,
-        hasOnboardedName: true,
-      };
-      await db.settings.put(updated);
-      setSettings(updated);
-    }
 
     const refs: QuestionRef[] = nb.questions.map((q) => ({
       notebookId: nb.id,
@@ -393,9 +378,9 @@ export default function App() {
       id: `sess-${Date.now().toString(36)}`,
       notebookId: nb.id,
       notebookTitle: nb.title,
-      studentName: config.studentName,
+      studentName: 'Surya Nath',
       mode: config.mode,
-      language: config.language,
+      language: 'en',
       questionRefs: orderedRefs,
       answers: {
         [firstKey]: {
@@ -429,9 +414,9 @@ export default function App() {
       id: `sess-${Date.now().toString(36)}`,
       notebookId: 'custom-drill',
       notebookTitle: title,
-      studentName: settings.studentName || 'Student',
+      studentName: 'Surya Nath',
       mode: 'practice',
-      language: settings.defaultLanguage,
+      language: 'en',
       isMistakeRetry: title.toLowerCase().includes('wrong') || title.toLowerCase().includes('mistake'),
       questionRefs: refs,
       answers: {
@@ -670,7 +655,6 @@ export default function App() {
           onNewNotebook={() => setNewNotebookOpen(true)}
           onOpenGenerate={() => setGenerateState({ open: true, count: 100 })}
           onImportJsonFile={(file) => void handleImportJsonFile(file)}
-          onOpenSettings={() => setSettingsOpen(true)}
           onResumeSession={(s) => setActiveSession(s)}
           onDiscardSession={(s) => void handleDiscardSession(s)}
           onOpenMobileMenu={() => setMobileMenuOpen(true)}
@@ -685,7 +669,6 @@ export default function App() {
           onUpdateNote={(nbId, qId, note) => void handleUpdateNote(nbId, qId, note)}
           onPracticeRefs={(title, refs) => void handleStartCustomPractice(title, refs)}
           onOpenMobileMenu={() => setMobileMenuOpen(true)}
-          onOpenSettings={() => setSettingsOpen(true)}
         />
       )}
 
@@ -704,7 +687,6 @@ export default function App() {
             showToast('Copied wrong questions with /revise-deep prompt!');
           }}
           onOpenMobileMenu={() => setMobileMenuOpen(true)}
-          onOpenSettings={() => setSettingsOpen(true)}
         />
       )}
 
@@ -720,7 +702,6 @@ export default function App() {
             showToast('Attempt deleted.');
           }}
           onOpenMobileMenu={() => setMobileMenuOpen(true)}
-          onOpenSettings={() => setSettingsOpen(true)}
         />
       )}
 
@@ -733,32 +714,15 @@ export default function App() {
           onRunCommand={handleRunCommand}
           onImportRawJson={(raw) => importRawPaperJson(raw, currentFolderId)}
           onOpenMobileMenu={() => setMobileMenuOpen(true)}
-          onOpenSettings={() => setSettingsOpen(true)}
         />
       )}
 
       {/* Modals */}
-      {!settings.hasOnboardedName && (
-        <WelcomeNameModal
-          onSubmitName={(name) =>
-            void handleSaveSettings({
-              ...settings,
-              studentName: name,
-              hasOnboardedName: true,
-            })
-          }
-          onSkip={() =>
-            void handleSaveSettings({ ...settings, hasOnboardedName: true })
-          }
-        />
-      )}
-
       {setupState && (
         <ExamSetupModal
           notebook={setupState.notebook}
-          initialStudentName={settings.studentName}
+          studentName={settings.studentName}
           initialMode={setupState.preferredMode}
-          initialLanguage={settings.defaultLanguage}
           onClose={() => setSetupState(null)}
           onStart={(cfg) => void handleStartSession(cfg)}
         />
@@ -828,7 +792,6 @@ export default function App() {
           initialTitle={generateState.title}
           initialExtraPrompt={generateState.extraPrompt}
           onClose={() => setGenerateState({ open: false })}
-          onOpenSettings={() => setSettingsOpen(true)}
           onCreatedNotebook={(nb) => void handleCreateNotebook(nb)}
           onImportRawJson={(raw, fId) => importRawPaperJson(raw, fId)}
         />

@@ -139,22 +139,15 @@ export function Sidebar({
         </button>
       </nav>
 
-      {/* Bottom minimalist student card */}
+      {/* Bottom minimalist student card (read-only) */}
       <div className="mt-4 pt-3">
-        <button
-          type="button"
-          onClick={() => {
-            onCloseMobile();
-            onOpenSettings();
-          }}
-          className="flex w-full items-center gap-2.5 rounded-xl bg-white/80 px-3 py-2.5 text-left ring-1 ring-slate-200/80 transition hover:bg-white"
-        >
+        <div className="flex w-full items-center gap-2.5 rounded-xl bg-white/80 px-3 py-2.5 text-left ring-1 ring-slate-200/80">
           <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#e2ecf9] text-[#2f6fed]">
             <User className="h-4 w-4" />
           </div>
           <div className="min-w-0 flex-1">
             <div className="truncate text-[13px] font-semibold text-slate-900">
-              {studentName || 'Add Student Name'}
+              {studentName}
             </div>
             <div className="text-[11px] text-slate-500">
               {daysLeft > 0
@@ -164,7 +157,7 @@ export function Sidebar({
                   : 'Exam date passed'}
             </div>
           </div>
-        </button>
+        </div>
       </div>
     </aside>
   );

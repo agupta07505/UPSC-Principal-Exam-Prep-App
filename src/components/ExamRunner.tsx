@@ -22,7 +22,6 @@ import {
 import type {
   AnswerEntry,
   InProgressSession,
-  LanguageView,
   SavedQuestionRecord,
 } from '../types/schema';
 import { SYLLABUS_MAP } from '../data/syllabus';
@@ -70,8 +69,6 @@ export function ExamRunner({
   };
   const savedRecord = savedMap[currentKey];
   const isSaved = Boolean(savedRecord);
-  const hasHindi = Boolean(currentQ.stemHi);
-  const effectiveLang: LanguageView = hasHindi ? session.language : 'en';
 
   const durationSec = session.durationMinutes * 60;
   const remainingSec = Math.max(0, durationSec - localElapsed);
@@ -387,28 +384,6 @@ export function ExamRunner({
           </div>
 
           <div className="flex items-center gap-1.5 sm:gap-2.5">
-            {/* Language switcher */}
-            {hasHindi && (
-              <div className="hidden rounded-full bg-slate-100 p-0.5 md:flex">
-                {(['both', 'en', 'hi'] as LanguageView[]).map((lang) => (
-                  <button
-                    key={lang}
-                    type="button"
-                    onClick={() =>
-                      onUpdateSession({ ...session, language: lang })
-                    }
-                    className={`rounded-full px-2.5 py-1 text-[11.5px] font-semibold transition ${
-                      session.language === lang
-                        ? 'bg-white text-slate-900 shadow-xs'
-                        : 'text-slate-500 hover:text-slate-900'
-                    }`}
-                  >
-                    {lang === 'both' ? 'EN+HI' : lang === 'en' ? 'EN' : 'हिं'}
-                  </button>
-                ))}
-              </div>
-            )}
-
             {/* Timer */}
             <div
               className={`flex items-center gap-1.5 rounded-full px-3 py-1.5 font-mono text-[13px] font-semibold ${
@@ -496,30 +471,6 @@ export function ExamRunner({
               </div>
 
               <div className="flex items-center gap-1.5">
-                {hasHindi && (
-                  <button
-                    type="button"
-                    onClick={() =>
-                      onUpdateSession({
-                        ...session,
-                        language:
-                          session.language === 'both'
-                            ? 'en'
-                            : session.language === 'en'
-                              ? 'hi'
-                              : 'both',
-                      })
-                    }
-                    className="rounded-full border border-slate-200 px-2.5 py-1 text-[11.5px] font-semibold text-slate-600 md:hidden"
-                  >
-                    {session.language === 'both'
-                      ? 'EN+HI'
-                      : session.language === 'en'
-                        ? 'EN'
-                        : 'हिं'}
-                  </button>
-                )}
-
                 <button
                   type="button"
                   onClick={() =>
@@ -567,23 +518,9 @@ export function ExamRunner({
 
             {/* Question Stem */}
             <div className="space-y-3">
-              {(effectiveLang === 'en' || effectiveLang === 'both') && (
-                <p className="whitespace-pre-line text-[16.5px] font-medium leading-[1.65] text-slate-950 sm:text-[17.5px]">
-                  {currentQ.stem}
-                </p>
-              )}
-              {(effectiveLang === 'hi' || effectiveLang === 'both') &&
-                currentQ.stemHi && (
-                  <p
-                    className={`hindi-text whitespace-pre-line ${
-                      effectiveLang === 'both'
-                        ? 'border-l-2 border-slate-200 pl-3.5 text-[15px] text-slate-600'
-                        : 'text-[16.5px] font-medium text-slate-950 sm:text-[17.5px]'
-                    }`}
-                  >
-                    {currentQ.stemHi}
-                  </p>
-                )}
+              <p className="whitespace-pre-line text-[16.5px] font-medium leading-[1.65] text-slate-950 sm:text-[17.5px]">
+                {currentQ.stem}
+              </p>
             </div>
 
             {/* Options */}
@@ -624,25 +561,10 @@ export function ExamRunner({
                     >
                       {opt.id}
                     </span>
-                    <div className="min-w-0 flex-1 space-y-0.5">
-                      {(effectiveLang === 'en' || effectiveLang === 'both') && (
-                        <div className="text-[14.5px] leading-snug text-slate-900 sm:text-[15.5px]">
-                          {opt.text}
-                        </div>
-                      )}
-                      {(effectiveLang === 'hi' || effectiveLang === 'both') &&
-                        opt.textHi &&
-                        (effectiveLang === 'hi' || opt.textHi !== opt.text) && (
-                          <div
-                            className={`hindi-text ${
-                              effectiveLang === 'both'
-                                ? 'text-[13.5px] text-slate-500'
-                                : 'text-[14.5px] text-slate-900 sm:text-[15.5px]'
-                            }`}
-                          >
-                            {opt.textHi}
-                          </div>
-                        )}
+                    <div className="min-w-0 flex-1">
+                      <div className="text-[14.5px] leading-snug text-slate-900 sm:text-[15.5px]">
+                        {opt.text}
+                      </div>
                     </div>
                     {showSolution && isRightOption && (
                       <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-600" />
@@ -696,15 +618,7 @@ export function ExamRunner({
                 </div>
 
                 <div className="mt-3.5 space-y-3 text-[14px] leading-relaxed text-slate-800">
-                  {(effectiveLang === 'en' || effectiveLang === 'both') && (
-                    <p className="whitespace-pre-line">{currentQ.explanation}</p>
-                  )}
-                  {(effectiveLang === 'hi' || effectiveLang === 'both') &&
-                    currentQ.explanationHi && (
-                      <p className="hindi-text whitespace-pre-line rounded-xl bg-white/70 p-3 text-[13.5px] text-slate-700 ring-1 ring-slate-200/70">
-                        {currentQ.explanationHi}
-                      </p>
-                    )}
+                  <p className="whitespace-pre-line">{currentQ.explanation}</p>
 
                   {currentQ.wrongOptionsNote && (
                     <div className="rounded-xl bg-white/80 p-3 text-[13px] text-slate-700 ring-1 ring-slate-200/70">

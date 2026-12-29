@@ -30,7 +30,6 @@ interface GenerateModalProps {
   initialTitle?: string;
   initialExtraPrompt?: string;
   onClose: () => void;
-  onOpenSettings: () => void;
   onCreatedNotebook: (notebook: Notebook) => void;
   onImportRawJson: (raw: string, folderId: string | null) => Promise<void>;
 }
@@ -43,7 +42,6 @@ export function GenerateModal({
   initialTitle = '',
   initialExtraPrompt = '',
   onClose,
-  onOpenSettings,
   onCreatedNotebook,
   onImportRawJson,
 }: GenerateModalProps) {
@@ -57,7 +55,6 @@ export function GenerateModal({
   const [category, setCategory] = useState<SyllabusCategory>('educational-policies');
   const [folderId, setFolderId] = useState<string>(initialFolderId ?? '');
   const [coverStyle, setCoverStyle] = useState<CoverStyle>('minimal-blue');
-  const [bilingual, setBilingual] = useState(true);
   const [extraInstructions, setExtraInstructions] = useState(initialExtraPrompt);
 
   const [parsing, setParsing] = useState(false);
@@ -69,6 +66,7 @@ export function GenerateModal({
     status: string;
   } | null>(null);
   const [error, setError] = useState('');
+  const [setupPopupOpen, setSetupPopupOpen] = useState(false);
   const [copiedPrompt, setCopiedPrompt] = useState(false);
   const [pastedJson, setPastedJson] = useState('');
 
@@ -107,7 +105,7 @@ export function GenerateModal({
   const handleGenerateDirect = async () => {
     setError('');
     if (!settings.geminiApiKey.trim()) {
-      setError('Add your Google AI Studio API key in Settings first, or switch to the Jio AI Pro tab.');
+      setSetupPopupOpen(true);
       return;
     }
     if (!referenceText.trim()) {
@@ -133,7 +131,6 @@ export function GenerateModal({
         totalQuestions,
         batchSize: settings.defaultBatchSize || 20,
         defaultCategory: category,
-        bilingual,
         extraInstructions: extraInstructions.trim() || undefined,
         signal: abortRef.current.signal,
         onProgress: (info) =>
@@ -158,7 +155,7 @@ export function GenerateModal({
           durationMinutes: Math.max(10, questions.length),
           marksPerQuestion: questions.length === 120 ? 2.5 : 3,
           negativeFraction: 1 / 3,
-          bilingual,
+          bilingual: false,
         },
         questions,
         createdAt: now,
@@ -254,17 +251,11 @@ export function GenerateModal({
 
         {/* Body */}
         <div className="flex-1 space-y-5 overflow-y-auto px-6 py-5">
-          {/* Accurate Jio AI Pro note */}
-          {tab === 'jio-pro' ? (
+          {tab === 'jio-pro' && (
             <div className="flex gap-3 rounded-xl border border-blue-200/80 bg-blue-50/60 p-3.5 text-[12.5px] leading-relaxed text-slate-700">
               <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#2f6fed]" />
               <div>
-                <span className="font-semibold text-slate-900">
-                  Best for Jio Google AI Pro subscribers:
-                </span>{' '}
-                Your Jio AI Pro plan unlocks high-limit uploads inside the{' '}
-                <strong>Gemini web/mobile app</strong> (not developer API keys in AI
-                Studio). Copy the ready-made prompt below, attach your PDF in{' '}
+                Copy the prompt below, attach your PDF inside{' '}
                 <a
                   href="https://gemini.google.com"
                   target="_blank"
@@ -272,37 +263,9 @@ export function GenerateModal({
                   className="font-semibold text-[#2f6fed] underline"
                 >
                   gemini.google.com
-                </a>
-                , then paste the JSON reply below to create your interactive notebook!
+                </a>{' '}
+                (uses your Jio AI Pro plan), then paste the JSON reply below.
               </div>
-            </div>
-          ) : !settings.geminiApiKey ? (
-            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-200 bg-amber-50/70 p-3.5 text-[12.5px] text-amber-900">
-              <span>
-                No Gemini API key linked yet. Add a free/paid key from Google AI Studio
-                (separate from Jio AI Pro).
-              </span>
-              <button
-                type="button"
-                onClick={onOpenSettings}
-                className="rounded-full bg-white px-3 py-1 text-[12px] font-semibold text-amber-900 ring-1 ring-amber-300 hover:bg-amber-100"
-              >
-                Open API Settings
-              </button>
-            </div>
-          ) : (
-            <div className="flex items-center justify-between rounded-xl bg-emerald-50/60 px-3.5 py-2.5 text-[12px] text-emerald-800 ring-1 ring-emerald-200/70">
-              <span>
-                Using model <strong>{settings.geminiModel}</strong> · Batched by{' '}
-                {settings.defaultBatchSize} Qs with automatic rate-limit cooldown.
-              </span>
-              <button
-                type="button"
-                onClick={onOpenSettings}
-                className="font-semibold underline hover:text-emerald-950"
-              >
-                Change
-              </button>
             </div>
           )}
 
@@ -456,24 +419,13 @@ export function GenerateModal({
             />
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <input
-              type="text"
-              value={extraInstructions}
-              onChange={(e) => setExtraInstructions(e.target.value)}
-              placeholder="Optional focus (e.g., focus heavily on exceptions, dates & OMs)"
-              className="flex-1 rounded-xl border border-slate-200 px-3 py-2 text-[12.5px] focus:border-[#2f6fed] focus:outline-none"
-            />
-            <label className="flex items-center gap-1.5 text-[12.5px] font-medium text-slate-700">
-              <input
-                type="checkbox"
-                checked={bilingual}
-                onChange={(e) => setBilingual(e.target.checked)}
-                className="rounded border-slate-300 text-[#2f6fed]"
-              />
-              Bilingual (EN + HI)
-            </label>
-          </div>
+          <input
+            type="text"
+            value={extraInstructions}
+            onChange={(e) => setExtraInstructions(e.target.value)}
+            placeholder="Optional focus (e.g., focus heavily on exceptions, dates & OMs)"
+            className="w-full rounded-xl border border-slate-200 px-3 py-2 text-[12.5px] focus:border-[#2f6fed] focus:outline-none"
+          />
 
           {/* Jio AI Pro Step 2: Copy Prompt + Paste JSON */}
           {tab === 'jio-pro' && (
@@ -560,7 +512,7 @@ export function GenerateModal({
           {tab === 'api' ? (
             <button
               type="button"
-              disabled={generating || !settings.geminiApiKey}
+              disabled={generating}
               onClick={handleGenerateDirect}
               className="flex items-center gap-1.5 rounded-full bg-[#2f6fed] px-5 py-2 text-[13.5px] font-semibold text-white hover:bg-[#245cd1] disabled:opacity-45"
             >
@@ -586,6 +538,32 @@ export function GenerateModal({
           )}
         </div>
       </div>
+
+      {/* Popup alert when API key is not configured yet */}
+      {setupPopupOpen && (
+        <div className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-900/35 p-4 backdrop-blur-[1px]">
+          <div className="w-full max-w-sm rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl">
+            <div className="flex items-center gap-2 text-[16.5px] font-bold text-slate-950">
+              <AlertCircle className="h-5 w-5 text-amber-500" />
+              Gemini API Key Required
+            </div>
+            <p className="mt-2 text-[13.5px] leading-relaxed text-slate-600">
+              Please set up your Gemini API key first in{' '}
+              <strong>Settings &amp; API</strong> from the left sidebar — or switch
+              to the <strong>Use Jio AI Pro (Gemini App)</strong> tab.
+            </p>
+            <div className="mt-5 flex justify-end">
+              <button
+                type="button"
+                onClick={() => setSetupPopupOpen(false)}
+                className="rounded-full bg-[#2f6fed] px-5 py-1.5 text-[13px] font-semibold text-white hover:bg-[#245cd1]"
+              >
+                OK
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

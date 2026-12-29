@@ -97,7 +97,6 @@ export interface GeneratePaperOptions {
   totalQuestions: number;
   batchSize: number;
   defaultCategory: SyllabusCategory;
-  bilingual: boolean;
   extraInstructions?: string;
   signal?: AbortSignal;
   onProgress?: (info: {
@@ -158,8 +157,8 @@ Quality Rules:
 - Mix single-best-answer, multi-statement, assertion-reason, match, and Principal scenario questions.
 - Make distractors realistic and exam-worthy.
 - Verify every answer, rule citation, and calculation carefully before outputting.
-${opts.bilingual ? '- Include accurate Hindi translations in stemHi, options[].textHi, and explanationHi.' : '- Hindi translations are optional.'}
 - Always include explanation, wrongOptionsNote (why the other 3 options fail), sourceCitation, and a concise 1-line revisionTip.
+- Write strictly in clear English.
 
 Return ONLY valid JSON of shape:
 {
@@ -172,16 +171,14 @@ Return ONLY valid JSON of shape:
       "type": "single",
       "difficulty": "medium",
       "stem": "Question text",
-      "stemHi": "Hindi translation",
       "options": [
-        { "id": "A", "text": "...", "textHi": "..." },
-        { "id": "B", "text": "...", "textHi": "..." },
-        { "id": "C", "text": "...", "textHi": "..." },
-        { "id": "D", "text": "...", "textHi": "..." }
+        { "id": "A", "text": "..." },
+        { "id": "B", "text": "..." },
+        { "id": "C", "text": "..." },
+        { "id": "D", "text": "..." }
       ],
       "correctOptionId": "B",
       "explanation": "Detailed verified solution",
-      "explanationHi": "Hindi explanation",
       "wrongOptionsNote": "Why other options are wrong",
       "sourceCitation": "Exact section/rule/page",
       "tags": ["high-yield"],

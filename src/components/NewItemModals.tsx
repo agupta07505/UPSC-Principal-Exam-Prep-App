@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { User, X } from 'lucide-react';
+import { X } from 'lucide-react';
 import type {
   CoverStyle,
   Folder,
@@ -186,7 +186,7 @@ export function NewNotebookModal({
         durationMinutes: preset.durationMinutes,
         marksPerQuestion: preset.marksPerQuestion,
         negativeFraction: preset.negativeFraction,
-        bilingual: true,
+        bilingual: false,
       },
       questions: [],
       createdAt: now,
@@ -359,71 +359,6 @@ export function RenameModal({
             className="rounded-full bg-[#2f6fed] px-5 py-1.5 text-[13px] font-semibold text-white hover:bg-[#245cd1]"
           >
             Save
-          </button>
-        </div>
-      </form>
-    </div>
-  );
-}
-
-export function WelcomeNameModal({
-  onSubmitName,
-  onSkip,
-}: {
-  onSubmitName: (name: string) => void;
-  onSkip: () => void;
-}) {
-  const [name, setName] = useState('');
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!name.trim()) {
-      onSkip();
-      return;
-    }
-    onSubmitName(name.trim());
-  };
-
-  return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/25 p-4 backdrop-blur-[2px]">
-      <form
-        onSubmit={handleSubmit}
-        className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-7 shadow-2xl"
-      >
-        <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#e2ecf9] text-[#2f6fed]">
-          <User className="h-5 w-5" />
-        </div>
-        <h2 className="mt-4 text-[22px] font-bold tracking-tight text-slate-950">
-          Welcome to PrepNotes
-        </h2>
-        <p className="mt-1.5 text-[13.5px] leading-relaxed text-slate-500">
-          Built for the{' '}
-          <strong className="text-slate-800">UPSC Principal Exam (09 Jan 2027)</strong>.
-          Enter the student’s name so it appears on every exam paper and report.
-        </p>
-
-        <input
-          type="text"
-          value={name}
-          onChange={(e) => setName(e.target.value)}
-          placeholder="Student name"
-          autoFocus
-          className="mt-5 w-full rounded-xl border border-slate-200 px-4 py-2.5 text-[15px] text-slate-900 placeholder:text-slate-400 focus:border-[#2f6fed] focus:ring-2 focus:ring-blue-100 focus:outline-none"
-        />
-
-        <div className="mt-5 flex items-center justify-end gap-2.5">
-          <button
-            type="button"
-            onClick={onSkip}
-            className="rounded-full px-4 py-2 text-[13.5px] font-medium text-slate-500 hover:bg-slate-100"
-          >
-            Skip for now
-          </button>
-          <button
-            type="submit"
-            className="rounded-full bg-[#2f6fed] px-5 py-2 text-[13.5px] font-semibold text-white hover:bg-[#245cd1]"
-          >
-            Continue
           </button>
         </div>
       </form>

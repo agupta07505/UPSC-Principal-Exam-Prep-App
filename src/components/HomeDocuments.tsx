@@ -9,7 +9,6 @@ import {
   Play,
   Plus,
   Search,
-  Settings,
   Sparkles,
   Upload,
   X,
@@ -48,7 +47,6 @@ interface HomeDocumentsProps {
   onNewNotebook: () => void;
   onOpenGenerate: () => void;
   onImportJsonFile: (file: File) => void;
-  onOpenSettings: () => void;
   onResumeSession: (session: InProgressSession) => void;
   onDiscardSession: (session: InProgressSession) => void;
   onOpenMobileMenu: () => void;
@@ -76,7 +74,6 @@ export function HomeDocuments({
   onNewNotebook,
   onOpenGenerate,
   onImportJsonFile,
-  onOpenSettings,
   onResumeSession,
   onDiscardSession,
   onOpenMobileMenu,
@@ -220,16 +217,6 @@ export function HomeDocuments({
               <Search className="h-[21px] w-[21px] stroke-[1.8]" />
             </button>
           )}
-
-          <button
-            type="button"
-            onClick={onOpenSettings}
-            className="rounded-full p-2 text-slate-700 transition hover:bg-slate-100"
-            aria-label="Settings and Gemini API"
-            title="Student Name, Exam Settings & Gemini API"
-          >
-            <Settings className="h-[21px] w-[21px] stroke-[1.8]" />
-          </button>
         </div>
       </header>
 
@@ -547,13 +534,7 @@ export function HomeDocuments({
                   </div>
                   <div className="mt-0.5 text-[12px] text-slate-500">
                     Student:{' '}
-                    <button
-                      type="button"
-                      onClick={onOpenSettings}
-                      className="font-medium text-slate-700 underline decoration-slate-300 underline-offset-2 hover:text-[#2f6fed]"
-                    >
-                      {studentName || 'Click to enter name'}
-                    </button>{' '}
+                    <span className="font-medium text-slate-700">{studentName}</span>{' '}
                     · {OFFICIAL_EXAM_INFO.crtQuestions} Qs / {OFFICIAL_EXAM_INFO.totalMarks}{' '}
                     Marks · 2 hrs · −⅓ penalty · {OFFICIAL_EXAM_INFO.medium}
                   </div>

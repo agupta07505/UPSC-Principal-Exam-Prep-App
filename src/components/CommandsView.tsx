@@ -5,7 +5,6 @@ import {
   FileJson,
   Menu,
   Play,
-  Settings,
   Sparkles,
   Upload,
 } from 'lucide-react';
@@ -16,7 +15,6 @@ interface CommandsViewProps {
   onRunCommand: (cmd: CommandTemplate) => void;
   onImportRawJson: (raw: string) => Promise<void>;
   onOpenMobileMenu: () => void;
-  onOpenSettings: () => void;
 }
 
 export function CommandsView({
@@ -24,7 +22,6 @@ export function CommandsView({
   onRunCommand,
   onImportRawJson,
   onOpenMobileMenu,
-  onOpenSettings,
 }: CommandsViewProps) {
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [jsonText, setJsonText] = useState('');
@@ -50,31 +47,23 @@ export function CommandsView({
 
   return (
     <div className="flex min-h-screen flex-1 flex-col bg-white">
-      <header className="flex h-16 items-center justify-between px-5 sm:px-8 lg:px-12">
+      <header className="flex h-16 items-center px-5 sm:px-8 lg:hidden">
         <div className="flex items-center gap-3">
           <button
             type="button"
             onClick={onOpenMobileMenu}
-            className="rounded-lg p-2 text-slate-600 hover:bg-slate-100 lg:hidden"
+            className="rounded-lg p-2 text-slate-600 hover:bg-slate-100"
             aria-label="Open menu"
           >
             <Menu className="h-5 w-5" />
           </button>
-          <span className="text-[19px] font-bold tracking-tight text-slate-950 lg:hidden">
+          <span className="text-[19px] font-bold tracking-tight text-slate-950">
             PrepNotes
           </span>
         </div>
-        <button
-          type="button"
-          onClick={onOpenSettings}
-          className="rounded-full p-2 text-slate-700 hover:bg-slate-100"
-          aria-label="Settings"
-        >
-          <Settings className="h-[21px] w-[21px] stroke-[1.8]" />
-        </button>
       </header>
 
-      <main className="mx-auto flex w-full max-w-[1160px] flex-1 flex-col px-5 pb-12 sm:px-8 lg:px-12">
+      <main className="mx-auto flex w-full max-w-[1160px] flex-1 flex-col px-5 pt-2 pb-12 sm:px-8 lg:px-12 lg:pt-10">
         <div className="mb-6">
           <h1 className="text-[30px] font-bold tracking-tight text-slate-950">
             Commands

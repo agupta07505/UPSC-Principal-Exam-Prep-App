@@ -15,7 +15,7 @@ export const OFFICIAL_EXAM_INFO = {
   negativeFraction: 1 / 3,
   negativePenaltyCrt: '0.83',
   weightage: '75% CRT + 25% Interview',
-  medium: 'Bilingual (English & Hindi)',
+  medium: 'English',
 } as const;
 
 export const EXAM_PRESETS = [

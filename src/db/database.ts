@@ -40,14 +40,14 @@ export const db = new UPSCPrepNotesDB();
 
 export const DEFAULT_SETTINGS: AppSettings = {
   id: 'default',
-  studentName: '',
+  studentName: 'Surya Nath',
   examDate: OFFICIAL_EXAM_INFO.examDate,
   examTitle: OFFICIAL_EXAM_INFO.title,
   geminiApiKey: '',
   geminiModel: 'gemini-3.8-flash',
-  defaultLanguage: 'both',
+  defaultLanguage: 'en',
   defaultBatchSize: 20,
-  hasOnboardedName: false,
+  hasOnboardedName: true,
 };
 
 /**
@@ -67,6 +67,17 @@ export async function initializeDatabase(): Promise<void> {
   const existingSettings = await db.settings.get('default');
   if (!existingSettings) {
     await db.settings.put(DEFAULT_SETTINGS);
+  } else if (
+    existingSettings.studentName !== 'Surya Nath' ||
+    existingSettings.defaultLanguage !== 'en' ||
+    !existingSettings.hasOnboardedName
+  ) {
+    await db.settings.put({
+      ...existingSettings,
+      studentName: 'Surya Nath',
+      defaultLanguage: 'en',
+      hasOnboardedName: true,
+    });
   }
 
   const notebookCount = await db.notebooks.count();
@@ -74,6 +85,16 @@ export async function initializeDatabase(): Promise<void> {
   if (notebookCount === 0 && folderCount === 0) {
     await db.folders.bulkPut(INITIAL_FOLDERS);
     await db.notebooks.bulkPut(INITIAL_NOTEBOOKS);
+  } else {
+    // Keep existing sample notebook copy aligned with English-only mode
+    const sample1 = await db.notebooks.get('nb-sample-high-yield');
+    if (sample1?.subtitle?.includes('Bilingual')) {
+      await db.notebooks.put({
+        ...sample1,
+        subtitle: sample1.subtitle.replace('Bilingual', 'English'),
+        examConfig: { ...sample1.examConfig, bilingual: false },
+      });
+    }
   }
 
   // Sync any newly added JSON files in src/data/papers/*.json
@@ -104,7 +125,7 @@ export async function initializeDatabase(): Promise<void> {
             Math.max(10, parsed.data.questions.length),
           marksPerQuestion: parsed.data.examConfig?.marksPerQuestion ?? 3,
           negativeFraction: parsed.data.examConfig?.negativeFraction ?? 1 / 3,
-          bilingual: parsed.data.examConfig?.bilingual ?? true,
+          bilingual: false,
         },
         questions: parsed.data.questions.map((q, idx) => ({
           ...q,
@@ -244,6 +265,9 @@ export async function importFullBackup(jsonStr: string): Promise<{
     await db.settings.put({
       ...current,
       ...parsed.settings,
+      studentName: 'Surya Nath',
+      defaultLanguage: 'en',
+      hasOnboardedName: true,
       geminiApiKey: current.geminiApiKey, // preserve local API key
       id: 'default',
     });

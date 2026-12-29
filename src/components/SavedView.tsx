@@ -8,7 +8,6 @@ import {
   Play,
   Printer,
   Search,
-  Settings,
   StickyNote,
   Trash2,
 } from 'lucide-react';
@@ -23,7 +22,6 @@ interface SavedViewProps {
   onUpdateNote: (notebookId: string, questionId: string, note: string) => void;
   onPracticeRefs: (title: string, refs: QuestionRef[]) => void;
   onOpenMobileMenu: () => void;
-  onOpenSettings: () => void;
 }
 
 export function SavedView({
@@ -33,7 +31,6 @@ export function SavedView({
   onUpdateNote,
   onPracticeRefs,
   onOpenMobileMenu,
-  onOpenSettings,
 }: SavedViewProps) {
   const [search, setSearch] = useState('');
   const [notebookFilter, setNotebookFilter] = useState('all');
@@ -80,31 +77,23 @@ export function SavedView({
 
   return (
     <div className="flex min-h-screen flex-1 flex-col bg-white">
-      <header className="flex h-16 items-center justify-between px-5 sm:px-8 lg:px-12 no-print">
+      <header className="flex h-16 items-center px-5 sm:px-8 lg:hidden no-print">
         <div className="flex items-center gap-3">
           <button
             type="button"
             onClick={onOpenMobileMenu}
-            className="rounded-lg p-2 text-slate-600 hover:bg-slate-100 lg:hidden"
+            className="rounded-lg p-2 text-slate-600 hover:bg-slate-100"
             aria-label="Open menu"
           >
             <Menu className="h-5 w-5" />
           </button>
-          <span className="text-[19px] font-bold tracking-tight text-slate-950 lg:hidden">
+          <span className="text-[19px] font-bold tracking-tight text-slate-950">
             PrepNotes
           </span>
         </div>
-        <button
-          type="button"
-          onClick={onOpenSettings}
-          className="rounded-full p-2 text-slate-700 hover:bg-slate-100"
-          aria-label="Settings"
-        >
-          <Settings className="h-[21px] w-[21px] stroke-[1.8]" />
-        </button>
       </header>
 
-      <main className="print-container mx-auto flex w-full max-w-[1160px] flex-1 flex-col px-5 pb-12 sm:px-8 lg:px-12">
+      <main className="print-container mx-auto flex w-full max-w-[1160px] flex-1 flex-col px-5 pt-2 pb-12 sm:px-8 lg:px-12 lg:pt-10">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
           <div>
             <h1 className="text-[30px] font-bold tracking-tight text-slate-950">
@@ -258,11 +247,6 @@ export function SavedView({
                   <p className="whitespace-pre-line text-[15px] font-medium leading-relaxed text-slate-950">
                     {question.stem}
                   </p>
-                  {question.stemHi && (
-                    <p className="hindi-text mt-1.5 whitespace-pre-line text-[13.5px] text-slate-500">
-                      {question.stemHi}
-                    </p>
-                  )}
 
                   <div className="mt-4 grid gap-2 sm:grid-cols-2">
                     {question.options.map((opt) => {

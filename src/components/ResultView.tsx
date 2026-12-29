@@ -340,11 +340,6 @@ export function ResultView({
                 <p className="whitespace-pre-line text-[15px] font-medium leading-relaxed text-slate-950">
                   {q.stem}
                 </p>
-                {q.stemHi && (
-                  <p className="hindi-text mt-1.5 whitespace-pre-line text-[13.5px] text-slate-500">
-                    {q.stemHi}
-                  </p>
-                )}
 
                 <div className="mt-4 grid gap-2 sm:grid-cols-2">
                   {q.options.map((opt) => {
@@ -373,11 +368,6 @@ export function ResultView({
                     Detailed Solution (Answer: {q.correctOptionId})
                   </div>
                   <p className="whitespace-pre-line">{q.explanation}</p>
-                  {q.explanationHi && (
-                    <p className="hindi-text whitespace-pre-line border-t border-slate-200/70 pt-2 text-[13px] text-slate-600">
-                      {q.explanationHi}
-                    </p>
-                  )}
                   {q.wrongOptionsNote && (
                     <p className="text-[12.5px] text-slate-600">
                       <span className="font-semibold text-slate-800">

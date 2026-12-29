@@ -10,10 +10,9 @@ import {
   Loader2,
   RefreshCw,
   Upload,
-  User,
   X,
 } from 'lucide-react';
-import type { AppSettings, LanguageView } from '../types/schema';
+import type { AppSettings } from '../types/schema';
 import {
   listAvailableGeminiModels,
   type GeminiModelInfo,
@@ -34,13 +33,9 @@ export function SettingsModal({
   onImportBackup,
   onClose,
 }: SettingsModalProps) {
-  const [studentName, setStudentName] = useState(settings.studentName);
   const [examDate, setExamDate] = useState(settings.examDate);
   const [geminiApiKey, setGeminiApiKey] = useState(settings.geminiApiKey);
   const [geminiModel, setGeminiModel] = useState(settings.geminiModel);
-  const [defaultLanguage, setDefaultLanguage] = useState<LanguageView>(
-    settings.defaultLanguage
-  );
   const [defaultBatchSize, setDefaultBatchSize] = useState(
     settings.defaultBatchSize
   );
@@ -86,11 +81,11 @@ export function SettingsModal({
     e.preventDefault();
     onSave({
       ...settings,
-      studentName: studentName.trim(),
+      studentName: 'Surya Nath',
       examDate,
       geminiApiKey: geminiApiKey.trim(),
       geminiModel: geminiModel.trim() || 'gemini-3.8-flash',
-      defaultLanguage,
+      defaultLanguage: 'en',
       defaultBatchSize: Math.max(5, Math.min(25, defaultBatchSize || 20)),
       hasOnboardedName: true,
     });
@@ -102,7 +97,7 @@ export function SettingsModal({
       <div className="flex max-h-[92vh] w-full max-w-xl flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl">
         <div className="flex items-center justify-between border-b border-slate-100 px-6 py-4">
           <h2 className="text-[19px] font-bold text-slate-950">
-            Settings & Gemini API
+            Settings & API
           </h2>
           <button
             type="button"
@@ -118,24 +113,19 @@ export function SettingsModal({
           onSubmit={handleSubmit}
           className="flex-1 space-y-6 overflow-y-auto px-6 py-5"
         >
-          {/* Student Profile */}
+          {/* Exam Date */}
           <section className="space-y-3">
-            <h3 className="flex items-center gap-1.5 text-[13.5px] font-bold text-slate-900">
-              <User className="h-4 w-4 text-[#2f6fed]" />
-              Student & Exam Profile
+            <h3 className="text-[13.5px] font-bold text-slate-900">
+              Exam Schedule
             </h3>
             <div className="grid gap-3 sm:grid-cols-2">
               <div>
                 <label className="mb-1 block text-[12px] font-medium text-slate-600">
-                  Student Name
+                  Student
                 </label>
-                <input
-                  type="text"
-                  value={studentName}
-                  onChange={(e) => setStudentName(e.target.value)}
-                  placeholder="Enter student name"
-                  className="w-full rounded-xl border border-slate-200 px-3.5 py-2 text-[14px] focus:border-[#2f6fed] focus:outline-none"
-                />
+                <div className="rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-[14px] font-semibold text-slate-800">
+                  {settings.studentName}
+                </div>
               </div>
               <div>
                 <label className="mb-1 block text-[12px] font-medium text-slate-600">
@@ -147,27 +137,6 @@ export function SettingsModal({
                   onChange={(e) => setExamDate(e.target.value)}
                   className="w-full rounded-xl border border-slate-200 px-3.5 py-2 text-[14px] focus:border-[#2f6fed] focus:outline-none"
                 />
-              </div>
-            </div>
-            <div>
-              <label className="mb-1 block text-[12px] font-medium text-slate-600">
-                Default Question Language
-              </label>
-              <div className="flex max-w-xs rounded-xl bg-slate-100 p-1">
-                {(['both', 'en', 'hi'] as LanguageView[]).map((lang) => (
-                  <button
-                    key={lang}
-                    type="button"
-                    onClick={() => setDefaultLanguage(lang)}
-                    className={`flex-1 rounded-lg py-1.5 text-[12px] font-semibold transition ${
-                      defaultLanguage === lang
-                        ? 'bg-white text-slate-900 shadow-xs'
-                        : 'text-slate-600 hover:text-slate-900'
-                    }`}
-                  >
-                    {lang === 'both' ? 'EN + HI' : lang === 'en' ? 'English' : 'हिंदी'}
-                  </button>
-                ))}
               </div>
             </div>
           </section>
@@ -191,26 +160,15 @@ export function SettingsModal({
               </a>
             </div>
 
-            {/* Honest Jio AI Pro Clarification */}
             <div className="flex gap-2.5 rounded-xl border border-blue-200/80 bg-blue-50/50 p-3.5 text-[12px] leading-relaxed text-slate-700">
               <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#2f6fed]" />
               <div>
-                <strong>Important about Jio AI Pro plan:</strong> Consumer{' '}
-                <em>Jio Google AI Pro</em> subscriptions boost limits in the{' '}
-                <strong>Gemini app</strong> and Google Workspace,{' '}
-                <strong>not</strong> Google AI Studio API keys. You can still:
-                <ul className="mt-1 list-disc space-y-0.5 pl-4">
-                  <li>
-                    Create a <strong>Free Tier API key</strong> in Google AI Studio
-                    (stored only on this device; our app auto-batches 100 Qs to respect
-                    rate limits).
-                  </li>
-                  <li>
-                    <strong>Or</strong> use the{' '}
-                    <strong>“Use Jio AI Pro (Gemini App)”</strong> tab in Generate
-                    to copy prompts into gemini.google.com and paste the JSON back!
-                  </li>
-                </ul>
+                <strong>Note on Jio AI Pro plan:</strong> Consumer{' '}
+                <em>Jio Google AI Pro</em> boosts limits inside the{' '}
+                <strong>Gemini app</strong>, not Google AI Studio API keys. You can
+                paste a Free Tier / billed Google AI Studio key below (stored only
+                on this device), or use the{' '}
+                <strong>“Use Jio AI Pro (Gemini App)”</strong> tab in Generate.
               </div>
             </div>
 
@@ -320,8 +278,8 @@ export function SettingsModal({
               Backup & Restore (All Papers, Saved & Mistakes)
             </h3>
             <p className="text-[12px] text-slate-500">
-              Export a JSON snapshot to move your entire question library between
-              laptop and phone. API keys are excluded from backups for safety.
+              Export a JSON snapshot to move your question library between laptop
+              and phone. API keys are excluded from backups for safety.
             </p>
             <div className="flex flex-wrap gap-2">
               <button
