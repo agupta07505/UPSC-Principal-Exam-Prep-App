@@ -80,7 +80,7 @@ export default function App() {
   const [savedRecords, setSavedRecords] = useState<SavedQuestionRecord[]>([]);
   const [mistakes, setMistakes] = useState<MistakeRecord[]>([]);
   const [attempts, setAttempts] = useState<ExamAttempt[]>([]);
-  const [inProgress, setInProgress] = useState<InProgressSession | null>(null);
+  const [inProgressList, setInProgressList] = useState<InProgressSession[]>([]);
 
   // Active exam / result views
   const [activeSession, setActiveSession] = useState<InProgressSession | null>(null);
@@ -123,7 +123,7 @@ export default function App() {
       db.savedQuestions.toArray(),
       db.mistakes.toArray(),
       db.attempts.toArray(),
-      db.inProgress.orderBy('updatedAt').last(),
+      db.inProgress.toArray(),
     ]);
     setSettings(s ?? DEFAULT_SETTINGS);
     setFolders(f);
@@ -131,7 +131,7 @@ export default function App() {
     setSavedRecords(sv);
     setMistakes(mk);
     setAttempts(att);
-    setInProgress(prog ?? null);
+    setInProgressList(prog);
   }, []);
 
   useEffect(() => {
@@ -154,6 +154,15 @@ export default function App() {
     () => mistakes.filter((m) => !m.mastered).length,
     [mistakes]
   );
+
+  const inProgressByNotebook = useMemo(() => {
+    const map: Record<string, InProgressSession> = {};
+    const sorted = [...inProgressList].sort((a, b) => a.updatedAt - b.updatedAt);
+    for (const s of sorted) {
+      map[s.notebookId] = s;
+    }
+    return map;
+  }, [inProgressList]);
 
   const daysLeft = getDaysUntilExam(settings.examDate);
 
@@ -254,6 +263,11 @@ export default function App() {
     await db.notebooks.delete(nb.id);
     await db.savedQuestions.where('notebookId').equals(nb.id).delete();
     await db.mistakes.where('notebookId').equals(nb.id).delete();
+    const prog = await db.inProgress.where('notebookId').equals(nb.id).toArray();
+    for (const s of prog) {
+      await db.inProgress.delete(s.id);
+      mongoSync.deleteInProgress(s.id);
+    }
     mongoSync.deleteNotebook(nb.id);
     await refreshAll();
     showToast(`Deleted "${nb.title}".`);
@@ -407,8 +421,16 @@ export default function App() {
     const orderedRefs = config.shuffle ? shuffleArray(refs) : refs;
     const firstKey = `${orderedRefs[0].notebookId}::${orderedRefs[0].question.id}`;
 
+    // Replace only this notebook's prior paused session (keep all other papers intact!)
+    const existingForNb = await db.inProgress.where('notebookId').equals(nb.id).toArray();
+    for (const old of existingForNb) {
+      await db.inProgress.delete(old.id);
+      mongoSync.deleteInProgress(old.id);
+    }
+
+    const sessionId = `sess-${nb.id}`;
     const session: InProgressSession = {
-      id: `sess-${Date.now().toString(36)}`,
+      id: sessionId,
       notebookId: nb.id,
       notebookTitle: nb.title,
       studentName: 'Surya Nath',
@@ -432,11 +454,12 @@ export default function App() {
       updatedAt: Date.now(),
     };
 
-    await db.inProgress.clear();
     await db.inProgress.put(session);
-    mongoSync.clearInProgress();
     mongoSync.putInProgress(session);
-    setInProgress(session);
+    setInProgressList((prev) => [
+      ...prev.filter((p) => p.notebookId !== nb.id && p.id !== session.id),
+      session,
+    ]);
     setSetupState(null);
     setActiveResult(null);
     setActiveSession(session);
@@ -446,7 +469,7 @@ export default function App() {
     if (refs.length === 0) return;
     const firstKey = `${refs[0].notebookId}::${refs[0].question.id}`;
     const session: InProgressSession = {
-      id: `sess-${Date.now().toString(36)}`,
+      id: `sess-custom-${Date.now().toString(36)}`,
       notebookId: 'custom-drill',
       notebookTitle: title,
       studentName: 'Surya Nath',
@@ -471,18 +494,19 @@ export default function App() {
       updatedAt: Date.now(),
     };
 
-    await db.inProgress.clear();
     await db.inProgress.put(session);
-    mongoSync.clearInProgress();
     mongoSync.putInProgress(session);
-    setInProgress(session);
+    setInProgressList((prev) => [...prev, session]);
     setActiveResult(null);
     setActiveSession(session);
   };
 
   const handleUpdateSession = async (updated: InProgressSession) => {
     setActiveSession(updated);
-    setInProgress(updated);
+    setInProgressList((prev) => [
+      ...prev.filter((p) => p.id !== updated.id),
+      updated,
+    ]);
     await db.inProgress.put(updated);
     mongoSync.putInProgress(updated);
   };
@@ -521,10 +545,10 @@ export default function App() {
       attempt.completedAt ?? Date.now(),
       session.mode === 'practice'
     );
-    await db.inProgress.clear();
-    mongoSync.clearInProgress();
+    await db.inProgress.delete(session.id);
+    mongoSync.deleteInProgress(session.id);
     setActiveSession(null);
-    setInProgress(null);
+    setInProgressList((prev) => prev.filter((p) => p.id !== session.id));
     setActiveResult(attempt);
     await refreshAll();
   };
@@ -533,16 +557,12 @@ export default function App() {
     const saved = { ...session, updatedAt: Date.now() };
     await db.inProgress.put(saved);
     mongoSync.putInProgress(saved);
-    setInProgress(saved);
+    setInProgressList((prev) => [
+      ...prev.filter((p) => p.id !== saved.id),
+      saved,
+    ]);
     setActiveSession(null);
-    showToast('Progress saved. You can resume anytime.');
-  };
-
-  const handleDiscardSession = async (session: InProgressSession) => {
-    await db.inProgress.delete(session.id);
-    mongoSync.deleteInProgress(session.id);
-    setInProgress(null);
-    showToast('Paused session discarded.');
+    showToast('Progress saved.');
   };
 
   const handleRetryWrongFromResult = (att: ExamAttempt) => {
@@ -684,7 +704,7 @@ export default function App() {
           currentFolderId={currentFolderId}
           studentName={settings.studentName}
           daysLeft={daysLeft}
-          inProgress={inProgress}
+          inProgressByNotebook={inProgressByNotebook}
           onChangeFolder={setCurrentFolderId}
           onOpenNotebook={handleOpenNotebook}
           onToggleStarFolder={(f) => void handleToggleStarFolder(f)}
@@ -699,8 +719,6 @@ export default function App() {
           onNewNotebook={() => setNewNotebookOpen(true)}
           onOpenGenerate={() => setGenerateState({ open: true, count: 100 })}
           onImportJsonFile={(file) => void handleImportJsonFile(file)}
-          onResumeSession={(s) => setActiveSession(s)}
-          onDiscardSession={(s) => void handleDiscardSession(s)}
           onOpenMobileMenu={() => setMobileMenuOpen(true)}
         />
       )}
@@ -768,7 +786,13 @@ export default function App() {
           notebook={setupState.notebook}
           studentName={settings.studentName}
           initialMode={setupState.preferredMode}
+          savedSession={inProgressByNotebook[setupState.notebook.id] ?? null}
           onClose={() => setSetupState(null)}
+          onResume={(session) => {
+            setSetupState(null);
+            setActiveResult(null);
+            setActiveSession(session);
+          }}
           onStart={(cfg) => void handleStartSession(cfg)}
         />
       )}

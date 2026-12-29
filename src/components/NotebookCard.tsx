@@ -15,6 +15,7 @@ interface NotebookCardProps {
   notebook: Notebook;
   folders: Folder[];
   bestScoreLabel?: string;
+  resumeLabel?: string;
   onOpen: (notebook: Notebook, preferredMode?: 'practice' | 'exam') => void;
   onToggleStar: (notebook: Notebook) => void;
   onRename: (notebook: Notebook) => void;
@@ -174,6 +175,7 @@ export function NotebookCard({
   notebook,
   folders,
   bestScoreLabel,
+  resumeLabel,
   onOpen,
   onToggleStar,
   onRename,
@@ -383,7 +385,9 @@ export function NotebookCard({
 
       {/* Subtle metadata timestamp */}
       <div className="mt-1 text-center text-[11px] text-slate-400">
-        {bestScoreLabel ? (
+        {resumeLabel ? (
+          <span className="font-semibold text-[#2f6fed]">{resumeLabel} · </span>
+        ) : bestScoreLabel ? (
           <span className="font-medium text-emerald-600">{bestScoreLabel} · </span>
         ) : null}
         {notebook.questions.length} Qs · {dateLabel}

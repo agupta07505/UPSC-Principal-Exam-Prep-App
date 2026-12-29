@@ -6,7 +6,6 @@ import {
   FilePlus2,
   FolderPlus,
   Menu,
-  Play,
   Plus,
   Search,
   Sparkles,
@@ -32,7 +31,7 @@ interface HomeDocumentsProps {
   currentFolderId: string | null;
   studentName: string;
   daysLeft: number;
-  inProgress: InProgressSession | null;
+  inProgressByNotebook: Record<string, InProgressSession>;
   onChangeFolder: (folderId: string | null) => void;
   onOpenNotebook: (notebook: Notebook, preferredMode?: 'practice' | 'exam') => void;
   onToggleStarFolder: (folder: Folder) => void;
@@ -47,8 +46,6 @@ interface HomeDocumentsProps {
   onNewNotebook: () => void;
   onOpenGenerate: () => void;
   onImportJsonFile: (file: File) => void;
-  onResumeSession: (session: InProgressSession) => void;
-  onDiscardSession: (session: InProgressSession) => void;
   onOpenMobileMenu: () => void;
 }
 
@@ -59,7 +56,7 @@ export function HomeDocuments({
   currentFolderId,
   studentName,
   daysLeft,
-  inProgress,
+  inProgressByNotebook,
   onChangeFolder,
   onOpenNotebook,
   onToggleStarFolder,
@@ -74,8 +71,6 @@ export function HomeDocuments({
   onNewNotebook,
   onOpenGenerate,
   onImportJsonFile,
-  onResumeSession,
-  onDiscardSession,
   onOpenMobileMenu,
 }: HomeDocumentsProps) {
   const [searchOpen, setSearchOpen] = useState(false);
@@ -390,43 +385,6 @@ export function HomeDocuments({
           </div>
         </div>
 
-        {/* Resume active attempt strip (only appears if user paused mid-exam) */}
-        {inProgress && (
-          <div className="mb-7 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-blue-200/80 bg-blue-50/60 px-4 py-3">
-            <div className="flex items-center gap-3">
-              <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#2f6fed] text-white">
-                <Play className="h-4 w-4 fill-white" />
-              </div>
-              <div>
-                <div className="text-[13.5px] font-semibold text-slate-900">
-                  Resume {inProgress.mode === 'exam' ? 'Exam' : 'Practice'}:{' '}
-                  {inProgress.notebookTitle}
-                </div>
-                <div className="text-[12px] text-slate-600">
-                  Student: {inProgress.studentName || 'Student'} · Question{' '}
-                  {inProgress.currentIndex + 1} of {inProgress.questionRefs.length}
-                </div>
-              </div>
-            </div>
-            <div className="flex items-center gap-2">
-              <button
-                type="button"
-                onClick={() => onDiscardSession(inProgress)}
-                className="rounded-full px-3 py-1.5 text-[12.5px] font-medium text-slate-600 hover:bg-white"
-              >
-                Discard
-              </button>
-              <button
-                type="button"
-                onClick={() => onResumeSession(inProgress)}
-                className="rounded-full bg-[#2f6fed] px-4 py-1.5 text-[12.5px] font-semibold text-white hover:bg-[#245cd1]"
-              >
-                Resume
-              </button>
-            </div>
-          </div>
-        )}
-
         {/* Active filter pill */}
         {(onlyStarred || query) && (
           <div className="mb-5 flex flex-wrap items-center gap-2 text-[12.5px] text-slate-600">
@@ -492,20 +450,28 @@ export function HomeDocuments({
           </div>
         ) : (
           <div className="grid grid-cols-2 items-start gap-x-4 gap-y-8 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7">
-            {visibleNotebooks.map((nb) => (
-              <NotebookCard
-                key={nb.id}
-                notebook={nb}
-                folders={folders}
-                bestScoreLabel={bestScoreByNotebook[nb.id]}
-                onOpen={onOpenNotebook}
-                onToggleStar={onToggleStarNotebook}
-                onRename={onRenameNotebook}
-                onMove={onMoveNotebook}
-                onExport={onExportNotebook}
-                onDelete={onDeleteNotebook}
-              />
-            ))}
+            {visibleNotebooks.map((nb) => {
+              const saved = inProgressByNotebook[nb.id];
+              return (
+                <NotebookCard
+                  key={nb.id}
+                  notebook={nb}
+                  folders={folders}
+                  bestScoreLabel={bestScoreByNotebook[nb.id]}
+                  resumeLabel={
+                    saved
+                      ? `Q${saved.currentIndex + 1}/${saved.questionRefs.length}`
+                      : undefined
+                  }
+                  onOpen={onOpenNotebook}
+                  onToggleStar={onToggleStarNotebook}
+                  onRename={onRenameNotebook}
+                  onMove={onMoveNotebook}
+                  onExport={onExportNotebook}
+                  onDelete={onDeleteNotebook}
+                />
+              );
+            })}
             {visibleFolders.map((folder) => (
               <FolderCard
                 key={folder.id}

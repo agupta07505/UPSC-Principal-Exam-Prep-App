@@ -3,19 +3,22 @@ import {
   BookOpenCheck,
   Clock,
   Play,
+  RotateCcw,
   Shuffle,
   Timer,
   User,
   X,
 } from 'lucide-react';
-import type { ExamMode, Notebook } from '../types/schema';
-import { formatPenalty } from '../services/scoring';
+import type { ExamMode, InProgressSession, Notebook } from '../types/schema';
+import { formatDuration, formatPenalty } from '../services/scoring';
 
 interface ExamSetupModalProps {
   notebook: Notebook;
   studentName: string;
   initialMode?: ExamMode;
+  savedSession?: InProgressSession | null;
   onClose: () => void;
+  onResume?: (session: InProgressSession) => void;
   onStart: (config: {
     mode: ExamMode;
     shuffle: boolean;
@@ -29,7 +32,9 @@ export function ExamSetupModal({
   notebook,
   studentName,
   initialMode = 'practice',
+  savedSession = null,
   onClose,
+  onResume,
   onStart,
 }: ExamSetupModalProps) {
   const [mode, setMode] = useState<ExamMode>(initialMode);
@@ -41,6 +46,10 @@ export function ExamSetupModal({
   const marksPerQuestion = notebook.examConfig.marksPerQuestion;
   const negativeFraction = notebook.examConfig.negativeFraction;
   const totalMarks = notebook.questions.length * marksPerQuestion;
+
+  const savedAnsweredCount = savedSession
+    ? Object.values(savedSession.answers).filter((a) => a?.selectedOptionId).length
+    : 0;
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -63,9 +72,9 @@ export function ExamSetupModal({
               <span className="rounded-full bg-blue-50 px-2.5 py-0.5 text-[11px] font-semibold text-[#2f6fed]">
                 {notebook.questions.length} MCQs
               </span>
-              {notebook.isSample && (
-                <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-medium text-slate-600">
-                  Sample Template
+              {savedSession && (
+                <span className="rounded-full bg-amber-50 px-2.5 py-0.5 text-[11px] font-semibold text-amber-700">
+                  In Progress
                 </span>
               )}
             </div>
@@ -96,10 +105,34 @@ export function ExamSetupModal({
             <span className="font-semibold text-slate-900">{studentName}</span>
           </div>
 
-          {/* Mode Selection */}
+          {/* Saved Progress Card */}
+          {savedSession && onResume && (
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-blue-200 bg-blue-50/60 px-4 py-3">
+              <div>
+                <div className="text-[13.5px] font-semibold text-slate-900">
+                  Continue where you left off
+                </div>
+                <div className="text-[12px] text-slate-600">
+                  {savedSession.mode === 'exam' ? 'Exam' : 'Practice'} · Q
+                  {savedSession.currentIndex + 1} of {savedSession.questionRefs.length}{' '}
+                  · {savedAnsweredCount} answered · {formatDuration(savedSession.elapsedSec)}
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => onResume(savedSession)}
+                className="flex items-center gap-1.5 rounded-full bg-[#2f6fed] px-4 py-2 text-[13px] font-semibold text-white transition hover:bg-[#245cd1]"
+              >
+                <Play className="h-3.5 w-3.5 fill-white" />
+                Resume
+              </button>
+            </div>
+          )}
+
+          {/* Mode Selection (used for Start Fresh / New Attempt) */}
           <div>
             <div className="mb-2 text-[13px] font-semibold text-slate-800">
-              Select Mode
+              {savedSession ? 'Or start from scratch' : 'Select Mode'}
             </div>
             <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
               <button
@@ -120,7 +153,7 @@ export function ExamSetupModal({
                   Practice Mode
                 </div>
                 <p className="mt-1 text-[12px] leading-snug text-slate-500">
-                  Solve and see detailed solution, rule citation & notes after each question.
+                  Instant solution after each question.
                 </p>
               </button>
 
@@ -142,36 +175,30 @@ export function ExamSetupModal({
                   Real Exam Mode
                 </div>
                 <p className="mt-1 text-[12px] leading-snug text-slate-500">
-                  Countdown timer, question palette, mark for review, scorecard at end.
+                  Timer, review palette & scorecard at end.
                 </p>
               </button>
             </div>
           </div>
 
-          {/* Timer */}
-          <div>
-            <label className="mb-1.5 flex items-center gap-1.5 text-[12.5px] font-semibold text-slate-700">
-              <Clock className="h-3.5 w-3.5 text-slate-500" />
-              Duration (minutes)
-            </label>
-            <input
-              type="number"
-              min={1}
-              max={300}
-              value={durationMinutes}
-              onChange={(e) => setDurationMinutes(Number(e.target.value))}
-              className="w-full max-w-[180px] rounded-xl border border-slate-200 px-3 py-1.5 text-[13.5px] text-slate-900 focus:border-[#2f6fed] focus:outline-none"
-            />
-          </div>
-
-          {/* Marking Scheme Summary */}
-          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-slate-50 px-4 py-3 text-[12.5px] text-slate-600">
+          {/* Timer & Marking */}
+          <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <span className="font-semibold text-slate-800">Marking:</span>{' '}
-              +{marksPerQuestion} right · −{formatPenalty(marksPerQuestion, negativeFraction)}{' '}
-              wrong (⅓) · Max {totalMarks}
+              <label className="mb-1.5 flex items-center gap-1.5 text-[12.5px] font-semibold text-slate-700">
+                <Clock className="h-3.5 w-3.5 text-slate-500" />
+                Duration (min)
+              </label>
+              <input
+                type="number"
+                min={1}
+                max={300}
+                value={durationMinutes}
+                onChange={(e) => setDurationMinutes(Number(e.target.value))}
+                className="w-28 rounded-xl border border-slate-200 px-3 py-1.5 text-[13.5px] text-slate-900 focus:border-[#2f6fed] focus:outline-none"
+              />
             </div>
-            <label className="flex cursor-pointer items-center gap-1.5 font-medium text-slate-700">
+
+            <label className="mb-1.5 flex cursor-pointer items-center gap-1.5 text-[13px] font-medium text-slate-700">
               <input
                 type="checkbox"
                 checked={shuffle}
@@ -179,8 +206,14 @@ export function ExamSetupModal({
                 className="rounded border-slate-300 text-[#2f6fed] focus:ring-[#2f6fed]"
               />
               <Shuffle className="h-3.5 w-3.5 text-slate-500" />
-              Shuffle
+              Shuffle questions
             </label>
+          </div>
+
+          <div className="rounded-xl bg-slate-50 px-4 py-2.5 text-[12.5px] text-slate-600">
+            <span className="font-semibold text-slate-800">Marking:</span> +
+            {marksPerQuestion} right · −{formatPenalty(marksPerQuestion, negativeFraction)}{' '}
+            wrong (⅓) · Max {totalMarks}
           </div>
 
           {/* Footer */}
@@ -195,10 +228,23 @@ export function ExamSetupModal({
             <button
               type="submit"
               disabled={notebook.questions.length === 0}
-              className="flex items-center gap-1.5 rounded-full bg-[#2f6fed] px-5 py-2 text-[13.5px] font-semibold text-white transition hover:bg-[#245cd1] disabled:opacity-50"
+              className={`flex items-center gap-1.5 rounded-full px-5 py-2 text-[13.5px] font-semibold transition disabled:opacity-50 ${
+                savedSession
+                  ? 'border border-slate-300 bg-white text-slate-800 hover:bg-slate-50'
+                  : 'bg-[#2f6fed] text-white hover:bg-[#245cd1]'
+              }`}
             >
-              <Play className="h-4 w-4 fill-white" />
-              {mode === 'exam' ? 'Start Exam' : 'Start Practice'}
+              {savedSession ? (
+                <>
+                  <RotateCcw className="h-4 w-4" />
+                  Start from Scratch
+                </>
+              ) : (
+                <>
+                  <Play className="h-4 w-4 fill-white" />
+                  {mode === 'exam' ? 'Start Exam' : 'Start Practice'}
+                </>
+              )}
             </button>
           </div>
         </form>
