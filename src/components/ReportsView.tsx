@@ -120,8 +120,8 @@ export function ReportsView({
             Reports
           </h1>
           <p className="mt-1 text-[13.5px] text-slate-500">
-            Overall progress, accuracy trend, and past exam attempts
-            {studentName ? ` for ${studentName}` : ''}.
+            Past scores and topic accuracy
+            {studentName ? ` · ${studentName}` : ''}.
           </p>
         </div>
 

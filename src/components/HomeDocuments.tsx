@@ -288,7 +288,7 @@ export function HomeDocuments({
                         Generate from Reference
                       </div>
                       <div className="text-[11.5px] text-slate-500">
-                        PDF / Notes → 100 MCQs via Gemini
+                        Upload PDF / notes → MCQs
                       </div>
                     </div>
                   </button>
@@ -306,7 +306,7 @@ export function HomeDocuments({
                         Import Paper JSON
                       </div>
                       <div className="text-[11.5px] text-slate-500">
-                        Load output from AI Pro or chat
+                        Load a paper JSON file
                       </div>
                     </div>
                   </button>

@@ -793,7 +793,6 @@ export default function App() {
           initialExtraPrompt={generateState.extraPrompt}
           onClose={() => setGenerateState({ open: false })}
           onCreatedNotebook={(nb) => void handleCreateNotebook(nb)}
-          onImportRawJson={(raw, fId) => importRawPaperJson(raw, fId)}
         />
       )}
 

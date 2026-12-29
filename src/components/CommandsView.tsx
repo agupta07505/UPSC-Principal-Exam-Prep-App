@@ -68,14 +68,8 @@ export function CommandsView({
           <h1 className="text-[30px] font-bold tracking-tight text-slate-950">
             Commands
           </h1>
-          <p className="mt-1 max-w-2xl text-[13.5px] text-slate-500">
-            Attach reference material with any command below — either directly inside
-            this app (via Gemini API or Jio AI Pro Gemini App) or in chat. Files saved
-            to{' '}
-            <code className="rounded bg-slate-100 px-1.5 py-0.5 text-[12px] text-slate-700">
-              src/data/papers/*.json
-            </code>{' '}
-            auto-appear on the homepage.
+          <p className="mt-1 text-[13.5px] text-slate-500">
+            Ready-made prompts for generating papers from reference material.
           </p>
         </div>
 
@@ -139,8 +133,7 @@ export function CommandsView({
             Quick Import Paper JSON
           </div>
           <p className="mt-1 text-[13px] text-slate-600">
-            Paste JSON generated from Gemini App (Jio AI Pro) or chat below to validate
-            and turn it directly into a Notebook on your homepage.
+            Paste JSON here to add it as a notebook.
           </p>
           <form onSubmit={handleImportSubmit} className="mt-4 space-y-3">
             <textarea

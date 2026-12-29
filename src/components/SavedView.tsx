@@ -100,7 +100,7 @@ export function SavedView({
               Saved
             </h1>
             <p className="mt-1 text-[13.5px] text-slate-500">
-              Bookmarked questions and personal revision notes across all notebooks.
+              Bookmarked questions and notes.
             </p>
           </div>
           {filtered.length > 0 && (

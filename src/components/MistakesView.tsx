@@ -147,9 +147,8 @@ export function MistakesView({
               Mistakes Report
             </h1>
             <p className="mt-1 text-[13.5px] text-slate-500">
-              Every wrong answer across all papers in one place
-              {studentName ? ` for ${studentName}` : ''}. Answering a mistake right
-              automatically marks it mastered.
+              All wrong answers from every paper
+              {studentName ? ` · ${studentName}` : ''}.
             </p>
           </div>
           {enriched.length > 0 && (
