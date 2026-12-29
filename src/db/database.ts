@@ -1,0 +1,257 @@
+import Dexie, { type Table } from 'dexie';
+import {
+  ImportPaperPayloadSchema,
+  type AppSettings,
+  type ExamAttempt,
+  type Folder,
+  type InProgressSession,
+  type MistakeRecord,
+  type Notebook,
+  type SavedQuestionRecord,
+} from '../types/schema';
+import { INITIAL_FOLDERS, INITIAL_NOTEBOOKS } from '../data/samplePapers';
+import { OFFICIAL_EXAM_INFO } from '../data/syllabus';
+import type { QuestionRef } from '../services/scoring';
+
+class UPSCPrepNotesDB extends Dexie {
+  notebooks!: Table<Notebook, string>;
+  folders!: Table<Folder, string>;
+  savedQuestions!: Table<SavedQuestionRecord, string>;
+  mistakes!: Table<MistakeRecord, string>;
+  attempts!: Table<ExamAttempt, string>;
+  settings!: Table<AppSettings, string>;
+  inProgress!: Table<InProgressSession, string>;
+
+  constructor() {
+    super('upsc_prepnotes_db');
+    this.version(1).stores({
+      notebooks: 'id, folderId, starred, updatedAt, createdAt',
+      folders: 'id, parentId, starred, updatedAt, createdAt',
+      savedQuestions: 'key, notebookId, questionId, savedAt',
+      mistakes: 'key, notebookId, category, mastered, lastAttemptAt',
+      attempts: 'id, notebookId, completedAt, startedAt',
+      settings: 'id',
+      inProgress: 'id, notebookId, updatedAt',
+    });
+  }
+}
+
+export const db = new UPSCPrepNotesDB();
+
+export const DEFAULT_SETTINGS: AppSettings = {
+  id: 'default',
+  studentName: '',
+  examDate: OFFICIAL_EXAM_INFO.examDate,
+  examTitle: OFFICIAL_EXAM_INFO.title,
+  geminiApiKey: '',
+  geminiModel: 'gemini-3.8-flash',
+  defaultLanguage: 'both',
+  defaultBatchSize: 20,
+  hasOnboardedName: false,
+};
+
+/**
+ * Auto-discover any verified paper JSON files dropped into src/data/papers/*.json
+ * (for example, generated via `/create-100q` in chat!).
+ */
+const bundledPaperModules = import.meta.glob('../data/papers/*.json', {
+  eager: true,
+}) as Record<string, { default?: unknown } | unknown>;
+
+function slugFromPath(filePath: string): string {
+  const base = filePath.split('/').pop() ?? 'paper';
+  return base.replace(/\.json$/i, '').toLowerCase().replace(/[^a-z0-9-]+/g, '-');
+}
+
+export async function initializeDatabase(): Promise<void> {
+  const existingSettings = await db.settings.get('default');
+  if (!existingSettings) {
+    await db.settings.put(DEFAULT_SETTINGS);
+  }
+
+  const notebookCount = await db.notebooks.count();
+  const folderCount = await db.folders.count();
+  if (notebookCount === 0 && folderCount === 0) {
+    await db.folders.bulkPut(INITIAL_FOLDERS);
+    await db.notebooks.bulkPut(INITIAL_NOTEBOOKS);
+  }
+
+  // Sync any newly added JSON files in src/data/papers/*.json
+  for (const [path, mod] of Object.entries(bundledPaperModules)) {
+    const raw =
+      mod && typeof mod === 'object' && 'default' in mod
+        ? (mod as { default?: unknown }).default
+        : mod;
+    const parsed = ImportPaperPayloadSchema.safeParse(raw);
+    if (!parsed.success) continue;
+
+    const id = `bundled-${slugFromPath(path)}`;
+    const existing = await db.notebooks.get(id);
+    if (!existing) {
+      const now = Date.now();
+      await db.notebooks.put({
+        id,
+        title: parsed.data.title,
+        subtitle: parsed.data.subtitle,
+        folderId: null,
+        coverStyle: parsed.data.coverStyle ?? 'minimal-blue',
+        starred: false,
+        isSample: false,
+        sourceMaterialName: parsed.data.sourceMaterialName ?? path.split('/').pop(),
+        examConfig: {
+          durationMinutes:
+            parsed.data.examConfig?.durationMinutes ??
+            Math.max(10, parsed.data.questions.length),
+          marksPerQuestion: parsed.data.examConfig?.marksPerQuestion ?? 3,
+          negativeFraction: parsed.data.examConfig?.negativeFraction ?? 1 / 3,
+          bilingual: parsed.data.examConfig?.bilingual ?? true,
+        },
+        questions: parsed.data.questions.map((q, idx) => ({
+          ...q,
+          number: q.number ?? idx + 1,
+        })),
+        createdAt: now,
+        updatedAt: now,
+      });
+    }
+  }
+}
+
+export async function recordMistakesFromAnswers(
+  refs: QuestionRef[],
+  answers: ExamAttempt['answers'],
+  timestamp: number,
+  skipAlreadyCheckedInPractice = false
+): Promise<void> {
+  for (const ref of refs) {
+    const q = ref.question;
+    const key = `${ref.notebookId}::${q.id}`;
+    const entry = answers[key] ?? answers[q.id];
+    if (skipAlreadyCheckedInPractice && entry?.checkedInPractice) continue;
+    const selected = entry?.selectedOptionId ?? null;
+    if (!selected) continue;
+
+    const existing = await db.mistakes.get(key);
+    if (selected !== q.correctOptionId) {
+      await db.mistakes.put({
+        key,
+        notebookId: ref.notebookId,
+        questionId: q.id,
+        notebookTitle: ref.notebookTitle,
+        category: q.category,
+        wrongCount: (existing?.wrongCount ?? 0) + 1,
+        rightAfterWrongCount: existing?.rightAfterWrongCount ?? 0,
+        lastSelectedOptionId: selected,
+        correctOptionId: q.correctOptionId,
+        lastAttemptAt: timestamp,
+        mastered: false,
+      });
+    } else if (existing) {
+      await db.mistakes.put({
+        ...existing,
+        rightAfterWrongCount: existing.rightAfterWrongCount + 1,
+        lastAttemptAt: timestamp,
+        mastered: true,
+      });
+    }
+  }
+}
+
+export async function recordSingleMistakeOrCorrect(
+  ref: QuestionRef,
+  selectedOptionId: 'A' | 'B' | 'C' | 'D'
+): Promise<void> {
+  const key = `${ref.notebookId}::${ref.question.id}`;
+  const existing = await db.mistakes.get(key);
+  const now = Date.now();
+  if (selectedOptionId !== ref.question.correctOptionId) {
+    await db.mistakes.put({
+      key,
+      notebookId: ref.notebookId,
+      questionId: ref.question.id,
+      notebookTitle: ref.notebookTitle,
+      category: ref.question.category,
+      wrongCount: (existing?.wrongCount ?? 0) + 1,
+      rightAfterWrongCount: existing?.rightAfterWrongCount ?? 0,
+      lastSelectedOptionId: selectedOptionId,
+      correctOptionId: ref.question.correctOptionId,
+      lastAttemptAt: now,
+      mastered: false,
+    });
+  } else if (existing) {
+    await db.mistakes.put({
+      ...existing,
+      rightAfterWrongCount: existing.rightAfterWrongCount + 1,
+      lastAttemptAt: now,
+      mastered: true,
+    });
+  }
+}
+
+export async function exportFullBackup(): Promise<string> {
+  const [notebooks, folders, savedQuestions, mistakes, attempts, settings] =
+    await Promise.all([
+      db.notebooks.toArray(),
+      db.folders.toArray(),
+      db.savedQuestions.toArray(),
+      db.mistakes.toArray(),
+      db.attempts.toArray(),
+      db.settings.get('default'),
+    ]);
+
+  // Never export raw Gemini API key in backup JSON for safety
+  const safeSettings = settings
+    ? { ...settings, geminiApiKey: '' }
+    : undefined;
+
+  return JSON.stringify(
+    {
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      notebooks,
+      folders,
+      savedQuestions,
+      mistakes,
+      attempts,
+      settings: safeSettings,
+    },
+    null,
+    2
+  );
+}
+
+export async function importFullBackup(jsonStr: string): Promise<{
+  notebooks: number;
+  folders: number;
+  attempts: number;
+}> {
+  const parsed = JSON.parse(jsonStr) as {
+    notebooks?: Notebook[];
+    folders?: Folder[];
+    savedQuestions?: SavedQuestionRecord[];
+    mistakes?: MistakeRecord[];
+    attempts?: ExamAttempt[];
+    settings?: Partial<AppSettings>;
+  };
+
+  if (parsed.folders?.length) await db.folders.bulkPut(parsed.folders);
+  if (parsed.notebooks?.length) await db.notebooks.bulkPut(parsed.notebooks);
+  if (parsed.savedQuestions?.length) await db.savedQuestions.bulkPut(parsed.savedQuestions);
+  if (parsed.mistakes?.length) await db.mistakes.bulkPut(parsed.mistakes);
+  if (parsed.attempts?.length) await db.attempts.bulkPut(parsed.attempts);
+  if (parsed.settings) {
+    const current = (await db.settings.get('default')) ?? DEFAULT_SETTINGS;
+    await db.settings.put({
+      ...current,
+      ...parsed.settings,
+      geminiApiKey: current.geminiApiKey, // preserve local API key
+      id: 'default',
+    });
+  }
+
+  return {
+    notebooks: parsed.notebooks?.length ?? 0,
+    folders: parsed.folders?.length ?? 0,
+    attempts: parsed.attempts?.length ?? 0,
+  };
+}

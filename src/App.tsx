@@ -1,0 +1,844 @@
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import {
+  ImportPaperPayloadSchema,
+  type AppSettings,
+  type ExamAttempt,
+  type ExamMode,
+  type Folder,
+  type InProgressSession,
+  type LanguageView,
+  type MistakeRecord,
+  type NavSection,
+  type Notebook,
+  type SavedQuestionRecord,
+} from './types/schema';
+import {
+  db,
+  DEFAULT_SETTINGS,
+  exportFullBackup,
+  importFullBackup,
+  initializeDatabase,
+  recordMistakesFromAnswers,
+  recordSingleMistakeOrCorrect,
+} from './db/database';
+import { getDaysUntilExam } from './data/syllabus';
+import {
+  computeAttemptResult,
+  shuffleArray,
+  type QuestionRef,
+} from './services/scoring';
+import { extractAndValidatePaperJson } from './services/gemini';
+import type { CommandTemplate } from './data/commands';
+
+import { Sidebar } from './components/Sidebar';
+import { HomeDocuments } from './components/HomeDocuments';
+import { ExamSetupModal } from './components/ExamSetupModal';
+import { ExamRunner } from './components/ExamRunner';
+import { ResultView } from './components/ResultView';
+import { SavedView } from './components/SavedView';
+import { MistakesView } from './components/MistakesView';
+import { ReportsView } from './components/ReportsView';
+import { CommandsView } from './components/CommandsView';
+import { GenerateModal } from './components/GenerateModal';
+import { SettingsModal } from './components/SettingsModal';
+import {
+  NewFolderModal,
+  NewNotebookModal,
+  RenameModal,
+  WelcomeNameModal,
+} from './components/NewItemModals';
+
+function downloadJsonFile(fileName: string, content: string) {
+  const blob = new Blob([content], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = fileName;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
+
+export default function App() {
+  const [ready, setReady] = useState(false);
+  const [nav, setNav] = useState<NavSection>('documents');
+  const [currentFolderId, setCurrentFolderId] = useState<string | null>(null);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const [settings, setSettings] = useState<AppSettings>(DEFAULT_SETTINGS);
+  const [folders, setFolders] = useState<Folder[]>([]);
+  const [notebooks, setNotebooks] = useState<Notebook[]>([]);
+  const [savedRecords, setSavedRecords] = useState<SavedQuestionRecord[]>([]);
+  const [mistakes, setMistakes] = useState<MistakeRecord[]>([]);
+  const [attempts, setAttempts] = useState<ExamAttempt[]>([]);
+  const [inProgress, setInProgress] = useState<InProgressSession | null>(null);
+
+  // Active exam / result views
+  const [activeSession, setActiveSession] = useState<InProgressSession | null>(null);
+  const [activeResult, setActiveResult] = useState<ExamAttempt | null>(null);
+
+  // Modals
+  const [setupState, setSetupState] = useState<{
+    notebook: Notebook;
+    preferredMode: ExamMode;
+  } | null>(null);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const [newFolderOpen, setNewFolderOpen] = useState(false);
+  const [newNotebookOpen, setNewNotebookOpen] = useState(false);
+  const [generateState, setGenerateState] = useState<{
+    open: boolean;
+    count?: number;
+    title?: string;
+    extraPrompt?: string;
+  }>({ open: false });
+  const [renameTarget, setRenameTarget] = useState<
+    | { type: 'folder'; item: Folder }
+    | { type: 'notebook'; item: Notebook }
+    | null
+  >(null);
+
+  const [toast, setToast] = useState<string | null>(null);
+
+  const showToast = useCallback((message: string) => {
+    setToast(message);
+    window.setTimeout(() => {
+      setToast((prev) => (prev === message ? null : prev));
+    }, 3000);
+  }, []);
+
+  const refreshAll = useCallback(async () => {
+    const [s, f, n, sv, mk, att, prog] = await Promise.all([
+      db.settings.get('default'),
+      db.folders.toArray(),
+      db.notebooks.toArray(),
+      db.savedQuestions.toArray(),
+      db.mistakes.toArray(),
+      db.attempts.toArray(),
+      db.inProgress.orderBy('updatedAt').last(),
+    ]);
+    setSettings(s ?? DEFAULT_SETTINGS);
+    setFolders(f);
+    setNotebooks(n);
+    setSavedRecords(sv);
+    setMistakes(mk);
+    setAttempts(att);
+    setInProgress(prog ?? null);
+  }, []);
+
+  useEffect(() => {
+    void (async () => {
+      await initializeDatabase();
+      await refreshAll();
+      setReady(true);
+    })();
+  }, [refreshAll]);
+
+  const savedMap = useMemo(() => {
+    const map: Record<string, SavedQuestionRecord> = {};
+    for (const r of savedRecords) map[r.key] = r;
+    return map;
+  }, [savedRecords]);
+
+  const unmasteredMistakeCount = useMemo(
+    () => mistakes.filter((m) => !m.mastered).length,
+    [mistakes]
+  );
+
+  const daysLeft = getDaysUntilExam(settings.examDate);
+
+  // Settings save
+  const handleSaveSettings = async (updated: AppSettings) => {
+    await db.settings.put(updated);
+    setSettings(updated);
+    showToast('Settings saved.');
+  };
+
+  // Folder CRUD
+  const handleCreateFolder = async (folder: Folder) => {
+    await db.folders.put(folder);
+    await refreshAll();
+    showToast(`Folder "${folder.name}" created.`);
+  };
+
+  const handleToggleStarFolder = async (folder: Folder) => {
+    await db.folders.put({ ...folder, starred: !folder.starred });
+    await refreshAll();
+  };
+
+  const handleDeleteFolder = async (folder: Folder) => {
+    if (
+      !window.confirm(
+        `Delete folder "${folder.name}"? Any notebooks inside will be moved back to Documents.`
+      )
+    ) {
+      return;
+    }
+    const inside = notebooks.filter((n) => n.folderId === folder.id);
+    for (const nb of inside) {
+      await db.notebooks.put({ ...nb, folderId: null });
+    }
+    await db.folders.delete(folder.id);
+    if (currentFolderId === folder.id) setCurrentFolderId(null);
+    await refreshAll();
+    showToast(`Deleted folder "${folder.name}".`);
+  };
+
+  // Notebook CRUD
+  const handleCreateNotebook = async (notebook: Notebook) => {
+    await db.notebooks.put(notebook);
+    await refreshAll();
+    showToast(`Notebook "${notebook.title}" saved (${notebook.questions.length} Qs).`);
+  };
+
+  const handleToggleStarNotebook = async (nb: Notebook) => {
+    await db.notebooks.put({ ...nb, starred: !nb.starred });
+    await refreshAll();
+  };
+
+  const handleMoveNotebook = async (nb: Notebook, folderId: string | null) => {
+    await db.notebooks.put({ ...nb, folderId, updatedAt: Date.now() });
+    await refreshAll();
+    showToast(`Moved "${nb.title}".`);
+  };
+
+  const handleExportNotebook = (nb: Notebook) => {
+    const slug = nb.title
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '');
+    downloadJsonFile(
+      `${slug || 'paper'}.json`,
+      JSON.stringify(
+        {
+          title: nb.title,
+          subtitle: nb.subtitle,
+          sourceMaterialName: nb.sourceMaterialName,
+          coverStyle: nb.coverStyle,
+          examConfig: nb.examConfig,
+          questions: nb.questions,
+        },
+        null,
+        2
+      )
+    );
+    showToast(`Exported ${slug || 'paper'}.json`);
+  };
+
+  const handleDeleteNotebook = async (nb: Notebook) => {
+    if (!window.confirm(`Delete notebook "${nb.title}" and its questions?`)) {
+      return;
+    }
+    await db.notebooks.delete(nb.id);
+    await db.savedQuestions.where('notebookId').equals(nb.id).delete();
+    await db.mistakes.where('notebookId').equals(nb.id).delete();
+    await refreshAll();
+    showToast(`Deleted "${nb.title}".`);
+  };
+
+  // Import paper JSON (file or pasted string)
+  const importRawPaperJson = async (
+    raw: string,
+    targetFolderId: string | null = currentFolderId
+  ) => {
+    const obj = extractAndValidatePaperJson(raw);
+    const parsed = ImportPaperPayloadSchema.safeParse(obj);
+    if (!parsed.success) {
+      const issue = parsed.error.issues[0];
+      throw new Error(
+        `Invalid question paper JSON at "${issue?.path.join('.') || 'root'}": ${issue?.message ?? 'Check schema'}`
+      );
+    }
+
+    const now = Date.now();
+    const nb: Notebook = {
+      id: `nb-${now.toString(36)}`,
+      title: parsed.data.title,
+      subtitle: parsed.data.subtitle,
+      folderId: targetFolderId,
+      coverStyle: parsed.data.coverStyle ?? 'minimal-blue',
+      starred: false,
+      isSample: false,
+      sourceMaterialName: parsed.data.sourceMaterialName,
+      examConfig: {
+        durationMinutes:
+          parsed.data.examConfig?.durationMinutes ??
+          Math.max(10, parsed.data.questions.length),
+        marksPerQuestion: parsed.data.examConfig?.marksPerQuestion ?? 3,
+        negativeFraction: parsed.data.examConfig?.negativeFraction ?? 1 / 3,
+        bilingual: parsed.data.examConfig?.bilingual ?? true,
+      },
+      questions: parsed.data.questions.map((q, idx) => ({
+        ...q,
+        number: q.number ?? idx + 1,
+      })),
+      createdAt: now,
+      updatedAt: now,
+    };
+
+    await db.notebooks.put(nb);
+    await refreshAll();
+    setNav('documents');
+    showToast(`Imported "${nb.title}" with ${nb.questions.length} verified MCQs!`);
+  };
+
+  const handleImportJsonFile = async (file: File) => {
+    try {
+      const raw = await file.text();
+      await importRawPaperJson(raw, currentFolderId);
+    } catch (err) {
+      showToast(err instanceof Error ? err.message : 'Failed to import JSON.');
+    }
+  };
+
+  // Save / Note management
+  const handleToggleSave = async (notebookId: string, questionId: string) => {
+    const key = `${notebookId}::${questionId}`;
+    const existing = await db.savedQuestions.get(key);
+    if (existing) {
+      await db.savedQuestions.delete(key);
+      showToast('Removed from Saved.');
+    } else {
+      await db.savedQuestions.put({
+        key,
+        notebookId,
+        questionId,
+        savedAt: Date.now(),
+        note: '',
+      });
+      showToast('Saved for revision.');
+    }
+    await refreshAll();
+  };
+
+  const handleUpdateNote = async (
+    notebookId: string,
+    questionId: string,
+    note: string
+  ) => {
+    const key = `${notebookId}::${questionId}`;
+    const existing = await db.savedQuestions.get(key);
+    const updated: SavedQuestionRecord = {
+      key,
+      notebookId,
+      questionId,
+      savedAt: existing?.savedAt ?? Date.now(),
+      note,
+    };
+    await db.savedQuestions.put(updated);
+    setSavedRecords((prev) => {
+      const others = prev.filter((r) => r.key !== key);
+      return [...others, updated];
+    });
+  };
+
+  // Mistakes management
+  const handleToggleMastered = async (mistake: MistakeRecord) => {
+    await db.mistakes.put({ ...mistake, mastered: !mistake.mastered });
+    await refreshAll();
+  };
+
+  const handleRemoveMistake = async (mistake: MistakeRecord) => {
+    await db.mistakes.delete(mistake.key);
+    await refreshAll();
+    showToast('Removed from Mistakes report.');
+  };
+
+  // Start Exam / Practice Session
+  const handleOpenNotebook = (nb: Notebook, preferredMode: ExamMode = 'practice') => {
+    if (nb.questions.length === 0) {
+      setGenerateState({
+        open: true,
+        title: nb.title,
+        count: 100,
+      });
+      showToast('This notebook is empty — upload reference material to populate it.');
+      return;
+    }
+    setSetupState({ notebook: nb, preferredMode });
+  };
+
+  const handleStartSession = async (config: {
+    studentName: string;
+    mode: ExamMode;
+    language: LanguageView;
+    shuffle: boolean;
+    durationMinutes: number;
+    marksPerQuestion: number;
+    negativeFraction: number;
+  }) => {
+    if (!setupState) return;
+    const nb = setupState.notebook;
+
+    // Persist student name for future papers
+    if (config.studentName !== settings.studentName || !settings.hasOnboardedName) {
+      const updated = {
+        ...settings,
+        studentName: config.studentName,
+        hasOnboardedName: true,
+      };
+      await db.settings.put(updated);
+      setSettings(updated);
+    }
+
+    const refs: QuestionRef[] = nb.questions.map((q) => ({
+      notebookId: nb.id,
+      notebookTitle: nb.title,
+      question: q,
+    }));
+    const orderedRefs = config.shuffle ? shuffleArray(refs) : refs;
+    const firstKey = `${orderedRefs[0].notebookId}::${orderedRefs[0].question.id}`;
+
+    const session: InProgressSession = {
+      id: `sess-${Date.now().toString(36)}`,
+      notebookId: nb.id,
+      notebookTitle: nb.title,
+      studentName: config.studentName,
+      mode: config.mode,
+      language: config.language,
+      questionRefs: orderedRefs,
+      answers: {
+        [firstKey]: {
+          selectedOptionId: null,
+          markedForReview: false,
+          visited: true,
+        },
+      },
+      currentIndex: 0,
+      startedAt: Date.now(),
+      elapsedSec: 0,
+      durationMinutes: config.durationMinutes,
+      marksPerQuestion: config.marksPerQuestion,
+      negativeFraction: config.negativeFraction,
+      shuffleApplied: config.shuffle,
+      updatedAt: Date.now(),
+    };
+
+    await db.inProgress.clear();
+    await db.inProgress.put(session);
+    setInProgress(session);
+    setSetupState(null);
+    setActiveResult(null);
+    setActiveSession(session);
+  };
+
+  const handleStartCustomPractice = async (title: string, refs: QuestionRef[]) => {
+    if (refs.length === 0) return;
+    const firstKey = `${refs[0].notebookId}::${refs[0].question.id}`;
+    const session: InProgressSession = {
+      id: `sess-${Date.now().toString(36)}`,
+      notebookId: 'custom-drill',
+      notebookTitle: title,
+      studentName: settings.studentName || 'Student',
+      mode: 'practice',
+      language: settings.defaultLanguage,
+      isMistakeRetry: title.toLowerCase().includes('wrong') || title.toLowerCase().includes('mistake'),
+      questionRefs: refs,
+      answers: {
+        [firstKey]: {
+          selectedOptionId: null,
+          markedForReview: false,
+          visited: true,
+        },
+      },
+      currentIndex: 0,
+      startedAt: Date.now(),
+      elapsedSec: 0,
+      durationMinutes: Math.max(10, refs.length),
+      marksPerQuestion: 3,
+      negativeFraction: 1 / 3,
+      shuffleApplied: false,
+      updatedAt: Date.now(),
+    };
+
+    await db.inProgress.clear();
+    await db.inProgress.put(session);
+    setInProgress(session);
+    setActiveResult(null);
+    setActiveSession(session);
+  };
+
+  const handleUpdateSession = async (updated: InProgressSession) => {
+    setActiveSession(updated);
+    setInProgress(updated);
+    await db.inProgress.put(updated);
+  };
+
+  const handlePracticeCheck = async (
+    ref: QuestionRef,
+    selectedOptionId: 'A' | 'B' | 'C' | 'D'
+  ) => {
+    await recordSingleMistakeOrCorrect(ref, selectedOptionId);
+    const mk = await db.mistakes.toArray();
+    setMistakes(mk);
+  };
+
+  const handleSubmitExam = async (session: InProgressSession) => {
+    const attempt = computeAttemptResult({
+      id: `att-${Date.now().toString(36)}`,
+      notebookId: session.notebookId,
+      notebookTitle: session.notebookTitle,
+      studentName: session.studentName,
+      mode: session.mode,
+      isMistakeRetry: session.isMistakeRetry,
+      questionRefs: session.questionRefs,
+      answers: session.answers,
+      startedAt: session.startedAt,
+      timeTakenSec: Math.max(1, session.elapsedSec),
+      durationMinutes: session.durationMinutes,
+      marksPerQuestion: session.marksPerQuestion,
+      negativeFraction: session.negativeFraction,
+    });
+
+    await db.attempts.put(attempt);
+    await recordMistakesFromAnswers(
+      session.questionRefs,
+      session.answers,
+      attempt.completedAt ?? Date.now(),
+      session.mode === 'practice'
+    );
+    await db.inProgress.clear();
+    setActiveSession(null);
+    setInProgress(null);
+    setActiveResult(attempt);
+    await refreshAll();
+  };
+
+  const handleExitKeepProgress = async (session: InProgressSession) => {
+    await db.inProgress.put({ ...session, updatedAt: Date.now() });
+    setInProgress(session);
+    setActiveSession(null);
+    showToast('Progress saved. You can resume anytime.');
+  };
+
+  const handleDiscardSession = async (session: InProgressSession) => {
+    await db.inProgress.delete(session.id);
+    setInProgress(null);
+    showToast('Paused session discarded.');
+  };
+
+  const handleRetryWrongFromResult = (att: ExamAttempt) => {
+    const refs = (att.questionSnapshots ?? []).filter((ref) => {
+      const key = `${ref.notebookId}::${ref.question.id}`;
+      const selected =
+        att.answers[key]?.selectedOptionId ??
+        att.answers[ref.question.id]?.selectedOptionId ??
+        null;
+      return Boolean(selected) && selected !== ref.question.correctOptionId;
+    });
+    void handleStartCustomPractice(`Retry Wrong — ${att.notebookTitle}`, refs);
+  };
+
+  const handleRetakeFromResult = (att: ExamAttempt) => {
+    const nb = notebooks.find((n) => n.id === att.notebookId);
+    if (nb) {
+      setActiveResult(null);
+      setSetupState({ notebook: nb, preferredMode: att.mode });
+    } else if (att.questionSnapshots?.length) {
+      void handleStartCustomPractice(att.notebookTitle, att.questionSnapshots);
+    }
+  };
+
+  const handleRunCommand = (cmd: CommandTemplate) => {
+    setGenerateState({
+      open: true,
+      count: cmd.questionCount,
+      title: '',
+      extraPrompt:
+        cmd.id === 'verify-rules'
+          ? 'Focus on latest Government amendments, OMs, statutory timelines, and commonly confused thresholds.'
+          : cmd.id === 'revise-deep'
+            ? 'Focus on tricky distinctions, exceptions, and contrast between similar rules.'
+            : '',
+    });
+  };
+
+  const handleExportBackup = async () => {
+    const json = await exportFullBackup();
+    downloadJsonFile(
+      `prepnotes-backup-${new Date().toISOString().slice(0, 10)}.json`,
+      json
+    );
+    showToast('Full backup exported.');
+  };
+
+  const handleImportBackup = async (file: File) => {
+    try {
+      const text = await file.text();
+      const summary = await importFullBackup(text);
+      await refreshAll();
+      showToast(
+        `Restored ${summary.notebooks} papers, ${summary.folders} folders & ${summary.attempts} attempts.`
+      );
+    } catch (err) {
+      showToast(err instanceof Error ? err.message : 'Backup restore failed.');
+    }
+  };
+
+  if (!ready) {
+    return (
+      <div className="flex min-h-screen items-center justify-center bg-white">
+        <div className="text-[14px] font-medium text-slate-500">
+          Loading PrepNotes...
+        </div>
+      </div>
+    );
+  }
+
+  // Fullscreen Exam / Practice runner
+  if (activeSession) {
+    return (
+      <>
+        <ExamRunner
+          session={activeSession}
+          savedMap={savedMap}
+          onUpdateSession={(s) => void handleUpdateSession(s)}
+          onToggleSave={(nbId, qId) => void handleToggleSave(nbId, qId)}
+          onUpdateNote={(nbId, qId, note) => void handleUpdateNote(nbId, qId, note)}
+          onPracticeCheck={(ref, opt) => void handlePracticeCheck(ref, opt)}
+          onSubmitExam={(s) => void handleSubmitExam(s)}
+          onExitKeepProgress={(s) => void handleExitKeepProgress(s)}
+        />
+        {toast && (
+          <div className="fixed bottom-5 left-1/2 z-50 -translate-x-1/2 rounded-full bg-slate-900 px-4 py-2 text-[13px] font-medium text-white shadow-lg no-print">
+            {toast}
+          </div>
+        )}
+      </>
+    );
+  }
+
+  // Fullscreen Result Scorecard & Solution Review
+  if (activeResult) {
+    return (
+      <>
+        <ResultView
+          attempt={activeResult}
+          savedMap={savedMap}
+          onToggleSave={(nbId, qId) => void handleToggleSave(nbId, qId)}
+          onRetryWrong={() => handleRetryWrongFromResult(activeResult)}
+          onRetakeFull={() => handleRetakeFromResult(activeResult)}
+          onBackHome={() => {
+            setActiveResult(null);
+            setNav('documents');
+          }}
+        />
+        {toast && (
+          <div className="fixed bottom-5 left-1/2 z-50 -translate-x-1/2 rounded-full bg-slate-900 px-4 py-2 text-[13px] font-medium text-white shadow-lg no-print">
+            {toast}
+          </div>
+        )}
+      </>
+    );
+  }
+
+  return (
+    <div className="flex min-h-screen bg-white">
+      <Sidebar
+        active={nav}
+        onSelect={setNav}
+        savedCount={savedRecords.length}
+        unmasteredMistakeCount={unmasteredMistakeCount}
+        studentName={settings.studentName}
+        daysLeft={daysLeft}
+        hasApiKey={Boolean(settings.geminiApiKey)}
+        onOpenSettings={() => setSettingsOpen(true)}
+        mobileOpen={mobileMenuOpen}
+        onCloseMobile={() => setMobileMenuOpen(false)}
+      />
+
+      {nav === 'documents' && (
+        <HomeDocuments
+          folders={folders}
+          notebooks={notebooks}
+          attempts={attempts}
+          currentFolderId={currentFolderId}
+          studentName={settings.studentName}
+          daysLeft={daysLeft}
+          inProgress={inProgress}
+          onChangeFolder={setCurrentFolderId}
+          onOpenNotebook={handleOpenNotebook}
+          onToggleStarFolder={(f) => void handleToggleStarFolder(f)}
+          onToggleStarNotebook={(n) => void handleToggleStarNotebook(n)}
+          onRenameFolder={(f) => setRenameTarget({ type: 'folder', item: f })}
+          onRenameNotebook={(n) => setRenameTarget({ type: 'notebook', item: n })}
+          onMoveNotebook={(n, fId) => void handleMoveNotebook(n, fId)}
+          onExportNotebook={handleExportNotebook}
+          onDeleteFolder={(f) => void handleDeleteFolder(f)}
+          onDeleteNotebook={(n) => void handleDeleteNotebook(n)}
+          onNewFolder={() => setNewFolderOpen(true)}
+          onNewNotebook={() => setNewNotebookOpen(true)}
+          onOpenGenerate={() => setGenerateState({ open: true, count: 100 })}
+          onImportJsonFile={(file) => void handleImportJsonFile(file)}
+          onOpenSettings={() => setSettingsOpen(true)}
+          onResumeSession={(s) => setActiveSession(s)}
+          onDiscardSession={(s) => void handleDiscardSession(s)}
+          onOpenMobileMenu={() => setMobileMenuOpen(true)}
+        />
+      )}
+
+      {nav === 'saved' && (
+        <SavedView
+          notebooks={notebooks}
+          savedRecords={savedRecords}
+          onToggleSave={(nbId, qId) => void handleToggleSave(nbId, qId)}
+          onUpdateNote={(nbId, qId, note) => void handleUpdateNote(nbId, qId, note)}
+          onPracticeRefs={(title, refs) => void handleStartCustomPractice(title, refs)}
+          onOpenMobileMenu={() => setMobileMenuOpen(true)}
+          onOpenSettings={() => setSettingsOpen(true)}
+        />
+      )}
+
+      {nav === 'mistakes' && (
+        <MistakesView
+          notebooks={notebooks}
+          mistakes={mistakes}
+          savedMap={savedMap}
+          studentName={settings.studentName}
+          onToggleSave={(nbId, qId) => void handleToggleSave(nbId, qId)}
+          onToggleMastered={(m) => void handleToggleMastered(m)}
+          onRemoveMistake={(m) => void handleRemoveMistake(m)}
+          onPracticeRefs={(title, refs) => void handleStartCustomPractice(title, refs)}
+          onCopyForReviseDeep={(text) => {
+            void navigator.clipboard.writeText(`/revise-deep\n\n${text}`);
+            showToast('Copied wrong questions with /revise-deep prompt!');
+          }}
+          onOpenMobileMenu={() => setMobileMenuOpen(true)}
+          onOpenSettings={() => setSettingsOpen(true)}
+        />
+      )}
+
+      {nav === 'reports' && (
+        <ReportsView
+          attempts={attempts}
+          studentName={settings.studentName}
+          onViewAttempt={(att) => setActiveResult(att)}
+          onDeleteAttempt={async (att) => {
+            if (!window.confirm(`Delete attempt for "${att.notebookTitle}"?`)) return;
+            await db.attempts.delete(att.id);
+            await refreshAll();
+            showToast('Attempt deleted.');
+          }}
+          onOpenMobileMenu={() => setMobileMenuOpen(true)}
+          onOpenSettings={() => setSettingsOpen(true)}
+        />
+      )}
+
+      {nav === 'commands' && (
+        <CommandsView
+          onCopyPrompt={(text, label) => {
+            void navigator.clipboard.writeText(text);
+            showToast(`Copied ${label} prompt!`);
+          }}
+          onRunCommand={handleRunCommand}
+          onImportRawJson={(raw) => importRawPaperJson(raw, currentFolderId)}
+          onOpenMobileMenu={() => setMobileMenuOpen(true)}
+          onOpenSettings={() => setSettingsOpen(true)}
+        />
+      )}
+
+      {/* Modals */}
+      {!settings.hasOnboardedName && (
+        <WelcomeNameModal
+          onSubmitName={(name) =>
+            void handleSaveSettings({
+              ...settings,
+              studentName: name,
+              hasOnboardedName: true,
+            })
+          }
+          onSkip={() =>
+            void handleSaveSettings({ ...settings, hasOnboardedName: true })
+          }
+        />
+      )}
+
+      {setupState && (
+        <ExamSetupModal
+          notebook={setupState.notebook}
+          initialStudentName={settings.studentName}
+          initialMode={setupState.preferredMode}
+          initialLanguage={settings.defaultLanguage}
+          onClose={() => setSetupState(null)}
+          onStart={(cfg) => void handleStartSession(cfg)}
+        />
+      )}
+
+      {settingsOpen && (
+        <SettingsModal
+          settings={settings}
+          onSave={(updated) => void handleSaveSettings(updated)}
+          onExportBackup={handleExportBackup}
+          onImportBackup={handleImportBackup}
+          onClose={() => setSettingsOpen(false)}
+        />
+      )}
+
+      {newFolderOpen && (
+        <NewFolderModal
+          parentId={currentFolderId}
+          onClose={() => setNewFolderOpen(false)}
+          onCreate={(f) => void handleCreateFolder(f)}
+        />
+      )}
+
+      {newNotebookOpen && (
+        <NewNotebookModal
+          folderId={currentFolderId}
+          onClose={() => setNewNotebookOpen(false)}
+          onCreate={(nb) => void handleCreateNotebook(nb)}
+        />
+      )}
+
+      {renameTarget && (
+        <RenameModal
+          label={renameTarget.type === 'folder' ? 'Folder' : 'Notebook'}
+          initialValue={
+            renameTarget.type === 'folder'
+              ? renameTarget.item.name
+              : renameTarget.item.title
+          }
+          onClose={() => setRenameTarget(null)}
+          onSave={async (newName) => {
+            if (renameTarget.type === 'folder') {
+              await db.folders.put({
+                ...renameTarget.item,
+                name: newName,
+                updatedAt: Date.now(),
+              });
+            } else {
+              await db.notebooks.put({
+                ...renameTarget.item,
+                title: newName,
+                updatedAt: Date.now(),
+              });
+            }
+            await refreshAll();
+            showToast('Renamed successfully.');
+          }}
+        />
+      )}
+
+      {generateState.open && (
+        <GenerateModal
+          settings={settings}
+          folders={folders}
+          initialFolderId={currentFolderId}
+          initialCount={generateState.count}
+          initialTitle={generateState.title}
+          initialExtraPrompt={generateState.extraPrompt}
+          onClose={() => setGenerateState({ open: false })}
+          onOpenSettings={() => setSettingsOpen(true)}
+          onCreatedNotebook={(nb) => void handleCreateNotebook(nb)}
+          onImportRawJson={(raw, fId) => importRawPaperJson(raw, fId)}
+        />
+      )}
+
+      {toast && (
+        <div className="fixed right-5 bottom-5 z-50 rounded-full bg-slate-900 px-4 py-2 text-[13px] font-medium text-white shadow-lg no-print">
+          {toast}
+        </div>
+      )}
+    </div>
+  );
+}

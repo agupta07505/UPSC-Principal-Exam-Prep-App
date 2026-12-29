@@ -1,0 +1,2 @@
+# Drop verified question paper JSON files here (e.g. from /create-100q).
+# They are auto-discovered via import.meta.glob and appear automatically on the homepage.
