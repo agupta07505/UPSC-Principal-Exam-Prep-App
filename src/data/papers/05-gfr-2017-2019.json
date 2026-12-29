@@ -1,0 +1,4009 @@
+{
+  "title": "Ch 4: GFR 2017 & Amendments",
+  "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+  "sourceMaterialName": "UNIT 5 CHAPT  4  GFR 2017 AND 2019 DEWANGAN SIR.pdf",
+  "coverStyle": "geometric-white",
+  "examConfig": {
+    "durationMinutes": 100,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "gfr-1",
+      "number": 1,
+      "category": "management-finance",
+      "subtopic": "Ch 1: Applicability (Rule 1)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 1 of the General Financial Rules (GFR) 2017, how do GFR provisions apply to Autonomous Bodies such as Kendriya Vidyalaya Sangathan (KVS) and Navodaya Vidyalaya Samiti (NVS)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "They apply only when the autonomous body passes a governing-body resolution adopting them."
+        },
+        {
+          "id": "B",
+          "text": "They are deemed applicable except to the extent the body's bye-laws approved by the Government provide separate financial rules."
+        },
+        {
+          "id": "C",
+          "text": "They apply exclusively to bodies receiving more than 75% of their annual budget as Central grants."
+        },
+        {
+          "id": "D",
+          "text": "They never apply because autonomous bodies are registered societies governed solely by the Societies Registration Act."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 1 of GFR 2017 extends the rules to all Central Government Ministries, Departments, and attached/subordinate bodies. For Autonomous Bodies (like KVS and NVS), GFR provisions are deemed applicable by default unless their Government-approved bye-laws expressly prescribe separate financial rules.",
+      "wrongOptionsNote": "(A) No separate adoption resolution is required; applicability is automatic by deeming fiction. (C) GFR 2017 sets no 75% grant threshold for Rule 1 applicability. (D) Autonomous status does not override Rule 1 unless approved bye-laws say otherwise.",
+      "sourceCitation": "GFR 2017, Rule 1; Ref. Material #05, p. 1",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 1",
+        "Autonomous Bodies",
+        "KVS",
+        "NVS",
+        "Applicability"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 1: GFR is deemed applicable to Autonomous Bodies unless Government-approved bye-laws provide separate rules."
+    },
+    {
+      "id": "gfr-2",
+      "number": 2,
+      "category": "management-finance",
+      "subtopic": "Ch 1: Interdepartmental Consultation (Rule 3)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 3 of GFR 2017, when a financial proposal concerns more than one Department and the Departments fail to reach agreement despite consultation, which authority decides the matter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Comptroller and Auditor General of India"
+        },
+        {
+          "id": "B",
+          "text": "Secretary (Expenditure), Ministry of Finance"
+        },
+        {
+          "id": "C",
+          "text": "NITI Aayog Vice-Chairperson"
+        },
+        {
+          "id": "D",
+          "text": "The Cabinet"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 3 of GFR 2017 requires that where a subject concerns more than one Department, no order shall be issued until all concerned Departments have concurred. If consultation fails to produce agreement, the matter is placed before the Cabinet for decision.",
+      "wrongOptionsNote": "(A) The CAG is the constitutional auditor and does not resolve executive deadlocks. (B) MoF interprets rules (Rule 5), not interdepartmental policy deadlocks. (C) NITI Aayog is an advisory think-tank with no power to issue binding orders over Departments.",
+      "sourceCitation": "GFR 2017, Rule 3; Ref. Material #05, p. 1",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 3",
+        "Interdepartmental Consultation",
+        "Cabinet"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 3: Multi-department issue → all must concur; deadlock → Cabinet decides."
+    },
+    {
+      "id": "gfr-3",
+      "number": 3,
+      "category": "management-finance",
+      "subtopic": "Ch 1: Departmental Regulations & Modifications (Rules 4 & 6)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding financial regulations and procedural modifications under GFR 2017:\n1. Under Rule 4, departmental regulations of a financial character must be made by or with the approval of the Ministry of Finance.\n2. Under Rule 6, a Head of Department may independently modify any GFR procedure to suit local school needs without external approval.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 only"
+        },
+        {
+          "id": "B",
+          "text": "Both 1 and 2"
+        },
+        {
+          "id": "C",
+          "text": "1 only"
+        },
+        {
+          "id": "D",
+          "text": "Neither 1 nor 2"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Statement 1 is correct: Rule 4 mandates that departmental regulations of a financial character must be issued by, or with the approval of, the Ministry of Finance. Statement 2 is incorrect: Rule 6 states that GFR procedures are subject to MoF instructions and may be modified by any other authority only with the express approval of the Ministry of Finance.",
+      "wrongOptionsNote": "(A) Statement 2 violates Rule 6; HoDs cannot unilaterally alter GFR procedures. (B) Only Statement 1 is correct. (D) Statement 1 accurately reproduces Rule 4.",
+      "sourceCitation": "GFR 2017, Rules 4 & 6; Ref. Material #05, p. 1",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 4",
+        "Rule 6",
+        "Ministry of Finance"
+      ],
+      "highYield": false,
+      "revisionTip": "Rules 4 & 6: Financial regulations and any modification of GFR procedures need express MoF approval."
+    },
+    {
+      "id": "gfr-4",
+      "number": 4,
+      "category": "management-finance",
+      "subtopic": "Ch 1: Removal of Doubts (Rule 5)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Where a doubt arises regarding the interpretation of any provision of GFR 2017, the matter must be referred for decision to the:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ministry of Finance"
+        },
+        {
+          "id": "B",
+          "text": "Comptroller and Auditor General of India"
+        },
+        {
+          "id": "C",
+          "text": "President of India directly under FR 8"
+        },
+        {
+          "id": "D",
+          "text": "Department of Personnel and Training"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 5 of GFR 2017 (Removal of doubts) clearly vests the power of interpreting GFR provisions in the Ministry of Finance. Candidates must distinguish this from Fundamental Rule (FR) 8, where the power to interpret service rules is reserved to the President.",
+      "wrongOptionsNote": "(B) The CAG audits compliance but does not interpret GFR under Rule 5. (C) FR 8 applies to Fundamental Rules (service conditions), not GFR 2017. (D) DoPT deals with personnel/service matters, not financial rule interpretation.",
+      "sourceCitation": "GFR 2017, Rule 5; Ref. Material #05, p. 1",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 5",
+        "Interpretation",
+        "FR 8",
+        "MoF"
+      ],
+      "highYield": true,
+      "revisionTip": "Exam trap: Doubt in GFR → MoF (Rule 5); Doubt in FR/SR → President (FR 8)."
+    },
+    {
+      "id": "gfr-5",
+      "number": 5,
+      "category": "management-finance",
+      "subtopic": "Ch 1: Key Definitions (Rule 2)",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (Term under GFR Rule 2) with List-II (Definition) and select the correct answer using the codes given below:\nList-I:\na. Competent Authority\nb. Controlling Officer\nc. Drawing and Disbursing Officer (DDO)\nd. Head of Department\nList-II:\n1. Authority not below the rank of Deputy Secretary declared as such to exercise delegated financial powers\n2. The President or authority delegated power by GFR, DFPR, or Government orders\n3. Head of Office and any other Gazetted Officer designated to draw bills and make payments\n4. Officer entrusted with controlling incurring of expenditure and/or collection of revenue",
+      "options": [
+        {
+          "id": "A",
+          "text": "a-4, b-2, c-3, d-1"
+        },
+        {
+          "id": "B",
+          "text": "a-2, b-4, c-3, d-1"
+        },
+        {
+          "id": "C",
+          "text": "a-2, b-4, c-1, d-3"
+        },
+        {
+          "id": "D",
+          "text": "a-3, b-1, c-4, d-2"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Rule 2 of GFR 2017: Competent Authority [2(v)] = President or delegated authority (2); Controlling Officer [2(x)] = controls expenditure/revenue collection (4); DDO [2(xii)] = Head of Office or designated Gazetted Officer who draws bills and makes payments (3); Head of Department [2(xvii)] = authority not below Deputy Secretary rank declared as such (1).",
+      "wrongOptionsNote": "(A) Swaps Competent Authority and Controlling Officer. (C) Swaps DDO and Head of Department definitions. (D) Mismatches all four terms.",
+      "sourceCitation": "GFR 2017, Rule 2(v), (x), (xii), (xvii); Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 2",
+        "Definitions",
+        "DDO",
+        "HoD",
+        "Controlling Officer"
+      ],
+      "highYield": true,
+      "revisionTip": "HoD = ≥ Deputy Secretary; DDO = Head of Office / designated Gazetted Officer who draws bills."
+    },
+    {
+      "id": "gfr-6",
+      "number": 6,
+      "category": "management-finance",
+      "subtopic": "Ch 1: Head of Department vs Head of Office (Rule 2)",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Every Head of Office declared under Rule 2(xviii) of GFR 2017 automatically enjoys the status and financial powers of a Head of Department.\nReason (R): Under Rule 2(xvii), a Head of Department must be an authority not below the rank of Deputy Secretary specifically declared as such for exercising delegated financial powers.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is false, but (R) is true."
+        },
+        {
+          "id": "D",
+          "text": "(A) is true, but (R) is false."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Assertion (A) is false because Head of Office [Rule 2(xviii)] is a Gazetted Officer declared as such under DFPR (e.g., a school Principal), whose powers are distinct from and lower than a Head of Department. Reason (R) is true: Rule 2(xvii) defines HoD as an authority not below the rank of Deputy Secretary specifically declared as such.",
+      "wrongOptionsNote": "(A) and (B) wrongly treat (A) as true; HoO is not automatically an HoD. (D) Inverts both statements' truth values.",
+      "sourceCitation": "GFR 2017, Rule 2(xvii)–(xviii); Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 2",
+        "Head of Office",
+        "Head of Department",
+        "DFPR"
+      ],
+      "highYield": true,
+      "revisionTip": "HoO (Gazetted Officer under DFPR) ≠ HoD (≥ Deputy Secretary specifically declared)."
+    },
+    {
+      "id": "gfr-7",
+      "number": 7,
+      "category": "management-finance",
+      "subtopic": "Ch 1: Financial Year & Re-appropriation (Rule 2)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 2(xxvi) of GFR 2017, 'Re-appropriation' is specifically defined as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Transfer of funds from one primary unit of appropriation to another such unit"
+        },
+        {
+          "id": "B",
+          "text": "Carrying forward unspent balances of one financial year into the next financial year"
+        },
+        {
+          "id": "C",
+          "text": "Obtaining additional funds from Parliament mid-year when no savings exist"
+        },
+        {
+          "id": "D",
+          "text": "Returning anticipated savings to the Ministry of Finance before 31 March"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 2(xxvi) defines re-appropriation as the transfer of funds from one primary unit of appropriation (Object Head) to another such unit within the same grant. Rule 2(xiv) defines the Financial Year as running from 1 April to 31 March.",
+      "wrongOptionsNote": "(B) Unspent funds lapse at year-end (Rule 62) and do not automatically carry forward. (C) Additional funds from Parliament define a Supplementary Grant (Rule 66). (D) Returning anticipated savings defines Surrender (Rule 62).",
+      "sourceCitation": "GFR 2017, Rule 2(xiv) & 2(xxvi); Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 2",
+        "Re-appropriation",
+        "Primary Unit"
+      ],
+      "highYield": true,
+      "revisionTip": "Re-appropriation = shifting funds between primary units (Object Heads) within the same grant."
+    },
+    {
+      "id": "gfr-8",
+      "number": 8,
+      "category": "management-finance",
+      "subtopic": "Ch 1: CAPEX vs OPEX Model (Rule 2)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Central Government school needs 40 heavy-duty printers. Instead of purchasing them outright and handling AMC, toners, and eventual disposal itself, the school signs a contract where the vendor installs, maintains, supplies consumables, takes back the machines at contract end, and receives staggered periodic payments. Under GFR Rule 2, this arrangement represents:",
+      "options": [
+        {
+          "id": "A",
+          "text": "CAPEX model under Rule 2(xxxi)"
+        },
+        {
+          "id": "B",
+          "text": "Public Deposit Account model under Rule 96"
+        },
+        {
+          "id": "C",
+          "text": "Turnkey Capital Asset model under Rule 130"
+        },
+        {
+          "id": "D",
+          "text": "OPEX model under Rule 2(xxxii)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 2(xxxii) defines the OPEX (Operational Expenditure) model as one where the seller supplies, maintains, and eventually takes back the asset while the buyer pays in stages for usage. By contrast, CAPEX [Rule 2(xxxi)] involves outright purchase followed by separate buyer-managed consumables, AMC, and disposal.",
+      "wrongOptionsNote": "(A) CAPEX entails outright ownership and buyer-side AMC/disposal. (B) A Personal Deposit Account in the Public Account is unrelated to leasing/equipment procurement. (C) Rule 130 deals with civil/electrical works, not printer OPEX contracts.",
+      "sourceCitation": "GFR 2017, Rule 2(xxxi)–(xxxii); Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 2",
+        "CAPEX",
+        "OPEX",
+        "Procurement Model"
+      ],
+      "highYield": true,
+      "revisionTip": "CAPEX = buy outright + maintain + dispose; OPEX = vendor supplies, maintains, takes back; pay in stages."
+    },
+    {
+      "id": "gfr-9",
+      "number": 9,
+      "category": "management-finance",
+      "subtopic": "Ch 1: Role of DDO (Rule 2(xii))",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "Upon joining as Principal of a newly opened Government senior secondary school, you are formally designated as Head of Office and DDO. Which core function specifically attaches to your designation as DDO under Rule 2(xii) of GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Auditing the school's annual accounts on behalf of the CAG"
+        },
+        {
+          "id": "B",
+          "text": "Drawing bills and making payments on behalf of the Government"
+        },
+        {
+          "id": "C",
+          "text": "Creating new Major and Minor Heads of account without CGA advice"
+        },
+        {
+          "id": "D",
+          "text": "Granting final interpretation of ambiguous GFR rules"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Rule 2(xii), a Drawing and Disbursing Officer (DDO) is the Head of Office and any other Gazetted Officer so designated by a Department to draw bills and make payments on behalf of the Government (and maintain corresponding expenditure registers such as GFR 5).",
+      "wrongOptionsNote": "(A) Audit belongs to the Statutory Audit Officer/CAG, not the DDO. (C) New Major/Minor Heads require DoE (CGA) on CAG's advice (Rule 79). (D) Interpretation of GFR lies with MoF (Rule 5).",
+      "sourceCitation": "GFR 2017, Rule 2(xii); Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 2",
+        "DDO",
+        "Principal Role"
+      ],
+      "highYield": true,
+      "revisionTip": "DDO = draws bills and makes payments (and keeps Form GFR 5)."
+    },
+    {
+      "id": "gfr-10",
+      "number": 10,
+      "category": "management-finance",
+      "subtopic": "Ch 1: Scope — GFR 2017 vs FR/SR",
+      "type": "statement",
+      "difficulty": "easy",
+      "stem": "Which of the following correctly compares GFR 2017, DFPR 2024, and Fundamental/Supplementary Rules (FR/SR)?\n1. GFR 2017 lays down how public money must be spent, procured, accounted for, and safeguarded.\n2. DFPR 2024 specifies who can sanction how much expenditure (delegation and limits).\n3. FR/SR primarily govern service conditions such as pay, leave, and joining time of Government servants.\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three statements accurately distinguish the three core rulebooks for a Principal: GFR 2017 governs financial procedure and propriety ('how to spend'), DFPR 2024 governs authority and financial limits ('who can sanction how much'), and FR/SR govern employee service conditions.",
+      "wrongOptionsNote": "(A), (B), and (C) omit one accurate pillar of the three-book framework. Both GFR and DFPR must be read together to issue a valid sanction.",
+      "sourceCitation": "Ref. Material #05, Sections 11 & 13, pp. 8–10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "GFR",
+        "DFPR 2024",
+        "FR/SR",
+        "Comparison"
+      ],
+      "highYield": true,
+      "revisionTip": "GFR = how to spend; DFPR = who can sanction how much; FR/SR = staff service conditions."
+    },
+    {
+      "id": "gfr-11",
+      "number": 11,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Receipts & Government Accounts (Rules 7 & 8)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rules 7 and 8 of GFR 2017 read with Article 284 of the Constitution, where must money received by a Government officer as caution deposits or security deposits (other than Government revenue) be credited?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Public Account of India"
+        },
+        {
+          "id": "B",
+          "text": "Consolidated Fund of India"
+        },
+        {
+          "id": "C",
+          "text": "Contingency Fund of India"
+        },
+        {
+          "id": "D",
+          "text": "A dedicated private fixed deposit opened in the Principal's name"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under Rule 7, all Government money must be brought into the Government Account without delay. Under Rule 8 (mirroring Article 284), moneys received by or deposited with public officers in their official capacity—other than revenues or public moneys raised/received by the Government—are paid into the Public Account.",
+      "wrongOptionsNote": "(B) The Consolidated Fund receives taxes, non-tax revenue, loans, and loan recoveries—not third-party deposits. (C) The Contingency Fund is an imprest for urgent unforeseen expenditure (Art. 267). (D) Holding official deposits in personal/private accounts violates Rule 7.",
+      "sourceCitation": "GFR 2017, Rules 7 & 8; Constitution Art. 284; Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 7",
+        "Rule 8",
+        "Public Account",
+        "Art 284"
+      ],
+      "highYield": false,
+      "revisionTip": "Revenues → Consolidated Fund; officer-held deposits (non-revenue) → Public Account (Art. 284)."
+    },
+    {
+      "id": "gfr-12",
+      "number": 12,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Realisation & Credit of Revenue (Rules 12 & 13)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "An office receives a post-dated cheque for rental dues from a vendor. The cashier proposes crediting the amount immediately as realised Government revenue by debiting a suspense head. Which GFR rule prohibits this practice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 16, which bans acceptance of cheques for Government fines"
+        },
+        {
+          "id": "B",
+          "text": "Rule 19, which delays revenue booking until 1st June"
+        },
+        {
+          "id": "C",
+          "text": "Rule 13, which mandates that credit must follow actual realisation and forbids booking revenue by debit to a suspense head"
+        },
+        {
+          "id": "D",
+          "text": "Rule 25, which requires budget provision before collecting receipts"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 13 of GFR 2017 strictly lays down that sums due to Government shall not be credited as revenue before actual realisation—no revenue credit may be created by debiting a suspense head. Rule 12 further requires that Government dues not be left outstanding without sufficient reason, and irrecoverable dues be adjusted only on competent authority orders.",
+      "wrongOptionsNote": "(A) Rule 16 governs realisation, checking, and deposit of fines without double refunds. (B) Rule 19 concerns the annual statement of revenue remissions due 1st June. (D) Rule 25 governs expenditure sanctions, not receipt accounting.",
+      "sourceCitation": "GFR 2017, Rules 12 & 13; Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 12",
+        "Rule 13",
+        "Revenue Credit",
+        "Suspense Head"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 13: Credit follows actual realisation — never book revenue by debiting suspense."
+    },
+    {
+      "id": "gfr-13",
+      "number": 13,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Remission of Revenue Statement (Rules 16, 18 & 19)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 19 of GFR 2017, the annual statement of remissions and abandonment of claims to revenue sanctioned during the preceding year must be submitted to Audit and Accounts Officers by ______; individual remissions below ______ need not be listed.",
+      "options": [
+        {
+          "id": "A",
+          "text": "31 March; ₹10,000"
+        },
+        {
+          "id": "B",
+          "text": "15 May; ₹5,000"
+        },
+        {
+          "id": "C",
+          "text": "30 April; ₹2,500"
+        },
+        {
+          "id": "D",
+          "text": "1 June; ₹1,000"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 19(1) requires Central Departments (except Department of Posts), Administrators, and HoDs to send an annual statement of discretionary remissions/abandonments of revenue to Audit and Accounts Officers on 1st June each year. Individual remissions below ₹1,000 are excluded; items of ₹1,000 or more must be reported, classified broadly by grounds (Rule 19(2)).",
+      "wrongOptionsNote": "(A) ₹10,000 is the petty loss threshold (Rule 33) and petty inter-Govt claim threshold (Rule 111), not Rule 19. (B) 15 May is the HoD quarterly certificate deadline for Q4. (C) Neither 30 April nor ₹2,500 matches Rule 19.",
+      "sourceCitation": "GFR 2017, Rule 19(1)–(2); Ref. Material #05, pp. 3 & 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 19",
+        "Remission of Revenue",
+        "1 June",
+        "₹1,000"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 19: Remissions statement → 1 June; skip individual items below ₹1,000."
+    },
+    {
+      "id": "gfr-14",
+      "number": 14,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Standards of Financial Propriety (Rule 21)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Which of the following are included among the Standards of Financial Propriety under Rule 21 of GFR 2017?\n1. Every officer must exercise the same vigilance regarding public expenditure as a person of ordinary prudence would exercise over his own money.\n2. The expenditure should not be prima facie more than the occasion demands.\n3. No authority should exercise its powers of sanctioning expenditure to pass an order directly or indirectly to its own advantage.\n4. Expenditure should be incurred only when prior concurrence of the CAG has been obtained.\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 21 lays down four classic canons: (i) ordinary prudence vigilance, (ii) expenditure not prima facie more than the occasion demands, (iii) no sanction directly or indirectly to one's own advantage, and (iv) no spending for the benefit of a particular person/section unless enforceable in a Court of Law or supported by recognised policy/custom. Statement 4 is false because CAG performs post-audit, not prior concurrence.",
+      "wrongOptionsNote": "(A) Wrongly excludes the core self-advantage bar in Rule 21(iii). (C) and (D) wrongly include prior CAG concurrence, which is NOT part of Rule 21.",
+      "sourceCitation": "GFR 2017, Rule 21; Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 21",
+        "Financial Propriety",
+        "Canons"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 21 = 4 canons: prudence, occasion, no self-advantage, no special-person favour (unless court/policy)."
+    },
+    {
+      "id": "gfr-15",
+      "number": 15,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Rule 21(iii) — No Self-Advantage",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A school Principal uses his delegated office-contingency power to sanction reimbursement of an unapproved private air-conditioner installation at his own residential quarters, arguing that the total cost fits within his annual ceiling. Which specific canon of Rule 21 is directly violated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 21(iii) — no authority shall pass a sanction directly or indirectly to its own advantage"
+        },
+        {
+          "id": "B",
+          "text": "Rule 21(ii) — only because the payment occurred in March"
+        },
+        {
+          "id": "C",
+          "text": "Rule 21(i) — because private residences require CAG tenders"
+        },
+        {
+          "id": "D",
+          "text": "None, because the expenditure stayed within the delegated monetary ceiling"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 21(iii) expressly prohibits any authority from exercising its powers of sanctioning expenditure to pass an order that is directly or indirectly to its own advantage. Staying within a monetary limit does not cure a conflict-of-interest/self-advantage breach.",
+      "wrongOptionsNote": "(B) March rush relates to Rule 62(3), not personal benefit. (C) The issue is conflict of interest, not tender format under CAG. (D) Delegated ceilings never override Standards of Financial Propriety.",
+      "sourceCitation": "GFR 2017, Rule 21(iii); Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 21(iii)",
+        "Financial Propriety",
+        "Principal Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Self-sanctioned personal benefit violates Rule 21(iii), even within delegated limits."
+    },
+    {
+      "id": "gfr-16",
+      "number": 16,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Rule 21(iv) — Benefit of a Particular Person or Section",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 21(iv) of GFR 2017, expenditure from public moneys for the benefit of a particular person or section of the people is permissible ONLY if:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Head of Office records personal satisfaction in writing on the voucher"
+        },
+        {
+          "id": "B",
+          "text": "The amount involved does not exceed ₹1 lakh in a financial year"
+        },
+        {
+          "id": "C",
+          "text": "A claim for the amount could be enforced in a Court of Law, or the expenditure is in pursuance of a recognised policy or custom"
+        },
+        {
+          "id": "D",
+          "text": "At least three members of the Local Purchase Committee endorse the benefit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 21(iv) sets two strict exceptions to the bar on using public funds to benefit a particular person or section: (a) a claim for the amount could be enforced in a Court of Law, or (b) the expenditure follows a recognised policy or custom.",
+      "wrongOptionsNote": "(A) Personal satisfaction applies to Rule 154 petty purchases, not Rule 21(iv) grants/benefits. (B) No ₹1 lakh exemption exists in Rule 21(iv). (D) LPC applies to non-GeM goods purchases (Rule 155).",
+      "sourceCitation": "GFR 2017, Rule 21(iv); Ref. Material #05, pp. 2 & 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 21(iv)",
+        "Financial Propriety"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 21(iv) exceptions: Court-enforceable claim OR recognised policy/custom."
+    },
+    {
+      "id": "gfr-17",
+      "number": 17,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Sanction & Residuary Financial Powers (Rules 22 & 23)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 23 of GFR 2017, all financial powers not specifically delegated to any authority under the Delegation of Financial Powers Rules or Government orders rest with the:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prime Minister's Office"
+        },
+        {
+          "id": "B",
+          "text": "Administrative Ministry concerned"
+        },
+        {
+          "id": "C",
+          "text": "Comptroller and Auditor General of India"
+        },
+        {
+          "id": "D",
+          "text": "Ministry of Finance"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 22 forbids incurring expenditure, liability, or investment of public funds without sanction of a competent authority. Rule 23 explicitly states that financial powers which have not been delegated to a subordinate authority vest in the Ministry of Finance (residuary power).",
+      "wrongOptionsNote": "(A) Residuary financial power is vested in MoF, not PMO. (B) Administrative Ministries hold only delegated powers plus powers re-delegated by MoF. (C) The CAG is an audit body with no sanctioning or residuary financial power.",
+      "sourceCitation": "GFR 2017, Rules 22 & 23; Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 22",
+        "Rule 23",
+        "Residuary Powers",
+        "MoF"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 23: Undelegated (residuary) financial powers always remain with the Ministry of Finance."
+    },
+    {
+      "id": "gfr-18",
+      "number": 18,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Budget Provision in Sanctions & Controlling Officer Duties (Rules 25 & 26)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Rules 25 and 26 of GFR 2017:\n1. If a sanction is issued before budget funds are formally communicated, it must explicitly state that expenditure is 'subject to funds being communicated'.\n2. Under Rule 26, a Controlling Officer must ensure that expenditure is incurred within the allocation, for the purpose provided, in public interest, and with controls against errors or waste.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both 1 and 2"
+        },
+        {
+          "id": "B",
+          "text": "1 only"
+        },
+        {
+          "id": "C",
+          "text": "2 only"
+        },
+        {
+          "id": "D",
+          "text": "Neither 1 nor 2"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both statements are correct. Rule 25 requires every sanction to indicate the grant provision; when issued prior to formal communication of funds, it must carry the rider 'subject to funds being communicated'. Rule 26 makes the Controlling Officer responsible for keeping spend within allocation, for the sanctioned purpose, in public interest, and with safeguards against errors/waste.",
+      "wrongOptionsNote": "(B) and (C) wrongly reject one valid rule. (D) Rejects both accurately stated rules.",
+      "sourceCitation": "GFR 2017, Rules 25 & 26; Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 25",
+        "Rule 26",
+        "Sanctions",
+        "Controlling Officer"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 25 phrase: 'subject to funds being communicated'; Rule 26: 4 duties of Controlling Officer."
+    },
+    {
+      "id": "gfr-19",
+      "number": 19,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Date of Effect & Communication of Sanctions (Rules 27 & 29)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which statement accurately captures Rule 27 of GFR 2017 regarding the date of effect of financial rules and sanctions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every sanction takes effect from 1 April of the next financial year unless marked 'urgent'."
+        },
+        {
+          "id": "B",
+          "text": "Rules and sanctions come into force from the date of issue unless a specific date is stated, and sanctions for temporary posts must specify the date of creation."
+        },
+        {
+          "id": "C",
+          "text": "No sanction takes effect until published in the Official Gazette."
+        },
+        {
+          "id": "D",
+          "text": "Sanctions automatically operate retrospectively from the start of the ongoing financial year."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Rule 27 of GFR 2017, rules and orders/sanctions take effect from the date of issue unless any other date is specified therein. Further, orders sanctioning temporary posts must clearly specify the date from which each post is created.",
+      "wrongOptionsNote": "(A) Sanctions do not wait for the next 1 April. (C) Administrative expenditure sanctions are not required to be gazetted. (D) Prospective effect from date of issue is the default rule, not automatic retrospective effect.",
+      "sourceCitation": "GFR 2017, Rule 27; Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 27",
+        "Date of Effect",
+        "Temporary Posts"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 27: Effective from date of issue unless stated; temporary posts must name creation date."
+    },
+    {
+      "id": "gfr-20",
+      "number": 20,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Communication of Sanctions (Rule 29)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under Rule 29 of GFR 2017, consider the following statements regarding communication of financial sanctions:\n1. All financial sanctions must be communicated to both the Audit Officer and the Accounts Officer.\n2. The sanctioned amount must be written in words only to avoid typographical confusion with digits.\n3. A non-recurring sanction may be conveyed by countersigning the bill or voucher itself.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Statements 1 and 3 are correct under Rule 29. Statement 2 is false because the sanctioned amount MUST be expressed in BOTH words and figures (not words only) to prevent alteration or fraud. Countersigning the bill/voucher suffices for conveying a non-recurring sanction.",
+      "wrongOptionsNote": "(A), (B), and (D) accept Statement 2, which misses the mandatory 'words AND figures' requirement.",
+      "sourceCitation": "GFR 2017, Rule 29; Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 29",
+        "Sanctions",
+        "Words and Figures",
+        "Audit Officer"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 29: Send to Audit + Accounts Officer; amount in BOTH words and figures."
+    },
+    {
+      "id": "gfr-21",
+      "number": 21,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Lapse of Sanctions (Rule 30)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 30 of GFR 2017, a sanction for any fresh charge lapses (unless specifically renewed) if no payment in whole or in part is made within:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Three months from the date of issue"
+        },
+        {
+          "id": "B",
+          "text": "Six months from the date of issue"
+        },
+        {
+          "id": "C",
+          "text": "Twelve months from the date of issue"
+        },
+        {
+          "id": "D",
+          "text": "Thirty-six months from the date of issue"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 30 prescribes that a sanction for any fresh charge lapses if no payment (in whole or part) has been made within 12 months from the date of issue of the sanction, subject to stated exceptions (such as a specific period fixed in the sanction, year-specific budget sanctions, or stores where tenders are accepted/indents placed within one year).",
+      "wrongOptionsNote": "(A) and (B) understate the lapse period. Note the classic exam trap: a general fresh-charge sanction runs for 12 months from issue, NOT automatically lapsing at 31 March unless it is budget-year specific. (D) Three years relates to re-audit/user-charge review, not sanction lapse.",
+      "sourceCitation": "GFR 2017, Rule 30; Ref. Material #05, pp. 2 & 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 30",
+        "Lapse of Sanction",
+        "12 Months"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 30: Fresh-charge sanction lapses after 12 months from issue (not automatically 31 March)."
+    },
+    {
+      "id": "gfr-22",
+      "number": 22,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Exceptions to Lapse of Sanctions (Rules 30 & 31)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Which of the following sanctions do NOT lapse at the expiry of 12 months even if no payment has been made within that period, as per Rules 30 and 31 of GFR 2017?\n1. A sanction for purchase of stores where tenders have been accepted or an indent has been placed within one year.\n2. A sanction for additions to a permanent establishment made under a general scheme.\n3. Allowances sanctioned for a post or class of Government servants that have not been drawn by the incumbent.\n4. A sanction explicitly made for the specific financial year 2025–26 with no payment made by 31 March 2026.\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under Rule 30 provisos, stores-purchase sanctions do not lapse if tenders are accepted or an indent is placed within one year (1). Under Rule 31, sanctions for additions to permanent establishment under a general scheme (2) and undrawn allowances for a post/class (3) do not lapse. However, a budget-year-specific sanction (4) lapses at the end of that financial year under Rule 30.",
+      "wrongOptionsNote": "(B) Omits undrawn post allowances protected by Rule 31. (C) and (D) wrongly include item 4, which lapses at year-end.",
+      "sourceCitation": "GFR 2017, Rules 30 & 31; Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 30",
+        "Rule 31",
+        "Non-lapsing Sanctions"
+      ],
+      "highYield": true,
+      "revisionTip": "Non-lapsing: stores indent/tender within 1 yr (30); permanent establishment & undrawn allowances (31)."
+    },
+    {
+      "id": "gfr-23",
+      "number": 23,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Remission of Disallowances & Overpayments (Rule 32)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 32 of GFR 2017, the remission of disallowances by Audit and the writing off of overpayments made to Government servants are governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unilateral discretion of the concerned DDO"
+        },
+        {
+          "id": "B",
+          "text": "The Procurement Policy Division's annual GeM circular"
+        },
+        {
+          "id": "C",
+          "text": "Rule 154 personal satisfaction certificate"
+        },
+        {
+          "id": "D",
+          "text": "The Delegation of Financial Powers Rules (DFPR)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 32 specifies that remission of Audit disallowances and write-off of overpayments made to Government servants are regulated in accordance with the Delegation of Financial Powers Rules (DFPR). In service practice, wrongful overpayment recovery limits are also examined alongside Supreme Court guidelines in State of Punjab v. Rafiq Masih (White Washer).",
+      "wrongOptionsNote": "(A) A DDO cannot unilaterally waive Audit disallowances or self-write-off overpayments. (B) GeM circulars cover procurement, not employee overpayment waivers. (C) Rule 154 governs petty purchases up to ₹50,000.",
+      "sourceCitation": "GFR 2017, Rule 32; Ref. Material #05, p. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 32",
+        "Audit Disallowance",
+        "Overpayment",
+        "DFPR"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 32: Audit disallowance remission & overpayment write-off → governed by DFPR (link Rafiq Masih)."
+    },
+    {
+      "id": "gfr-24",
+      "number": 24,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Reporting of Losses (Rule 33(1))",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 33(1) of GFR 2017, petty losses of public money or stores need NOT be formally reported to the next higher authority, Statutory Audit Officer, and Principal Accounts Officer if their value does not exceed:",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹1,000"
+        },
+        {
+          "id": "B",
+          "text": "₹10,000"
+        },
+        {
+          "id": "C",
+          "text": "₹25,000"
+        },
+        {
+          "id": "D",
+          "text": "₹50,000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 33(1) requires immediate reporting of any loss/shortage of public money, stores, or property—even if the amount is made good—to the next higher authority, Statutory Audit Officer, and Principal Accounts Officer. Exception: petty losses not exceeding ₹10,000 (and certain revenue losses like late-found assessment mistakes or time-barred refunds) need not be reported, though stock registers must still record them.",
+      "wrongOptionsNote": "(A) ₹1,000 is the remission statement threshold (Rule 19) and rare/valuable library book investigation limit (Rule 215). (C) ₹25,000 was the pre-2024 Rule 154 limit, not Rule 33. (D) Above ₹50,000 triggers mandatory Police reporting under Rule 34.",
+      "sourceCitation": "GFR 2017, Rule 33(1); Ref. Material #05, pp. 3 & 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 33",
+        "Loss Reporting",
+        "₹10,000"
+      ],
+      "highYield": true,
+      "revisionTip": "Loss reporting: ≤ ₹10,000 exempt (still note in register); > ₹10,000 report even if made good."
+    },
+    {
+      "id": "gfr-25",
+      "number": 25,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Two-Stage Loss Reporting (Rule 33(3))",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): On discovering a suspected cash shortage of ₹35,000 in the school office, the Principal should wait until the full departmental inquiry establishes the exact amount and culprit before sending any report under Rule 33.\nReason (R): Rule 33(3) provides for two stages: an initial report as soon as suspicion arises, followed by a final report after investigation detailing nature, extent, errors, and prospects of recovery.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(A) is false, but (R) is true."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "D",
+          "text": "(A) is true, but (R) is false."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Assertion (A) is false: delaying the initial report defeats Rule 33(3). A Head of Office must 'report first and quantify later'—submitting an initial report as soon as suspicion arises, and a final report once investigation determines nature, extent, systemic errors, and recovery prospects (Reason R is true).",
+      "wrongOptionsNote": "(B) and (C) erroneously validate waiting for the full inquiry before reporting. (D) Falsely rejects Rule 33(3)'s two-stage requirement.",
+      "sourceCitation": "GFR 2017, Rule 33(3); Ref. Material #05, p. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 33(3)",
+        "Initial Report",
+        "Final Report"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 33(3): Report suspicion FIRST (initial), investigate & quantify LATER (final)."
+    },
+    {
+      "id": "gfr-26",
+      "number": 26,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Defalcation Redrawal & Departmental Loss (Rule 33(5)–(6))",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 33(5) and (6) of GFR 2017, when public money is lost by defalcation and pending investigation it must be urgently replaced to meet valid claims, how is it drawn and which entity bears a loss caused by a servant's culpability?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Drawn from the Contingency Fund on verbal orders; borne by the Ministry of Finance"
+        },
+        {
+          "id": "B",
+          "text": "Drawn via a fresh Lok Sabha supplementary demand; borne by the CAG"
+        },
+        {
+          "id": "C",
+          "text": "Redrawn only after final police chargesheet; borne by the Public Account"
+        },
+        {
+          "id": "D",
+          "text": "Redrawn on a simple receipt with approval of the write-off authority; loss borne by the Department concerned, with recoveries credited to it"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 33(5) allows an amount lost by defalcation to be redrawn on a simple receipt pending investigation, provided the authority competent to write off the loss approves it. Rule 33(6) lays down that a loss caused by a Government servant's culpability is borne by the Department concerned, and any subsequent recoveries are credited back to that Department.",
+      "wrongOptionsNote": "(A) Defalcation redrawal does not bypass write-off authority via verbal Contingency Fund orders. (B) Neither fresh Parliamentary vote nor CAG bearing the loss applies. (C) Redrawal is permitted pending investigation, not withheld till chargesheet.",
+      "sourceCitation": "GFR 2017, Rule 33(5)–(6); Ref. Material #05, p. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 33(5)",
+        "Rule 33(6)",
+        "Defalcation"
+      ],
+      "highYield": false,
+      "revisionTip": "Defalcation pending probe → redraw on simple receipt (with write-off authority nod); Department bears loss & gets recoveries."
+    },
+    {
+      "id": "gfr-27",
+      "number": 27,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Police Reporting of Losses (Rule 34)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "During a weekend break, a school computer lab loses two laptops collectively valued at ₹68,000 due to suspected theft. As Principal, what mandatory external action must you take under Rule 34 of GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait 30 days to see if internal search recovers them before notifying anyone"
+        },
+        {
+          "id": "B",
+          "text": "Only record the loss in the stock register since the amount is under ₹1 lakh"
+        },
+        {
+          "id": "C",
+          "text": "Invariably report the loss to the Police and obtain a formal police report"
+        },
+        {
+          "id": "D",
+          "text": "Write off the amount silently using Rule 154 certification"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 34 mandates that all losses of Government property exceeding ₹50,000 due to suspected fire, theft, fraud, or similar causes must invariably be reported to the Police, and a formal police report/investigation outcome must be obtained. Since ₹68,000 exceeds ₹50,000 (and ₹10,000 under Rule 33), both departmental/audit reporting and Police FIR are mandatory.",
+      "wrongOptionsNote": "(A) Reporting must be prompt, not delayed 30 days. (B) The Rule 34 threshold is ₹50,000, not ₹1 lakh. (D) Rule 154 applies to purchasing goods up to ₹50,000, never writing off thefts.",
+      "sourceCitation": "GFR 2017, Rule 34; Ref. Material #05, pp. 3 & 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 34",
+        "Police Report",
+        "₹50,000",
+        "Principal Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 34: Fire/theft/fraud loss > ₹50,000 → invariably report to Police + obtain formal report."
+    },
+    {
+      "id": "gfr-28",
+      "number": 28,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Loss of Immovable Property (Rule 35)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 35 of GFR 2017, loss of immovable Government property (such as school buildings or works) caused by fire, flood, cyclone, or earthquake must be reported at once through the usual channel if the estimated loss exceeds:",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹10,000"
+        },
+        {
+          "id": "B",
+          "text": "₹50,000"
+        },
+        {
+          "id": "C",
+          "text": "₹2 lakh"
+        },
+        {
+          "id": "D",
+          "text": "₹5 lakh"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 35 applies to immovable property (buildings, works, etc.) damaged or destroyed by natural calamities or fire (flood, cyclone, earthquake, fire), requiring immediate reporting through the usual channel when the loss exceeds ₹50,000.",
+      "wrongOptionsNote": "(A) ₹10,000 is the Rule 33(1) threshold for petty losses generally. (C) and (D) do not match Rule 35's statutory threshold of ₹50,000.",
+      "sourceCitation": "GFR 2017, Rule 35; Ref. Material #05, p. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 35",
+        "Immovable Property",
+        "₹50,000"
+      ],
+      "highYield": false,
+      "revisionTip": "Both Rule 34 (fire/theft/fraud) and Rule 35 (immovable property calamity) share the > ₹50,000 trigger."
+    },
+    {
+      "id": "gfr-29",
+      "number": 29,
+      "category": "management-finance",
+      "subtopic": "Ch 2: Personal Responsibility for Losses (Rules 37 & 38)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Regarding officer responsibility for losses under Rules 37 and 38 of GFR 2017, consider the following statements:\n1. An officer is personally responsible for any loss sustained through his own fraud or negligence.\n2. An officer cannot be held liable if he merely contributed through negligence to a fraud committed primarily by another employee.\n3. Departmental proceedings for enforcing responsibility are governed by Appendix 1 to GFR 2017, and prompt action is required at every stage.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is false: Rule 37 explicitly extends personal responsibility to the extent an officer's own negligence or conduct contributed to a loss caused by another person's fraud or negligence. Departmental action follows Appendix 1 (Rule 37–38).",
+      "wrongOptionsNote": "(A), (B), and (C) treat Statement 2 as true; contributory negligence is specifically actionable under Rule 37.",
+      "sourceCitation": "GFR 2017, Rules 37–38 & Appendix 1; Ref. Material #05, p. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 37",
+        "Rule 38",
+        "Personal Responsibility",
+        "Appendix 1"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 37: Liable for your own fraud/negligence AND to the extent you contributed to another's."
+    },
+    {
+      "id": "gfr-30",
+      "number": 30,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Budget & Railway Merger (Rules 42 & 43)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 43 of GFR 2017 read with Article 112 of the Constitution, the Finance Minister lays the Annual Financial Statement before Parliament. From which financial year was the Railway Budget merged with the General Budget?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2017–18"
+        },
+        {
+          "id": "B",
+          "text": "2014–15"
+        },
+        {
+          "id": "C",
+          "text": "2016–17"
+        },
+        {
+          "id": "D",
+          "text": "2019–20"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 42 defines the financial year (1 April to 31 March). Rule 43 reflects the Union Budget reform under Article 112 whereby the Railway Budget was merged with the General Budget starting from financial year 2017–18 (ending the separate practice begun in 1924).",
+      "wrongOptionsNote": "(B), (C), and (D) are incorrect years; 2017–18 was the first unified Union Budget coinciding with GFR 2017.",
+      "sourceCitation": "GFR 2017, Rules 42–43; Constitution Art. 112; Ref. Material #05, p. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 43",
+        "Railway Budget Merger",
+        "2017-18",
+        "Art 112"
+      ],
+      "highYield": true,
+      "revisionTip": "Railway + General Budget merged from 2017–18 (same year as GFR 2017)."
+    },
+    {
+      "id": "gfr-31",
+      "number": 31,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Receipt Estimates & User Charges (Rules 45 & 47)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rules 45 and 47 of GFR 2017, receipt estimates must display the actuals of the past ______ years, and user charges recovered for Government services must be reviewed at least once every ______ years.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two; Five"
+        },
+        {
+          "id": "B",
+          "text": "Five; Five"
+        },
+        {
+          "id": "C",
+          "text": "Three; Three"
+        },
+        {
+          "id": "D",
+          "text": "Three; One"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 45 requires estimates of receipts to show the past three years' actuals. Rule 47 requires user charges to recover the current cost of providing services with a reasonable return on capital invested, and to be reviewed at least every three years.",
+      "wrongOptionsNote": "(A) and (B) misstate the baseline years; neither two nor five matches Rules 45/47. (D) Annual user-charge review is not mandated—at least every 3 years is the rule.",
+      "sourceCitation": "GFR 2017, Rules 45 & 47; Ref. Material #05, p. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 45",
+        "Rule 47",
+        "User Charges",
+        "3 Years"
+      ],
+      "highYield": false,
+      "revisionTip": "Remember 3 & 3: past 3 yrs' actuals (Rule 45); review user charges every 3 yrs (Rule 47)."
+    },
+    {
+      "id": "gfr-32",
+      "number": 32,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Charged vs Voted & Demands for Grants (Rules 50 & 51)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Rules 50 and 51 of GFR 2017:\n1. Budget estimates must show 'charged' expenditure (Article 112(3)) separately from 'voted' expenditure.\n2. Demands for Grants are submitted to the vote of the Rajya Sabha.\n3. Detailed Demands for Grants are examined by the Departmentally Related Standing Committees (DRSCs) of Parliament.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Statements 1 and 3 are correct. Statement 2 is false because under Article 113 / Rule 51, Demands for Grants are submitted exclusively to the vote of the Lok Sabha (House of the People), NOT the Rajya Sabha.",
+      "wrongOptionsNote": "(A), (C), and (D) accept the constitutional error that Rajya Sabha votes Demands for Grants.",
+      "sourceCitation": "GFR 2017, Rules 50–51; Constitution Art. 112(3); Ref. Material #05, p. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 50",
+        "Rule 51",
+        "Demands for Grants",
+        "DRSC"
+      ],
+      "highYield": true,
+      "revisionTip": "Demands for Grants → voted ONLY by Lok Sabha; Detailed Demands → examined by DRSCs."
+    },
+    {
+      "id": "gfr-33",
+      "number": 33,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Outcome Budget (Rule 54)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 54 of GFR 2017, the Outcome Budget—linking financial outlays to measurable outputs and outcomes—is prepared under the framework issued by the Department of Expenditure in consultation with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "NITI Aayog"
+        },
+        {
+          "id": "B",
+          "text": "Finance Commission"
+        },
+        {
+          "id": "C",
+          "text": "Reserve Bank of India"
+        },
+        {
+          "id": "D",
+          "text": "Comptroller and Auditor General of India"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 54 provides that Ministries/Departments prepare an Output-Outcome Monitoring Framework (Outcome Budget) linking outlays to measurable outputs and outcomes, developed by the Department of Expenditure (MoF) together with NITI Aayog. Performance against targets guides continuation of schemes.",
+      "wrongOptionsNote": "(B) Finance Commission recommends Centre-State tax devolution. (C) RBI manages monetary policy and acts as banker to Government. (D) CAG conducts post-expenditure audit.",
+      "sourceCitation": "GFR 2017, Rule 54; Ref. Material #05, p. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 54",
+        "Outcome Budget",
+        "NITI Aayog"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 54: Outcome Budget = DoE + NITI Aayog (outlays → measurable outputs/outcomes)."
+    },
+    {
+      "id": "gfr-34",
+      "number": 34,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Vote on Account (Rule 55)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Funds obtained under a Vote on Account (Rule 55 of GFR 2017 / Article 116) CANNOT be utilised for expenditure on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salaries of existing teaching and non-teaching staff"
+        },
+        {
+          "id": "B",
+          "text": "Continuing approved schemes"
+        },
+        {
+          "id": "C",
+          "text": "Committed maintenance liabilities"
+        },
+        {
+          "id": "D",
+          "text": "A 'New Service'"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A Vote on Account (Article 116 / Rule 55) grants advance funds to carry on routine Government business pending passage of the Appropriation Bill past 1 April. Under Rule 55, it cannot be used for expenditure on a 'New Service' (which requires a Supplementary Grant or Contingency Fund advance).",
+      "wrongOptionsNote": "(A), (B), and (C) are precisely the routine, ongoing, committed expenses that a Vote on Account is meant to cover.",
+      "sourceCitation": "GFR 2017, Rule 55; Constitution Art. 116; Ref. Material #05, pp. 3–4 & 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 55",
+        "Vote on Account",
+        "New Service",
+        "Art 116"
+      ],
+      "highYield": true,
+      "revisionTip": "Vote on Account (Art. 116) = routine spending only; NEVER for a 'New Service'."
+    },
+    {
+      "id": "gfr-35",
+      "number": 35,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Restrictions on Re-appropriation (Rule 57(2)–(3) & Rule 65)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which of the following re-appropriations of funds is permissible under Rules 57(3) and 65 of GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Between the voted portion and the charged portion of the same grant"
+        },
+        {
+          "id": "B",
+          "text": "From one primary unit (Object Head) to another within the same revenue-voted section of a grant, before the close of the financial year"
+        },
+        {
+          "id": "C",
+          "text": "Between the revenue section and the capital section of a grant"
+        },
+        {
+          "id": "D",
+          "text": "After the close of the financial year with approval of the Head of Office"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 57(2) restricts a grant to charges payable in that financial year, forbidding post-year-end authorisation. Rule 57(3) treats voted/charged and revenue/capital portions as strictly distinct—re-appropriation between them is prohibited. Rule 65 permits shifting savings between Object Heads within the same grant (same section) before year-end.",
+      "wrongOptionsNote": "(A) Voted ↔ charged re-appropriation is barred by Rule 57(3). (C) Revenue ↔ capital re-appropriation is barred by Rule 57(3). (D) No charge or re-appropriation may be authorised after the financial year closes.",
+      "sourceCitation": "GFR 2017, Rules 57(2)–(3) & 65; Ref. Material #05, pp. 3–4 & 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 57(3)",
+        "Rule 65",
+        "Re-appropriation",
+        "Object Head"
+      ],
+      "highYield": true,
+      "revisionTip": "No inter se re-appropriation: Voted ≠ Charged; Revenue ≠ Capital; never after 31 March."
+    },
+    {
+      "id": "gfr-36",
+      "number": 36,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Expenditure Control Forms (Rule 57(4)–(8))",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match List-I (GFR Form under Rule 57) with List-II (Purpose / Authority) and select the correct code:\nList-I:\na. Form GFR 5\nb. Form GFR 6\nc. Form GFR 8\nd. Form GFR 9\nList-II:\n1. Broadsheet for watching receipt of expenditure returns\n2. DDO's expenditure register\n3. Controlling Officer's broadsheet for expenditure control\n4. Consolidated departmental account maintained by HoD",
+      "options": [
+        {
+          "id": "A",
+          "text": "a-2, b-1, c-4, d-3"
+        },
+        {
+          "id": "B",
+          "text": "a-3, b-2, c-1, d-4"
+        },
+        {
+          "id": "C",
+          "text": "a-2, b-3, c-4, d-1"
+        },
+        {
+          "id": "D",
+          "text": "a-4, b-3, c-2, d-1"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under Rule 57(4)–(8): GFR 5 = DDO's register (2); GFR 6 = Controlling Officer's broadsheet (3); GFR 7 = Controlling Officer's compilation; GFR 8 = HoD's consolidated account (4); GFR 9 = Broadsheet for watching receipt of accounts/returns (1).",
+      "wrongOptionsNote": "(A) Swaps GFR 6 and GFR 9. (B) Mismatches all four forms. (D) Swaps GFR 5 and GFR 8.",
+      "sourceCitation": "GFR 2017, Rule 57(4)–(8); Ref. Material #05, p. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 57",
+        "GFR 5",
+        "GFR 6",
+        "GFR 8",
+        "GFR 9"
+      ],
+      "highYield": true,
+      "revisionTip": "Sequence: GFR 5 (DDO) → GFR 6/7 (CO) → GFR 8 (HoD) → GFR 9 (watching broadsheet)."
+    },
+    {
+      "id": "gfr-37",
+      "number": 37,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Monthly & Quarterly Reconciliation Deadlines (Rule 57)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 57(4)(iii) of GFR 2017, a DDO maintaining Form GFR 5 must send a copy of the previous month's entries (or a nil statement) to the Controlling Officer/HoD on which day of each month?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3rd day of each month"
+        },
+        {
+          "id": "B",
+          "text": "1st day of each month"
+        },
+        {
+          "id": "C",
+          "text": "15th day of each month"
+        },
+        {
+          "id": "D",
+          "text": "Last working day of the next month"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under Rule 57(4)(iii), the DDO sends last month's GFR 5 entries (or nil statement) on the 3rd of each month. Key related deadlines: DDO certifies agreement with PAO figures by the last day of the next month; departmental figures in GFR 8 are due by the 15th; HoD submits the quarterly certificate by the 15th of the second following month.",
+      "wrongOptionsNote": "(B) Not 1st of the month. (C) 15th relates to GFR 8 departmental figures and quarterly certificates (second following month). (D) Last day of the next month is the DDO's agreement certificate with PAO extracts.",
+      "sourceCitation": "GFR 2017, Rule 57(4)(iii) & (5)(iii)–(iv); Ref. Material #05, pp. 4, 10 & 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 57",
+        "GFR 5",
+        "3rd Day",
+        "Reconciliation"
+      ],
+      "highYield": true,
+      "revisionTip": "3rd = DDO GFR 5 copy; Last day next month = PAO agreement; 15th = GFR 8; 15th of 2nd following month = HoD quarterly cert."
+    },
+    {
+      "id": "gfr-38",
+      "number": 38,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Liability Register & Statements (Rule 58)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 58 of GFR 2017, the Controlling Officer maintains the Liability Register in Form ______ and collects monthly Liability Statements in Form ______ from spending authorities starting from the month of ______.",
+      "options": [
+        {
+          "id": "A",
+          "text": "GFR 5; GFR 6; July"
+        },
+        {
+          "id": "B",
+          "text": "GFR 8; GFR 9; January"
+        },
+        {
+          "id": "C",
+          "text": "GFR 22; GFR 23; April"
+        },
+        {
+          "id": "D",
+          "text": "GFR 3; GFR 3-A; October"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 58 mandates expenditure commitment tracking mid-year onwards: the Controlling Officer maintains Form GFR 3 (Liability Register) and receives monthly Liability Statements in Form GFR 3-A from subordinate spending authorities every month starting from October.",
+      "wrongOptionsNote": "(A) GFR 5 and 6 are expenditure control register/broadsheet under Rule 57. (B) GFR 8 and 9 are HoD consolidated account and return-watching broadsheet. (C) GFR 22 and 23 are fixed-asset and consumable stock registers (Rule 211).",
+      "sourceCitation": "GFR 2017, Rule 58; Ref. Material #05, pp. 4 & 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 58",
+        "GFR 3",
+        "GFR 3-A",
+        "October",
+        "Liability Register"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 58: GFR 3 (register) + GFR 3-A (monthly statements) starting every OCTOBER."
+    },
+    {
+      "id": "gfr-39",
+      "number": 39,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Disproportionate Spending & Budget Excess (Rules 60 & 61)",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): If an Accounts Officer fails to flag disproportionate spending during a financial year, the administering authority is relieved of responsibility for exceeding the sanctioned grant.\nReason (R): Under Rules 60 and 61 of GFR 2017, while the Accounts Officer reports disproportionate spending, the administering authority remains ultimately responsible, and no payment beyond budget may be made without the Chief Accounting Authority's approval.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "(A) is false, but (R) is true."
+        },
+        {
+          "id": "C",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "D",
+          "text": "(A) is true, but (R) is false."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Assertion (A) is false: Rule 60 clearly places ultimate responsibility for watching progress of expenditure and avoiding excess squarely on the administering authority, even though the Accounts Officer has a duty to report disproportionate spending. Reason (R) accurately captures both Rules 60 and 61.",
+      "wrongOptionsNote": "(A) and (C) falsely endorse (A). (D) Falsely contradicts Rules 60–61.",
+      "sourceCitation": "GFR 2017, Rules 60 & 61; Ref. Material #05, p. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 60",
+        "Rule 61",
+        "Chief Accounting Authority"
+      ],
+      "highYield": false,
+      "revisionTip": "AO flags disproportionate spend, BUT administering authority stays ultimately accountable."
+    },
+    {
+      "id": "gfr-40",
+      "number": 40,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Surrender of Savings & Rush of Expenditure (Rule 62)",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "On 10 March, a Principal discovers ₹1.8 lakh unspent in the school's annual seminar budget. To prevent the money from lapsing, the Principal hurriedly orders decorative items that were not planned in the Monthly/Quarterly Expenditure Plan. Under Rule 62 of GFR 2017, this action is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Good administrative practice because it prevents budget lapsing"
+        },
+        {
+          "id": "B",
+          "text": "Permissible if the vendor submits a bill dated before 31 March"
+        },
+        {
+          "id": "C",
+          "text": "A breach of financial propriety; anticipated savings should have been surrendered promptly instead of held in reserve or rushed in March"
+        },
+        {
+          "id": "D",
+          "text": "Allowable provided the items are purchased on GeM"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 62(3) categorically treats a rush of expenditure—particularly in the closing months of the financial year—as a breach of financial propriety. Anticipated savings must be surrendered immediately when foreseen; funds may not be held in reserve to absorb excess elsewhere or burned off in March. Monthly/Quarterly Expenditure Plans (MEP/QEP) must be adhered to.",
+      "wrongOptionsNote": "(A) Preventing lapse by unnecessary spending is explicitly forbidden. (B) Billing dates do not justify a March rush. (D) Using GeM does not excuse violating Rule 62(3).",
+      "sourceCitation": "GFR 2017, Rule 62; Ref. Material #05, pp. 4 & 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 62",
+        "March Rush",
+        "Surrender of Savings",
+        "Principal Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 62: Surrender savings as soon as foreseen; NEVER rush spending in closing months (March)."
+    },
+    {
+      "id": "gfr-41",
+      "number": 41,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Budgetary Tools — Rules 62, 65, 66 & 67",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match List-I (Budgetary Instrument) with List-II (Rule & Core Constitutional / Procedural Basis):\nList-I:\na. Re-appropriation\nb. Surrender of savings\nc. Supplementary Grant\nd. Contingency Fund Advance\nList-II:\n1. Rule 66 — Parliament vote under Art. 115(1) for New Service or when no savings exist\n2. Rule 67 — Urgent unforeseen outlay under Art. 267(1); recouped later\n3. Rule 65 — Order must state reasons for savings/excess of ₹1 lakh or over\n4. Rule 62 — Returned to Finance Ministry; accepted orders sent to Accounts Officer",
+      "options": [
+        {
+          "id": "A",
+          "text": "a-3, b-4, c-2, d-1"
+        },
+        {
+          "id": "B",
+          "text": "a-4, b-3, c-1, d-2"
+        },
+        {
+          "id": "C",
+          "text": "a-2, b-1, c-4, d-3"
+        },
+        {
+          "id": "D",
+          "text": "a-3, b-4, c-1, d-2"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Matching correctly: Re-appropriation (Rule 65) requires stating reasons for savings/excess of ₹1 lakh or more and prohibits diverting funds merely to restore later (3); Surrender (Rule 62) returns anticipated savings to MoF (4); Supplementary Grant (Rule 66, Art. 115(1)) covers New Service/shortfalls voted by Parliament (1); Contingency Fund advance (Rule 67, Art. 267(1); Contingency Fund Rules 2021) handles urgent unforeseen spending pending recoupment (2).",
+      "wrongOptionsNote": "(A) Swaps Supplementary Grant and Contingency Fund constitutional articles. (B) Swaps Re-appropriation and Surrender. (C) Mismatches all four entries.",
+      "sourceCitation": "GFR 2017, Rules 62, 65–67 & Appendix 6; Ref. Material #05, p. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 62",
+        "Rule 65",
+        "Rule 66",
+        "Rule 67",
+        "Art 115",
+        "Art 267"
+      ],
+      "highYield": true,
+      "revisionTip": "65 (Re-approp, ₹1L reasons) · 62 (Surrender) · 66 (Suppl., Art 115) · 67 (Contingency, Art 267)."
+    },
+    {
+      "id": "gfr-42",
+      "number": 42,
+      "category": "management-finance",
+      "subtopic": "Ch 3: Undisputed Dues & Chief Accounting Authority (Rules 68 & 70)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Rules 68 and 70 of GFR 2017:\n1. Under Rule 68, money indisputably payable by Government shall not ordinarily be left unpaid (and valid claims should not be pushed into the next year merely to avoid excess).\n2. Under Rule 70, the Comptroller and Auditor General serves as the Chief Accounting Authority of each Ministry.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both 1 and 2"
+        },
+        {
+          "id": "B",
+          "text": "1 only"
+        },
+        {
+          "id": "C",
+          "text": "2 only"
+        },
+        {
+          "id": "D",
+          "text": "Neither 1 nor 2"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Statement 1 is correct (Rule 68 read with Art. 114(3)): money indisputably payable should not ordinarily be left unpaid. Statement 2 is incorrect: under Rule 70, the Secretary of the Ministry/Department—NOT the CAG—is the Chief Accounting Authority (CAA), answerable before the Public Accounts Committee (PAC).",
+      "wrongOptionsNote": "(A) and (C) misidentify CAG as the Chief Accounting Authority. (D) Rejects Rule 68.",
+      "sourceCitation": "GFR 2017, Rules 68 & 70; Ref. Material #05, p. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 68",
+        "Rule 70",
+        "Chief Accounting Authority",
+        "PAC"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 70: Secretary of the Ministry = Chief Accounting Authority, answerable before PAC."
+    },
+    {
+      "id": "gfr-43",
+      "number": 43,
+      "category": "management-finance",
+      "subtopic": "Ch 4: Preparation & Certification of Union Accounts (Rules 71 & 72)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rules 71 and 72 of GFR 2017 (read with Article 150), who prepares the annual Union Government accounts, who certifies them, and what is the preferred timeline for submission to the President after year-end?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prepared by CGA; certified by CAG; submitted preferably within six months of year-end"
+        },
+        {
+          "id": "B",
+          "text": "Prepared by CAG; certified by RBI; submitted within twelve months"
+        },
+        {
+          "id": "C",
+          "text": "Prepared by Finance Minister; certified by PAC; submitted within three months"
+        },
+        {
+          "id": "D",
+          "text": "Prepared by Secretary (Expenditure); certified by CGA; submitted within nine months"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under Rules 71–72, the Controller General of Accounts (CGA) prepares the Union Government accounts, the Comptroller and Auditor General (CAG) audits/certifies them, and they are submitted to the President preferably within six months of the close of the financial year. The form of accounts is prescribed by the President on the advice of the CAG (Article 150).",
+      "wrongOptionsNote": "(B) CAG audits/certifies Union accounts—it does not prepare them (post-1976 departmentalisation). (C) PAC examines CAG reports after submission to Parliament. (D) CGA prepares Finance Accounts; Secretary (Expenditure) countersigns them under Rule 89.",
+      "sourceCitation": "GFR 2017, Rules 71–72; Constitution Art. 150; Ref. Material #05, p. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 71",
+        "Rule 72",
+        "CGA",
+        "CAG",
+        "Art 150"
+      ],
+      "highYield": true,
+      "revisionTip": "CGA prepares → CAG certifies → submitted to President preferably within 6 months."
+    },
+    {
+      "id": "gfr-44",
+      "number": 44,
+      "category": "management-finance",
+      "subtopic": "Ch 4: Cash Basis & Three Parts of Accounts (Rules 74, 76 & 77)",
+      "type": "statement",
+      "difficulty": "easy",
+      "stem": "Which of the following statements about Government accounts under Rules 74, 76, and 77 of GFR 2017 are correct?\n1. Government accounts are maintained on an accrual basis to align with corporate accounting standards.\n2. Accounts are kept in Indian Rupees.\n3. Government accounts consist of three parts: Consolidated Fund (Part I), Contingency Fund (Part II), and Public Account (Part III).\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Statements 2 and 3 are correct (Rules 76 and 77). Statement 1 is false: Rule 74 mandates that Government accounts are kept on a CASH basis (recording actual receipts and payments as they occur), NOT on an accrual basis.",
+      "wrongOptionsNote": "(A), (B), and (D) wrongly accept accrual basis; Government of India accounting is cash-based.",
+      "sourceCitation": "GFR 2017, Rules 74, 76 & 77; Ref. Material #05, p. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 74",
+        "Rule 76",
+        "Rule 77",
+        "Cash Basis",
+        "Three Parts"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 74: Cash basis (NOT accrual); Part I Consolidated, Part II Contingency, Part III Public Account."
+    },
+    {
+      "id": "gfr-45",
+      "number": 45,
+      "category": "management-finance",
+      "subtopic": "Ch 4: Six-Tier Classification & Object Head (Rule 78)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 78 of GFR 2017, Government accounts follow a six-tier classification using a unique 15-digit code. Which tier represents the 'primary unit of appropriation'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Major Head"
+        },
+        {
+          "id": "B",
+          "text": "Object Head"
+        },
+        {
+          "id": "C",
+          "text": "Minor Head"
+        },
+        {
+          "id": "D",
+          "text": "Sub-major Head"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The six tiers under Rule 78 are: Major Head (function) → Sub-major Head (sub-function) → Minor Head (programme) → Sub Head (scheme) → Detailed Head (sub-scheme) → Object Head (nature/object of expenditure). Together they form a 15-digit code, and the Object Head is the primary unit of appropriation.",
+      "wrongOptionsNote": "(A) Major Head represents broad function (4 digits). (C) Minor Head represents programme (3 digits). (D) Sub-major Head represents sub-function (2 digits). None of these three is the primary unit of appropriation.",
+      "sourceCitation": "GFR 2017, Rule 78; Ref. Material #05, pp. 4 & 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 78",
+        "Object Head",
+        "15-digit Code",
+        "Six Tiers"
+      ],
+      "highYield": true,
+      "revisionTip": "6 tiers, 15 digits: Major → Sub-major → Minor → Sub → Detailed → Object Head (primary unit)."
+    },
+    {
+      "id": "gfr-46",
+      "number": 46,
+      "category": "management-finance",
+      "subtopic": "Ch 4: Opening New Heads of Account (Rule 79)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 79 of GFR 2017, which authority may open a new Major Head or Minor Head of Government accounts, and on whose advice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The administrative Ministry concerned in consultation with its Financial Adviser"
+        },
+        {
+          "id": "B",
+          "text": "The Public Accounts Committee on the recommendation of the Finance Minister"
+        },
+        {
+          "id": "C",
+          "text": "The Reserve Bank of India in consultation with the Lok Sabha Secretariat"
+        },
+        {
+          "id": "D",
+          "text": "The Department of Expenditure (CGA) on the advice of the CAG"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 79 divides authority by tier: a new Major Head or Minor Head can be opened only by the Department of Expenditure (CGA) on the advice of the CAG (consistent with Article 150). By contrast, Ministries/Departments may open Sub-Heads and Detailed Heads in consultation with the Budget Division of MoF.",
+      "wrongOptionsNote": "(A) Ministries may only open Sub/Detailed Heads (with Budget Division), not Major/Minor Heads. (B) PAC plays no role in opening account heads. (C) RBI is banker to Government, not the classification authority.",
+      "sourceCitation": "GFR 2017, Rule 79; Ref. Material #05, p. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 79",
+        "Major Head",
+        "Minor Head",
+        "CAG"
+      ],
+      "highYield": false,
+      "revisionTip": "New Major/Minor Head → DoE (CGA) on CAG advice; Sub/Detailed Head → Ministry + Budget Division."
+    },
+    {
+      "id": "gfr-47",
+      "number": 47,
+      "category": "management-finance",
+      "subtopic": "Ch 4: Capital vs Revenue Expenditure (Rules 84 & 98)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rules 84 and 98 of GFR 2017, which of the following items is classified as Capital Expenditure?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Construction of a permanent school science block that creates a tangible lasting asset"
+        },
+        {
+          "id": "B",
+          "text": "Grants-in-aid released to an autonomous society for routine operations"
+        },
+        {
+          "id": "C",
+          "text": "Annual painting and day-to-day maintenance of existing classrooms"
+        },
+        {
+          "id": "D",
+          "text": "Construction of a temporary tin shed intended only for a one-month exhibition"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Capital expenditure creates tangible permanent assets or materially enhances the utility/value of existing assets (Rule 84/98). Maintenance, repairs, running costs, and establishment charges are Revenue expenditure. Critically, grants-in-aid and temporary assets are expressly NOT classified as capital expenditure.",
+      "wrongOptionsNote": "(B) Grants-in-aid are classified under Revenue expenditure (not capital) in Union accounts. (C) Maintenance and repairs are Revenue expenditure. (D) Temporary assets are specifically excluded from capital expenditure.",
+      "sourceCitation": "GFR 2017, Rules 83, 84 & 98; Ref. Material #05, pp. 4 & 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 84",
+        "Rule 98",
+        "Capital vs Revenue",
+        "Grants-in-Aid"
+      ],
+      "highYield": true,
+      "revisionTip": "Exam trap: Temporary assets & Grants-in-Aid are NEVER Capital Expenditure in GFR."
+    },
+    {
+      "id": "gfr-48",
+      "number": 48,
+      "category": "management-finance",
+      "subtopic": "Ch 4: PFMS, DBT, Appropriation & Finance Accounts (Rules 85–89)",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match List-I (Institution / Account Document under GFR Ch. 4) with List-II (Signatory / Function):\nList-I:\na. Reserve Bank of India (Rule 85)\nb. PFMS (Rules 86–87)\nc. Appropriation Accounts — Civil (Rule 88)\nd. Finance Accounts (Rule 89)\nList-II:\n1. Signed by CGA and countersigned by Secretary (Expenditure)\n2. Signed by Secretary of the Ministry (Chief Accounting Authority)\n3. Banker to the Government\n4. Platform for sanctions, DBT, e-UCs, and all re-appropriation/surrender orders",
+      "options": [
+        {
+          "id": "A",
+          "text": "a-3, b-4, c-1, d-2"
+        },
+        {
+          "id": "B",
+          "text": "a-4, b-3, c-2, d-1"
+        },
+        {
+          "id": "C",
+          "text": "a-3, b-4, c-2, d-1"
+        },
+        {
+          "id": "D",
+          "text": "a-3, b-2, c-4, d-1"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 85: RBI is banker to Government (3). Rules 86–87: PFMS handles sanction, bill processing, payment, DBT, grantee e-UCs, and all re-appropriation/surrender orders (4). Rule 88: Civil Appropriation Accounts are signed by the Secretary (Chief Accounting Authority) (2). Rule 89: Finance Accounts are prepared & signed by the CGA and countersigned by Secretary (Expenditure) (1).",
+      "wrongOptionsNote": "(A) Swaps the signatories of Appropriation Accounts and Finance Accounts. (B) Swaps RBI and PFMS. (D) Mismatches PFMS and Appropriation Accounts.",
+      "sourceCitation": "GFR 2017, Rules 85–89; Ref. Material #05, p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 85",
+        "Rule 86",
+        "Rule 88",
+        "Rule 89",
+        "PFMS",
+        "CGA"
+      ],
+      "highYield": true,
+      "revisionTip": "Appropriation A/c = Secretary (CAA) signs; Finance A/c = CGA signs + Secretary (Expenditure) countersigns."
+    },
+    {
+      "id": "gfr-49",
+      "number": 49,
+      "category": "management-finance",
+      "subtopic": "Ch 4: PD Account, Re-audit & Inter-Govt Claims (Rules 96–97, 109, 111, 125)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements under Chapter 4 of GFR 2017:\n1. A Personal Deposit (PD) Account is opened in the Consolidated Fund of India by any Head of Office independently.\n2. Under Rule 109, the accepted period for re-audit of past transactions involving errors in classification between Centre and States is three years.\n3. Under Rule 111, petty and isolated inter-Government claims not exceeding ₹10,000 are not preferred.\n4. Under Rule 125, inter-departmental claims should ordinarily be preferred within the same financial year and not beyond three years from the transaction date.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Statements 2, 3, and 4 are correct (Rules 109, 111, and 125). Statement 1 is false: under Rules 96–97, a Personal Deposit Account is opened by special order of the Ministry in consultation with the CGA, and it is located in the PUBLIC Account—not the Consolidated Fund.",
+      "wrongOptionsNote": "(A), (C), and (D) accept Statement 1's two errors (Consolidated Fund instead of Public Account, and independent HoO opening instead of Ministry + CGA).",
+      "sourceCitation": "GFR 2017, Rules 96–97, 109, 111 & 125; Ref. Material #05, p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 96",
+        "Rule 109",
+        "Rule 111",
+        "Rule 125",
+        "PD Account"
+      ],
+      "highYield": false,
+      "revisionTip": "PD Account = Public Account (Ministry + CGA). Re-audit & inter-dept claims = 3 yrs; petty inter-Govt ≤ ₹10,000."
+    },
+    {
+      "id": "gfr-50",
+      "number": 50,
+      "category": "management-finance",
+      "subtopic": "Ch 5: Classification of Works (Rule 130)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 130 of GFR 2017, which category covers 'special repairs to newly purchased buildings', new constructions, and additions or alterations?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Original works"
+        },
+        {
+          "id": "B",
+          "text": "Minor works"
+        },
+        {
+          "id": "C",
+          "text": "Repair works"
+        },
+        {
+          "id": "D",
+          "text": "Consumable works"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 130 classifies works into three categories: (i) Original works—all new constructions, additions/alterations, and special repairs to newly purchased or previously abandoned buildings; (ii) Minor works—add capital value to existing assets without creating a wholly new asset; (iii) Repair works—maintain existing buildings and fixtures in working condition.",
+      "wrongOptionsNote": "(B) Minor works add capital value without creating new assets. (C) Repair works are routine maintenance of existing buildings/fixtures. (D) 'Consumable works' is not a GFR Rule 130 category.",
+      "sourceCitation": "GFR 2017, Rule 130; Ref. Material #05, p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 130",
+        "Original Works",
+        "Minor Works",
+        "Repair Works"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 130: Special repairs to newly purchased buildings = Original works (not routine repair)."
+    },
+    {
+      "id": "gfr-51",
+      "number": 51,
+      "category": "management-finance",
+      "subtopic": "Ch 5: Direct Execution of Repair Works (Rule 133(1))",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Following the DoE amendment OM No. F.1/3/2024-PPD dated 10 July 2024, up to what estimated value may a Ministry or Department directly execute REPAIR works under Rule 133(1) of GFR 2017 (following Rules 139, 159, and 160)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹30 lakh"
+        },
+        {
+          "id": "B",
+          "text": "₹50 lakh"
+        },
+        {
+          "id": "C",
+          "text": "₹60 lakh"
+        },
+        {
+          "id": "D",
+          "text": "₹1 crore"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "DoE OM No. F.1/3/2024-PPD dated 10.07.2024 doubled the Rule 133(1) ceiling for direct execution of repair works from ₹30 lakh (original 2017 limit) to ₹60 lakh, subject to following prescribed procedures under Rules 139, 159, and 160.",
+      "wrongOptionsNote": "(A) ₹30 lakh was the old pre-July 2024 limit—a classic outdated-textbook trap. (B) ₹50 lakh is the ATE/LTE threshold for goods (Rules 161–162), not repair works. (D) ₹1 crore exceeds the amended ceiling.",
+      "sourceCitation": "GFR 2017, Rule 133(1); DoE OM F.1/3/2024-PPD dated 10.07.2024; Ref. Material #05, pp. 5 & 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 133(1)",
+        "Repair Works",
+        "₹60 lakh",
+        "July 2024 OM"
+      ],
+      "highYield": true,
+      "revisionTip": "OM 10.07.2024: Direct repair works doubled ₹30L → ₹60L."
+    },
+    {
+      "id": "gfr-52",
+      "number": 52,
+      "category": "management-finance",
+      "subtopic": "Ch 5: Assigning Works to PWO / PSUs (Rule 133(2)–(3))",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements under Rule 133(2) and (3) of GFR 2017 (post-10 July 2024 amendment):\n1. Repair works estimated above ₹60 lakh, as well as original and minor works of ANY value, must ordinarily be assigned to a Public Works Organisation (such as CPWD, State PWD, MES, or BRO).\n2. Alternatively, such works may be assigned to PSUs/organisations notified by MoHUA, selected through competition on lump-sum service charges.\n3. Direct nomination of a PSU without competition is freely allowed for convenience whenever estimated value is under ₹1 crore.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 2 only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Statements 1 and 2 are correct under Rule 133(2)–(3). Statement 3 is false: nomination without competition is permitted only in exceptional circumstances satisfying Rule 194 conditions—never merely for convenience below ₹1 crore.",
+      "wrongOptionsNote": "(A), (B), and (C) erroneously validate routine nomination below ₹1 crore, contrary to Rule 133(3) read with Rule 194.",
+      "sourceCitation": "GFR 2017, Rule 133(2)–(3) & 194; OM 10.07.2024; Ref. Material #05, p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 133(2)",
+        "Rule 133(3)",
+        "CPWD",
+        "PWO",
+        "MoHUA PSUs"
+      ],
+      "highYield": true,
+      "revisionTip": "Original/Minor works of ANY value & repairs > ₹60L → PWO (or notified PSU via lump-sum competition)."
+    },
+    {
+      "id": "gfr-53",
+      "number": 53,
+      "category": "management-finance",
+      "subtopic": "Ch 5: Tendering Bands for Works (Rule 139)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 139(iv) and (v) of GFR 2017 as amended on 10 July 2024, when executing repair works under own arrangements, what tender methods apply to works costing (i) less than ₹10 lakh and (ii) ₹10 lakh to ₹60 lakh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) Limited tenders; (ii) Open tenders"
+        },
+        {
+          "id": "B",
+          "text": "(i) Single tender; (ii) Limited tenders"
+        },
+        {
+          "id": "C",
+          "text": "(i) Purchase without quotation; (ii) Limited tenders"
+        },
+        {
+          "id": "D",
+          "text": "(i) Open tenders; (ii) Nomination to CPWD"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "OM No. F.1/3/2024-PPD (10.07.2024) doubled the Rule 139(iv)–(v) bands from the old ₹5 lakh / ₹5–30 lakh thresholds: works costing less than ₹10 lakh use limited tenders; works costing ₹10 lakh to ₹60 lakh require open tenders.",
+      "wrongOptionsNote": "(B) Single tender applies only in Rule 166-type exceptions, not routine works under ₹10L. (C) Rule 154 no-quotation limit applies to goods up to ₹50,000, not ₹10L works. (D) Inverts the open-tender floor and ceiling.",
+      "sourceCitation": "GFR 2017, Rule 139(iv)–(v); OM F.1/3/2024-PPD dated 10.07.2024; Ref. Material #05, p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 139",
+        "Open Tender",
+        "Limited Tender",
+        "₹10 lakh",
+        "₹60 lakh"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 139 (post-July 2024): < ₹10L limited tender; ₹10L–₹60L open tender (old: ₹5L / ₹5–30L)."
+    },
+    {
+      "id": "gfr-54",
+      "number": 54,
+      "category": "management-finance",
+      "subtopic": "Ch 5: School Works Decision Scenario (Rules 130, 133 & 139)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Government institution plans two projects: Project X is construction of a brand-new boundary wall guardroom costing ₹8 lakh; Project Y is waterproof repair of an existing leaking roof costing ₹25 lakh. Applying GFR 2017 Rules 130, 133, and 139 (post-July 2024), which action is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both projects may be executed directly using limited tenders since both are below ₹60 lakh."
+        },
+        {
+          "id": "B",
+          "text": "Project X (original work, even at ₹8 lakh) must be entrusted to a PWO/notified PSU; Project Y (repair work, ₹25 lakh) may be executed directly via open tender."
+        },
+        {
+          "id": "C",
+          "text": "Both projects must be entrusted to CPWD because both exceed ₹5 lakh."
+        },
+        {
+          "id": "D",
+          "text": "Project X may be executed directly via open tender; Project Y must go to CPWD."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Project X is a new construction ('original work' under Rule 130), and Rule 133(2) requires ALL original and minor works—regardless of low value—to be assigned to a PWO or notified PSU. Project Y is a 'repair work' under ₹60 lakh, so it may be executed directly under Rule 133(1); since ₹25 lakh lies in the ₹10–60 lakh band, Rule 139(iv) requires an open tender.",
+      "wrongOptionsNote": "(A) Misapplies the ₹60L repair limit to original works, and wrongly uses limited tender for ₹25L. (C) Outdated/incorrect; repairs up to ₹60L need not go to CPWD. (D) Swaps Project X and Project Y rules.",
+      "sourceCitation": "GFR 2017, Rules 130, 133 & 139; OM 10.07.2024; Ref. Material #05, p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 130",
+        "Rule 133",
+        "Rule 139",
+        "Principal Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Value doesn't save original works: even an ₹8L new room goes to PWO; ₹25L repair = direct open tender."
+    },
+    {
+      "id": "gfr-55",
+      "number": 55,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Definition of 'Goods' (Rule 143)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 143 of GFR 2017, which of the following is specifically EXCLUDED from the definition of 'Goods'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Classroom furniture and laboratory equipment"
+        },
+        {
+          "id": "B",
+          "text": "Vehicles and spare parts"
+        },
+        {
+          "id": "C",
+          "text": "Medicines and chemical consumables"
+        },
+        {
+          "id": "D",
+          "text": "Books, publications, and periodicals procured for a library"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 143 broadly defines 'Goods' to include all articles, material, commodity, livestock, furniture, fixtures, raw material, spares, instruments, machinery, equipment, industrial plant, vehicles, aircraft, ships, medicines, railway rolling stock, etc.—but expressly excludes books, publications, periodicals, etc. for a library (so they are not treated as 'goods' for GeM mandatory buying).",
+      "wrongOptionsNote": "(A), (B), and (C) are all expressly included in Rule 143's definition of 'Goods'.",
+      "sourceCitation": "GFR 2017, Rule 143; Ref. Material #05, pp. 5 & 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 143",
+        "Goods Definition",
+        "Library Books"
+      ],
+      "highYield": true,
+      "revisionTip": "Exam trap: Library books, publications & periodicals ≠ 'Goods' under Rule 143."
+    },
+    {
+      "id": "gfr-56",
+      "number": 56,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Fundamental Principles of Public Buying (Rule 144)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Which of the following are fundamental principles of public buying laid down in Rule 144 of GFR 2017 (applicable to all procurement, including works)?\n1. Efficiency, economy, and transparency\n2. Fair and equitable treatment of suppliers\n3. Promotion of competition\n4. Personal accountability of the authority delegated with financial powers\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2, 3 and 4"
+        },
+        {
+          "id": "D",
+          "text": "2, 3 and 4 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 144 establishes the foundational pillars of public buying across goods, services, and works: efficiency, economy, transparency, fair and equitable treatment of suppliers, promotion of competition, and accountability of the authority delegated with financial powers.",
+      "wrongOptionsNote": "(A), (B), and (D) each omit one or more explicit principles mandated by Rule 144.",
+      "sourceCitation": "GFR 2017, Rule 144; Ref. Material #05, p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 144",
+        "Public Buying Principles"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 144: Efficiency, Economy, Transparency, Fairness, Competition, Accountability."
+    },
+    {
+      "id": "gfr-57",
+      "number": 57,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Land-Border Country Restrictions (Rule 144(xi))",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "The restriction requiring bidders from countries sharing a land border with India to register with the Competent Authority before bidding in public procurement was inserted into GFR 2017 as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 151(iv), by OM dated 12 November 2020"
+        },
+        {
+          "id": "B",
+          "text": "Rule 144(xi), by DoE OM dated 23 July 2020"
+        },
+        {
+          "id": "C",
+          "text": "Rule 149(iv), by OM dated 10 July 2024"
+        },
+        {
+          "id": "D",
+          "text": "Rule 173(xxii), by OM dated 29 December 2023"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "DoE OM dated 23.07.2020 inserted Rule 144(xi) into GFR 2017, empowering the Government to restrict bidders from countries sharing a land border with India on grounds of defence/national security unless registered with the Competent Authority.",
+      "wrongOptionsNote": "(A) OM 12.11.2020 related to Bid Securing Declarations (Rule 170). (C) OM 10.07.2024 raised procurement thresholds. (D) OM 29.12.2023 revised Performance Security under Rule 171(i).",
+      "sourceCitation": "GFR 2017, Rule 144(xi); DoE OM dated 23.07.2020; Ref. Material #05, pp. 5, 9 & 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 144(xi)",
+        "Land Border",
+        "23 July 2020 OM"
+      ],
+      "highYield": true,
+      "revisionTip": "Land-border bidder registration = Rule 144(xi), OM 23.07.2020."
+    },
+    {
+      "id": "gfr-58",
+      "number": 58,
+      "category": "management-finance",
+      "subtopic": "Ch 6: GeM Mandate & Certification Duties (Rules 147 & 149)",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): When buying a common-use item available on GeM, the buyer must verify and certify the reasonableness of rates even though GeM is a mandatory Government portal.\nReason (R): Under Rule 149 of GFR 2017, GeM SPV certifies the credentials of suppliers, while responsibility for certifying reasonableness of rates remains with the procuring buyer.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "C",
+          "text": "(A) is false, but (R) is true."
+        },
+        {
+          "id": "D",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 149 makes procurement of goods and services available on GeM mandatory. It splits verification cleanly: GeM SPV certifies supplier credentials, whereas the buyer remains responsible for certifying reasonableness of rates before placing the order. Both (A) and (R) are true, and (R) directly explains (A).",
+      "wrongOptionsNote": "(A) misses the direct causal link between the split responsibility and the buyer's duty. (B) and (C) falsely reject one of the two true statements.",
+      "sourceCitation": "GFR 2017, Rules 147 & 149; Ref. Material #05, p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 149",
+        "GeM",
+        "GeM SPV",
+        "Reasonableness of Rates"
+      ],
+      "highYield": true,
+      "revisionTip": "GeM SPV certifies supplier credentials; BUYER certifies reasonableness of rates."
+    },
+    {
+      "id": "gfr-59",
+      "number": 59,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Prohibition on Splitting Demands (Rule 149)",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "A Principal needs ₹1.2 lakh worth of identical office paper reams available on GeM. To avoid L1 comparison across three manufacturers, the clerk suggests placing three separate direct-purchase orders of ₹40,000 each on three consecutive days. Under Rule 149 of GFR 2017, this suggestion is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prohibited—a demand must not be split into small quantities to avoid higher procurement procedure"
+        },
+        {
+          "id": "B",
+          "text": "Valid as long as the orders are placed on different dates"
+        },
+        {
+          "id": "C",
+          "text": "Valid provided each order carries a Rule 154 personal satisfaction certificate"
+        },
+        {
+          "id": "D",
+          "text": "Permissible if all three suppliers are MSMEs"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 149 (and general procurement canons) expressly forbids dividing/splitting a demand for goods into smaller quantities to circumvent a higher-tier procurement method (such as avoiding L1 comparison or bidding/reverse auction). Audit flags order-splitting as a serious irregularity.",
+      "wrongOptionsNote": "(B) Placing orders on consecutive days does not conceal artificial splitting. (C) Rule 154 certificates cannot validate split orders. (D) MSME preference does not authorise splitting demands.",
+      "sourceCitation": "GFR 2017, Rule 149; Ref. Material #05, pp. 5–6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 149",
+        "Splitting Demand",
+        "Audit Objection",
+        "Principal Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Never split a single requirement into small orders to stay under ₹50,000 / ₹10 lakh."
+    },
+    {
+      "id": "gfr-60",
+      "number": 60,
+      "category": "management-finance",
+      "subtopic": "Ch 6: GeM Direct Purchase Limit (Rule 149(i))",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 149(i) of GFR 2017 (amended by DoE OM dated 10 July 2024), direct purchase on GeM from any available supplier meeting quality, specification, and delivery is allowed up to ______ (with NO ceiling for ______).",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹25,000; furniture"
+        },
+        {
+          "id": "B",
+          "text": "₹50,000; IT hardware"
+        },
+        {
+          "id": "C",
+          "text": "₹50,000; automobiles"
+        },
+        {
+          "id": "D",
+          "text": "₹1 lakh; medical supplies"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "OM No. F.1/3/2024-PPD dated 10.07.2024 doubled the GeM direct-purchase threshold under Rule 149(i) from ₹25,000 to ₹50,000. Notably, for procurement of automobiles on GeM, direct purchase is permitted without any monetary ceiling.",
+      "wrongOptionsNote": "(A) ₹25,000 is the superseded pre-July 2024 limit, and furniture has no blanket ceiling exemption. (B) and (D) misidentify the exempt category and/or threshold.",
+      "sourceCitation": "GFR 2017, Rule 149(i); OM F.1/3/2024-PPD dated 10.07.2024; Ref. Material #05, pp. 6 & 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 149(i)",
+        "GeM",
+        "₹50,000",
+        "Automobiles"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 149(i): Direct GeM up to ₹50,000 (old ₹25K); NO ceiling for automobiles."
+    },
+    {
+      "id": "gfr-61",
+      "number": 61,
+      "category": "management-finance",
+      "subtopic": "Ch 6: GeM L1 Comparison Band (Rule 149(ii))",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 149(ii) of GFR 2017 (post-10 July 2024), how should an item valued at ₹7.5 lakh that IS available on GeM be procured?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Direct purchase from any single available GeM supplier without comparison"
+        },
+        {
+          "id": "B",
+          "text": "From the GeM seller offering the lowest price (L1) among sellers of at least three different manufacturers (or optionally via bidding/reverse auction)"
+        },
+        {
+          "id": "C",
+          "text": "Through a three-member Local Purchase Committee surveying local shops offline"
+        },
+        {
+          "id": "D",
+          "text": "Through Single Tender Enquiry under Rule 166"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "OM dated 10.07.2024 revised Rule 149(ii) from ₹25,000–₹5 lakh to ABOVE ₹50,000 up to ₹10 lakh: buy from the lowest-price (L1) GeM seller among sellers of at least three different manufacturers meeting quality/specs/delivery. Buyers may also voluntarily use bidding/reverse auction tools below ₹10 lakh.",
+      "wrongOptionsNote": "(A) Direct purchase without comparison caps at ₹50,000 (except automobiles). (C) Offline LPC under Rule 155 applies only when an item is NOT available on GeM (and only up to ₹5L). (D) Rule 166 applies to proprietary/emergency single-source items.",
+      "sourceCitation": "GFR 2017, Rule 149(ii); OM F.1/3/2024-PPD dated 10.07.2024; Ref. Material #05, pp. 6 & 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 149(ii)",
+        "GeM L1",
+        "3 Manufacturers",
+        "₹10 lakh"
+      ],
+      "highYield": true,
+      "revisionTip": "GeM > ₹50K to ₹10L (old ₹5L): L1 among ≥ 3 different manufacturers (optional RA/bid)."
+    },
+    {
+      "id": "gfr-62",
+      "number": 62,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Mandatory GeM Bidding / Reverse Auction (Rule 149(iii))",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 149(iii) of GFR 2017 (as amended on 10 July 2024), for goods or services available on GeM with an estimated value exceeding ₹10 lakh, which procedure is mandatory?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Direct purchase after recording a Rule 154 personal satisfaction certificate"
+        },
+        {
+          "id": "B",
+          "text": "Procurement through a Local Purchase Committee of three members"
+        },
+        {
+          "id": "C",
+          "text": "Offline L1 comparison using three printed vendor quotations"
+        },
+        {
+          "id": "D",
+          "text": "Online bidding or reverse auction tool provided on GeM, selecting the lowest-price compliant supplier"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Following the 10.07.2024 amendment, Rule 149(iii) requires mandatory use of the online bidding or reverse auction tool on GeM for procurements above ₹10 lakh (raised from ₹5 lakh), awarding to the lowest-price supplier meeting quality, specification, and delivery requirements.",
+      "wrongOptionsNote": "(A) Rule 154 caps at ₹50,000 outside GeM. (B) LPC caps at ₹5 lakh for items not on GeM. (C) Offline printed quotations bypass mandatory GeM/e-procurement rules.",
+      "sourceCitation": "GFR 2017, Rule 149(iii); OM F.1/3/2024-PPD dated 10.07.2024; Ref. Material #05, p. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 149(iii)",
+        "Reverse Auction",
+        "Online Bidding",
+        "₹10 lakh"
+      ],
+      "highYield": true,
+      "revisionTip": "GeM > ₹10L (old ₹5L) → mandatory online bidding or reverse auction."
+    },
+    {
+      "id": "gfr-63",
+      "number": 63,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Supplier Registration & Purchase Preference (Rules 150 & 153)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Rules 150 and 153 of GFR 2017:\n1. Under Rule 150, for goods and services not available on GeM, Ministries/Departments maintain lists of registered suppliers after verifying their credentials.\n2. Under Rule 153, Government purchase preference policies (such as for MSMEs, Startups, and Make in India) are inapplicable to school-level or Departmental procurement.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "2 only"
+        },
+        {
+          "id": "C",
+          "text": "Both 1 and 2"
+        },
+        {
+          "id": "D",
+          "text": "Neither 1 nor 2"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statement 1 is correct: Rule 150 governs registration of suppliers for non-GeM items after verifying credentials/capacity. Statement 2 is false: Rule 153 expressly binds procuring entities to apply Central Government purchase preference policies (MSMEs/MSEs, Startups, Make in India/PPP-MII).",
+      "wrongOptionsNote": "(B) and (C) falsely claim purchase preference policies do not apply. (D) Rejects Rule 150.",
+      "sourceCitation": "GFR 2017, Rules 150 & 153; Ref. Material #05, pp. 5–6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 150",
+        "Rule 153",
+        "MSME",
+        "Make in India",
+        "Startups"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 150 = register non-GeM suppliers; Rule 153 = honour MSME, Startup & Make in India preferences."
+    },
+    {
+      "id": "gfr-64",
+      "number": 64,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Debarment & May 2026 Labour-Law Amendment (Rule 151)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding debarment from bidding under Rule 151 of GFR 2017 (including the amendment dated 8 May 2026, OM F.2/6/2026-PPD):\n1. Conviction under the Prevention of Corruption Act, IPC/BNS offences causing loss of life/property, or specified labour-law violations (e.g., Labour Codes) can attract debarment for up to 3 years.\n2. Breach of the Code of Integrity (Rule 175) attracts debarment by the procuring entity for up to 2 years.\n3. A bidder may be debarred without giving it any opportunity to represent against the proposed debarment.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Statements 1 and 2 are correct. Rule 151(i) covers convictions under PCA/IPC-BNS and—following the 08.05.2026 DoE amendment (F.2/6/2026-PPD)—specified labour-law/Labour Code violations and repeated wage/social-security defaults (up to 3 years; universal banning by DoE). Rule 151(iii) covers Code of Integrity breaches (up to 2 years). Statement 3 is false because natural justice requires giving the bidder a reasonable opportunity to represent before debarment.",
+      "wrongOptionsNote": "(A), (B), and (D) violate natural justice; Rule 151 strictly mandates a reasonable opportunity to be heard.",
+      "sourceCitation": "GFR 2017, Rule 151; DoE OM F.2/6/2026-PPD dated 08.05.2026; Ref. Material #05, pp. 6 & 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 151",
+        "Debarment",
+        "Labour Codes",
+        "May 2026 OM"
+      ],
+      "highYield": true,
+      "revisionTip": "Debarment: 3 yrs (PCA/BNS/labour codes, DoE) vs 2 yrs (Code of Integrity); ALWAYS allow representation."
+    },
+    {
+      "id": "gfr-65",
+      "number": 65,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Purchase Without Quotation (Rule 154)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 154 of GFR 2017 (amended by OM dated 10 July 2024), purchase of goods NOT available on GeM up to ______ may be made without inviting quotations, provided the competent authority records a certificate stating:",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹25,000; that three verbal quotes were gathered over the telephone"
+        },
+        {
+          "id": "B",
+          "text": "₹50,000; personal satisfaction regarding requisite quality/specification, reliable supplier, and reasonable price"
+        },
+        {
+          "id": "C",
+          "text": "₹50,000; joint and individual satisfaction of three committee members"
+        },
+        {
+          "id": "D",
+          "text": "₹1 lakh; prior concurrence of the Ministry of Finance"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "OM No. F.1/3/2024-PPD dated 10.07.2024 raised Rule 154 from ₹25,000 to ₹50,000 per occasion. No quotation is required, but the purchasing officer must record a personal-satisfaction certificate confirming requisite quality and specification, reliable supplier, and reasonable price.",
+      "wrongOptionsNote": "(A) ₹25,000 is the superseded pre-2024 limit, and verbal quotes aren't the statutory Rule 154 certificate. (C) Joint & individual satisfaction of three members is the Rule 155 LPC certificate. (D) ₹1 lakh is not the Rule 154 limit.",
+      "sourceCitation": "GFR 2017, Rule 154; OM F.1/3/2024-PPD dated 10.07.2024; Ref. Material #05, pp. 6 & 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 154",
+        "₹50,000",
+        "Personal Satisfaction Certificate"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 154 (up to ₹50K, old ₹25K): ONE officer, NO quotations, PERSONAL satisfaction certificate."
+    },
+    {
+      "id": "gfr-66",
+      "number": 66,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Local Purchase Committee (Rule 155)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "For goods NOT available on GeM costing above ₹50,000 and up to ₹5 lakh (post-10 July 2024 limit), Rule 155 of GFR 2017 mandates purchase on the recommendation of a Local Purchase Committee (LPC) consisting of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Five members, including a mandatory nominee from the CAG"
+        },
+        {
+          "id": "B",
+          "text": "Two members: the Head of Office and the Cashier"
+        },
+        {
+          "id": "C",
+          "text": "Three members, who must also obtain a Financial Adviser's sanction before market survey"
+        },
+        {
+          "id": "D",
+          "text": "Three members of an appropriate level, who survey the market and jointly certify quality, prevailing market rate, reliability, and non-debarment of the supplier"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "OM dated 10.07.2024 revised Rule 155 from ₹25,000–₹2.5 lakh to above ₹50,000 up to ₹5 lakh per occasion. A duly constituted 3-member LPC surveys the market and signs a joint-and-individual certificate confirming requisite quality/specs, prevailing market rate, reliable & competent supplier, and that the supplier is NOT debarred by DoE or the Ministry/Department.",
+      "wrongOptionsNote": "(A) LPC has 3 members, not 5, and no CAG nominee sits on purchase committees. (B) Two members violate Rule 155. (C) Prior FA sanction before conducting a market survey is not required by Rule 155.",
+      "sourceCitation": "GFR 2017, Rule 155; OM F.1/3/2024-PPD dated 10.07.2024; Ref. Material #05, pp. 6 & 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 155",
+        "LPC",
+        "₹5 lakh",
+        "Non-debarred"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 155 (₹50K–₹5L, old ₹25K–₹2.5L): 3-member LPC, market survey, joint cert + non-debarment."
+    },
+    {
+      "id": "gfr-67",
+      "number": 67,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Mandatory E-Procurement (Rule 159)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 159 of GFR 2017, Ministries and Departments are mandated to receive all bids through:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Physical locked tender boxes placed outside the DDO's office"
+        },
+        {
+          "id": "B",
+          "text": "Registered post addressed to the Head of Department"
+        },
+        {
+          "id": "C",
+          "text": "E-procurement portals (CPPP / GeM)"
+        },
+        {
+          "id": "D",
+          "text": "Official email inbox of the Purchase Committee Chairperson"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 159 makes e-procurement mandatory for Ministries/Departments, requiring publication of tender enquiries and receipt of bids electronically through the Central Public Procurement Portal (CPPP) or GeM (or integrated NIC/e-procurement portals).",
+      "wrongOptionsNote": "(A), (B), and (D) describe paper/email submission methods replaced by mandatory electronic portals under Rule 159 (except specific approved exemptions).",
+      "sourceCitation": "GFR 2017, Rule 159; Ref. Material #05, p. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 159",
+        "E-procurement",
+        "CPPP",
+        "GeM"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 159: E-procurement mandatory via CPPP / GeM."
+    },
+    {
+      "id": "gfr-68",
+      "number": 68,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Advertised Tender Enquiry (Rule 161)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Following the 10 July 2024 amendment, Advertised Tender Enquiry (ATE) under Rule 161(i) of GFR 2017 is the standard method for procuring goods (non-GeM) of estimated value:",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹50 lakh and above, advertised on GeM and CPPP (and own website)"
+        },
+        {
+          "id": "B",
+          "text": "₹25 lakh and above, advertised on CPPP only"
+        },
+        {
+          "id": "C",
+          "text": "₹10 lakh and above, published in two national newspapers only"
+        },
+        {
+          "id": "D",
+          "text": "₹60 lakh and above, advertised exclusively in print media"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "OM No. F.1/3/2024-PPD (10.07.2024) raised the Rule 161(i) ATE threshold from ₹25 lakh to ₹50 lakh and above, with advertisements published on GeM and CPPP (and the organisation's own website).",
+      "wrongOptionsNote": "(B) ₹25 lakh was the old pre-July 2024 threshold, and omitting GeM misses the current mandate. (C) ₹10 lakh is the GeM bidding/works open-tender threshold, not goods ATE. (D) ₹60 lakh is the direct repair works ceiling (Rule 133).",
+      "sourceCitation": "GFR 2017, Rule 161(i); OM F.1/3/2024-PPD dated 10.07.2024; Ref. Material #05, pp. 6 & 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 161",
+        "ATE",
+        "₹50 lakh",
+        "July 2024 OM"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 161 ATE: ≥ ₹50L (old ₹25L) on GeM + CPPP (+ own website)."
+    },
+    {
+      "id": "gfr-69",
+      "number": 69,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Limited Tender Enquiry (Rule 162)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding Limited Tender Enquiry (LTE) under Rule 162 of GFR 2017 (post-10 July 2024):\n1. LTE may be adopted for estimated value up to ₹50 lakh by sending bidding documents to more than three registered firms.\n2. LTE enquiries must also be published on GeM, CPPP, and the Ministry's website.\n3. Under Rule 162(iii), LTE may be used above ₹50 lakh only in exceptional cases such as urgency, public interest, or when sources of supply are definitely known.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three statements accurately state Rule 162 after the 10.07.2024 OM. The ceiling was doubled from ₹25 lakh to ₹50 lakh; firms approached must be MORE than three (minimum 4); web publication on GeM/CPPP/Ministry website applies; and exceeding ₹50 lakh via LTE requires documented urgency, public interest, or definitely known sources under Rule 162(iii).",
+      "wrongOptionsNote": "(A), (B), and (C) each omit one valid mandatory condition of Rule 162.",
+      "sourceCitation": "GFR 2017, Rule 162(i) & (iii); OM F.1/3/2024-PPD dated 10.07.2024; Ref. Material #05, p. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 162",
+        "LTE",
+        "More than Three Firms",
+        "₹50 lakh"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 162 LTE: ≤ ₹50L (old ₹25L), MORE than 3 firms (≥4), publish on GeM/CPPP/website."
+    },
+    {
+      "id": "gfr-70",
+      "number": 70,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Single Tender Enquiry (Rule 166)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 166 of GFR 2017, procurement from a single source through Single Tender Enquiry (STE) is permitted when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The DDO prefers an existing local vendor for administrative convenience"
+        },
+        {
+          "id": "B",
+          "text": "Only a particular firm manufactures the proprietary item, or in a genuine emergency (with reasons recorded in writing)"
+        },
+        {
+          "id": "C",
+          "text": "The item costs between ₹50,000 and ₹5 lakh and is unavailable on GeM"
+        },
+        {
+          "id": "D",
+          "text": "The financial year ends within two weeks"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 166 governs Single Tender Enquiry as an exception to advertised tendering, permissible for proprietary articles manufactured exclusively by one firm (with PAC), emergency requirements, or standardisation of machinery/spares—always with recorded justification and competent authority approval.",
+      "wrongOptionsNote": "(A) Vendor preference violates Rule 144 fairness/competition. (C) Non-GeM items of ₹50K–₹5L go through a 3-member LPC (Rule 155). (D) Year-end rush violates Rule 62(3) and never justifies STE.",
+      "sourceCitation": "GFR 2017, Rule 166; Ref. Material #05, p. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 166",
+        "Single Tender Enquiry",
+        "Proprietary"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 166 STE: Proprietary / emergency / standardisation — ALWAYS record reasons in writing."
+    },
+    {
+      "id": "gfr-71",
+      "number": 71,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Bid Security / EMD & Exemptions (Rule 170)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 170 of GFR 2017, Bid Security (Earnest Money Deposit) is ordinarily ______ of the estimated value of goods, and which categories of bidders are exempt from furnishing it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2% to 5%; Micro and Small Enterprises (MSEs) and firms registered with the Central Purchase Organisation/concerned Ministry (and DPIIT-recognised startups)"
+        },
+        {
+          "id": "B",
+          "text": "3% to 5%; only foreign bidders from land-border countries"
+        },
+        {
+          "id": "C",
+          "text": "5% to 10%; all bidders submitting physical cheques"
+        },
+        {
+          "id": "D",
+          "text": "10% of the reserve price; public sector banks only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 170 sets Bid Security (EMD) at 2%–5% of estimated value to guard against bid withdrawal/modification during validity. MSEs and registered firms (and DPIIT-recognised startups) are exempt. Note on Bid Securing Declaration (BSD): DoE OM dated 12.11.2020 temporarily mandated using only a BSD instead of EMD for tenders issued up to 31.12.2021; after that sunset date, ministries may choose either EMD (2%–5%) or BSD per tender terms.",
+      "wrongOptionsNote": "(B) 3%–5% is Performance Security (Rule 171), and land-border bidders face registration restrictions (Rule 144(xi)), not EMD exemptions. (C) 5%–10% was the pre-2023 Performance Security band. (D) 10% of reserve price is disposal tender bid security (Rule 219).",
+      "sourceCitation": "GFR 2017, Rule 170; DoE OM 12.11.2020 (valid till 31.12.2021); Ref. Material #05, pp. 6 & 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 170",
+        "Bid Security",
+        "EMD",
+        "MSE",
+        "Bid Securing Declaration"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 170: Bid security = 2–5% of estimated value; MSEs/registered/startups exempt; BSD allowed."
+    },
+    {
+      "id": "gfr-72",
+      "number": 72,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Performance Security Amendments (Rule 171(i))",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 171(i) of GFR 2017 (as amended by DoE OM dated 29 December 2023 / 1 January 2024), what is the Performance Security percentage for procurement of GOODS, CONSULTANCY, and NON-CONSULTANCY services, and is an electronic Bank Guarantee (e-BG) acceptable?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5% to 10%; e-BG is prohibited"
+        },
+        {
+          "id": "B",
+          "text": "2% to 5%; only Demand Draft is accepted"
+        },
+        {
+          "id": "C",
+          "text": "3% to 5% of contract value; yes, e-BG and insurance surety bonds are accepted"
+        },
+        {
+          "id": "D",
+          "text": "Flat 10% of estimated value; only cash deposit is accepted"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Originally 5%–10% in GFR 2017 (and briefly 3%–10% under OM 03.04.2023), Rule 171(i) was amended via OM 29.12.2023 (aligned on 01.01.2024) to 3%–5% of contract value for goods, consultancy, and non-consultancy services (works contracts continue at 3%–10% incl. retention money). Acceptable forms include insurance surety bond, DD, FDR, bank guarantee including e-BG (OM 05.08.2022), and online payment. Validity extends 60 days beyond all contractual obligations.",
+      "wrongOptionsNote": "(A) 5%–10% is the obsolete original 2017 rate, and e-BG has been accepted since 05.08.2022. (B) 2%–5% is Bid Security (Rule 170). (D) Flat 10% in cash is completely incorrect.",
+      "sourceCitation": "GFR 2017, Rule 171(i); DoE OMs 05.08.2022, 03.04.2023, 29.12.2023 & 01.01.2024; Ref. Material #05, pp. 6 & 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 171",
+        "Performance Security",
+        "3-5%",
+        "e-BG",
+        "Surety Bond"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 171(i): Goods/services PS = 3–5% (old 5–10%); Works = 3–10%; e-BG valid since 05.08.2022."
+    },
+    {
+      "id": "gfr-73",
+      "number": 73,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Purchase Committee Hierarchy & Single Offer (Rule 173)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 173(xxii) of GFR 2017 (amended by DoE OM dated 10 July 2024), no member of a purchase committee should report directly to another member of the committee when the procurement value exceeds:",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹25 lakh"
+        },
+        {
+          "id": "B",
+          "text": "₹50 lakh"
+        },
+        {
+          "id": "C",
+          "text": "₹10 lakh"
+        },
+        {
+          "id": "D",
+          "text": "₹5 lakh"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 173 safeguards transparency, fairness, and independence in procurement. Under clause (xxii), when the estimated value exceeds ₹50 lakh (doubled from ₹25 lakh by OM dated 10.07.2024), no member of a tender/purchase committee shall report directly to another member. Clause (xx) governs conditional acceptance of a single offer.",
+      "wrongOptionsNote": "(A) ₹25 lakh was the old pre-July 2024 threshold. (C) ₹10 lakh is the GeM bidding / works open-tender threshold. (D) ₹5 lakh is the LPC upper ceiling (Rule 155).",
+      "sourceCitation": "GFR 2017, Rule 173(xx) & (xxii); OM F.1/3/2024-PPD dated 10.07.2024; Ref. Material #05, p. 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 173(xxii)",
+        "Purchase Committee",
+        "₹50 lakh"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 173(xxii): Above ₹50L (old ₹25L), no committee member may report directly to another."
+    },
+    {
+      "id": "gfr-74",
+      "number": 74,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Code of Integrity (Rule 175)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "A bidder submits forged experience certificates and colludes with a rival bidder during a school equipment tender—violating the Code of Integrity under Rule 175 of GFR 2017. What is the maximum debarment period under Rule 151(iii)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Six months"
+        },
+        {
+          "id": "B",
+          "text": "One year"
+        },
+        {
+          "id": "C",
+          "text": "Three years"
+        },
+        {
+          "id": "D",
+          "text": "Two years"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 175 defines the Code of Integrity prohibiting bribery, collusion/bid-rigging, misrepresentation, and false declarations. Breach attracts debarment by the procuring entity under Rule 151(iii) for a period not exceeding two years (distinct from the three-year limit for convictions/labour-code offences under Rule 151(i)).",
+      "wrongOptionsNote": "(A) and (B) understate the maximum period. (C) Three years applies to convictions (PCA/BNS/labour codes) and universal banning under Rule 151(i), not Rule 151(iii).",
+      "sourceCitation": "GFR 2017, Rules 175 & 151(iii); Ref. Material #05, pp. 7 & 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 175",
+        "Code of Integrity",
+        "Rule 151(iii)",
+        "2 Years"
+      ],
+      "highYield": true,
+      "revisionTip": "Code of Integrity (175) breach → up to 2 yrs debarment (151(iii)); convictions → up to 3 yrs."
+    },
+    {
+      "id": "gfr-75",
+      "number": 75,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Consultancy Services Thresholds (Rules 179, 180 & 183)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "For hiring consultancy services estimated to cost MORE than ₹50 lakh (post-10 July 2024 limit), in addition to preparing a long list, what does Rule 183(ii) of GFR 2017 require?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Publishing an Expression of Interest (EOI) on GeM and CPPP"
+        },
+        {
+          "id": "B",
+          "text": "Obtaining single-source nomination approval from the Principal"
+        },
+        {
+          "id": "C",
+          "text": "Conducting an offline walk-in interview of three local consultants"
+        },
+        {
+          "id": "D",
+          "text": "Advertising solely on the Ministry's physical notice board"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "OM No. F.1/3/2024-PPD dated 10.07.2024 raised the Rule 183 threshold from ₹25 lakh to ₹50 lakh. Up to ₹50 lakh: long list from formal/informal enquiries [Rule 183(i)]. Above ₹50 lakh: in addition, publish an Expression of Interest (EOI) on GeM and CPPP [Rule 183(ii)]. Detailed guidance appears in the Manual for Procurement of Consultancy Services (2nd Edition, 2025).",
+      "wrongOptionsNote": "(B) Single-source nomination requires exceptional Rule 194 grounds. (C) and (D) fail to satisfy mandatory public EOI publication on GeM and CPPP.",
+      "sourceCitation": "GFR 2017, Rules 179, 180 & 183; OM 10.07.2024; Ref. Material #05, pp. 7 & 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 183",
+        "Consultancy Services",
+        "EOI",
+        "₹50 lakh"
+      ],
+      "highYield": true,
+      "revisionTip": "Consultancy (Rule 183): ≤ ₹50L long list; > ₹50L EOI on GeM + CPPP (old ₹25L)."
+    },
+    {
+      "id": "gfr-76",
+      "number": 76,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Nomination & Non-Consultancy Services (Rules 194 & 201)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding procurement of services under GFR 2017 (post-10 July 2024):\n1. Rule 194 governs nomination/single-source selection of consultants in exceptional cases.\n2. Under Rule 201(i), non-consultancy services costing up to ₹50 lakh may be procured by limited tender enquiry issued to more than three prima facie eligible contractors.\n3. Under Rule 201(ii), non-consultancy services costing above ₹50 lakh require advertisement on GeM and CPPP.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All three statements are correct. Rule 194 lays down conditions for single-source/nomination consultancy selection. Under Rule 201 (amended 10.07.2024 from ₹25L to ₹50L), non-consultancy services (e.g., housekeeping, security, transport) up to ₹50L use limited tender to more than three eligible contractors, and above ₹50L must be advertised on GeM and CPPP. See also the Manual for Non-Consultancy Services, 2025.",
+      "wrongOptionsNote": "(A), (B), and (D) each drop one accurately cited rule.",
+      "sourceCitation": "GFR 2017, Rules 194 & 201; OM 10.07.2024; Ref. Material #05, p. 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 194",
+        "Rule 201",
+        "Non-Consultancy Services",
+        "₹50 lakh"
+      ],
+      "highYield": true,
+      "revisionTip": "Remember the ₹50L quartet: LTE ceiling (162), ATE floor (161), Consultancy EOI (183), Non-consultancy ad (201)."
+    },
+    {
+      "id": "gfr-77",
+      "number": 77,
+      "category": "management-finance",
+      "subtopic": "Ch 6: Integrated Procurement Ladder Scenario",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "A Principal plans four purchases in 2026–27. Match each requirement (List-I) with the CORRECT GFR method (List-II):\nList-I:\na. Stationery worth ₹40,000 (not on GeM)\nb. Custom wooden benches worth ₹4 lakh (not on GeM)\nc. Lab microscopes worth ₹8 lakh (available on GeM)\nd. Smart-classroom CCTV worth ₹15 lakh (available on GeM)\nList-II:\n1. Mandatory online bidding or reverse auction on GeM (Rule 149(iii))\n2. Purchase without quotation + personal satisfaction certificate (Rule 154)\n3. GeM L1 among sellers of ≥ 3 different manufacturers (Rule 149(ii))\n4. Three-member Local Purchase Committee (Rule 155)",
+      "options": [
+        {
+          "id": "A",
+          "text": "a-2, b-4, c-1, d-3"
+        },
+        {
+          "id": "B",
+          "text": "a-4, b-2, c-3, d-1"
+        },
+        {
+          "id": "C",
+          "text": "a-2, b-3, c-4, d-1"
+        },
+        {
+          "id": "D",
+          "text": "a-2, b-4, c-3, d-1"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Post-10.07.2024 ladder: ₹40K non-GeM → Rule 154 (up to ₹50K) (2); ₹4L non-GeM → Rule 155 3-member LPC (₹50K–₹5L) (4); ₹8L on GeM → Rule 149(ii) L1 across ≥ 3 manufacturers (₹50K–₹10L) (3); ₹15L on GeM → Rule 149(iii) mandatory bidding/reverse auction (> ₹10L) (1).",
+      "wrongOptionsNote": "(A) Swaps GeM ₹8L and ₹15L procedures. (B) Swaps Rule 154 and Rule 155. (C) Mismatches LPC and GeM L1.",
+      "sourceCitation": "GFR 2017, Rules 149, 154 & 155; OM 10.07.2024; Ref. Material #05, p. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Procurement Ladder",
+        "Principal Scenario",
+        "50-50-5-10 Grid"
+      ],
+      "highYield": true,
+      "revisionTip": "50-50-5-10 grid: ₹50K direct · ₹5L LPC · ₹10L GeM L1 · ₹50L ATE/LTE/EOI · ₹60L repairs."
+    },
+    {
+      "id": "gfr-78",
+      "number": 78,
+      "category": "management-finance",
+      "subtopic": "Ch 7: Receipt Inspection & Stock Registers (Rules 208 & 211)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under GFR 2017 Chapter 7 (Rule 208 & Rule 211), goods received must be counted, measured, or weighed and inspected by the officer-in-charge. Which pair of forms is used for Fixed Assets and Consumables respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "GFR 10 (Fixed Assets) and GFR 11 (Consumables)"
+        },
+        {
+          "id": "B",
+          "text": "GFR 22 (Fixed Assets) and GFR 23 (Consumables)"
+        },
+        {
+          "id": "C",
+          "text": "GFR 21 (Fixed Assets) and GFR 22 (Consumables)"
+        },
+        {
+          "id": "D",
+          "text": "GFR 3 (Fixed Assets) and GFR 5 (Consumables)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 208 mandates physical check on receipt before stock entry. Under Rule 211(ii), Form GFR 22 is the Register of Fixed Assets (permanent assets like furniture, equipment, buildings), and Form GFR 23 is the Stock Register of Consumables (stationery, chemicals, spares).",
+      "wrongOptionsNote": "(A) GFR 10 is Surplus/Unserviceable Stores Report; GFR 11 is Sale Account. (C) GFR 21 is Register of Grants maintained by the sanctioning authority. (D) GFR 3 is Liability Register; GFR 5 is DDO Expenditure Register.",
+      "sourceCitation": "GFR 2017, Rules 208 & 211(ii); Ref. Material #05, pp. 7–8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 208",
+        "GFR 22",
+        "GFR 23",
+        "Inventory"
+      ],
+      "highYield": true,
+      "revisionTip": "22 = Fixed Assets (permanent); 23 = Consumables (used up); 21 = Grants."
+    },
+    {
+      "id": "gfr-79",
+      "number": 79,
+      "category": "management-finance",
+      "subtopic": "Ch 7: Annual Physical Verification (Rule 213)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding physical verification of inventory under Rule 213 of GFR 2017:\n1. Both fixed assets and all consumables must be physically verified at least once in a year.\n2. Verification must be conducted in the presence of the officer responsible for custody of the inventory, and a certificate recorded in the stock register.\n3. Discrepancies/losses discovered during verification are simply ignored if the items are over two years old.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 213(1)–(3) mandates annual physical verification of all fixed assets AND all consumables in the presence of the custodial officer, with a signed verification certificate entered in the register. Statement 3 is false: any discrepancy must be immediately investigated and losses dealt with under Rules 33–38 regardless of asset age.",
+      "wrongOptionsNote": "(B), (C), and (D) accept ignoring discrepancies on older items, which violates Rule 213(3).",
+      "sourceCitation": "GFR 2017, Rule 213; Ref. Material #05, p. 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 213",
+        "Physical Verification",
+        "Annual",
+        "Custodian"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 213: Fixed assets + consumables = ONCE A YEAR, in custodian's presence, discrepancies → Rules 33–38."
+    },
+    {
+      "id": "gfr-80",
+      "number": 80,
+      "category": "management-finance",
+      "subtopic": "Ch 7: Buffer Stock & One-Year Surplus Rule (Rule 214)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 214 of GFR 2017, consumable material remaining unused in stock for over what period is generally treated as 'surplus' unless adequate reasons exist to treat it otherwise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Six months"
+        },
+        {
+          "id": "B",
+          "text": "Two years"
+        },
+        {
+          "id": "C",
+          "text": "One year"
+        },
+        {
+          "id": "D",
+          "text": "Three years"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 214 directs competent authorities to fix optimum buffer stock levels. Because inventory carrying costs add no value, material remaining in stock for over ONE year shall generally be treated as surplus unless adequate reasons exist otherwise, and dealt with under Rule 217 disposal procedures.",
+      "wrongOptionsNote": "(A) Six months is too short; seasonal/annual stocks routinely last 6–12 months. (B) and (D) overstate the threshold; GFR 2017 fixes it at one year.",
+      "sourceCitation": "GFR 2017, Rule 214; Ref. Material #05, p. 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 214",
+        "Buffer Stock",
+        "Surplus",
+        "1 Year"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 214: Stock lying unused > 1 year = generally treated as surplus."
+    },
+    {
+      "id": "gfr-81",
+      "number": 81,
+      "category": "management-finance",
+      "subtopic": "Ch 7: Library Physical Verification Bands (Rule 215)",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (Library Size under Rule 215 of GFR 2017) with List-II (Minimum Physical Verification Requirement):\nList-I:\na. Up to 20,000 volumes\nb. More than 20,000 and up to 50,000 volumes\nc. More than 50,000 volumes\nList-II:\n1. Sample physical verification at intervals not exceeding three years\n2. Complete physical verification every year\n3. Complete physical verification at least once in three years",
+      "options": [
+        {
+          "id": "A",
+          "text": "a-2, b-3, c-1"
+        },
+        {
+          "id": "B",
+          "text": "a-3, b-2, c-1"
+        },
+        {
+          "id": "C",
+          "text": "a-2, b-1, c-3"
+        },
+        {
+          "id": "D",
+          "text": "a-1, b-3, c-2"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 215 sets three tiers for libraries: (i) up to 20,000 volumes — complete physical verification every year (2); (ii) 20,000–50,000 volumes — complete physical verification at least once in three years (3); (iii) above 50,000 volumes — sample verification at intervals of not more than three years (1), upgrading to full check if unusual shortages appear.",
+      "wrongOptionsNote": "(B), (C), and (D) scramble the three statutory volume bands.",
+      "sourceCitation": "GFR 2017, Rule 215; Ref. Material #05, pp. 7 & 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 215",
+        "Library Verification",
+        "20000",
+        "50000"
+      ],
+      "highYield": true,
+      "revisionTip": "Library (Rule 215): ≤20K yearly | 20K–50K once in 3 yrs | >50K sample ≤3 yrs."
+    },
+    {
+      "id": "gfr-82",
+      "number": 82,
+      "category": "management-finance",
+      "subtopic": "Ch 7: Library Reasonable Loss & Mandatory Investigation (Rule 215)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A school library issued/consulted 4,000 volumes during 2025–26. At verification, 12 general books worth ₹300 each and 1 rare out-of-print archival atlas worth ₹800 are missing (with no sign of dishonesty or negligence). Under Rule 215 of GFR 2017, what is the correct position?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All 13 books must be ignored because 13 is below 20 (the 5-per-1,000 limit)."
+        },
+        {
+          "id": "B",
+          "text": "All 13 books must be recovered equally from the librarian's salary immediately."
+        },
+        {
+          "id": "C",
+          "text": "Loss of up to 5 volumes per 1,000 issued/consulted (i.e., 20 books) is reasonable for ordinary books, BUT the rare archival atlas must invariably be investigated regardless of its ₹800 value."
+        },
+        {
+          "id": "D",
+          "text": "Only books valued above ₹5,000 require investigation under Rule 215."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 215 treats a loss of 5 volumes per 1,000 volumes issued/consulted in a year as reasonable if not caused by dishonesty or negligence (here 5 × 4 = 20 volumes). However, loss of ANY book valued exceeding ₹1,000 AND loss of ANY rare book (irrespective of value) must invariably be investigated.",
+      "wrongOptionsNote": "(A) Overlooks the unconditional rule requiring investigation of rare books even under ₹1,000. (B) Contradicts the 5-per-1,000 reasonable loss tolerance. (D) The high-value trigger is ₹1,000, not ₹5,000.",
+      "sourceCitation": "GFR 2017, Rule 215; Ref. Material #05, pp. 7–8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 215",
+        "Library Loss",
+        "5 per 1000",
+        "Rare Books",
+        "₹1,000"
+      ],
+      "highYield": true,
+      "revisionTip": "Library write-off: 5 per 1,000 reasonable; ALWAYS probe > ₹1,000 book AND any rare book."
+    },
+    {
+      "id": "gfr-83",
+      "number": 83,
+      "category": "management-finance",
+      "subtopic": "Ch 7: Transfer of Charge & Condemnation Report (Rules 216 & 217)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements under Rules 216 and 217 of GFR 2017:\n1. Under Rule 216, on a change of incumbent (e.g., transfer of storekeeper or Principal), goods and materials must be formally handed over to the successor with a signed charge-transfer certificate.\n2. Under Rule 217, a report of surplus, obsolete, or unserviceable stores for disposal is prepared in Form GFR 10, working out book value, guiding price, and reserve price.\n3. Responsibility must be fixed where an item becomes unserviceable prematurely.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three statements accurately describe Rules 216 and 217. Charge handover protects both outgoing and incoming officers (Rule 216). Condemnation/disposal requires Form GFR 10 listing book value, guiding price, and reserve price, and fixing responsibility in cases of premature unserviceability (Rule 217).",
+      "wrongOptionsNote": "(A), (B), and (C) omit one mandatory safeguard under Rules 216–217.",
+      "sourceCitation": "GFR 2017, Rules 216–217 & Form GFR 10; Ref. Material #05, p. 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 216",
+        "Rule 217",
+        "GFR 10",
+        "Condemnation"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 216 = charge report on transfer; Rule 217 = Form GFR 10 + book/guiding/reserve price."
+    },
+    {
+      "id": "gfr-84",
+      "number": 84,
+      "category": "management-finance",
+      "subtopic": "Ch 7: Mode of Disposal Threshold (Rule 218)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "After the DoE amendment OM No. F.1/3/2024-PPD dated 10 July 2024, surplus, obsolete, or unserviceable goods with an assessed residual value ABOVE ______ must be disposed of by advertised tender or public auction (Rule 218).",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹2 lakh"
+        },
+        {
+          "id": "B",
+          "text": "₹4 lakh"
+        },
+        {
+          "id": "C",
+          "text": "₹5 lakh"
+        },
+        {
+          "id": "D",
+          "text": "₹10 lakh"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "OM No. F.1/3/2024-PPD dated 10.07.2024 doubled the Rule 218 disposal threshold from ₹2 lakh to ₹4 lakh. Above ₹4 lakh assessed residual value → advertised tender or public auction. Below ₹4 lakh → the competent authority decides the mode of disposal to avoid accumulation and loss of value.",
+      "wrongOptionsNote": "(A) ₹2 lakh is the obsolete pre-July 2024 threshold—a classic exam trap. (C) ₹5 lakh is the Rule 155 LPC ceiling. (D) ₹10 lakh is the GeM L1 / works open-tender boundary.",
+      "sourceCitation": "GFR 2017, Rule 218; OM F.1/3/2024-PPD dated 10.07.2024; Ref. Material #05, pp. 7 & 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 218",
+        "Disposal",
+        "₹4 lakh",
+        "July 2024 OM"
+      ],
+      "highYield": true,
+      "revisionTip": "OM 10.07.2024: Disposal by advertised tender/auction doubled ₹2L → ₹4L."
+    },
+    {
+      "id": "gfr-85",
+      "number": 85,
+      "category": "management-finance",
+      "subtopic": "Ch 7: Disposal Tender Rules & Sale Account (Rules 219, 222 & 223)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding disposal of stores under Rules 219, 222, and 223 of GFR 2017:\n1. In disposal by advertised tender (Rule 219), bid security should ordinarily be 10% of the assessed/reserve price of the goods.\n2. Goods may be released on credit to the highest bidder, with balance recovered within 90 days.\n3. Sale proceeds are recorded in Form GFR 11 (Sale Account), and losses arising from stock-taking, revaluation, or depreciation require formal sanction of the competent authority (Rules 222–223).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Statements 1 and 3 are correct: Rule 219 prescribes 10% of assessed/reserve price as bid security (do NOT confuse with 2–5% purchase EMD under Rule 170), Form GFR 11 records the Sale Account, and stock-taking/revaluation/depreciation losses require formal write-off sanction (Rules 222–223). Statement 2 is false: Rule 219 mandates FULL payment BEFORE release of goods.",
+      "wrongOptionsNote": "(A), (B), and (D) accept releasing Government property on 90-day credit, which is strictly forbidden.",
+      "sourceCitation": "GFR 2017, Rules 219, 222–223 & Form GFR 11; Ref. Material #05, pp. 7–8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 219",
+        "Rule 222",
+        "GFR 11",
+        "10% Reserve Price"
+      ],
+      "highYield": true,
+      "revisionTip": "Disposal tender (219): bid security = 10% reserve price; FULL payment before release; record in GFR 11."
+    },
+    {
+      "id": "gfr-86",
+      "number": 86,
+      "category": "management-finance",
+      "subtopic": "Ch 8: Execution of Government Contracts (Rule 224)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 224 of GFR 2017 read with Article 299(1) of the Constitution, all contracts on behalf of the Union Government must be executed by an empowered authority expressly:",
+      "options": [
+        {
+          "id": "A",
+          "text": "'For and on behalf of the President of India'"
+        },
+        {
+          "id": "B",
+          "text": "'In the personal name of the Head of Office'"
+        },
+        {
+          "id": "C",
+          "text": "'For and on behalf of the Comptroller and Auditor General'"
+        },
+        {
+          "id": "D",
+          "text": "'On behalf of the Ministry of Finance only'"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 224 echoes Article 299(1): contracts are made by authorities empowered by the President and executed 'for and on behalf of the President of India'. (Note: autonomous bodies execute contracts under their own bye-laws/society seal.)",
+      "wrongOptionsNote": "(B) Signing in a personal capacity creates personal liability and fails Art. 299(1) formality. (C) CAG never enters into executive contracts. (D) Contracts run in the President's name, not MoF's.",
+      "sourceCitation": "GFR 2017, Rule 224; Constitution Art. 299(1); Ref. Material #05, p. 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 224",
+        "Art 299(1)",
+        "Contracts"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 224 / Art. 299(1): Union contracts executed 'for and on behalf of the President of India'."
+    },
+    {
+      "id": "gfr-87",
+      "number": 87,
+      "category": "management-finance",
+      "subtopic": "Ch 8: Arbitration Awards Interim Payout (Rule 227A)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 227A of GFR 2017, where a Ministry or Department decides to challenge an arbitral award passed against it, what percentage of the award amount (including interest up to award date) is paid to the contractor/concessionaire against a Bank Guarantee?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "50%"
+        },
+        {
+          "id": "C",
+          "text": "100%"
+        },
+        {
+          "id": "D",
+          "text": "75%"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 227A mandates releasing 75% of the arbitral award (including interest) to the contractor/concessionaire against a Bank Guarantee (routed via an Escrow Account) whenever the Ministry/Department challenges the award in court, thereby reducing liquidity stress in infrastructure/public contracts.",
+      "wrongOptionsNote": "(A), (B), and (C) are incorrect percentages; GFR Rule 227A specifically fixes the interim release at 75% against a Bank Guarantee.",
+      "sourceCitation": "GFR 2017, Rule 227A; Ref. Material #05, p. 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 227A",
+        "Arbitral Award",
+        "75%",
+        "Bank Guarantee"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 227A: Challenged arbitral award → pay 75% against a Bank Guarantee."
+    },
+    {
+      "id": "gfr-88",
+      "number": 88,
+      "category": "management-finance",
+      "subtopic": "Ch 9: Grants-in-Aid Eligibility & Transparency (Rules 228 & 230(2))",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rules 228 and 230(2) of GFR 2017, grants-in-aid may be sanctioned to a person or body having a ______, releases must be published on the Ministry's ______, and sanctioning authorities track grants in Form ______.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Political affiliation; gazette notice; GFR 12-A"
+        },
+        {
+          "id": "B",
+          "text": "Distinct legal entity; website; GFR 21"
+        },
+        {
+          "id": "C",
+          "text": "Profit-making mandate; annual audit report; GFR 22"
+        },
+        {
+          "id": "D",
+          "text": "Foreign registration; CPPP portal; GFR 10"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 228 states that grants-in-aid are payable only to a person or body that has a distinct legal entity, sanctioned by an authority competent under DFPR. Rule 230(2) requires Ministries to publish grants released on their website for transparency. Form GFR 21 is the Register of Grants maintained by the sanctioning authority.",
+      "wrongOptionsNote": "(A) GFR 12-A is the autonomous-body Utilisation Certificate, not the Register of Grants. (C) GFR 22 is Fixed Assets Register. (D) GFR 10 is Surplus Stores Report.",
+      "sourceCitation": "GFR 2017, Rules 228, 230(2) & Form GFR 21; Ref. Material #05, p. 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 228",
+        "Rule 230(2)",
+        "GFR 21",
+        "Grants-in-Aid"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 228: Distinct legal entity; Rule 230(2): publish on website; Form GFR 21: Register of Grants."
+    },
+    {
+      "id": "gfr-89",
+      "number": 89,
+      "category": "management-finance",
+      "subtopic": "Ch 9: Interest Earned on Grants-in-Aid (Rule 230(8))",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "An autonomous educational society keeps unutilised Central grant money in a savings bank account and earns ₹42,000 in interest during the year. Its accountant proposes adjusting this ₹42,000 against next year's grant instalment. Under Rule 230(8) of GFR 2017, what is the correct rule?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The interest may be retained as corpus fund without informing the Ministry."
+        },
+        {
+          "id": "B",
+          "text": "The interest may be automatically adjusted against the next grant instalment."
+        },
+        {
+          "id": "C",
+          "text": "All interest or other earnings on grants/advances must be mandatorily remitted to the Consolidated Fund of India immediately after finalisation of accounts and cannot be adjusted against future releases."
+        },
+        {
+          "id": "D",
+          "text": "Half may be retained by the grantee as administrative overhead."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 230(8) expressly requires that all interest or other earnings against Grants-in-Aid or advances (other than reimbursement) released to a grantee institution MUST be mandatorily remitted to the Consolidated Fund of India immediately after finalisation of accounts, and shall NOT be adjusted against future grant releases.",
+      "wrongOptionsNote": "(A), (B), and (D) are classic audit objections flagged repeatedly by CAG/internal audit.",
+      "sourceCitation": "GFR 2017, Rule 230(8); Ref. Material #05, p. 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 230(8)",
+        "Interest on Grant",
+        "Consolidated Fund",
+        "Audit Objection"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 230(8): Interest on grant → remit to Consolidated Fund; NEVER adjust against next grant."
+    },
+    {
+      "id": "gfr-90",
+      "number": 90,
+      "category": "management-finance",
+      "subtopic": "Ch 9: Audit of Grantees, PFMS e-UCs & Rule 121 Relief (Rules 86, 121 & 236)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding oversight and administration of grants-in-aid under GFR 2017:\n1. Under Rule 236, the accounts of grantee institutions must be open to inspection by the sanctioning authority and audit by the CAG.\n2. Under Rule 86, grantees are required to submit e-Utilisation Certificates (e-UCs) through PFMS.\n3. Under Rule 121, financial relief to outside bodies should be given through remission of Government dues rather than as a grant-in-aid.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 are correct (Rules 236 and 86). Statement 3 inverts Rule 121: relief or assistance to outside bodies must be given explicitly through a Grant-in-Aid (which ensures parliamentary visibility and UC tracking), NOT by disguising it as a remission of dues.",
+      "wrongOptionsNote": "(B), (C), and (D) endorse the exact opposite of Rule 121.",
+      "sourceCitation": "GFR 2017, Rules 86, 121 & 236; Ref. Material #05, p. 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 236",
+        "Rule 86",
+        "Rule 121",
+        "PFMS",
+        "CAG Audit"
+      ],
+      "highYield": false,
+      "revisionTip": "Grantee accounts = inspectable + CAG-auditable (236); relief = grant-in-aid, NOT remission (121)."
+    },
+    {
+      "id": "gfr-91",
+      "number": 91,
+      "category": "management-finance",
+      "subtopic": "Ch 9: Utilisation Certificate Deadline & Form (Rule 238)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 238(1) of GFR 2017, a Utilisation Certificate (UC) for a grant-in-aid—submitted by autonomous bodies in Form ______—must ordinarily be furnished within ______ of the close of the financial year.",
+      "options": [
+        {
+          "id": "A",
+          "text": "GFR 10; three months"
+        },
+        {
+          "id": "B",
+          "text": "GFR 11; six months"
+        },
+        {
+          "id": "C",
+          "text": "GFR 21; eighteen months"
+        },
+        {
+          "id": "D",
+          "text": "GFR 12-A; twelve months"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 238(1) requires submission of the Utilisation Certificate within 12 months of the closure of the financial year, certifying that the grant was used for the sanctioned purpose and whether targets were met. Form GFR 12-A applies to autonomous bodies of the grantee organisation (while GFR 12-B/12-C cover other grantees/State Governments).",
+      "wrongOptionsNote": "(A) GFR 10 is Surplus Stores Report. (B) GFR 11 is Sale Account, and 6 months is Union Accounts submission (Rule 72). (C) GFR 21 is Register of Grants kept by the sanctioning authority.",
+      "sourceCitation": "GFR 2017, Rule 238(1) & Form GFR 12-A; Ref. Material #05, pp. 8 & 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 238",
+        "GFR 12-A",
+        "Utilisation Certificate",
+        "12 Months"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 238: UC within 12 months of FY close; Autonomous bodies use Form GFR 12-A."
+    },
+    {
+      "id": "gfr-92",
+      "number": 92,
+      "category": "management-finance",
+      "subtopic": "Ch 9: DBT UC & Discretionary Grants (Rules 241 & 243)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements under Rules 241 and 243 of GFR 2017:\n1. Under Rule 241, for Direct Benefit Transfer (DBT) schemes, bank/NPCI intimation of credit into beneficiary accounts can serve as the Utilisation Certificate.\n2. Under Rule 243, discretionary grants must be non-recurring and must not involve any future financial commitment.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "Both 1 and 2"
+        },
+        {
+          "id": "C",
+          "text": "2 only"
+        },
+        {
+          "id": "D",
+          "text": "Neither 1 nor 2"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Both statements are correct. Rule 241 streamlines DBT accountability by accepting electronic bank/NPCI confirmation of deposit to beneficiary accounts in lieu of traditional UCs. Rule 243 imposes two firm conditions on discretionary grants: they must be non-recurring and carry zero future commitment.",
+      "wrongOptionsNote": "(A) and (C) reject one valid rule. (D) Rejects both.",
+      "sourceCitation": "GFR 2017, Rules 241 & 243; Ref. Material #05, p. 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 241",
+        "Rule 243",
+        "DBT",
+        "NPCI",
+        "Discretionary Grants"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 241: DBT bank/NPCI credit = UC. Rule 243: Discretionary grants = non-recurring + no future commitment."
+    },
+    {
+      "id": "gfr-93",
+      "number": 93,
+      "category": "management-finance",
+      "subtopic": "DFPR 2024: Effective Date & Key Rules",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "The Delegation of Financial Powers Rules, 2024 (DFPR 2024), replacing the older DFPR 1978, came into force on which date?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 January 2024"
+        },
+        {
+          "id": "B",
+          "text": "22 March 2024"
+        },
+        {
+          "id": "C",
+          "text": "1 April 2024"
+        },
+        {
+          "id": "D",
+          "text": "10 July 2024"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Notified in March 2024, DFPR 2024 came into force on 1 April 2024, replacing DFPR 1978. Key rules include Rule 2 (power to relax), Rule 8 (Object Heads / Annexure I), Rule 12(2) (Secretary delegating powers to HoD/HoO), Rule 14 (declaring a Gazetted Officer as Head of Office), and Rule 20 (communicating sanctions to Audit).",
+      "wrongOptionsNote": "(A) 1 January 2024 relates to alignment of Rule 171(i) Performance Security OM. (B) Notification month was March 2024, not commencement date. (D) 10 July 2024 is the DoE GFR threshold revision OM (F.1/3/2024-PPD).",
+      "sourceCitation": "DFPR 2024; Ref. Material #05, pp. 8 & 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DFPR 2024",
+        "1 April 2024",
+        "DFPR 1978"
+      ],
+      "highYield": true,
+      "revisionTip": "DFPR 2024 replaced DFPR 1978 effective 1 April 2024."
+    },
+    {
+      "id": "gfr-94",
+      "number": 94,
+      "category": "management-finance",
+      "subtopic": "DFPR 2024: Annexure I Object Heads & School Delegation",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match List-I (Standard Object Head code in DFPR 2024 Annexure I) with List-II (Expenditure Category):\nList-I:\na. 04\nb. 13\nc. 51\nd. 71\nList-II:\n1. ICT Equipment\n2. Pensionary Charges\n3. Office Expenses\n4. Motor Vehicles",
+      "options": [
+        {
+          "id": "A",
+          "text": "a-2, b-3, c-4, d-1"
+        },
+        {
+          "id": "B",
+          "text": "a-3, b-2, c-1, d-4"
+        },
+        {
+          "id": "C",
+          "text": "a-2, b-4, c-3, d-1"
+        },
+        {
+          "id": "D",
+          "text": "a-1, b-3, c-4, d-2"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "DFPR 2024 Annexure I (read with Rule 8) lists standard Object Heads: 04 = Pensionary Charges (2), 13 = Office Expenses (3), 51 = Motor Vehicles (4), and 71 = ICT Equipment (1). Annexure II contains general conditions for incurring expenditure. For KVS/NVS Principals, sanctions quote both the relevant GFR rule and the Samiti/Sangathan's delegation order.",
+      "wrongOptionsNote": "(B), (C), and (D) misalign the standard Object Head codes under DFPR 2024 Annexure I.",
+      "sourceCitation": "DFPR 2024, Rule 8 & Annexure I; Ref. Material #05, p. 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DFPR 2024",
+        "Annexure I",
+        "Object Head 13",
+        "Object Head 71"
+      ],
+      "highYield": false,
+      "revisionTip": "DFPR Annexure I: 04 Pensionary · 13 Office Expenses · 51 Motor Vehicles · 71 ICT Equipment."
+    },
+    {
+      "id": "gfr-95",
+      "number": 95,
+      "category": "management-finance",
+      "subtopic": "2026 Procurement Policy Updates & Chronology",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match List-I (2024–2026 DoE Update cited in updated GFR reference notes) with List-II (Subject / OM Date):\nList-I:\na. F.1/3/2024-PPD\nb. 1/3/2026-PPD\nc. F.2/6/2026-PPD\nd. F.2/22/2026-PPD\nList-II:\n1. Labour-law violations added to Rule 151 debarment (08.05.2026)\n2. Force Majeure Clause guidance (29.04.2026)\n3. Abnormally Low Bids provisions amended in manuals (09.11.2026)\n4. Major doubling of procurement, works, and disposal thresholds (10.07.2024)",
+      "options": [
+        {
+          "id": "A",
+          "text": "a-4, b-1, c-2, d-3"
+        },
+        {
+          "id": "B",
+          "text": "a-4, b-3, c-1, d-2"
+        },
+        {
+          "id": "C",
+          "text": "a-2, b-4, c-1, d-3"
+        },
+        {
+          "id": "D",
+          "text": "a-4, b-2, c-1, d-3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Chronology of major PPD updates: F.1/3/2024-PPD (10.07.2024) doubled GFR thresholds across Rules 133, 139, 149, 154, 155, 161, 162, 173, 183, 201, and 218 (4); 1/3/2026-PPD (29.04.2026) issued Force Majeure Clause guidance (2); F.2/6/2026-PPD (08.05.2026) expanded Rule 151 debarment to labour-law/Labour Code violations (1); F.2/22/2026-PPD (09.11.2026) updated Abnormally Low Bids provisions in procurement manuals (3). Note also DoE's bi-annual GFR compilation dated 31.01.2026.",
+      "wrongOptionsNote": "(A) Swaps the April 2026 Force Majeure OM and May 2026 Debarment OM. (B) and (C) scramble the OM numbers and subjects.",
+      "sourceCitation": "DoE OMs F.1/3/2024-PPD, 1/3/2026-PPD, F.2/6/2026-PPD & F.2/22/2026-PPD; Ref. Material #05, pp. 8–9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "2026 Amendments",
+        "F.1/3/2024-PPD",
+        "F.2/6/2026-PPD",
+        "Force Majeure"
+      ],
+      "highYield": true,
+      "revisionTip": "OM timeline: Jul 2024 (thresholds) → Apr 2026 (FMC) → May 2026 (Rule 151 labour) → Nov 2026 (ALB)."
+    },
+    {
+      "id": "gfr-96",
+      "number": 96,
+      "category": "management-finance",
+      "subtopic": "Synthesis: Key Monetary Thresholds (₹10K to ₹4L)",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (Monetary Threshold in GFR 2017) with List-II (Rule & Context):\nList-I:\na. ₹10,000\nb. ₹50,000\nc. ₹1 lakh\nd. ₹4 lakh\nList-II:\n1. Threshold above which surplus/obsolete stores need advertised tender/public auction (Rule 218)\n2. Threshold at/above which re-appropriation order must state reasons (Rule 65)\n3. Ceiling for petty losses not reportable (Rule 33) and petty inter-Govt claims (Rule 111)\n4. Loss trigger for Police report (Rule 34) and direct-purchase ceiling (Rules 149/154)",
+      "options": [
+        {
+          "id": "A",
+          "text": "a-3, b-1, c-2, d-4"
+        },
+        {
+          "id": "B",
+          "text": "a-3, b-4, c-2, d-1"
+        },
+        {
+          "id": "C",
+          "text": "a-4, b-3, c-1, d-2"
+        },
+        {
+          "id": "D",
+          "text": "a-2, b-4, c-3, d-1"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "₹10,000 = petty loss reporting exemption (Rule 33) & petty inter-Govt claim bar (Rule 111) (3); ₹50,000 = Police report trigger (Rule 34) & GeM/no-quotation direct-purchase limit (Rules 149/154) (4); ₹1 lakh = re-appropriation reasons threshold (Rule 65) (2); ₹4 lakh = disposal via advertised tender/public auction (Rule 218, post-10.07.2024) (1).",
+      "wrongOptionsNote": "(A) Swaps ₹50,000 and ₹4 lakh. (C) Mismatches all four values. (D) Swaps ₹10,000 and ₹1 lakh.",
+      "sourceCitation": "GFR 2017, Rules 33, 34, 65, 111, 149, 154 & 218; Ref. Material #05, pp. 9–10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Number Sheet",
+        "Thresholds",
+        "Revision"
+      ],
+      "highYield": true,
+      "revisionTip": "₹10K petty loss · ₹50K Police/direct buy · ₹1L re-approp reasons · ₹4L disposal auction."
+    },
+    {
+      "id": "gfr-97",
+      "number": 97,
+      "category": "management-finance",
+      "subtopic": "Synthesis: Key Percentages in GFR 2017",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (Percentage) with List-II (GFR 2017 Provision):\nList-I:\na. 2% to 5% of estimated value\nb. 3% to 5% of contract value\nc. 10% of reserve price\nd. 75% of award amount\nList-II:\n1. Bid security in disposal of surplus goods by advertised tender (Rule 219)\n2. Payout against BG when challenging an arbitral award (Rule 227A)\n3. Bid Security / EMD in procurement tenders (Rule 170)\n4. Performance Security for goods/consultancy/non-consultancy (Rule 171(i), amended)",
+      "options": [
+        {
+          "id": "A",
+          "text": "a-4, b-3, c-1, d-2"
+        },
+        {
+          "id": "B",
+          "text": "a-3, b-1, c-4, d-2"
+        },
+        {
+          "id": "C",
+          "text": "a-3, b-4, c-1, d-2"
+        },
+        {
+          "id": "D",
+          "text": "a-2, b-4, c-1, d-3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "2%–5% = Bid Security / EMD (Rule 170) (3); 3%–5% = Performance Security for goods/services (Rule 171(i), OM 29.12.2023/01.01.2024; works stay 3–10%) (4); 10% of reserve price = Disposal tender bid security (Rule 219) (1); 75% = interim arbitral award release against BG (Rule 227A) (2).",
+      "wrongOptionsNote": "(A) Swaps Bid Security and Performance Security. (B) Swaps Performance Security and Disposal bid security. (D) Swaps 2%–5% and 75%.",
+      "sourceCitation": "GFR 2017, Rules 170, 171(i), 219 & 227A; Ref. Material #05, pp. 6–9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Percentages",
+        "EMD",
+        "Performance Security",
+        "Disposal",
+        "Arbitration"
+      ],
+      "highYield": true,
+      "revisionTip": "2–5% (Bid Sec 170) | 3–5% (Perf Sec 171) | 10% reserve (Disposal 219) | 75% (Arbitration 227A)."
+    },
+    {
+      "id": "gfr-98",
+      "number": 98,
+      "category": "management-finance",
+      "subtopic": "Synthesis: Master GFR Forms Directory",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match List-I (GFR Form) with List-II (Official Record):\nList-I:\na. Form GFR 3-A\nb. Form GFR 10\nc. Form GFR 11\nd. Form GFR 12-A\nList-II:\n1. Sale Account of disposed stores\n2. Utilisation Certificate for autonomous bodies\n3. Monthly Liability Statement (starting October)\n4. Report of surplus, obsolete, or unserviceable stores for disposal",
+      "options": [
+        {
+          "id": "A",
+          "text": "a-3, b-1, c-4, d-2"
+        },
+        {
+          "id": "B",
+          "text": "a-4, b-3, c-1, d-2"
+        },
+        {
+          "id": "C",
+          "text": "a-3, b-2, c-1, d-4"
+        },
+        {
+          "id": "D",
+          "text": "a-3, b-4, c-1, d-2"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Master GFR Forms check: GFR 3-A = Monthly Liability Statement sent starting October (Rule 58) (3); GFR 10 = Report of surplus/obsolete/unserviceable stores (Rule 217) (4); GFR 11 = Sale Account (Rules 222–223) (1); GFR 12-A = Utilisation Certificate for autonomous bodies (Rule 238) (2).",
+      "wrongOptionsNote": "(A) Swaps GFR 10 and GFR 11. (B) Swaps GFR 3-A and GFR 10. (C) Swaps GFR 10 and GFR 12-A.",
+      "sourceCitation": "GFR 2017 Forms Directory; Ref. Material #05, p. 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "GFR 3-A",
+        "GFR 10",
+        "GFR 11",
+        "GFR 12-A",
+        "Forms"
+      ],
+      "highYield": true,
+      "revisionTip": "Forms rapid-fire: 3-A liability | 5 DDO reg | 10 surplus | 11 sale | 12-A UC | 21 grants | 22 assets | 23 consumables."
+    },
+    {
+      "id": "gfr-99",
+      "number": 99,
+      "category": "management-finance",
+      "subtopic": "Synthesis: Principal's Annual Financial Calendar",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Evaluate the following dates in a Principal's GFR-linked financial calendar:\n1. 3rd of every month — send copy of previous month's GFR 5 entries to Controlling Officer/HoD (nil if none).\n2. Last day of the next month — certify agreement of DDO figures with PAO's monthly extract.\n3. Starting October — send monthly Liability Statements (GFR 3-A).\n4. 15th of the second following month after quarter end — HoD sends quarterly certificate to Principal Accounts Officer.\n5. 1 June — annual statement of revenue remissions (items ₹1,000+) submitted to Audit and Accounts Officers.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2, 3, 4 and 5"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 3, 4 and 5 only"
+        },
+        {
+          "id": "D",
+          "text": "2, 3 and 5 only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "All five calendar milestones are accurate: Rule 57(4)(iii) (3rd of every month), Rule 57(5)(iii) (last day of next month), Rule 58 (October onwards), Rule 57(5)(iv) (15th of second following month—e.g., Aug 15 for Apr–Jun, Nov 15 for Jul–Sep, Feb 15 for Oct–Dec, May 15 for Jan–Mar), and Rule 19 (1 June).",
+      "wrongOptionsNote": "(B), (C), and (D) wrongly exclude one or more verified Rule 57 / Rule 19 calendar deadlines.",
+      "sourceCitation": "GFR 2017, Rules 19, 57 & 58; Ref. Material #05, p. 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Financial Calendar",
+        "Rule 57",
+        "Rule 58",
+        "Rule 19",
+        "Principal Role"
+      ],
+      "highYield": true,
+      "revisionTip": "Calendar: 3rd (GFR 5) · Next month-end (PAO check) · Oct (GFR 3-A) · 15th/2nd mo (Q-cert) · 1 Jun (Remissions)."
+    },
+    {
+      "id": "gfr-100",
+      "number": 100,
+      "category": "management-finance",
+      "subtopic": "Synthesis: Top Exam Traps Across GFR 2017",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Review these four classic UPSC exam-trap statements about GFR 2017:\n1. Any doubt on interpretation of a GFR rule is referred to the CAG for final ruling.\n2. A fresh-charge sanction lapses after 12 months from the date of issue (not automatically at financial year-end unless year-specific).\n3. Library books, publications, and periodicals are excluded from 'goods' under Rule 143.\n4. Rush of expenditure in March is treated as a breach of financial propriety under Rule 62(3).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Statements 2 (Rule 30), 3 (Rule 143), and 4 (Rule 62(3)) are all correct! Statement 1 is the classic trap: under Rule 5, any doubt on GFR interpretation is referred to the MINISTRY OF FINANCE—not the CAG (and compare FR 8, where service-rule doubts go to the President).",
+      "wrongOptionsNote": "(A), (C), and (D) all fall for the Rule 5 vs CAG trap in Statement 1.",
+      "sourceCitation": "GFR 2017, Rules 5, 30, 62(3) & 143; Ref. Material #05, p. 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Exam Traps",
+        "Rule 5",
+        "Rule 30",
+        "Rule 62(3)",
+        "Rule 143"
+      ],
+      "highYield": true,
+      "revisionTip": "Final trap check: Doubt → MoF (not CAG); Sanction → 12 mo; Books ≠ Goods; March rush = breach."
+    }
+  ]
+}

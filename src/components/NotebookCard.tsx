@@ -96,11 +96,11 @@ function CoverGraphic({
           backgroundSize: '12px 12px',
         }}
       >
-        <div>
+        <div className="pt-5">
           <span className="inline-block rounded bg-emerald-50 px-1.5 py-0.5 text-[8px] font-semibold text-emerald-700">
             {count} MCQs
           </span>
-          <div className="mt-2 line-clamp-3 text-[10px] font-semibold leading-snug text-slate-800">
+          <div className="mt-2 line-clamp-3 text-[9.5px] font-semibold leading-snug text-slate-800">
             {title}
           </div>
         </div>
@@ -112,8 +112,8 @@ function CoverGraphic({
   if (style === 'ruled-navy') {
     return (
       <div className="flex h-full w-full flex-col justify-between bg-white p-3">
-        <div className="border-l-2 border-slate-300 pl-2">
-          <div className="line-clamp-3 text-[10px] font-semibold leading-snug text-slate-900">
+        <div className="border-l-2 border-slate-300 pt-5 pl-2">
+          <div className="line-clamp-3 text-[9.5px] font-semibold leading-snug text-slate-900">
             {title}
           </div>
           <div className="mt-3 space-y-2">

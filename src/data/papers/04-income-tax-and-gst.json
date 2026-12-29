@@ -1,0 +1,3934 @@
+{
+  "title": "Ch 6: Income Tax & GST Basics",
+  "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+  "sourceMaterialName": "UNIT  5 CHAP   6  INCOME TAX AND GST.pdf",
+  "coverStyle": "minimal-blue",
+  "examConfig": {
+    "durationMinutes": 100,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "taxgst-1",
+      "number": 1,
+      "category": "management-finance",
+      "subtopic": "Income-tax Act, 2025 Framework",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "From which date did the Income-tax Act, 2025 and the Income-tax Rules, 2026 come into force, replacing the Income-tax Act, 1961?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 January 2026"
+        },
+        {
+          "id": "B",
+          "text": "1 April 2026"
+        },
+        {
+          "id": "C",
+          "text": "1 July 2026"
+        },
+        {
+          "id": "D",
+          "text": "1 April 2025"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The Income-tax Act, 2025 together with the Income-tax Rules, 2026 came into force on 1 April 2026, replacing the six-decade-old Income-tax Act, 1961 and Income-tax Rules, 1962. However, the 1961 Act continues to govern income and pending compliance (such as returns and Form 16) up to FY 2025-26.",
+      "wrongOptionsNote": "(A) 1 January 2026 is a calendar-year distractor; direct tax statutes in India commence with the financial/tax year. (C) 1 July 2026 is associated with the Central Government DA revision, not Act commencement. (D) 1 April 2025 was the effective date of Union Budget 2025 amendments under the 1961 Act.",
+      "sourceCitation": "Income-tax Act, 2025; Unit V Ch. 9 Study Notes, Sec. 1",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "income-tax-act-2025",
+        "commencement",
+        "transition"
+      ],
+      "highYield": true,
+      "revisionTip": "1 April 2026 = Birth of Income-tax Act, 2025 & Rules, 2026 (TY 2026-27 onwards)."
+    },
+    {
+      "id": "taxgst-2",
+      "number": 2,
+      "category": "management-finance",
+      "subtopic": "Income-tax Act, 2025 Framework",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which single statutory concept under the Income-tax Act, 2025 replaces the dual terminology of \"Previous Year\" and \"Assessment Year\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Calendar Year"
+        },
+        {
+          "id": "B",
+          "text": "Accounting Year"
+        },
+        {
+          "id": "C",
+          "text": "Fiscal Block"
+        },
+        {
+          "id": "D",
+          "text": "Tax Year"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The Income-tax Act, 2025 eliminates the long-standing confusion between Previous Year (earning year) and Assessment Year (following filing year) by introducing a single unified \"Tax Year\" (for example, Tax Year 2026-27 runs from 1 April 2026 to 31 March 2027).",
+      "wrongOptionsNote": "(A) Calendar Year runs January–December and is not used for Indian income tax. (B) Accounting Year is a generic commercial term not adopted by the 2025 Act. (C) Fiscal Block is a distractor.",
+      "sourceCitation": "Income-tax Act, 2025; Unit V Ch. 9 Study Notes, Sec. 1",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "tax-year",
+        "income-tax-act-2025",
+        "terminology"
+      ],
+      "highYield": true,
+      "revisionTip": "Old PY + AY → New single \"Tax Year\" (TY 2026-27)."
+    },
+    {
+      "id": "taxgst-3",
+      "number": 3,
+      "category": "management-finance",
+      "subtopic": "Transition Rules (1961 vs 2025 Act)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Central Government school pays March 2026 salary to its teaching staff on 1 April 2026 (instead of 31 March 2026). As the Drawing and Disbursing Officer (DDO), which Act governs the TDS deduction on this payment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Income-tax Act, 2025, because the date of payment falls on or after 1 April 2026"
+        },
+        {
+          "id": "B",
+          "text": "The Income-tax Act, 1961, because the salary was earned for March 2026 work"
+        },
+        {
+          "id": "C",
+          "text": "Both Acts equally, splitting the deduction 50:50"
+        },
+        {
+          "id": "D",
+          "text": "Neither Act, because transitional March salaries are exempt from TDS"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "For transition from the 1961 Act to the 2025 Act, the date of actual payment/credit decides which Act applies for TDS on salary. Salary paid on or after 1 April 2026 falls under the Income-tax Act, 2025 (Section 392) even if earned for March 2026 work; salary paid by 31 March 2026 fell under the 1961 Act (Section 192).",
+      "wrongOptionsNote": "(B) Confuses accrual period with TDS payment trigger during the statutory changeover. (C) No 50:50 split exists in law. (D) Transitional salaries remain fully subject to TDS.",
+      "sourceCitation": "Income-tax Act, 2025 transition rules; Unit V Ch. 9 Study Notes, Sec. 1",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "transition",
+        "date-of-payment",
+        "ddo-scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "March work paid on 1 Apr 2026 → New Act (2025); paid by 31 Mar 2026 → Old Act (1961)."
+    },
+    {
+      "id": "taxgst-4",
+      "number": 4,
+      "category": "management-finance",
+      "subtopic": "Transition Rules (1961 vs 2025 Act)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding TDS statement filing during the 2026 transition from the Income-tax Rules, 1962 to the Income-tax Rules, 2026:\n1. Q4 TDS statements for FY 2025-26 (due 31 May 2026) were required to be filed using old Forms 24Q and 26Q.\n2. New Forms 138 and 140 apply starting with Q1 of Tax Year 2026-27 (due 31 July 2026).\n3. Quoting old Section 194C instead of the Section 393 table entry for post-April 2026 transactions can trigger validation errors.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All three statements are correct. Compliance pertaining to FY 2025-26 (including Q4 statements due 31 May 2026 and annual salary certificate Form 16) remained on the legacy 1962 Rules forms. From Q1 of TY 2026-27 (due 31 July 2026), deductors switched to renumbered forms (138/140) and must quote Section 393 table items rather than legacy section numbers like 194C.",
+      "wrongOptionsNote": "(A) Omits the validation-error rule for mixing old section codes on TY 2026-27 filings. (B) Wrongly excludes Q4 FY 2025-26 staying on Forms 24Q/26Q. (D) Wrongly excludes Q1 TY 2026-27 switching to Forms 138/140.",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 2 Exam Trap",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "transition",
+        "validation-errors",
+        "quarterly-statements"
+      ],
+      "highYield": true,
+      "revisionTip": "Q4 FY 2025-26 (31 May 2026) = old 24Q/26Q; Q1 TY 2026-27 (31 Jul 2026) = new 138/140."
+    },
+    {
+      "id": "taxgst-5",
+      "number": 5,
+      "category": "management-finance",
+      "subtopic": "Income-tax Basics",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "How many statutory \"Heads of Income\" are recognised for computing total income in India, and under which head is a government school teacher’s monthly pay and pension primarily taxed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Four heads; Business or Profession"
+        },
+        {
+          "id": "B",
+          "text": "Five heads; Income from Salaries"
+        },
+        {
+          "id": "C",
+          "text": "Five heads; Income from Other Sources"
+        },
+        {
+          "id": "D",
+          "text": "Six heads; Income from Salaries"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Indian income-tax law recognises five heads of income: (1) Salaries, (2) Income from House Property, (3) Profits and Gains of Business or Profession, (4) Capital Gains, and (5) Income from Other Sources. For school employees, monthly pay and regular pension are taxed under \"Salaries\" (family pension, however, is taxed under Other Sources).",
+      "wrongOptionsNote": "(A) Wrong count and wrong head for employees. (C) Family pension falls under Other Sources, not regular salary or employee pension. (D) There are five statutory heads, not six.",
+      "sourceCitation": "Income-tax Act, 2025; Unit V Ch. 9 Study Notes, Sec. 1",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "heads-of-income",
+        "salary",
+        "basics"
+      ],
+      "highYield": false,
+      "revisionTip": "5 Heads: Salary · House Property · Business/Profession · Capital Gains · Other Sources."
+    },
+    {
+      "id": "taxgst-6",
+      "number": 6,
+      "category": "management-finance",
+      "subtopic": "TAN vs PAN & TDS Fundamentals",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In TDS administration managed by a school Principal acting as DDO, what is the distinction between TAN and PAN?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TAN is quoted by the individual teacher to claim rebates; PAN is issued only to government offices"
+        },
+        {
+          "id": "B",
+          "text": "TAN and PAN are interchangeable 12-digit numbers issued by the GST Council"
+        },
+        {
+          "id": "C",
+          "text": "TAN is the Tax Collection Account Number of the vendor; PAN is the school’s Treasury Code"
+        },
+        {
+          "id": "D",
+          "text": "TAN is the Tax Deduction and Collection Account Number of the deductor (school/DDO), whereas PAN identifies each deductee (employee or vendor)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Every person/office deducting TDS must obtain and quote a valid 10-character alphanumeric TAN (Tax Deduction and Collection Account Number) on challans, returns, and TDS certificates. PAN (Permanent Account Number) is the 10-character unique taxpayer identifier of each deductee (employee or payee). Both are issued under the Income Tax Department, not the GST Council.",
+      "wrongOptionsNote": "(A) Reverses the two numbers. (B) Both are 10-character alphanumeric identifiers issued by the Income Tax Department, not 12-digit GST Council numbers. (C) Misstates both ownership and purpose.",
+      "sourceCitation": "Unit V Ch. 9 Study Notes, Sec. 1 & Sec. 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "tan",
+        "pan",
+        "tds-basics"
+      ],
+      "highYield": true,
+      "revisionTip": "TAN = Deductor (School/DDO); PAN = Deductee (Employee/Vendor)."
+    },
+    {
+      "id": "taxgst-7",
+      "number": 7,
+      "category": "management-finance",
+      "subtopic": "Income-tax Act, 2025 Framework",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): The Income-tax Act, 2025 consolidated dozens of fragmented TDS sections (such as 194C, 194J, 194-I, and 194H) into a single table-driven Section 393.\nReason (R): The primary objective of the 2025 Act was to simplify statutory structure and language without altering core tax rates or threshold limits.\nChoose the correct option:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both Assertion and Reason are true, and R directly explains A. To eliminate decades of scattered alphabetised sections (192–196D) and reduce compliance confusion, the 2025 Act placed salary TDS in Section 392 and consolidated non-salary TDS provisions into tabular entries under Section 393, keeping tax rates and thresholds aligned with Budget 2025.",
+      "wrongOptionsNote": "(B) R directly explains why consolidation was carried out. (C) The Act expressly aimed at structural simplification rather than raising/changing tax rates. (D) Section 393 indeed consolidates old non-salary TDS sections.",
+      "sourceCitation": "Income-tax Act, 2025, ss. 392–393; PIB Press Release; Notes Sec. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "section-393",
+        "simplification"
+      ],
+      "highYield": true,
+      "revisionTip": "2025 Act = structural simplification (table-driven Sec 393), NOT rate hikes."
+    },
+    {
+      "id": "taxgst-8",
+      "number": 8,
+      "category": "management-finance",
+      "subtopic": "Old vs New Act Section Mapping",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the legacy Income-tax Act, 1961 provisions in List I with their corresponding sections in the Income-tax Act, 2025 in List II:\nList I (1961 Act):\n1. Section 192 (TDS on Salary)\n2. Section 194C / 194J / 194-I / 194H (Other TDS)\n3. Section 206C (TCS)\n4. Section 115BAC (Default New Tax Regime)\nList II (2025 Act):\nP. Section 202\nQ. Section 394\nR. Section 392\nS. Section 393(1)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–Q, 2–R, 3–S, 4–P"
+        },
+        {
+          "id": "B",
+          "text": "1–R, 2–Q, 3–S, 4–P"
+        },
+        {
+          "id": "C",
+          "text": "1–R, 2–S, 3–Q, 4–P"
+        },
+        {
+          "id": "D",
+          "text": "1–S, 2–R, 3–P, 4–Q"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Exact statutory mapping: old Section 192 (salary TDS) → Section 392; old Sections 194C/194J/194-I/194H (other resident TDS) → Section 393(1) table; old Section 206C (Tax Collected at Source) → Section 394; old Section 115BAC (default new tax regime) → Section 202.",
+      "wrongOptionsNote": "(A), (B), and (D) scramble the sequential 392–393–394 withholding triad and Section 202 regime provision.",
+      "sourceCitation": "Income-tax Act, 2025, ss. 202, 392, 393, 394; Notes Sec. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "match",
+        "section-mapping",
+        "income-tax-act-2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Triad: 392 = Salary TDS · 393 = Other TDS · 394 = TCS · 202 = New Regime."
+    },
+    {
+      "id": "taxgst-9",
+      "number": 9,
+      "category": "management-finance",
+      "subtopic": "Old vs New Act Section Mapping",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match the legacy Income-tax Act, 1961 deduction, rebate, and fee provisions in List I with their counterparts in the Income-tax Act, 2025 in List II:\nList I (1961 Act):\n1. Section 16(ia) (Standard Deduction)\n2. Section 87A (Tax Rebate)\n3. Section 80C (Specified Investments)\n4. Section 234E (Late Fee for TDS Statement)\nList II (2025 Act):\nP. Section 427\nQ. Section 19\nR. Section 123\nS. Section 156(2)(a)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–Q, 2–S, 3–R, 4–P"
+        },
+        {
+          "id": "B",
+          "text": "1–S, 2–Q, 3–R, 4–P"
+        },
+        {
+          "id": "C",
+          "text": "1–Q, 2–R, 3–S, 4–P"
+        },
+        {
+          "id": "D",
+          "text": "1–R, 2–S, 3–Q, 4–P"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Verified mapping: Section 16(ia) standard deduction → Section 19; Section 87A tax rebate → Section 156(2)(a); Section 80C deduction (₹1.5 lakh under old regime) → Section 123 (note: old Section 80CCD for NPS maps to Section 124); Section 234E late TDS statement fee → Section 427.",
+      "wrongOptionsNote": "(B) Swaps standard deduction (19) and rebate (156(2)(a)). (C) Swaps rebate and Section 80C (123). (D) Swaps standard deduction and Section 80C.",
+      "sourceCitation": "Income-tax Act, 2025, ss. 19, 123, 156(2)(a), 427; Notes Sec. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "match",
+        "section-mapping",
+        "deductions",
+        "rebate"
+      ],
+      "highYield": true,
+      "revisionTip": "16(ia)→19 · 87A→156(2)(a) · 80C→123 · 80CCD→124 · 234E→427."
+    },
+    {
+      "id": "taxgst-10",
+      "number": 10,
+      "category": "management-finance",
+      "subtopic": "Old vs New Act Section Mapping",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under the Income-tax Act, 2025, which section replaces old Section 203 (issuance of TDS certificates) and which replaces old Section 200(3) (furnishing of quarterly TDS statements)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 392 and Section 393"
+        },
+        {
+          "id": "B",
+          "text": "Section 427 and Section 461"
+        },
+        {
+          "id": "C",
+          "text": "Section 395(4) and Section 397(3)(b)"
+        },
+        {
+          "id": "D",
+          "text": "Section 394 and Section 398"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under the Income-tax Act, 2025, issuance of TDS certificates (old Section 203) maps to Section 395(4), while furnishing quarterly TDS statements (old Section 200(3)) maps to Section 397(3)(b). Section 397 also integrates PAN furnishing/higher-rate rules (legacy Section 206AA).",
+      "wrongOptionsNote": "(A) Sections 392 and 393 deal with deduction of TDS on salary and other payments respectively. (B) Sections 427 and 461 deal with late-filing fees (old 234E) and penalties (old 271H). (D) Sections 394 and 398 deal with TCS (old 206C) and assessee-in-default/interest (old 201/201(1A)).",
+      "sourceCitation": "Income-tax Act, 2025, ss. 395(4), 397(3)(b); Notes Sec. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "tds-certificates",
+        "tds-statements",
+        "section-395",
+        "section-397"
+      ],
+      "highYield": false,
+      "revisionTip": "Old 203 (Certificates) → 395(4); Old 200(3) (Statements) → 397(3)(b)."
+    },
+    {
+      "id": "taxgst-11",
+      "number": 11,
+      "category": "management-finance",
+      "subtopic": "Income-tax Rules, 2026 Forms",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under the Income-tax Rules, 2026 (applicable from Tax Year 2026-27), the annual TDS certificate for salary — formerly Form 16 — is now issued as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Form 131"
+        },
+        {
+          "id": "B",
+          "text": "Form 138"
+        },
+        {
+          "id": "C",
+          "text": "Form 168"
+        },
+        {
+          "id": "D",
+          "text": "Form 130"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Form 130 replaces legacy Form 16 as the annual salary TDS certificate issued by the employer/DDO to employees by 15 June following the end of the Tax Year. (For FY 2025-26 salary, certificates issued in June 2026 continued on legacy Form 16.)",
+      "wrongOptionsNote": "(A) Form 131 replaces Form 16A (non-salary TDS certificate). (B) Form 138 replaces Form 24Q (quarterly salary TDS statement). (C) Form 168 replaces Form 26AS (annual tax credit statement).",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "form-130",
+        "form-16",
+        "salary-certificate"
+      ],
+      "highYield": true,
+      "revisionTip": "Form 16 → Form 130 (Annual Salary TDS Certificate)."
+    },
+    {
+      "id": "taxgst-12",
+      "number": 12,
+      "category": "management-finance",
+      "subtopic": "Income-tax Rules, 2026 Forms",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which form under the Income-tax Rules, 2026 replaces Form 16A for issuing quarterly TDS certificates on non-salary payments to residents (such as contractors, doctors, and landlords)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Form 130"
+        },
+        {
+          "id": "B",
+          "text": "Form 131"
+        },
+        {
+          "id": "C",
+          "text": "Form 140"
+        },
+        {
+          "id": "D",
+          "text": "Form 137"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Form 131 is the renumbered quarterly TDS certificate for non-salary payments (replacing Form 16A). It must be issued within 15 days from the due date of furnishing the quarterly non-salary TDS statement (Form 140).",
+      "wrongOptionsNote": "(A) Form 130 is the annual salary TDS certificate (old Form 16). (C) Form 140 is the quarterly statement filed with the Department (old Form 26Q), not the certificate issued to deductees. (D) Form 137 is the government book-adjustment statement (old Form 24G).",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "form-131",
+        "form-16a",
+        "non-salary-tds"
+      ],
+      "highYield": true,
+      "revisionTip": "Form 16A → Form 131 (issued quarterly, within 15 days of statement due date)."
+    },
+    {
+      "id": "taxgst-13",
+      "number": 13,
+      "category": "management-finance",
+      "subtopic": "Income-tax Rules, 2026 Forms",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "A school Principal prepares the Q1 Tax Year 2026-27 quarterly TDS statement for staff salaries. Which form replaces legacy Form 24Q for this filing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Form 144"
+        },
+        {
+          "id": "B",
+          "text": "Form 140"
+        },
+        {
+          "id": "C",
+          "text": "Form 143"
+        },
+        {
+          "id": "D",
+          "text": "Form 138"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Form 138 replaces Form 24Q as the quarterly statement of tax deducted at source on salaries under the Income-tax Rules, 2026. Q1 (April–June 2026) is due by 31 July 2026.",
+      "wrongOptionsNote": "(A) Form 144 replaces Form 27Q (payments to non-residents). (B) Form 140 replaces Form 26Q (non-salary payments to residents). (C) Form 143 replaces Form 27EQ (TCS statement).",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "form-138",
+        "form-24q",
+        "salary-tds"
+      ],
+      "highYield": true,
+      "revisionTip": "Form 24Q → Form 138 (Quarterly Salary TDS Statement)."
+    },
+    {
+      "id": "taxgst-14",
+      "number": 14,
+      "category": "management-finance",
+      "subtopic": "Income-tax Rules, 2026 Forms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which payments are reported in Form 140 (formerly Form 26Q) under the Income-tax Rules, 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Salary payments to Central Government employees"
+        },
+        {
+          "id": "B",
+          "text": "Tax collected at source (TCS) by sellers"
+        },
+        {
+          "id": "C",
+          "text": "Interest and royalty payments made to non-residents"
+        },
+        {
+          "id": "D",
+          "text": "Non-salary payments made to residents on which TDS is deducted"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Form 140 (replacing Form 26Q) is the quarterly TDS statement for payments other than salary made to resident payees — including contractor bills, professional/technical fees, rent, and commission.",
+      "wrongOptionsNote": "(A) Salary TDS is reported in Form 138 (old 24Q). (B) TCS is reported in Form 143 (old 27EQ). (C) Payments to non-residents are reported in Form 144 (old 27Q).",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "form-140",
+        "form-26q",
+        "resident-payments"
+      ],
+      "highYield": true,
+      "revisionTip": "24Q→138 (Salary) | 26Q→140 (Resident Non-Salary) | 27Q→144 (Non-Resident) | 27EQ→143 (TCS)."
+    },
+    {
+      "id": "taxgst-15",
+      "number": 15,
+      "category": "management-finance",
+      "subtopic": "Income-tax Rules, 2026 Forms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "If a Central University or school invites a foreign scholar (non-resident) and deducts TDS on the honorarium, which quarterly TDS statement replaces legacy Form 27Q?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Form 140"
+        },
+        {
+          "id": "B",
+          "text": "Form 143"
+        },
+        {
+          "id": "C",
+          "text": "Form 144"
+        },
+        {
+          "id": "D",
+          "text": "Form 121"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under the Income-tax Rules, 2026, Form 144 replaces Form 27Q for quarterly reporting of TDS deducted on payments made to non-residents and foreign companies.",
+      "wrongOptionsNote": "(A) Form 140 (old 26Q) covers resident non-salary payees only. (B) Form 143 (old 27EQ) is for Tax Collected at Source (TCS). (D) Form 121 consolidates Forms 15G and 15H (no-TDS declarations).",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "form-144",
+        "form-27q",
+        "non-resident"
+      ],
+      "highYield": false,
+      "revisionTip": "Form 27Q → Form 144 (Non-Resident TDS); Form 27EQ → Form 143 (TCS)."
+    },
+    {
+      "id": "taxgst-16",
+      "number": 16,
+      "category": "management-finance",
+      "subtopic": "Income-tax Rules, 2026 Forms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "When a Pay and Accounts Office (PAO), Treasury Officer (TO), or Cheque Drawing and Disbursing Officer (CDDO) transfers TDS to the Central Government through book adjustment without a bank challan, which monthly statement replaces Form 24G?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Form 137"
+        },
+        {
+          "id": "B",
+          "text": "Form 138"
+        },
+        {
+          "id": "C",
+          "text": "Form 143"
+        },
+        {
+          "id": "D",
+          "text": "Form 132"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Form 137 replaces legacy Form 24G as the monthly TDS/TCS book-adjustment statement filed by PAOs/TOs/CDDOs under Rule 218 of the Income-tax Rules, 2026. Once processed, it generates a Book Identification Number (BIN) enabling credit in deductees’ records.",
+      "wrongOptionsNote": "(B) Form 138 replaces Form 24Q (quarterly salary statement). (C) Form 143 replaces Form 27EQ (TCS statement). (D) Form 132 consolidates legacy Forms 16B/16C/16D/16E.",
+      "sourceCitation": "Income-tax Rules, 2026, Rule 218; Unit V Ch. 9 Study Notes, Sec. 2 & 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "form-137",
+        "form-24g",
+        "book-adjustment",
+        "bin"
+      ],
+      "highYield": true,
+      "revisionTip": "Govt Book Adjustment: Form 24G → Form 137 (generates BIN)."
+    },
+    {
+      "id": "taxgst-17",
+      "number": 17,
+      "category": "management-finance",
+      "subtopic": "Income-tax Rules, 2026 Forms",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which form under the Income-tax Rules, 2026 replaces Form 26AS as the taxpayer’s consolidated annual tax credit statement?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Form 121"
+        },
+        {
+          "id": "B",
+          "text": "Form 140"
+        },
+        {
+          "id": "C",
+          "text": "Form 130"
+        },
+        {
+          "id": "D",
+          "text": "Form 168"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Form 168 replaces Form 26AS as the consolidated annual tax credit statement reflecting TDS, TCS, advance tax, and self-assessment tax. DDOs and employees should reconcile deducted taxes with Form 168 and the Annual Information Statement (AIS).",
+      "wrongOptionsNote": "(A) Form 121 replaces Forms 15G/15H. (B) Form 140 is the quarterly non-salary TDS statement (old Form 26Q). (C) Form 130 is the annual salary TDS certificate issued by the employer (old Form 16).",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 2 & 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "form-168",
+        "form-26as",
+        "tax-credit"
+      ],
+      "highYield": true,
+      "revisionTip": "Form 26AS → Form 168 (Annual Tax Credit Statement)."
+    },
+    {
+      "id": "taxgst-18",
+      "number": 18,
+      "category": "management-finance",
+      "subtopic": "Income-tax Rules, 2026 Forms",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Form 121 under the Income-tax Rules, 2026:\n1. It merges the erstwhile Form 15G (non-senior citizens) and Form 15H (senior citizens) into a single unified declaration.\n2. It is furnished to claim non-deduction of TDS where the payee’s total income qualifies for nil tax liability.\n3. It replaces Form 27EQ for quarterly Tax Collection at Source reporting.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 2 only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Statements 1 and 2 are correct. Under the Income-tax Rules, 2026, CBDT consolidated old Forms 15G and 15H into a single unified Form 121 for self-declaration requesting no TDS. Statement 3 is incorrect because Form 27EQ is replaced by Form 143, not Form 121.",
+      "wrongOptionsNote": "(A) and (B) incorrectly include Statement 3 (TCS is Form 143). (C) Omits Statement 2, which accurately states Form 121’s purpose.",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "form-121",
+        "15g-15h",
+        "consolidation"
+      ],
+      "highYield": true,
+      "revisionTip": "Form 15G + Form 15H merged → Single Form 121."
+    },
+    {
+      "id": "taxgst-19",
+      "number": 19,
+      "category": "management-finance",
+      "subtopic": "Income-tax Rules, 2026 Forms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which form under the Income-tax Rules, 2026 replaces Form 27EQ for filing quarterly statements of Tax Collected at Source (TCS)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Form 143"
+        },
+        {
+          "id": "B",
+          "text": "Form 144"
+        },
+        {
+          "id": "C",
+          "text": "Form 137"
+        },
+        {
+          "id": "D",
+          "text": "Form 168"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Form 143 replaces legacy Form 27EQ for quarterly TCS statements under Section 394 (old Section 206C). By contrast, Form 144 replaces Form 27Q (TDS on payments to non-residents).",
+      "wrongOptionsNote": "(B) Form 144 covers non-resident TDS (old 27Q). (C) Form 137 covers government book adjustments (old 24G). (D) Form 168 is the annual tax credit statement (old 26AS).",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "form-143",
+        "form-27eq",
+        "tcs"
+      ],
+      "highYield": false,
+      "revisionTip": "27EQ (TCS) → Form 143; 27Q (NR TDS) → Form 144."
+    },
+    {
+      "id": "taxgst-20",
+      "number": 20,
+      "category": "management-finance",
+      "subtopic": "Income-tax Rules, 2026 Forms",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the legacy 1962 Rules form in List I with its renumbered 2026 Rules equivalent in List II:\nList I (Old Form):\n1. Form 16\n2. Form 16A\n3. Form 24Q\n4. Form 26Q\nList II (New Form):\nP. Form 140\nQ. Form 131\nR. Form 138\nS. Form 130",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–Q, 2–S, 3–R, 4–P"
+        },
+        {
+          "id": "B",
+          "text": "1–S, 2–Q, 3–P, 4–R"
+        },
+        {
+          "id": "C",
+          "text": "1–S, 2–Q, 3–R, 4–P"
+        },
+        {
+          "id": "D",
+          "text": "1–R, 2–P, 3–S, 4–Q"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Correct pairings: Form 16 → Form 130 (annual salary TDS certificate); Form 16A → Form 131 (quarterly non-salary TDS certificate); Form 24Q → Form 138 (quarterly salary TDS statement); Form 26Q → Form 140 (quarterly non-salary resident TDS statement).",
+      "wrongOptionsNote": "(A) Swaps 130 and 131. (B) Swaps 138 and 140. (D) Confuses certificates (130/131) with quarterly statements (138/140).",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "match",
+        "form-renumbering",
+        "income-tax-rules-2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Memory ladder: 16→130, 16A→131, 24G→137, 24Q→138, 26Q→140, 27EQ→143, 27Q→144, 26AS→168."
+    },
+    {
+      "id": "taxgst-21",
+      "number": 21,
+      "category": "management-finance",
+      "subtopic": "Tax Regimes (Default vs Opt-in)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "For Tax Year 2026-27, if a newly appointed PGT teacher does NOT submit any tax regime choice to the Principal/DDO, which regime must the DDO apply for salary TDS?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Old Tax Regime, because government staff receive HRA"
+        },
+        {
+          "id": "B",
+          "text": "The New Tax Regime under Section 202 (old Section 115BAC), as it is the statutory default"
+        },
+        {
+          "id": "C",
+          "text": "Whichever regime produces zero TDS"
+        },
+        {
+          "id": "D",
+          "text": "Flat 20% TDS until the choice is submitted"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The New Tax Regime (Section 202 of the Income-tax Act, 2025; legacy Section 115BAC) is the statutory default regime. An employee wishing to be taxed under the Old Tax Regime must specifically opt in by informing the employer/DDO (with eligible deduction/exemption proofs).",
+      "wrongOptionsNote": "(A) Old regime is strictly opt-in, regardless of HRA eligibility. (C) DDOs have no discretion to invent the lower-TDS regime without declaration. (D) Flat 20% applies for missing PAN, not missing regime declaration.",
+      "sourceCitation": "Income-tax Act, 2025, s. 202; Notes Sec. 3 & 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "new-regime",
+        "default-regime",
+        "section-202"
+      ],
+      "highYield": true,
+      "revisionTip": "Default = New Regime (Sec 202). Opt-in required for Old Regime."
+    },
+    {
+      "id": "taxgst-22",
+      "number": 22,
+      "category": "management-finance",
+      "subtopic": "Budget 2026 Continuity",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Regarding individual income-tax slab rates under the New Tax Regime for Tax Year 2026-27, what change did Union Budget 2026 introduce compared to FY 2025-26?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No change; the FY 2025-26 slabs, ₹75,000 standard deduction, and ₹12 lakh rebate ceiling continued unchanged"
+        },
+        {
+          "id": "B",
+          "text": "It raised the basic exemption limit from ₹4 lakh to ₹5 lakh"
+        },
+        {
+          "id": "C",
+          "text": "It reduced the highest slab rate from 30% to 25%"
+        },
+        {
+          "id": "D",
+          "text": "It abolished the Old Tax Regime completely"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Union Budget 2026 kept income-tax slabs, rates, the ₹75,000 standard deduction, and the ₹60,000 rebate up to ₹12 lakh taxable income unchanged from FY 2025-26 (the major restructuring introduced in Union Budget 2025), focusing instead on operationalising the simplified Income-tax Act, 2025 from 1 April 2026.",
+      "wrongOptionsNote": "(B) Basic exemption remained ₹4 lakh in the new regime. (C) Peak slab remained 30% above ₹24 lakh. (D) The Old Tax Regime remains available as an opt-in option.",
+      "sourceCitation": "Union Budget 2026; DD News; Notes Sec. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget-2026",
+        "tax-slabs",
+        "ty-2026-27"
+      ],
+      "highYield": true,
+      "revisionTip": "Budget 2025 reshaped slabs (0–4–8–12–16–20–24L); Budget 2026 kept them unchanged."
+    },
+    {
+      "id": "taxgst-23",
+      "number": 23,
+      "category": "management-finance",
+      "subtopic": "New Tax Regime Slabs",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under the New Tax Regime (Section 202) for FY 2025-26 and Tax Year 2026-27, what is the tax rate applicable to the income slab of ₹12 lakh to ₹16 lakh, and above which threshold does the 30% rate begin?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10% and above ₹20 lakh"
+        },
+        {
+          "id": "B",
+          "text": "15% and above ₹20 lakh"
+        },
+        {
+          "id": "C",
+          "text": "20% and above ₹24 lakh"
+        },
+        {
+          "id": "D",
+          "text": "15% and above ₹24 lakh"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "New Tax Regime slabs step up neatly in ₹4 lakh bands of 5% each: ₹0–4L (Nil), ₹4–8L (5%), ₹8–12L (10%), ₹12–16L (15%), ₹16–20L (20%), ₹20–24L (25%), and above ₹24 lakh (30%).",
+      "wrongOptionsNote": "(A) 10% applies to ₹8–12 lakh. (B) 30% starts above ₹24 lakh, not ₹20 lakh. (C) 20% applies to ₹16–20 lakh.",
+      "sourceCitation": "Income-tax Act, 2025, s. 202; Union Budget 2025/2026; Notes Sec. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "new-regime-slabs",
+        "tax-rates"
+      ],
+      "highYield": true,
+      "revisionTip": "Steps of ₹4L & +5%: 0–4(0%), 4–8(5%), 8–12(10%), 12–16(15%), 16–20(20%), 20–24(25%), >24(30%)."
+    },
+    {
+      "id": "taxgst-24",
+      "number": 24,
+      "category": "management-finance",
+      "subtopic": "Old Tax Regime Slabs",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under the Old Tax Regime (opt-in) for an individual resident below 60 years of age, what are the slab rates and maximum rebate (old Section 87A / new Section 156(2)(a))?",
+      "options": [
+        {
+          "id": "A",
+          "text": "0–₹3L Nil, ₹3–6L 5%, ₹6–10L 20%, >₹10L 30%; rebate ₹25,000 up to ₹7 lakh"
+        },
+        {
+          "id": "B",
+          "text": "0–₹2.5L Nil, ₹2.5–5L 5%, ₹5–10L 20%, >₹10L 30%; rebate ₹12,500 up to ₹5 lakh"
+        },
+        {
+          "id": "C",
+          "text": "0–₹2.5L Nil, ₹2.5–5L 10%, ₹5–10L 20%, >₹10L 30%; rebate ₹12,500 up to ₹5 lakh"
+        },
+        {
+          "id": "D",
+          "text": "0–₹4L Nil, ₹4–8L 5%, ₹8–12L 10%, >₹12L 30%; rebate ₹60,000 up to ₹12 lakh"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "For individuals below 60 opting for the Old Tax Regime: up to ₹2.5 lakh is Nil, ₹2.5–5 lakh is 5%, ₹5–10 lakh is 20%, and above ₹10 lakh is 30%. Tax rebate is up to ₹12,500 when net taxable income does not exceed ₹5 lakh (standard deduction ₹50,000).",
+      "wrongOptionsNote": "(A) Mixes the retired FY 2023-24/24-25 new regime figures with old regime. (C) Rate for ₹2.5–5L is 5%, not 10%. (D) Describes the FY 2025-26/TY 2026-27 New Tax Regime, not the Old Regime.",
+      "sourceCitation": "Unit V Ch. 9 Study Notes, Sec. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "old-regime",
+        "tax-slabs",
+        "rebate"
+      ],
+      "highYield": true,
+      "revisionTip": "Old Regime (<60 yrs): 2.5L/5L/10L → 0/5/20/30%; std ded ₹50k; rebate ₹12,500 ≤ ₹5L."
+    },
+    {
+      "id": "taxgst-25",
+      "number": 25,
+      "category": "management-finance",
+      "subtopic": "Standard Deduction (Section 19)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "What is the Standard Deduction from salary and regular pension under Section 19 of the Income-tax Act, 2025 (legacy Section 16(ia)) for the New Regime and Old Regime respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹50,000 (New) and ₹75,000 (Old)"
+        },
+        {
+          "id": "B",
+          "text": "₹75,000 in both regimes"
+        },
+        {
+          "id": "C",
+          "text": "₹75,000 (New) and ₹50,000 (Old)"
+        },
+        {
+          "id": "D",
+          "text": "₹1,00,000 (New) and ₹50,000 (Old)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Standard deduction under Section 19 (old 16(ia)) stands at ₹75,000 for salaried employees and pensioners under the New Tax Regime (enhanced by Union Budget 2024 and retained in Budgets 2025 and 2026) and ₹50,000 under the Old Tax Regime.",
+      "wrongOptionsNote": "(A) Reverses the two figures. (B) Old regime stayed at ₹50,000. (D) Standard deduction has not been raised to ₹1,00,000.",
+      "sourceCitation": "Income-tax Act, 2025, s. 19; Notes Sec. 3 & 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "standard-deduction",
+        "section-19",
+        "salary"
+      ],
+      "highYield": true,
+      "revisionTip": "Std Deduction: ₹75,000 (New) vs ₹50,000 (Old)."
+    },
+    {
+      "id": "taxgst-26",
+      "number": 26,
+      "category": "management-finance",
+      "subtopic": "Tax Rebate (Section 156(2)(a))",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "With reference to the New Tax Regime rebate under Section 156(2)(a) of the Income-tax Act, 2025 (legacy Section 87A) for FY 2025-26 and TY 2026-27, consider the following statements:\n1. The maximum rebate is ₹60,000 if net taxable income does not exceed ₹12 lakh.\n2. Both resident individuals and non-resident individuals are eligible for this rebate.\n3. The rebate applies only to normal slab-rate income and cannot offset tax on special-rate incomes such as listed equity capital gains.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 3 are correct. At ₹12 lakh taxable income, slab tax is ₹0 (0–4L) + ₹20,000 (4–8L @ 5%) + ₹40,000 (8–12L @ 10%) = ₹60,000, wiped out by the ₹60,000 rebate. Crucially, this rebate applies strictly to resident individuals (Statement 2 is wrong) and excludes special-rate incomes such as capital gains taxed at special rates.",
+      "wrongOptionsNote": "(B), (C), and (D) incorrectly include Statement 2 — non-resident individuals are NOT eligible for the Section 87A / 156(2)(a) rebate.",
+      "sourceCitation": "Income-tax Act, 2025, s. 156(2)(a); Budget 2025 Memo; Notes Sec. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rebate",
+        "section-156",
+        "87a",
+        "capital-gains"
+      ],
+      "highYield": true,
+      "revisionTip": "Rebate ₹60,000 ≤ ₹12L: Resident individuals + Normal slab-rate income ONLY."
+    },
+    {
+      "id": "taxgst-27",
+      "number": 27,
+      "category": "management-finance",
+      "subtopic": "₹12.75 Lakh Salaried Rule",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "A Vice-Principal earns a gross annual salary of exactly ₹12,75,000 in Tax Year 2026-27 under the default New Tax Regime (with no other income). What is the net income tax payable (including cess)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹11,250"
+        },
+        {
+          "id": "B",
+          "text": "₹62,400"
+        },
+        {
+          "id": "C",
+          "text": "₹7,500"
+        },
+        {
+          "id": "D",
+          "text": "Nil (₹0)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Gross salary ₹12,75,000 − Standard deduction ₹75,000 = Net taxable income ₹12,00,000. Slab tax = ₹20,000 (₹4–8L @ 5%) + ₹40,000 (₹8–12L @ 10%) = ₹60,000. Rebate under Section 156(2)(a) = ₹60,000. Net tax = ₹0, so 4% Health & Education Cess = ₹0. (Note: for non-salaried taxpayers, nil tax ends at ₹12 lakh because standard deduction is unavailable.)",
+      "wrongOptionsNote": "(A) Erroneously applies 15% on ₹75,000 without deducting the standard deduction first. (B) Forgets the ₹60,000 rebate (₹60,000 × 1.04). (C) Erroneously taxes ₹75,000 at 10%.",
+      "sourceCitation": "Income-tax Act, 2025, ss. 19, 156(2)(a), 202; Notes Sec. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "12-75-lakh-rule",
+        "rebate"
+      ],
+      "highYield": true,
+      "revisionTip": "₹12.75L gross − ₹75k std ded = ₹12L TI → ₹60k tax − ₹60k rebate = ZERO (salaried only!)."
+    },
+    {
+      "id": "taxgst-28",
+      "number": 28,
+      "category": "management-finance",
+      "subtopic": "Marginal Relief (Section 156)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "In Tax Year 2026-27 under the New Tax Regime, a resident employee has net taxable salary income of ₹12,10,000 (after ₹75,000 standard deduction). Applying Section 156(2)(a) marginal relief, what is the total tax payable including 4% Health & Education Cess?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹63,960"
+        },
+        {
+          "id": "B",
+          "text": "₹10,400"
+        },
+        {
+          "id": "C",
+          "text": "₹1,560"
+        },
+        {
+          "id": "D",
+          "text": "₹10,000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Normal slab tax on ₹12,10,000 = ₹60,000 (up to ₹12L) + 15% of ₹10,000 (₹1,500) = ₹61,500. Excess income over ₹12,00,000 = ₹10,000. Marginal relief caps tax before cess at the excess income (₹10,000), giving a rebate of ₹51,500. Adding 4% Health & Education Cess on ₹10,000 (₹400) yields total tax payable = ₹10,400.",
+      "wrongOptionsNote": "(A) Omits marginal relief entirely (₹61,500 × 1.04). (C) Charges tax only on the incremental ₹10,000 at 15% plus cess, ignoring the marginal-relief formula. (D) Forgets to add 4% Health & Education Cess after marginal relief.",
+      "sourceCitation": "Income-tax Act, 2025, s. 156; Budget 2025/2026 Marginal Relief Rules",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "marginal-relief",
+        "section-156"
+      ],
+      "highYield": true,
+      "revisionTip": "Marginal Relief: tax before cess cannot exceed (Taxable Income − ₹12,00,000); add 4% cess after!"
+    },
+    {
+      "id": "taxgst-29",
+      "number": 29,
+      "category": "management-finance",
+      "subtopic": "Marginal Relief (Section 156)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Up to approximately what net taxable income (under the New Tax Regime, TY 2026-27) does marginal relief remain available above ₹12,00,000 before regular slab tax becomes lower than the excess income?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹12,15,000"
+        },
+        {
+          "id": "B",
+          "text": "₹12,50,000"
+        },
+        {
+          "id": "C",
+          "text": "₹12,70,588"
+        },
+        {
+          "id": "D",
+          "text": "₹13,00,000"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Let x be the excess income over ₹12,00,000. Normal slab tax = ₹60,000 + 0.15x. Setting slab tax equal to excess income: 60,000 + 0.15x = x → 0.85x = 60,000 → x = ₹70,588.24. Thus marginal relief phases out around ₹12,70,588 of net taxable income (equivalent to ~₹13,45,588 gross salary after ₹75,000 standard deduction).",
+      "wrongOptionsNote": "(A), (B), and (D) do not satisfy 60,000 + 0.15x = x. At ₹12,50,000, slab tax is ₹67,500 > ₹50,000 excess (so ₹17,500 relief still applies); at ₹13,00,000, slab tax is ₹75,000 < ₹1,00,000 excess (no relief).",
+      "sourceCitation": "Income-tax Act, 2025, s. 156; slab arithmetic verification",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "marginal-relief",
+        "breakeven",
+        "calculation"
+      ],
+      "highYield": false,
+      "revisionTip": "Break-even excess: 60,000 / 0.85 ≈ ₹70,588 → TI ≈ ₹12,70,588."
+    },
+    {
+      "id": "taxgst-30",
+      "number": 30,
+      "category": "management-finance",
+      "subtopic": "Health & Education Cess",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "What is the rate of Health & Education Cess levied on income tax (after rebate and surcharge, if any) under the New Tax Regime and the Old Tax Regime?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4% in both regimes"
+        },
+        {
+          "id": "B",
+          "text": "3% in Old Regime and 4% in New Regime"
+        },
+        {
+          "id": "C",
+          "text": "2% in both regimes"
+        },
+        {
+          "id": "D",
+          "text": "4% in Old Regime and Nil in New Regime"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Health & Education Cess is charged at a uniform rate of 4% on income tax plus applicable surcharge in BOTH the Old Tax Regime and the New Tax Regime. (Earlier 3% Education/Secondary & Higher Education Cess was replaced by 4% Health & Education Cess from FY 2018-19.)",
+      "wrongOptionsNote": "(B) The 3% cess is obsolete. (C) 2% was the legacy Primary Education Cess alone. (D) Cess is definitely payable in the New Regime once net tax after rebate is positive.",
+      "sourceCitation": "Finance Act; Unit V Ch. 9 Study Notes, Sec. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cess",
+        "health-education-cess",
+        "both-regimes"
+      ],
+      "highYield": true,
+      "revisionTip": "Health & Education Cess = 4% on tax (+ surcharge) in BOTH regimes."
+    },
+    {
+      "id": "taxgst-31",
+      "number": 31,
+      "category": "management-finance",
+      "subtopic": "New Regime Tax Calculation",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A senior PGT draws a gross annual salary of ₹15,75,000 in Tax Year 2026-27 under the New Tax Regime with no other income or employer NPS deduction. What is the total annual income tax payable including 4% Health & Education Cess?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹1,05,000"
+        },
+        {
+          "id": "B",
+          "text": "₹1,20,900"
+        },
+        {
+          "id": "C",
+          "text": "₹1,09,200"
+        },
+        {
+          "id": "D",
+          "text": "₹46,800"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Step 1: Net taxable income = ₹15,75,000 − ₹75,000 (std deduction) = ₹15,00,000. Step 2: Slab tax = ₹0 (0–4L) + ₹20,000 (4–8L @ 5%) + ₹40,000 (8–12L @ 10%) + ₹45,000 (12–15L @ 15%) = ₹1,05,000. Step 3: Rebate = ₹0 (TI > ₹12L and beyond marginal relief). Step 4: Cess = 4% of ₹1,05,000 = ₹4,200. Total = ₹1,09,200.",
+      "wrongOptionsNote": "(A) Omits 4% cess. (B) Forgets to deduct ₹75,000 standard deduction before applying slabs (₹1,16,250 × 1.04). (D) Wrongly subtracts ₹60,000 rebate even though TI is ₹15 lakh.",
+      "sourceCitation": "Income-tax Act, 2025, ss. 19, 202; calculation verified",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "new-regime",
+        "salary-tax"
+      ],
+      "highYield": true,
+      "revisionTip": "At ₹15L TI (new regime): tax before cess = ₹1,05,000; with 4% cess = ₹1,09,200."
+    },
+    {
+      "id": "taxgst-32",
+      "number": 32,
+      "category": "management-finance",
+      "subtopic": "Old vs New Regime Comparison",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A school teacher below 60 years earns a gross annual salary of ₹14,75,000 in Tax Year 2026-27. She is eligible for ₹1,50,000 under 80C (Sec 123), ₹50,000 under 80CCD(1B) (Sec 124), ₹25,000 under 80D, and ₹1,50,000 HRA exemption. Which regime yields lower total tax (including 4% cess), and by how much?",
+      "options": [
+        {
+          "id": "A",
+          "text": "New Regime is lower by ₹39,000"
+        },
+        {
+          "id": "B",
+          "text": "Old Regime is lower by ₹39,000"
+        },
+        {
+          "id": "C",
+          "text": "New Regime is lower by ₹15,600"
+        },
+        {
+          "id": "D",
+          "text": "Both regimes give identical tax liability"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "New Regime: TI = ₹14,75,000 − ₹75,000 = ₹14,00,000. Slab tax = ₹20,000 + ₹40,000 + ₹30,000 = ₹90,000. With 4% cess (₹3,600) = ₹93,600. Old Regime: Total deductions = ₹50,000 (std) + ₹1,50,000 (80C) + ₹50,000 (NPS) + ₹25,000 (80D) + ₹1,50,000 (HRA) = ₹4,25,000. TI = ₹10,50,000. Slab tax = ₹12,500 (2.5–5L) + ₹1,00,000 (5–10L) + ₹15,000 (10–10.5L @ 30%) = ₹1,27,500. With 4% cess (₹5,100) = ₹1,32,600. Savings under New Regime = ₹1,32,600 − ₹93,600 = ₹39,000.",
+      "wrongOptionsNote": "(B) Reverses which regime is cheaper. (C) Miscalculates Old Regime slab tax above ₹10 lakh. (D) Ignores the ₹39,000 actual gap.",
+      "sourceCitation": "Income-tax Act, 2025, ss. 19, 123, 124, 202; calculation verified",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "regime-comparison",
+        "ddo-advisory"
+      ],
+      "highYield": true,
+      "revisionTip": "Always compare total tax including 4% cess; even ₹3.75L extra deductions may not beat New Regime slabs!"
+    },
+    {
+      "id": "taxgst-33",
+      "number": 33,
+      "category": "management-finance",
+      "subtopic": "Retirement Exemptions (Gratuity)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What is the income-tax treatment of Death-cum-Retirement Gratuity received by a Central Government school employee versus a non-government (private school) employee?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Exempt up to ₹20 lakh for both government and private employees"
+        },
+        {
+          "id": "B",
+          "text": "Fully exempt for government employees in the Old Regime only; capped at ₹20 lakh in the New Regime"
+        },
+        {
+          "id": "C",
+          "text": "Fully exempt for government employees in both regimes; capped at ₹20 lakh lifetime ceiling for non-government employees"
+        },
+        {
+          "id": "D",
+          "text": "Fully exempt up to ₹25 lakh for government employees and ₹10 lakh for private employees"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Gratuity received by Central/State Government and local-authority employees (legacy Section 10(10)) is 100% exempt from income tax with no monetary ceiling, regardless of whether the employee chooses the Old or New Tax Regime. For non-government employees, the statutory lifetime exemption cap is ₹20 lakh.",
+      "wrongOptionsNote": "(A) Applies the private-sector ₹20 lakh cap to government staff. (B) Government gratuity exemption applies in BOTH regimes. (D) Confuses the ₹25 lakh leave-encashment cap with gratuity.",
+      "sourceCitation": "Income-tax Act (legacy s. 10(10)); Notes Sec. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gratuity",
+        "retirement",
+        "govt-employees"
+      ],
+      "highYield": true,
+      "revisionTip": "Gratuity: Govt = Fully exempt (both regimes) | Private = ₹20 lakh cap."
+    },
+    {
+      "id": "taxgst-34",
+      "number": 34,
+      "category": "management-finance",
+      "subtopic": "Retirement Exemptions (Leave Encashment)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Upon superannuation, a Central Government school Principal receives ₹18 lakh as encashment of unutilised Earned Leave (EL). What portion is taxable, and what is the cap for non-government employees?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹18 lakh is fully exempt for government employees; non-government cap is ₹25 lakh"
+        },
+        {
+          "id": "B",
+          "text": "₹8 lakh is taxable; non-government cap is ₹10 lakh"
+        },
+        {
+          "id": "C",
+          "text": "Fully exempt only under the Old Regime; non-government cap is ₹20 lakh"
+        },
+        {
+          "id": "D",
+          "text": "₹18 lakh is fully taxable above ₹3 lakh"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under legacy Section 10(10AA) (carried forward into the 2025 Act), leave encashment on retirement is FULLY exempt for Central/State Government employees under BOTH tax regimes. For non-government employees, the lifetime limit was raised to ₹25 lakh (from ₹3 lakh) w.e.f. 1 April 2023.",
+      "wrongOptionsNote": "(B) ₹10 lakh is neither current cap. (C) Applies in both regimes, and ₹20 lakh is the gratuity cap, not leave encashment. (D) ₹3 lakh was the outdated pre-2023 non-government limit.",
+      "sourceCitation": "Income-tax Act (legacy s. 10(10AA)); Notes Sec. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "leave-encashment",
+        "retirement",
+        "govt-employees"
+      ],
+      "highYield": true,
+      "revisionTip": "Leave Encashment: Govt = Fully exempt (both regimes) | Private = ₹25 lakh cap."
+    },
+    {
+      "id": "taxgst-35",
+      "number": 35,
+      "category": "management-finance",
+      "subtopic": "Retirement Exemptions (Commuted Pension)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "How is commuted pension (lump-sum value of surrendered pension) taxed for government pensioners versus non-government pensioners?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Taxable as salary in full for both categories"
+        },
+        {
+          "id": "B",
+          "text": "One-third exempt for government pensioners and fully exempt for private pensioners"
+        },
+        {
+          "id": "C",
+          "text": "Fully exempt for government pensioners in both regimes; for non-government pensioners, 1/3rd is exempt if receiving gratuity (or 1/2 if not)"
+        },
+        {
+          "id": "D",
+          "text": "Exempt only up to ₹15 lakh for government pensioners"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under legacy Section 10(10A) principles, commuted pension is 100% exempt for government pensioners in both tax regimes (whereas uncommuted monthly pension is taxable). For non-government employees, 1/3rd of full commuted value is exempt if they also receive gratuity, or 1/2 if they do not receive gratuity.",
+      "wrongOptionsNote": "(A) Uncommuted monthly pension is taxable, not commuted pension of government staff. (B) Reverses the rule. (D) No ₹15 lakh cap exists for government commuted pension.",
+      "sourceCitation": "Income-tax Act (legacy s. 10(10A)); Notes Sec. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "commuted-pension",
+        "retirement",
+        "pensioners"
+      ],
+      "highYield": true,
+      "revisionTip": "Commuted Pension: Govt = 100% exempt | Private = 1/3 (with gratuity) or 1/2 (without)."
+    },
+    {
+      "id": "taxgst-36",
+      "number": 36,
+      "category": "management-finance",
+      "subtopic": "Employer NPS Contribution (Sec 124 / 80CCD(2))",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "For a Central Government school employee covered under NPS, what is the maximum deductible limit for the EMPLOYER’s NPS contribution (old Section 80CCD(2) / new Section 124), and under which regime(s) is it available?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Up to 10% of Basic + DA; Old Regime only"
+        },
+        {
+          "id": "B",
+          "text": "Up to 14% of Basic + DA; available in BOTH Old and New Regimes"
+        },
+        {
+          "id": "C",
+          "text": "Up to 14% of Gross Salary; New Regime only"
+        },
+        {
+          "id": "D",
+          "text": "Up to ₹50,000 flat; available in BOTH regimes"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Central Government employees can claim deduction for the employer’s contribution to NPS up to 14% of (Basic Pay + Dearness Allowance) under Section 124 of the Income-tax Act, 2025 (old Section 80CCD(2)) in BOTH the Old and New Tax Regimes. (For private-sector employees, the 14% limit applies under the New Regime, vs 10% under the Old Regime.)",
+      "wrongOptionsNote": "(A) 10% was the older limit for non-government employees under the Old Regime; Central Govt gets 14% in both. (C) Base is Basic + DA, NOT total Gross Salary (excludes HRA/transport allowance). (D) ₹50,000 flat refers to the employee’s own extra contribution under old 80CCD(1B) (Old Regime only).",
+      "sourceCitation": "Income-tax Act, 2025, s. 124 (old 80CCD(2)); Notes Sec. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nps",
+        "80ccd2",
+        "section-124",
+        "both-regimes"
+      ],
+      "highYield": true,
+      "revisionTip": "Employer NPS (14% of Basic + DA) = ALLOWED in BOTH regimes for Govt staff!"
+    },
+    {
+      "id": "taxgst-37",
+      "number": 37,
+      "category": "management-finance",
+      "subtopic": "Employer NPS Contribution Calculation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Central Government school Principal has a Basic Pay of ₹80,000 per month and Dearness Allowance (DA) at 63% (as applicable from 1 July 2026). What is the maximum annual deduction allowable for the employer’s NPS contribution (at 14% of Basic + DA) assuming full-year pay at this rate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹1,34,400"
+        },
+        {
+          "id": "B",
+          "text": "₹1,56,480"
+        },
+        {
+          "id": "C",
+          "text": "₹2,19,072"
+        },
+        {
+          "id": "D",
+          "text": "₹2,01,600"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Monthly Basic Pay = ₹80,000. Monthly DA @ 63% = ₹50,400. Monthly (Basic + DA) = ₹1,30,400. Annual (Basic + DA) = ₹1,30,400 × 12 = ₹15,64,800. Maximum employer NPS deduction @ 14% = 0.14 × ₹15,64,800 = ₹2,19,072.",
+      "wrongOptionsNote": "(A) Calculates 14% on Basic Pay alone, omitting DA (0.14 × ₹9,60,000). (B) Applies 10% instead of 14% (0.10 × ₹15,64,800). (D) Uses an outdated 50% DA rate instead of 63% (0.14 × ₹1,20,000 × 12).",
+      "sourceCitation": "Income-tax Act, 2025, s. 124; DoE OM on 63% DA w.e.f. 01.07.2026",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "nps",
+        "da-63-percent"
+      ],
+      "highYield": true,
+      "revisionTip": "NPS base = Basic + DA (63% w.e.f. 01.07.2026); multiply × 12 × 14%."
+    },
+    {
+      "id": "taxgst-38",
+      "number": 38,
+      "category": "management-finance",
+      "subtopic": "Old-Regime-Only Exemptions",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which pair of salary exemptions can be claimed ONLY under the Old Tax Regime (and strictly on actual claim and documentary proof)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gratuity and Commuted Pension"
+        },
+        {
+          "id": "B",
+          "text": "House Rent Allowance (HRA) exemption and Leave Travel Concession (LTC) exemption"
+        },
+        {
+          "id": "C",
+          "text": "Standard Deduction and Official Tour Reimbursements"
+        },
+        {
+          "id": "D",
+          "text": "Leave Encashment on retirement and Employer’s NPS Contribution"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "HRA exemption and LTC exemption (actual fare as per LTC rules, backed by proper tickets/rent receipts) are permitted ONLY if the employee opts for the Old Tax Regime. They are disallowed in the New Tax Regime.",
+      "wrongOptionsNote": "(A), (C), and (D) list retirement exemptions, standard deduction, official reimbursements, and employer’s NPS contribution — all of which remain available to Central Government employees under BOTH regimes.",
+      "sourceCitation": "Unit V Ch. 9 Study Notes, Sec. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "hra",
+        "ltc",
+        "old-regime-only"
+      ],
+      "highYield": true,
+      "revisionTip": "HRA + LTC + 80C + 80CCD(1B) + 80D + Home-loan interest = OLD REGIME ONLY."
+    },
+    {
+      "id": "taxgst-39",
+      "number": 39,
+      "category": "management-finance",
+      "subtopic": "Chapter VI-A Deductions",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "A teacher opting for the default New Tax Regime (Section 202) asks the Principal to deduct the following from her taxable salary while computing TDS:\n1. ₹1,50,000 invested in PPF/ELSS (old Section 80C / new Section 123)\n2. ₹50,000 voluntary personal contribution to NPS Tier-I (old Section 80CCD(1B))\n3. ₹25,000 health insurance premium (old Section 80D)\n4. ₹75,000 standard deduction (Section 19)\nWhich of the above may the Principal lawfully allow under the New Tax Regime?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 4 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under the New Tax Regime (Section 202), almost all Chapter VI-A deductions — including 80C (Sec 123), personal extra ₹50,000 NPS 80CCD(1B), 80D medical insurance, and self-occupied home-loan interest — are disallowed. Only the ₹75,000 standard deduction (Sec 19) among the four listed items is allowable.",
+      "wrongOptionsNote": "(A), (B), and (D) erroneously include Old-Regime-only Chapter VI-A deductions. Remember: employer’s NPS (14%) IS allowed, NOT employee’s voluntary 80CCD(1B)!",
+      "sourceCitation": "Income-tax Act, 2025, ss. 19, 123, 124, 202; Notes Sec. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "chapter-via",
+        "new-regime",
+        "ddo-scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "New Regime forbids 80C, 80CCD(1B), 80D, HRA, LTC — allows Std Ded (₹75k) & Employer NPS (14%)."
+    },
+    {
+      "id": "taxgst-40",
+      "number": 40,
+      "category": "management-finance",
+      "subtopic": "Official Reimbursements",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "A school Principal incurs ₹18,500 on an official CBSE regional inspection tour and claims reimbursement supported by approved bills and vouchers. How is this reimbursement treated for income tax?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Taxable as a perquisite under the New Regime only"
+        },
+        {
+          "id": "B",
+          "text": "Not taxable in either regime, since it is a properly documented official reimbursement"
+        },
+        {
+          "id": "C",
+          "text": "Taxable at 10% flat TDS under Section 393(1)"
+        },
+        {
+          "id": "D",
+          "text": "Exempt only up to ₹10,000 per year"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Genuine official reimbursements incurred wholly and exclusively in the performance of official duties and backed by proper documentation/vouchers are NOT taxable as income under either the Old or the New Tax Regime.",
+      "wrongOptionsNote": "(A) Official duty reimbursements remain exempt in both regimes. (C) Section 393(1) professional fees TDS does not apply to employee travel reimbursements. (D) No ₹10,000 ceiling applies to actual documented official tour reimbursements.",
+      "sourceCitation": "Unit V Ch. 9 Study Notes, Sec. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "reimbursements",
+        "official-duty",
+        "both-regimes"
+      ],
+      "highYield": false,
+      "revisionTip": "Documented official reimbursements = Non-taxable in BOTH regimes."
+    },
+    {
+      "id": "taxgst-41",
+      "number": 41,
+      "category": "management-finance",
+      "subtopic": "NPS Deductions Distinction",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): In the New Tax Regime, a Central Government employee receives tax deduction for the employer’s 14% NPS contribution but NOT for the employee’s own additional ₹50,000 NPS contribution.\nReason (R): The law excludes employee-side Chapter VI-A savings deductions under the New Regime while preserving institutional employer-side retirement contributions.\nChoose the correct option:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "C",
+          "text": "A is false, but R is true"
+        },
+        {
+          "id": "D",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Both statements are true and R accurately explains A. The New Tax Regime deliberately strips out individual voluntary savings incentives (80C, 80CCD(1), 80CCD(1B) ₹50,000, 80D) in exchange for lower slabs, while explicitly retaining the deduction for employer contributions to NPS (old 80CCD(2) / new Sec 124) up to 14% of Basic + DA.",
+      "wrongOptionsNote": "(A) R directly explains the policy distinction. (B) The statutory policy precisely preserves employer-side NPS while denying employee-side NPS deductions. (C) Employer 14% NPS is indeed deductible in the New Regime.",
+      "sourceCitation": "Income-tax Act, 2025, s. 124 & s. 202; Notes Sec. 4 Exam Trap",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "nps",
+        "80ccd2",
+        "80ccd1b"
+      ],
+      "highYield": true,
+      "revisionTip": "Employer NPS (14%) = YES in New Regime | Employee NPS (₹50k) = NO in New Regime."
+    },
+    {
+      "id": "taxgst-42",
+      "number": 42,
+      "category": "management-finance",
+      "subtopic": "Exemptions Across Regimes",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each school-employee tax item in List I with its correct statutory availability in List II:\nList I:\n1. Home-loan interest on self-occupied house\n2. Leave encashment on retirement (Govt staff)\n3. LTC exemption (actual fare)\n4. Employer’s NPS contribution (14% of Basic + DA)\nList II:\nP. Old Regime only (with documented claim)\nQ. Fully exempt in both regimes\nR. Old Regime only (Chapter VI-A / house-property loss rules)\nS. Deductible in both regimes",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–R, 2–Q, 3–P, 4–S"
+        },
+        {
+          "id": "B",
+          "text": "1–Q, 2–R, 3–P, 4–S"
+        },
+        {
+          "id": "C",
+          "text": "1–R, 2–Q, 3–S, 4–P"
+        },
+        {
+          "id": "D",
+          "text": "1–P, 2–S, 3–Q, 4–R"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Correct pairings: self-occupied home-loan interest (up to ₹2 lakh loss set-off) → Old Regime only (R); Govt leave encashment → fully exempt in both regimes (Q); LTC actual-fare exemption → Old Regime only (P); employer’s 14% NPS → deductible in both regimes (S).",
+      "wrongOptionsNote": "(B), (C), and (D) misclassify Old-Regime-only benefits as available in both regimes or vice versa.",
+      "sourceCitation": "Unit V Ch. 9 Study Notes, Sec. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "match",
+        "exemptions",
+        "deductions",
+        "both-regimes"
+      ],
+      "highYield": true,
+      "revisionTip": "Both Regimes: Gratuity, Leave Encashment, Commuted Pension, Employer NPS 14%, Std Ded, Official Reimbursements."
+    },
+    {
+      "id": "taxgst-43",
+      "number": 43,
+      "category": "management-finance",
+      "subtopic": "Salary TDS Workflow (Section 392)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under the Income-tax Act, 2025, which section specifically governs TDS on salary deducted by the school Principal/DDO?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 393(1)"
+        },
+        {
+          "id": "B",
+          "text": "Section 392"
+        },
+        {
+          "id": "C",
+          "text": "Section 394"
+        },
+        {
+          "id": "D",
+          "text": "Section 397"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 392 of the Income-tax Act, 2025 exclusively governs TDS on salaries (replacing legacy Section 192). All other non-salary TDS provisions are consolidated in Section 393.",
+      "wrongOptionsNote": "(A) Section 393(1) covers non-salary resident payments (old 194C/J/I/H etc.). (C) Section 394 covers TCS (old 206C). (D) Section 397 covers PAN/TAN compliance and quarterly statements.",
+      "sourceCitation": "Income-tax Act, 2025, s. 392; Notes Sec. 2 & 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-392",
+        "old-192",
+        "salary-tds"
+      ],
+      "highYield": true,
+      "revisionTip": "Sec 392 = Salary TDS ONLY; Sec 393 = Everything else."
+    },
+    {
+      "id": "taxgst-44",
+      "number": 44,
+      "category": "management-finance",
+      "subtopic": "Salary TDS Workflow (Section 392)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What is the correct chronological sequence followed by a Principal/DDO when deducting salary TDS under Section 392 (old Section 192)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deposit monthly tax → Collect regime declaration → Estimate annual salary → Issue Form 130"
+        },
+        {
+          "id": "B",
+          "text": "Apply flat 10% rate → File Form 140 → Revise after DA → Issue Form 131"
+        },
+        {
+          "id": "C",
+          "text": "Estimate annual salary → Obtain regime declaration & apply deductions → Compute annual tax (slabs, rebate, 4% cess) & divide by remaining months → Revise on DA/arrears → Deposit monthly → File Form 138 & issue Form 130"
+        },
+        {
+          "id": "D",
+          "text": "Wait until March to compute annual tax → Deduct lump sum from March pay → File Form 137 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 392 requires deducting TDS at the average rate of income tax across the year: (1) estimate annual salary (Basic, DA, allowances, arrears, bonus), (2) obtain regime choice (default: New) and eligible proofs, (3) compute annual tax + rebate + 4% cess and spread across remaining months, (4) revise upon DA hike/arrears/promotion, (5) deposit monthly, and (6) file quarterly Form 138 and issue annual Form 130 by 15 June.",
+      "wrongOptionsNote": "(A) Reverses estimation and deposit. (B) Salary is taxed at average slab rate (not flat 10%) and reported on Form 138/130 (not 140/131). (D) Withholding cannot be deferred solely to March; monthly deduction is mandatory.",
+      "sourceCitation": "Income-tax Act, 2025, s. 392; Notes Sec. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ddo-workflow",
+        "section-392",
+        "sequence"
+      ],
+      "highYield": true,
+      "revisionTip": "6 Steps: Estimate → Regime → Compute/Divide → Revise → Deposit → Report (138/130)."
+    },
+    {
+      "id": "taxgst-45",
+      "number": 45,
+      "category": "management-finance",
+      "subtopic": "Mid-Year TDS Revision (DA Hike)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "The Union Cabinet raises Central Government Dearness Allowance (DA) from 60% to 63% with retrospective effect from 1 July 2026, resulting in salary arrears for a KVS school’s teachers. What is the Principal/DDO’s duty under Section 392?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignore DA arrears because allowances are outside TDS"
+        },
+        {
+          "id": "B",
+          "text": "Re-estimate each affected employee’s annual salary including the revised DA and arrears, and prospectively adjust monthly TDS over the remaining months of TY 2026-27"
+        },
+        {
+          "id": "C",
+          "text": "Deduct 10% flat TDS on the DA arrears under Section 393(1)"
+        },
+        {
+          "id": "D",
+          "text": "Ask teachers to pay tax only when filing their personal ITR next year"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "DA and DA arrears are fully taxable components of salary. Whenever DA rises (e.g., to 63% from 01.07.2026), or an employee receives promotion, increments, arrears, or declares other income, the DDO must recompute estimated annual tax and adjust monthly TDS over the remaining months of the Tax Year.",
+      "wrongOptionsNote": "(A) DA is fully taxable salary. (C) Arrears go under Section 392 salary TDS, not Section 393(1). (D) Offloading statutory withholding onto employees violates Section 392 and exposes the DDO to interest/default.",
+      "sourceCitation": "Income-tax Act, 2025, s. 392; DoE OM (DA 63% w.e.f. 01.07.2026); Notes Sec. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "da-revision",
+        "63-percent-da",
+        "ddo-scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Any DA hike / arrears / promotion / other income → DDO must revise Section 392 TDS!"
+    },
+    {
+      "id": "taxgst-46",
+      "number": 46,
+      "category": "management-finance",
+      "subtopic": "Monthly Salary TDS Calculation",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "For Tax Year 2026-27 under the New Tax Regime, a teacher’s total annual income tax (including 4% cess) is estimated at ₹1,09,200 (on gross salary ₹15,75,000). During April–June (3 months), the DDO deducted ₹7,600 per month (₹22,800 total) before a mid-year revision raised the annual estimate to ₹1,09,200. What monthly TDS must be deducted for each of the remaining 9 months (July–March)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹9,100"
+        },
+        {
+          "id": "B",
+          "text": "₹12,133"
+        },
+        {
+          "id": "C",
+          "text": "₹10,400"
+        },
+        {
+          "id": "D",
+          "text": "₹9,600"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Remaining tax to be recovered over the last 9 months = Revised annual tax (₹1,09,200) − TDS already deducted in Apr–Jun (3 × ₹7,600 = ₹22,800) = ₹86,400. Dividing equally across 9 remaining months: ₹86,400 ÷ 9 = ₹9,600 per month.",
+      "wrongOptionsNote": "(A) ₹9,100 is ₹1,09,200 ÷ 12, ignoring the short deduction during April–June. (B) ₹12,133 is ₹1,09,200 ÷ 9, failing to credit the ₹22,800 already deducted. (C) Arithmetic error.",
+      "sourceCitation": "Income-tax Act, 2025, s. 392; calculation verified",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "monthly-tds",
+        "section-392"
+      ],
+      "highYield": true,
+      "revisionTip": "Revised monthly TDS = (Revised Annual Tax − Tax Already Deducted) ÷ Remaining Months."
+    },
+    {
+      "id": "taxgst-47",
+      "number": 47,
+      "category": "management-finance",
+      "subtopic": "Old Regime Proof Verification",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A TGT teacher opts for the Old Tax Regime for TDS purposes and verbally claims ₹1,50,000 in 80C investments and ₹18,000/month house rent, but refuses to submit rent receipts, landlord PAN (where annual rent exceeds ₹1 lakh), or investment proofs by the school’s cut-off date. How should the Principal/DDO act?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grant both deductions provisionally on verbal assurance"
+        },
+        {
+          "id": "B",
+          "text": "Disallow unverified deductions/exemptions for TDS computation and withhold tax accordingly, noting the employee can still claim eligible deductions when filing their ITR"
+        },
+        {
+          "id": "C",
+          "text": "Suspend the teacher’s salary until receipts are furnished"
+        },
+        {
+          "id": "D",
+          "text": "Deduct 30% flat TDS on the entire annual salary"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A DDO is statutorily responsible for collecting evidence/proof of deductions and exemptions (such as investment receipts, rent receipts, LTC tickets) before reducing salary TDS. Unsubstantiated claims must be disallowed in TDS computation — the employee loses no statutory right and may claim verified deductions in the income-tax return.",
+      "wrongOptionsNote": "(A) Verbal assurances expose the DDO to short-deduction default and interest under Section 398 (old 201(1A)). (C) Withholding salary is illegal and disproportionate. (D) Tax must follow slab rates, not an arbitrary flat 30% penalty.",
+      "sourceCitation": "Income-tax Act, 2025, s. 392; CBDT Salary TDS Circular; Notes Sec. 4 & 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "proof-verification",
+        "hra",
+        "ddo-scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "No documentary proof = No deduction at DDO TDS stage (employee can claim in ITR)."
+    },
+    {
+      "id": "taxgst-48",
+      "number": 48,
+      "category": "management-finance",
+      "subtopic": "Salary vs Non-Salary TDS",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which key feature distinguishes TDS on salary (Section 392) from TDS on non-salary vendor payments (Section 393(1))?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 392 uses estimated annual slab-based average rate (with rebate and 4% cess), whereas Section 393(1) applies prescribed flat percentage rates (such as 1%, 2%, or 10%)"
+        },
+        {
+          "id": "B",
+          "text": "Section 392 has no TAN requirement, whereas Section 393(1) requires TAN"
+        },
+        {
+          "id": "C",
+          "text": "Section 392 TDS is deposited quarterly, whereas Section 393(1) is deposited monthly"
+        },
+        {
+          "id": "D",
+          "text": "Section 392 applies 4% cess only to contractors, not salaried staff"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Salary TDS (Sec 392) is computed on estimated annual taxable salary at applicable progressive slabs (factoring rebate and 4% cess) divided across remaining months. Non-salary TDS (Sec 393(1)) applies fixed statutory rates (1%, 2%, or 10%) without adding 4% Health & Education Cess for resident payees.",
+      "wrongOptionsNote": "(B) Both require a valid TAN. (C) Both require monthly deposit (by 7th of next month; 30 April for March). (D) Health & Education Cess is included in salary TDS, NOT in resident non-salary TDS rates.",
+      "sourceCitation": "Income-tax Act, 2025, ss. 392–393; Notes Sec. 5 & 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "comparison",
+        "section-392",
+        "section-393"
+      ],
+      "highYield": true,
+      "revisionTip": "Sec 392 = Slabs + Rebate + 4% Cess | Sec 393(1) = Flat 1%/2%/10% (no cess for residents)."
+    },
+    {
+      "id": "taxgst-49",
+      "number": 49,
+      "category": "management-finance",
+      "subtopic": "Income-tax DDO Reconciliation",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Before closing annual accounts, a Principal/DDO is advised to reconcile salary and vendor TDS deducted during the year against which pair of taxpayer tax-credit portals/statements?",
+      "options": [
+        {
+          "id": "A",
+          "text": "GSTR-7A and GSTR-2B"
+        },
+        {
+          "id": "B",
+          "text": "Form 168 (legacy Form 26AS) and the Annual Information Statement (AIS)"
+        },
+        {
+          "id": "C",
+          "text": "Form 121 and GFR Form 19-A"
+        },
+        {
+          "id": "D",
+          "text": "Form 143 and Form 144"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Form 168 (replacing legacy Form 26AS) and the Annual Information Statement (AIS) display consolidated tax credits reported against a PAN. Reconciling quarterly filings (Forms 138/140) and employee records against Form 168/AIS prevents mismatch demands and protects employees’ tax credits.",
+      "wrongOptionsNote": "(A) GSTR-7A and GSTR-2B are GST portal forms, not Income Tax credit statements. (C) Form 121 is the no-TDS declaration (15G/15H) and GFR 19-A is unrelated. (D) Forms 143/144 are quarterly TCS and non-resident TDS returns.",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "reconciliation",
+        "form-168",
+        "ais",
+        "ddo-checklist"
+      ],
+      "highYield": true,
+      "revisionTip": "Annual DDO Check: reconcile TDS filings with Form 168 (26AS) & AIS."
+    },
+    {
+      "id": "taxgst-50",
+      "number": 50,
+      "category": "management-finance",
+      "subtopic": "Salary TDS Employee Declaration",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Which of the following items should a school Principal/DDO include in the annual Income Tax Compliance Checklist for the school?\n1. Maintain a valid TAN and record the PAN of every employee and vendor deductee.\n2. Collect written regime declarations and supporting investment/rent proofs from employees.\n3. Deduct TDS on pure purchases of textbooks and desktop computers above ₹30,000.\n4. Deposit TDS by the 7th of the following month (30 April for March) or via book adjustment.\nSelect the correct answer using the code given below:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 4 only"
+        },
+        {
+          "id": "B",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2, 3 and 4"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 4 only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Items 1, 2, and 4 are core statutory DDO duties listed in the Income Tax Checklist. Item 3 is WRONG because a pure purchase of goods (books, furniture, computers) from a dealer is a contract of sale, NOT a work contract, and attracts NO TDS under old Section 194C / new Section 393(1) Sl. No. 6(i).",
+      "wrongOptionsNote": "(B) and (C) erroneously include Item 3 (pure sale of goods attracts no contractor TDS). (A) Omits Item 2 (regime declarations and proofs), which is mandatory for Section 392 compliance.",
+      "sourceCitation": "Unit V Ch. 9 Study Notes, Sec. 6 & Sec. 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ddo-checklist",
+        "statement",
+        "no-tds-on-goods"
+      ],
+      "highYield": true,
+      "revisionTip": "No TDS on pure purchases of books/computers/furniture (sale ≠ work contract)."
+    },
+    {
+      "id": "taxgst-51",
+      "number": 51,
+      "category": "management-finance",
+      "subtopic": "Contractor TDS (Sec 393(1) / Old 194C)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 393(1), Table Sl. No. 6(i) (legacy Section 194C), what are the TDS rates and threshold limits for payments made by a school to a resident contractor for housekeeping, security, repairs, or printing work?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1% for individual/HUF and 2% for others; single payment > ₹30,000 or annual aggregate > ₹1,00,000"
+        },
+        {
+          "id": "B",
+          "text": "2% for individual/HUF and 1% for others; single payment > ₹50,000 or annual aggregate > ₹1,00,000"
+        },
+        {
+          "id": "C",
+          "text": "10% uniform rate; annual aggregate > ₹50,000"
+        },
+        {
+          "id": "D",
+          "text": "2% uniform rate; single payment > ₹2,50,000"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Contractor/work-contract TDS (old Section 194C; new Section 393(1) Table Sl. No. 6(i)) is 1% when the payee is an Individual or HUF, and 2% for others (companies, firms, LLPs, societies). TDS triggers when a single payment exceeds ₹30,000 OR the aggregate during the Tax Year exceeds ₹1,00,000.",
+      "wrongOptionsNote": "(B) Reverses the 1%/2% rates and misstates the single-bill threshold as ₹50,000. (C) Describes professional fees (old 194J). (D) Describes GST TDS under Section 51 CGST Act (flat 2% above ₹2.5 lakh).",
+      "sourceCitation": "Income-tax Act, 2025, s. 393(1) Sl. No. 6(i) (old s. 194C); Notes Sec. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "contractor-tds",
+        "194c",
+        "section-393"
+      ],
+      "highYield": true,
+      "revisionTip": "194C → Sec 393(1) Sl. 6(i): 1% Ind/HUF, 2% Others | >₹30k single OR >₹1L annual."
+    },
+    {
+      "id": "taxgst-52",
+      "number": 52,
+      "category": "management-finance",
+      "subtopic": "Contractor TDS Aggregate Threshold",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "During Tax Year 2026-27, a school awards three separate minor painting/repair bills to the same proprietary contractor (an individual with valid PAN): ₹28,000 in May, ₹30,000 in September, and ₹45,000 in January. How much TDS must be deducted on the aggregate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nil, because the first two bills did not exceed ₹30,000"
+        },
+        {
+          "id": "B",
+          "text": "₹450 (1% on the third bill of ₹45,000 only)"
+        },
+        {
+          "id": "C",
+          "text": "₹1,030 (1% on the entire annual aggregate of ₹1,03,000)"
+        },
+        {
+          "id": "D",
+          "text": "₹2,060 (2% on ₹1,03,000)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Although the first bill (₹28,000) and second bill (₹30,000 — not \"exceeding\" ₹30,000) did not individually trigger TDS, the third bill (₹45,000) both exceeds ₹30,000 and pushes the annual aggregate to ₹28,000 + ₹30,000 + ₹45,000 = ₹1,03,000 (> ₹1,00,000). Therefore TDS at 1% (individual payee) applies on the ENTIRE aggregate of ₹1,03,000 = ₹1,030 (deducted when making the third payment).",
+      "wrongOptionsNote": "(A) Misses both the single-bill threshold on ₹45,000 and the ₹1 lakh annual limit. (B) Forgets that crossing the ₹1 lakh aggregate requires deducting TDS on the whole cumulative sum paid/credited during the year. (D) Uses the 2% non-individual rate instead of 1%.",
+      "sourceCitation": "Income-tax Act, 2025, s. 393(1) Sl. No. 6(i) (old s. 194C); calculation verified",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "194c",
+        "aggregate-threshold"
+      ],
+      "highYield": true,
+      "revisionTip": "Once annual contractor bills cross ₹1,00,000, TDS applies on the ENTIRE cumulative sum!"
+    },
+    {
+      "id": "taxgst-53",
+      "number": 53,
+      "category": "management-finance",
+      "subtopic": "Pure Purchase vs Work Contract",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A government school purchases 60 steel desks and chairs worth ₹3,00,000 directly off-the-shelf from a registered furniture dealer (pure sale invoice, no custom fabrication or labour contract). What Income-tax TDS applies under old Section 194C / new Section 393(1) Sl. No. 6(i)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2% on ₹3,00,000 (₹6,000) because the bill exceeds ₹30,000"
+        },
+        {
+          "id": "B",
+          "text": "1% on ₹3,00,000 (₹3,000)"
+        },
+        {
+          "id": "C",
+          "text": "10% as supply of school equipment"
+        },
+        {
+          "id": "D",
+          "text": "No TDS under Section 393(1) Sl. No. 6(i), because a pure purchase of goods is a sale, not a work contract"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "TDS on contractors covers work contracts (including service/labour/catering/printing contracts), NOT a pure sale/purchase of finished goods such as furniture, computers, or textbooks bought from a dealer. Note: GST TDS under Section 51 CGST Act MAY separately apply if the purchaser is a notified government deductor and taxable value exceeds ₹2.5 lakh!",
+      "wrongOptionsNote": "(A), (B), and (C) confuse contract/work payments with pure sale of goods. This is one of the commonest DDO audit errors.",
+      "sourceCitation": "Income-tax Dept TDS FAQ; Unit V Ch. 9 Study Notes, Sec. 6 Exam Trap",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pure-purchase",
+        "194c",
+        "exam-trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Pure purchase of furniture/computers/books = ZERO Income-tax contractor TDS (check GST TDS separately!)."
+    },
+    {
+      "id": "taxgst-54",
+      "number": 54,
+      "category": "management-finance",
+      "subtopic": "Professional Fees TDS (Old 194J)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Following the Budget 2025 threshold revision (continued in TY 2026-27 under Section 393(1) Sl. No. 6(iii) / old Section 194J), at what rate and above what annual threshold must a school deduct TDS on fees paid to a visiting doctor, lawyer, architect, or Chartered Accountant?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10% above ₹30,000 in the year"
+        },
+        {
+          "id": "B",
+          "text": "10% above ₹50,000 in the year"
+        },
+        {
+          "id": "C",
+          "text": "2% above ₹50,000 in the year"
+        },
+        {
+          "id": "D",
+          "text": "5% above ₹20,000 in the year"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Union Budget 2025 raised the annual threshold for Section 194J (now Section 393(1) Table Sl. No. 6(iii)) from ₹30,000 to ₹50,000 per Tax Year, effective 1 April 2025 (continued unchanged in TY 2026-27). Professional services (doctor, counsellor, CA, lawyer, architect) attract 10% TDS.",
+      "wrongOptionsNote": "(A) ₹30,000 was the pre-Budget-2025 threshold (up to FY 2024-25). (C) 2% applies to fees for technical services (194J(b)), not professional services. (D) Mixes outdated commission rates and threshold.",
+      "sourceCitation": "Union Budget 2025; Income-tax Act, 2025, s. 393(1) Sl. No. 6(iii); Notes Sec. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "194j",
+        "professional-fees",
+        "budget-2025-threshold"
+      ],
+      "highYield": true,
+      "revisionTip": "Professional fees (194J): 10% above ₹50,000/yr (raised from ₹30,000 w.e.f. 1 Apr 2025)."
+    },
+    {
+      "id": "taxgst-55",
+      "number": 55,
+      "category": "management-finance",
+      "subtopic": "Technical Services TDS (Old 194J(b))",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A school pays ₹75,000 during TY 2026-27 to a resident firm solely for Fees for Technical Services (NOT professional services and NOT royalty). What TDS rate applies?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10%"
+        },
+        {
+          "id": "B",
+          "text": "1%"
+        },
+        {
+          "id": "C",
+          "text": "5%"
+        },
+        {
+          "id": "D",
+          "text": "2%"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Fees for technical services (legacy Section 194J(b); now under Section 393(1) Table Sl. No. 6(iii)) attract TDS at 2% when annual aggregate exceeds ₹50,000. Applying 10% (meant for professional services) to technical services is one of the commonest exam and DDO errors.",
+      "wrongOptionsNote": "(A) 10% applies to professional services (doctor, CA, lawyer, architect, counsellor), not technical services. (B) 1% is for individual/HUF contractors under 194C. (C) 5% is not a 194J rate.",
+      "sourceCitation": "Income-tax Act, 2025, s. 393(1) Sl. No. 6(iii) (old s. 194J(b)); Notes Sec. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "194j-b",
+        "technical-services",
+        "exam-trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Trap: Professional = 10% vs Technical = 2% (both threshold ₹50,000/yr)."
+    },
+    {
+      "id": "taxgst-56",
+      "number": 56,
+      "category": "management-finance",
+      "subtopic": "Rent TDS — Building vs Machinery (Old 194-I)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Effective from 1 April 2025 (Budget 2025) and carried into TY 2026-27 under Section 393(1) Sl. No. 2 (legacy Section 194-I), what is the threshold limit for TDS on rent of land/building/furniture?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹50,000 per month (₹6,00,000 annually)"
+        },
+        {
+          "id": "B",
+          "text": "₹20,000 per month (₹2,40,000 annually)"
+        },
+        {
+          "id": "C",
+          "text": "₹1,80,000 annually"
+        },
+        {
+          "id": "D",
+          "text": "₹10,00,000 annually"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Union Budget 2025 significantly raised the Section 194-I rent TDS threshold from ₹2,40,000 per year (₹20,000/month) to ₹50,000 per month or part of a month (₹6,00,000 annually), effective 1 April 2025 and continuing in TY 2026-27. Rates remain 10% for land/building/furniture (194-I(a)) and 2% for plant/machinery/equipment (194-I(b)).",
+      "wrongOptionsNote": "(B) ₹2,40,000/yr was the pre-Budget-2025 limit. (C) ₹1,80,000 was an even older historical limit (pre-FY 2019-20). (D) ₹10 lakh is a distractor.",
+      "sourceCitation": "Union Budget 2025; Income-tax Act, 2025, s. 393(1) Sl. No. 2; Notes Sec. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "194-i",
+        "rent-tds",
+        "budget-2025-threshold"
+      ],
+      "highYield": true,
+      "revisionTip": "Rent TDS (194-I): Threshold ₹50k/mo (₹6L/yr) | Building/Furniture 10%, Machinery 2%."
+    },
+    {
+      "id": "taxgst-57",
+      "number": 57,
+      "category": "management-finance",
+      "subtopic": "Rent TDS — Plant & Machinery (Old 194-I(b))",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A school hires heavy DG-sets and laboratory equipment (plant & machinery) from a vendor for ₹4,80,000 during TY 2026-27, and simultaneously hires an adjacent auditorium building from a different owner for ₹7,20,000 in the year. What TDS applies to each payment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹9,600 on equipment and ₹72,000 on building"
+        },
+        {
+          "id": "B",
+          "text": "₹48,000 on equipment and ₹72,000 on building"
+        },
+        {
+          "id": "C",
+          "text": "Nil on equipment (below ₹6 lakh threshold) and ₹72,000 (10%) on building"
+        },
+        {
+          "id": "D",
+          "text": "Nil on both payments"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Both categories share the ₹6,00,000 annual threshold (₹50,000/month) per payee under Section 393(1) Sl. No. 2 / old 194-I. Equipment hire of ₹4,80,000 (₹40,000/mo average — assuming no single month exceeded ₹50,000) is below the threshold, so TDS is Nil. Building rent of ₹7,20,000 exceeds ₹6 lakh, attracting 10% TDS = ₹72,000.",
+      "wrongOptionsNote": "(A) Erroneously deducts 2% on equipment even though ₹4.8 lakh is below ₹6 lakh. (B) Uses 10% instead of 2% and ignores threshold. (D) Building rent clearly crosses the ₹6 lakh annual limit.",
+      "sourceCitation": "Income-tax Act, 2025, s. 393(1) Sl. No. 2 (old 194-I(a)/(b)); Notes Sec. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "194-i",
+        "rent-tds"
+      ],
+      "highYield": true,
+      "revisionTip": "Plant & Machinery rent = 2%; Land/Building/Furniture rent = 10%; Threshold = ₹50k/mo (₹6L/yr)."
+    },
+    {
+      "id": "taxgst-58",
+      "number": 58,
+      "category": "management-finance",
+      "subtopic": "Commission / Brokerage TDS (Old 194H)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 393(1), Table Sl. No. 1(ii) (legacy Section 194H), what are the TDS rate and annual threshold for resident commission or brokerage payments in TY 2026-27?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5% above ₹15,000"
+        },
+        {
+          "id": "B",
+          "text": "10% above ₹50,000"
+        },
+        {
+          "id": "C",
+          "text": "1% above ₹30,000"
+        },
+        {
+          "id": "D",
+          "text": "2% above ₹20,000"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Budget 2024 lowered the commission/brokerage TDS rate under Section 194H from 5% to 2%, and Budget 2025 raised the annual threshold from ₹15,000 to ₹20,000. Both remain operative under Section 393(1) Table Sl. No. 1(ii) of the 2025 Act.",
+      "wrongOptionsNote": "(A) Shows the superseded pre-2024 rate (5%) and pre-2025 threshold (₹15,000). (B) Relates to 194J professional fees. (C) Relates to 194C individual contractors.",
+      "sourceCitation": "Union Budget 2024 & 2025; Income-tax Act, 2025, s. 393(1) Sl. No. 1(ii); Notes Sec. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "194h",
+        "commission",
+        "budget-2025-threshold"
+      ],
+      "highYield": true,
+      "revisionTip": "Commission/Brokerage (194H): 2% above ₹20,000/yr (NOT 5%/₹15k!)."
+    },
+    {
+      "id": "taxgst-59",
+      "number": 59,
+      "category": "management-finance",
+      "subtopic": "Higher TDS for Missing PAN (Old 206AA)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "An individual painting contractor submits a repair bill of ₹50,000 to a school but refuses to furnish his PAN. Under old Section 206AA (now embedded in Section 397 of the Income-tax Act, 2025), how much Income-tax TDS must the Principal deduct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹500 (1%)"
+        },
+        {
+          "id": "B",
+          "text": "₹1,000 (2%)"
+        },
+        {
+          "id": "C",
+          "text": "₹5,000 (10%)"
+        },
+        {
+          "id": "D",
+          "text": "₹10,000 (20%)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "When a deductee fails to furnish a valid PAN, TDS must be deducted at the HIGHER of the prescribed rate (1% here) or 20% (legacy Section 206AA; embedded in Section 397 of the 2025 Act). Therefore 20% × ₹50,000 = ₹10,000 must be withheld.",
+      "wrongOptionsNote": "(A) 1% applies only when a valid PAN is furnished by an individual contractor. (B) 2% applies to non-individual contractors with PAN. (C) 10% is the professional-fees rate, not the no-PAN rate.",
+      "sourceCitation": "Income-tax Act, 2025, s. 397 (old s. 206AA); Notes Sec. 6 Exam Trap",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "no-pan",
+        "206aa",
+        "20-percent"
+      ],
+      "highYield": true,
+      "revisionTip": "No PAN = Higher of prescribed rate or 20% (old 206AA → Sec 397)."
+    },
+    {
+      "id": "taxgst-60",
+      "number": 60,
+      "category": "management-finance",
+      "subtopic": "Multi-Bill Income-tax TDS Calculation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "During TY 2026-27, a school makes four separate payments to resident PAN-holding vendors (values excluding GST):\n• Security agency (Pvt. Ltd. company): ₹80,000\n• Visiting school doctor (annual total): ₹60,000\n• IT firm for technical software AMC (annual total): ₹70,000\n• Electronics dealer for pure purchase of laptops: ₹2,50,000\nWhat is the TOTAL Income-tax TDS deductible under Section 393(1)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹9,000"
+        },
+        {
+          "id": "B",
+          "text": "₹14,000"
+        },
+        {
+          "id": "C",
+          "text": "₹14,600"
+        },
+        {
+          "id": "D",
+          "text": "₹7,400"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Line-by-line calculation: (1) Security Pvt. Ltd. (194C, company > ₹30k): 2% × ₹80,000 = ₹1,600. (2) Visiting doctor (194J prof > ₹50k): 10% × ₹60,000 = ₹6,000. (3) IT technical AMC (194J(b) tech > ₹50k): 2% × ₹70,000 = ₹1,400. (4) Pure laptop purchase (sale of goods): ₹0. Total Income-tax TDS = ₹1,600 + ₹6,000 + ₹1,400 + ₹0 = ₹9,000. (Note: security/housekeeping may be GST-exempt under Entry 66(b), yet Income-tax TDS still applies!)",
+      "wrongOptionsNote": "(B) Wrongly adds 2% on laptop purchase (₹5,000). (C) Wrongly charges 10% instead of 2% on technical AMC (+₹5,600). (D) Omits security agency TDS (₹1,600) by confusing GST Entry 66(b) exemption with Income-tax TDS.",
+      "sourceCitation": "Income-tax Act, 2025, s. 393(1); calculation verified",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "multi-bill",
+        "ddo-scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "GST exemption (Entry 66(b)) does NOT exempt Income-tax TDS on security/housekeeping!"
+    },
+    {
+      "id": "taxgst-61",
+      "number": 61,
+      "category": "management-finance",
+      "subtopic": "Section 393(1) Rates & Thresholds",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each school payment category in List I with its correct Income-tax TDS rate and annual threshold (TY 2026-27) in List II:\nList I:\n1. Catering contract (individual payee)\n2. Chartered Accountant audit fee\n3. Hired school bus parking land rent\n4. Travel agency commission\nList II:\nP. 2% above ₹20,000\nQ. 10% above ₹6,00,000\nR. 1% above ₹30,000 single / ₹1,00,000 annual\nS. 10% above ₹50,000",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–R, 2–Q, 3–S, 4–P"
+        },
+        {
+          "id": "B",
+          "text": "1–P, 2–S, 3–Q, 4–R"
+        },
+        {
+          "id": "C",
+          "text": "1–R, 2–S, 3–Q, 4–P"
+        },
+        {
+          "id": "D",
+          "text": "1–S, 2–R, 3–P, 4–Q"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Exact matches under Section 393(1): Catering contract (individual, old 194C) → 1% above ₹30k single / ₹1L annual (R); CA audit fee (professional, old 194J) → 10% above ₹50k (S); Land rent (old 194-I(a)) → 10% above ₹6L (Q); Agency commission (old 194H) → 2% above ₹20k (P).",
+      "wrongOptionsNote": "(A) Swaps professional and land-rent thresholds. (B) Swaps contractor and commission. (D) Scrambles all four categories.",
+      "sourceCitation": "Income-tax Act, 2025, s. 393(1); Notes Sec. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "match",
+        "section-393",
+        "tds-rates"
+      ],
+      "highYield": true,
+      "revisionTip": "Limits: 194C = 30k/1L | 194J = 50k | 194-I = 6L | 194H = 20k."
+    },
+    {
+      "id": "taxgst-62",
+      "number": 62,
+      "category": "management-finance",
+      "subtopic": "Annual Printing Contract TDS",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Which of the following statements regarding TDS on non-salary payments under Section 393(1) of the Income-tax Act, 2025 are correct?\n1. Printing school examination question papers on material supplied by the printer to the school’s specifications generally attracts contractor TDS (old 194C).\n2. A school paying ₹45,000 in total during the year to a legal advisor (advocate) must deduct 10% TDS.\n3. TDS rates and Budget 2025 thresholds remained unchanged under the Income-tax Act, 2025.\nSelect the correct answer using the code given below:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Statements 1 and 3 are correct. Customised printing work contracts fall under old 194C / Section 393(1) Sl. No. 6(i), and the 2025 Act preserved Budget 2025 TDS rates and thresholds. Statement 2 is WRONG because the annual threshold for professional fees (194J) is ₹50,000 (raised from ₹30,000 in Budget 2025), so ₹45,000 triggers NO TDS.",
+      "wrongOptionsNote": "(A), (B), and (C) erroneously assume the outdated ₹30,000 threshold for professional fees still applies.",
+      "sourceCitation": "Income-tax Act, 2025, s. 393(1); Union Budget 2025; Notes Sec. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "194c",
+        "194j",
+        "printing-job",
+        "threshold"
+      ],
+      "highYield": true,
+      "revisionTip": "Advocate/Doctor/CA ≤ ₹50,000/yr → NO TDS! Custom printing job = work contract (194C)."
+    },
+    {
+      "id": "taxgst-63",
+      "number": 63,
+      "category": "management-finance",
+      "subtopic": "TDS Deposit Due Dates (Rule 218)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 218 of the Income-tax Rules, 2026, what are the due dates for depositing Income-tax TDS deducted during (a) April–February and (b) March respectively (when paid via challan)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10th of next month; 31 May for March"
+        },
+        {
+          "id": "B",
+          "text": "7th of next month; 30 April for March"
+        },
+        {
+          "id": "C",
+          "text": "7th of next month; 7 April for March"
+        },
+        {
+          "id": "D",
+          "text": "15th of next month; 30 April for March"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Income-tax TDS deducted during April to February must be deposited by the 7th of the succeeding month. For the month of March, the deadline is extended to 30 April (for non-government/challan deposits).",
+      "wrongOptionsNote": "(A) 10th is the GST TDS due date (GSTR-7), and 31 May is the Q4 TDS statement due date. (C) March deposit is 30 April, not 7 April. (D) 15th applies to Form 137 monthly book-adjustment statement (April–February).",
+      "sourceCitation": "Income-tax Rules, 2026, Rule 218; Unit V Ch. 9 Study Notes, Sec. 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "due-date",
+        "rule-218",
+        "tds-deposit"
+      ],
+      "highYield": true,
+      "revisionTip": "IT TDS Deposit: 7th of next month | March = 30 April (GST TDS = 10th!)."
+    },
+    {
+      "id": "taxgst-64",
+      "number": 64,
+      "category": "management-finance",
+      "subtopic": "Government Office Book Adjustment",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "When a Central Government office deducts Income-tax TDS and remits it WITHOUT an income-tax challan (through book adjustment), when must the tax be credited to the Central Government, and by when must the Account Officer (PAO/TO/CDDO) file Form 137 (old Form 24G)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Credited on the same day the tax is paid; Form 137 filed within 15 days from the end of the month (30 April for March)"
+        },
+        {
+          "id": "B",
+          "text": "Credited by the 7th of the next month; Form 137 filed quarterly"
+        },
+        {
+          "id": "C",
+          "text": "Credited within 30 days of deduction; Form 137 filed annually by 15 June"
+        },
+        {
+          "id": "D",
+          "text": "Credited on the 10th of the next month; Form 137 filed by 31 May"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under Rule 218 of the Income-tax Rules, 2026, where a government office pays tax by book adjustment (no challan), the credit to the Central Government occurs on the SAME DAY the tax is paid. The PAO/TO/CDDO files monthly Form 137 (old 24G) within 15 days from the end of the relevant month (and by 30 April for March) to generate the Book Identification Number (BIN).",
+      "wrongOptionsNote": "(B) Applies the challan deadline (7th) and confuses Form 137 (monthly) with Forms 138/140 (quarterly). (C) and (D) misstate both the credit timing and filing periodicity.",
+      "sourceCitation": "Income-tax Rules, 2026, Rule 218; Form 137; Notes Sec. 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "book-adjustment",
+        "form-137",
+        "same-day-credit"
+      ],
+      "highYield": true,
+      "revisionTip": "Govt Book Adjustment: Same-day credit; Form 137 monthly (15 days after month-end; March → 30 Apr)."
+    },
+    {
+      "id": "taxgst-65",
+      "number": 65,
+      "category": "management-finance",
+      "subtopic": "Quarterly TDS Statement Due Dates",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which set lists the correct statutory due dates for filing Q1, Q2, Q3, and Q4 quarterly TDS statements (Forms 138 and 140)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 July, 15 October, 15 January, 15 April"
+        },
+        {
+          "id": "B",
+          "text": "30 June, 30 September, 31 December, 31 March"
+        },
+        {
+          "id": "C",
+          "text": "15 August, 15 November, 15 February, 15 June"
+        },
+        {
+          "id": "D",
+          "text": "31 July, 31 October, 31 January, 31 May"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Quarterly TDS statements (Form 138 for salary; Form 140 for non-salary residents) are due on 31 July (Q1: Apr–Jun), 31 October (Q2: Jul–Sep), 31 January (Q3: Oct–Dec), and 31 May (Q4: Jan–Mar — giving an extra month after financial year-end).",
+      "wrongOptionsNote": "(A) Confuses TDS statement dates with advance-tax/other mid-month dates. (B) Those are the quarter-end dates themselves, not filing deadlines. (C) Those are the Form 131 (old 16A) non-salary TDS certificate due dates (15 days after statement due date).",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "quarterly-statements",
+        "due-dates",
+        "form-138",
+        "form-140"
+      ],
+      "highYield": true,
+      "revisionTip": "Statements (138/140): 31 Jul · 31 Oct · 31 Jan · 31 May (+15 days for Form 131!)."
+    },
+    {
+      "id": "taxgst-66",
+      "number": 66,
+      "category": "management-finance",
+      "subtopic": "TDS Certificate Due Dates (Form 130 & 131)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which statement correctly gives the issuance frequency and statutory due date for Form 130 (old Form 16) and Form 131 (old Form 16A)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Form 130 quarterly by 15th; Form 131 annually by 31 May"
+        },
+        {
+          "id": "B",
+          "text": "Form 130 annually by 15 June; Form 131 quarterly within 15 days of statement due date (15 Aug, 15 Nov, 15 Feb, 15 June)"
+        },
+        {
+          "id": "C",
+          "text": "Both issued annually by 31 July"
+        },
+        {
+          "id": "D",
+          "text": "Form 130 annually by 30 April; Form 131 within 5 days of deposit"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Form 130 (salary TDS certificate, replacing Form 16) is issued once a year by 15 June following the Tax Year. Form 131 (non-salary TDS certificate, replacing Form 16A) is issued quarterly within 15 days from the due date of filing Form 140 — i.e., 15 August, 15 November, 15 February, and 15 June.",
+      "wrongOptionsNote": "(A) Reverses the issuance frequencies of Form 130 and Form 131. (C) 31 July is the Q1 statement and ITR deadline, not TDS certificate deadline. (D) 30 April is March deposit date, and 5 days was the original GST GSTR-7A reference.",
+      "sourceCitation": "Income-tax Rules, 2026; Unit V Ch. 9 Study Notes, Sec. 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "form-130",
+        "form-131",
+        "due-dates"
+      ],
+      "highYield": true,
+      "revisionTip": "Form 130 = Annual (15 June) | Form 131 = Quarterly (15 Aug, 15 Nov, 15 Feb, 15 June)."
+    },
+    {
+      "id": "taxgst-67",
+      "number": 67,
+      "category": "management-finance",
+      "subtopic": "Late Statement Fee (Section 427 / Old 234E)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A school’s total non-salary TDS deductible in Q2 of TY 2026-27 was ₹4,000, and Form 140 (due 31 October) was filed 30 days late on 30 November. Under Section 427 (old Section 234E), what is the late-filing fee payable?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹6,000"
+        },
+        {
+          "id": "B",
+          "text": "₹3,000"
+        },
+        {
+          "id": "C",
+          "text": "₹4,000"
+        },
+        {
+          "id": "D",
+          "text": "₹10,000"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 427 of the Income-tax Act, 2025 (legacy Section 234E) levies a mandatory late fee of ₹200 per day for delayed filing of quarterly TDS/TCS statements, strictly capped at the amount of TDS deductible/collectible for that quarter. Here, 30 days × ₹200 = ₹6,000, which is capped at the TDS amount of ₹4,000.",
+      "wrongOptionsNote": "(A) Forgets the statutory cap equal to the TDS amount. (B) Uses ₹100/day (the old GST GSTR-7 statutory figure), not ₹200/day. (D) ₹10,000 is the minimum penalty under Section 461 (old 271H), not the Section 427 late fee.",
+      "sourceCitation": "Income-tax Act, 2025, s. 427 (old s. 234E); calculation verified",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "section-427",
+        "234e",
+        "late-fee"
+      ],
+      "highYield": true,
+      "revisionTip": "Late TDS Statement Fee (Sec 427 / 234E) = ₹200/day, CAPPED at TDS amount!"
+    },
+    {
+      "id": "taxgst-68",
+      "number": 68,
+      "category": "management-finance",
+      "subtopic": "TDS Interest (Section 398 / Old 201(1A))",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 398 (legacy Section 201(1A)), what simple interest rates apply (per month or part of a month) when TDS is (i) NOT deducted, and (ii) deducted but NOT deposited in time?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) 1.5% per month; (ii) 1% per month"
+        },
+        {
+          "id": "B",
+          "text": "(i) 1% per month; (ii) 1.5% per month"
+        },
+        {
+          "id": "C",
+          "text": "(i) 18% per annum; (ii) 24% per annum"
+        },
+        {
+          "id": "D",
+          "text": "(i) 2% per month; (ii) 3% per month"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Failure to deduct TDS carries 1% interest per month or part of a month from the date tax was deductible to the actual date of deduction. Deducting TDS but holding back Government money (delayed deposit) is treated more strictly at 1.5% per month or part of a month from the date of deduction to the actual date of deposit.",
+      "wrongOptionsNote": "(A) Reverses the two rates — retaining already-deducted tax attracts the steeper 1.5% rate. (C) 18% p.a. is GST delayed-deposit interest (1.5% × 12 = 18% p.a., but Income-tax counts month or part of month, not daily). (D) Incorrect rates.",
+      "sourceCitation": "Income-tax Act, 2025, s. 398 (old s. 201(1A)); Notes Sec. 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "interest",
+        "section-398",
+        "201-1a"
+      ],
+      "highYield": true,
+      "revisionTip": "Interest (201(1A)/398): 1%/mo (not deducted) vs 1.5%/mo (deducted, not deposited)."
+    },
+    {
+      "id": "taxgst-69",
+      "number": 69,
+      "category": "management-finance",
+      "subtopic": "TDS Interest Calculation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A DDO deducts ₹20,000 TDS on 1 June 2026 but deposits it with the Government on 10 August 2026 (instead of 7 July 2026). How much interest is payable under Section 398 (old Section 201(1A))?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹900 (3 months or part × 1.5% × ₹20,000)"
+        },
+        {
+          "id": "B",
+          "text": "₹600 (2 months × 1.5% × ₹20,000)"
+        },
+        {
+          "id": "C",
+          "text": "₹300 (1 month × 1.5% × ₹20,000)"
+        },
+        {
+          "id": "D",
+          "text": "₹400 (2 months × 1% × ₹20,000)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Interest for late deposit after deduction runs from the DATE OF DEDUCTION (NOT the due date!) to the date of actual deposit, counting every month or part of a month: June (full month) + July (full month) + 1–10 August (part of a month = 1 month) = 3 months. Interest = 3 × 1.5% × ₹20,000 = ₹900.",
+      "wrongOptionsNote": "(B) Counts only from the 7 July due date (2 months) instead of from the 1 June deduction date — classic trap! (C) Counts only 1 month. (D) Uses the 1% non-deduction rate and wrong month count.",
+      "sourceCitation": "Income-tax Act, 2025, s. 398 (old s. 201(1A)); calculation verified",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "interest",
+        "late-deposit-trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Trap: Late-deposit 1.5% runs from DATE OF DEDUCTION (not 7th due date!), counting part month as full!"
+    },
+    {
+      "id": "taxgst-70",
+      "number": 70,
+      "category": "management-finance",
+      "subtopic": "Penalty for Non-Filing (Sec 461 / Old 271H)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What is the penalty range under Section 461 of the Income-tax Act, 2025 (legacy Section 271H) for failing to furnish a TDS/TCS statement within one year of the due date or furnishing incorrect information, over and above the Section 427 late fee?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹200 per day without cap"
+        },
+        {
+          "id": "B",
+          "text": "₹1,000 to ₹10,000"
+        },
+        {
+          "id": "C",
+          "text": "₹10,000 to ₹1,00,000"
+        },
+        {
+          "id": "D",
+          "text": "Equal to twice the tax amount"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 461 of the Income-tax Act, 2025 (replacing legacy Section 271H) prescribes a penalty between ₹10,000 and ₹1,00,000 for failure to file TDS/TCS statements or furnishing incorrect details. However, no penalty is levied if the deductor deposits the TDS, pays late fee/interest, and files the statement within 1 year of the due date.",
+      "wrongOptionsNote": "(A) Section 427 fee is ₹200/day AND is capped at TDS. (B) Incorrect statutory floor/ceiling. (D) Confuses statement penalty with assessment/misreporting penalties.",
+      "sourceCitation": "Income-tax Act, 2025, s. 461 (old s. 271H); Notes Sec. 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "penalty",
+        "section-461",
+        "271h"
+      ],
+      "highYield": true,
+      "revisionTip": "Late fee (427/234E): ₹200/day capped at TDS | Penalty (461/271H): ₹10k–₹1L (safe if filed ≤1 yr after paying dues)."
+    },
+    {
+      "id": "taxgst-71",
+      "number": 71,
+      "category": "management-finance",
+      "subtopic": "Processing & Compliance Distinctions",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): A DDO who pays the ₹200/day late fee under Section 427 (old Section 234E) for filing Form 138 late is NOT absolved from paying interest under Section 398 (old Section 201(1A)) if the tax deposit itself was delayed.\nReason (R): Late-filing fee is a statutory charge for delayed reporting, whereas interest compensates the Government for delayed receipt of tax revenue.\nChoose the correct option:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Both A and R are true, and R directly explains why fee and interest operate independently. Late fee (Sec 427) penalises late submission of the statement (Forms 138/140), interest (Sec 398) compensates the time value of money for late deduction/deposit, and penalty (Sec 461) applies to severe non-filing or incorrect filing.",
+      "wrongOptionsNote": "(A) R precisely explains the distinct legal character of fee versus interest. (C) Interest is strictly compensatory, not waived by paying a filing fee. (D) Fee and interest are cumulative, not mutually exclusive.",
+      "sourceCitation": "Income-tax Act, 2025, ss. 398, 427, 461; Notes Sec. 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "late-fee",
+        "interest"
+      ],
+      "highYield": true,
+      "revisionTip": "Three separate levers: Interest (398/201(1A)) + Late Fee (427/234E) + Penalty (461/271H)."
+    },
+    {
+      "id": "taxgst-72",
+      "number": 72,
+      "category": "management-finance",
+      "subtopic": "GST Architecture & Statutes",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which components of GST are levied on (a) an intra-State supply within a State and (b) an inter-State supply between two different States?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(a) IGST only; (b) CGST + SGST"
+        },
+        {
+          "id": "B",
+          "text": "(a) CGST + IGST; (b) SGST only"
+        },
+        {
+          "id": "C",
+          "text": "(a) SGST only; (b) CGST only"
+        },
+        {
+          "id": "D",
+          "text": "(a) CGST + SGST (or UTGST in applicable UTs); (b) IGST"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "India’s dual GST levies Central GST (CGST) + State GST (SGST) — or Union Territory GST (UTGST) in UTs without legislature — equally on intra-State supplies, and Integrated GST (IGST) on inter-State supplies and imports. Rates and exemptions are recommended by the GST Council.",
+      "wrongOptionsNote": "(A) Reverses intra-State and inter-State taxes. (B) and (C) invent invalid combinations.",
+      "sourceCitation": "CGST/IGST/UTGST Acts, 2017; Notes Sec. 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gst-basics",
+        "cgst",
+        "sgst",
+        "igst"
+      ],
+      "highYield": true,
+      "revisionTip": "Intra-State = CGST + SGST/UTGST (split 50:50) | Inter-State = IGST."
+    },
+    {
+      "id": "taxgst-73",
+      "number": 73,
+      "category": "management-finance",
+      "subtopic": "GST 2.0 Rate Rationalisation (2025)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Following the 56th GST Council meeting (3 September 2025), \"GST 2.0\" rate rationalisation took effect on 22 September 2025. What is the new simplified GST rate structure?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two main slabs of 5% and 18%, a special 40% slab for specified luxury/demerit goods, plus Nil/exempt for essentials"
+        },
+        {
+          "id": "B",
+          "text": "Four main slabs of 5%, 12%, 18%, and 28% plus 3% cess"
+        },
+        {
+          "id": "C",
+          "text": "A single uniform 15% GST rate for all goods and services"
+        },
+        {
+          "id": "D",
+          "text": "0%, 12%, and 28% only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Effective 22 September 2025 (56th GST Council recommendations), GST 2.0 removed the intermediate 12% and peak 28% slabs for most goods/services, establishing a streamlined two-tier main structure of 5% (merit) and 18% (standard), alongside a 40% demerit/luxury slab and Nil/exempt for essentials.",
+      "wrongOptionsNote": "(B) Reflects the pre-22 September 2025 legacy four-slab structure. (C) No single flat rate exists. (D) Eliminated slabs were 12% and 28%, not 5% and 18%.",
+      "sourceCitation": "56th GST Council (03.09.2025); CBIC Notification effective 22.09.2025; Notes Sec. 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gst-2-0",
+        "56th-gst-council",
+        "22-sep-2025"
+      ],
+      "highYield": true,
+      "revisionTip": "GST 2.0 (22 Sep 2025): Nil + 5% (merit) + 18% (standard) + 40% (luxury/demerit)."
+    },
+    {
+      "id": "taxgst-74",
+      "number": 74,
+      "category": "management-finance",
+      "subtopic": "Exempt Supplies & ITC Restriction",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): In a school’s annual budget estimates, any GST legitimately paid on taxable purchases (like laptops, air conditioners, or ballpoint pens) must be booked as direct expenditure rather than claimed back as Input Tax Credit (ITC).\nReason (R): Because a school’s core educational output services are exempt from GST, ITC is generally NOT available on inputs used for making exempt supplies.\nChoose the correct option:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Both A and R are true, and R explains A. Under Section 17(2) of the CGST Act, ITC cannot be availed on goods or services used exclusively for supplying exempt services. Since school education is exempt under Entry 66(a), any GST paid on purchases becomes a real cost to the school budget (unlike zero-rated exports where ITC is refundable).",
+      "wrongOptionsNote": "(A) R directly explains why GST becomes a budget cost. (C) Schools definitely cannot claim ITC for exempt tuition/education supplies. (D) Zero ITC applies precisely because supplies are exempt, not nil-taxed exports.",
+      "sourceCitation": "CGST Act, 2017, s. 17(2); Notes Sec. 9, 10 & 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "itc",
+        "exempt-supplies",
+        "budgeting"
+      ],
+      "highYield": true,
+      "revisionTip": "No ITC on exempt supplies → Every rupee of GST paid by school is final budget expenditure!"
+    },
+    {
+      "id": "taxgst-75",
+      "number": 75,
+      "category": "management-finance",
+      "subtopic": "GST Registration Thresholds",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What are the standard aggregate annual turnover thresholds for GST registration in India for exclusive suppliers of (a) services and (b) goods (outside special-category States), and what is the rule for exempt-only suppliers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(a) ₹40 lakh; (b) ₹20 lakh; exempt-only suppliers must still register"
+        },
+        {
+          "id": "B",
+          "text": "(a) ₹10 lakh; (b) ₹20 lakh; exempt-only suppliers must file nil returns"
+        },
+        {
+          "id": "C",
+          "text": "(a) ₹50 lakh; (b) ₹1 crore; all government schools must obtain regular GSTIN"
+        },
+        {
+          "id": "D",
+          "text": "(a) ₹20 lakh (₹10 lakh in special-category States); (b) ₹40 lakh; persons engaged exclusively in exempt supplies need not register"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Standard GST registration thresholds are ₹20 lakh for service suppliers (₹10 lakh in specified special-category States) and ₹40 lakh for exclusive suppliers of goods (subject to State opt-in/exceptions). Under Section 23 of the CGST Act, persons supplying exclusively exempt or non-taxable goods/services need NOT register (though government offices may need separate TDS registration under Section 51).",
+      "wrongOptionsNote": "(A) Reverses goods and services thresholds and wrongly requires registration for exempt-only entities. (B) ₹10 lakh applies to special-category States, not standard States. (C) Thresholds are far lower than ₹50L/₹1Cr.",
+      "sourceCitation": "CGST Act, 2017, ss. 22–23; Notes Sec. 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gst-registration",
+        "threshold",
+        "section-23"
+      ],
+      "highYield": true,
+      "revisionTip": "Services: ₹20L (₹10L special) | Goods: ₹40L | Exempt-only: No regular registration."
+    },
+    {
+      "id": "taxgst-76",
+      "number": 76,
+      "category": "management-finance",
+      "subtopic": "Exempt Goods Notification (10/2025)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which CBIC rate notification — effective 22 September 2025 — superseded Notification No. 2/2017-Central Tax (Rate) to consolidate the list of GST-exempt goods (including printed textbooks and exercise books)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Notification No. 12/2017-Central Tax (Rate)"
+        },
+        {
+          "id": "B",
+          "text": "Notification No. 10/2025-Central Tax (Rate)"
+        },
+        {
+          "id": "C",
+          "text": "Notification No. 08/2024-Central Tax (Rate)"
+        },
+        {
+          "id": "D",
+          "text": "Notification No. 23/2024-Central Tax"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Notification No. 10/2025-Central Tax (Rate) (dated 17 September 2025, effective 22 September 2025) superseded Notification No. 2/2017-CT(R) as the master exempt-goods schedule under GST 2.0. Keep goods and services notifications strictly separate!",
+      "wrongOptionsNote": "(A) Notification No. 12/2017-CT(R) governs exempt SERVICES (including Entry 66 for education). (C) Notification No. 08/2024-CT(R) inserted Entry 66A for government-school affiliation services. (D) Notification No. 23/2024-CT rationalised late fees for GSTR-7.",
+      "sourceCitation": "Notification No. 10/2025-CT(R) dated 17.09.2025; Notes Part C Q16",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "notification-10-2025",
+        "exempt-goods",
+        "gst-2-0"
+      ],
+      "highYield": true,
+      "revisionTip": "Services = Notif 12/2017-CT(R) | Goods = old Notif 2/2017 → new Notif 10/2025-CT(R)!"
+    },
+    {
+      "id": "taxgst-77",
+      "number": 77,
+      "category": "management-finance",
+      "subtopic": "GST 2.0 School Stationery Rates",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which of the following school items moved to the Nil (0% GST) exempt category under GST 2.0 effective 22 September 2025?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ballpoint pens and school bags"
+        },
+        {
+          "id": "B",
+          "text": "Desktop monitors and laptops"
+        },
+        {
+          "id": "C",
+          "text": "Exercise books, graph books, laboratory notebooks (HSN 4820), pencils, erasers, sharpeners, and printed maps/globes"
+        },
+        {
+          "id": "D",
+          "text": "Office registers, personal diaries, and file covers"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "GST 2.0 (22 Sep 2025) slashed GST to Nil (0%) on student essentials: exercise books, graph books, lab notebooks & notebooks (from 12% → Nil); pencils, crayons, pastels, sharpeners & printed maps/atlases/globes (from 12% → Nil); and erasers (from 5% → Nil). Printed textbooks including Braille books (HSN 4901) were already Nil.",
+      "wrongOptionsNote": "(A) Ballpoint pens and school bags remain taxable (18% general stationery/bag schedule). (B) Monitors/TVs were cut from 28% to 18%, not Nil. (D) Non-notebook stationery items like office registers and diaries remain taxable at 18%.",
+      "sourceCitation": "Notification No. 10/2025-CT(R); 56th GST Council; Notes Sec. 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gst-2-0",
+        "stationery",
+        "exercise-books",
+        "nil-rated"
+      ],
+      "highYield": true,
+      "revisionTip": "Nil from 22 Sep 2025: Exercise/graph/lab notebooks, pencils, erasers, sharpeners, maps/globes!"
+    },
+    {
+      "id": "taxgst-78",
+      "number": 78,
+      "category": "management-finance",
+      "subtopic": "GST 2.0 Stationery Rate Nuances",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "With reference to HSN codes and GST 2.0 rates (effective 22 September 2025) relevant to school procurement, consider the following statements:\n1. Printed textbooks, including Braille books (HSN 4901), continue to attract Nil GST.\n2. Mathematical boxes, geometry boxes, and colour boxes were reduced from 12% to 5% GST.\n3. Uncoated paper (HSN 4802) enjoys Nil GST regardless of end use — whether for office photocopying or exercise-book manufacturing.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 are correct. Printed books including Braille books (HSN 4901) remain exempt, and geometry/math/colour boxes were reduced from 12% to 5%. Statement 3 is WRONG because under Notification No. 10/2025-CT(R), the Nil rate on uncoated paper (HSN 4802) is an END-USE exemption strictly for manufacturing exercise books/notebooks — general writing/printing/photocopy paper attracts 18% GST.",
+      "wrongOptionsNote": "(B), (C), and (D) incorrectly claim the paper exemption applies unconditionally to office printing paper.",
+      "sourceCitation": "Notification Nos. 9/2025 & 10/2025-CT(R); 56th GST Council",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "hsn-4901",
+        "hsn-4802",
+        "geometry-box",
+        "gst-2-0"
+      ],
+      "highYield": false,
+      "revisionTip": "Books (4901) = Nil | Geometry boxes = 5% | Paper (4802) = Nil ONLY for notebook manufacturing (18% general)."
+    },
+    {
+      "id": "taxgst-79",
+      "number": 79,
+      "category": "management-finance",
+      "subtopic": "GST 2.0 Electronics Rates",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under GST 2.0 effective 22 September 2025, air conditioners (ACs), televisions (TVs), and computer monitors purchased for school smart classrooms were reduced from 28% to which GST slab?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nil"
+        },
+        {
+          "id": "B",
+          "text": "5%"
+        },
+        {
+          "id": "C",
+          "text": "12%"
+        },
+        {
+          "id": "D",
+          "text": "18%"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "As part of eliminating the 28% slab for mainstream consumer durables, GST on air conditioners, televisions, and monitors was lowered from 28% to the standard 18% slab effective 22 September 2025.",
+      "wrongOptionsNote": "(A) and (B) apply to essentials/merit items, not ACs or TVs. (C) The 12% slab was largely abolished under GST 2.0.",
+      "sourceCitation": "56th GST Council; Unit V Ch. 9 Study Notes, Sec. 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gst-2-0",
+        "ac-tv-monitors",
+        "18-percent"
+      ],
+      "highYield": true,
+      "revisionTip": "ACs, TVs & Monitors: 28% → 18% w.e.f. 22 Sep 2025."
+    },
+    {
+      "id": "taxgst-80",
+      "number": 80,
+      "category": "management-finance",
+      "subtopic": "GST 2.0 Procurement Budget Calculation",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Kendriya Vidyalaya installs 5 air conditioners in its computer lab at a base (taxable) price of ₹40,000 each (total taxable value ₹2,00,000). Comparing the pre-22 September 2025 rate (28%) with GST 2.0 (18%), how much total GST expenditure does the school budget save (given no ITC is available)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹10,000"
+        },
+        {
+          "id": "B",
+          "text": "₹20,000"
+        },
+        {
+          "id": "C",
+          "text": "₹36,000"
+        },
+        {
+          "id": "D",
+          "text": "₹56,000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "At 28% (old rate): GST = 28% × ₹2,00,000 = ₹56,000. At 18% (GST 2.0): GST = 18% × ₹2,00,000 = ₹36,000. Direct budget saving = ₹56,000 − ₹36,000 = ₹20,000 (10% of ₹2,00,000). Because school supplies are exempt, every rupee of GST saved reduces actual expenditure.",
+      "wrongOptionsNote": "(A) Calculates 10% on ₹1 lakh instead of ₹2 lakh. (C) States the new GST payable (₹36,000), not the saving. (D) States the old GST payable (₹56,000).",
+      "sourceCitation": "56th GST Council; GST 2.0; calculation verified",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "gst-2-0",
+        "budget-saving"
+      ],
+      "highYield": true,
+      "revisionTip": "Rate drop 28% → 18% saves 10% of base value directly in non-ITC school budgets."
+    },
+    {
+      "id": "taxgst-81",
+      "number": 81,
+      "category": "management-finance",
+      "subtopic": "Entry 66 Notification 12/2017-CT(R)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Services provided by an educational institution to its students, faculty, and staff are exempt from GST under which specific entry and notification?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Entry 66 of Notification No. 2/2017-Central Tax (Rate)"
+        },
+        {
+          "id": "B",
+          "text": "Entry 12 of Notification No. 11/2017-Central Tax (Rate)"
+        },
+        {
+          "id": "C",
+          "text": "Entry 66 of Notification No. 12/2017-Central Tax (Rate)"
+        },
+        {
+          "id": "D",
+          "text": "Entry 66A of Notification No. 10/2025-Central Tax (Rate)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Entry 66 of Notification No. 12/2017-Central Tax (Rate) dated 28 June 2017 (Heading 9992) is the foundational GST exemption notification for educational SERVICES — covering both outward services by institutions (66(a)) and specified inward services to institutions (66(b)).",
+      "wrongOptionsNote": "(A) Notification 2/2017-CT(R) (now superseded by 10/2025-CT(R)) covers exempt GOODS, not services. (B) Notification 11/2017-CT(R) sets taxable service rates. (D) Notification 10/2025 covers goods, while Entry 66A is in Notification 12/2017.",
+      "sourceCitation": "Notification No. 12/2017-CT(R), Entry 66; Notes Sec. 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "entry-66",
+        "notification-12-2017",
+        "gst-exemption"
+      ],
+      "highYield": true,
+      "revisionTip": "Services Exemption = Entry 66, Notif 12/2017-CT(R) (12 = Services; 2/10 = Goods!)."
+    },
+    {
+      "id": "taxgst-82",
+      "number": 82,
+      "category": "management-finance",
+      "subtopic": "Entry 66(a) Outward Services",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which of the following outward supplies by a school qualifies for GST exemption under Entry 66(a) of Notification No. 12/2017-CT(R)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuition fees, admission fees, examination fees, and composite hostel/transport charges provided to the school’s own students, faculty, and staff"
+        },
+        {
+          "id": "B",
+          "text": "Letting out the school auditorium to a commercial event company on Sunday"
+        },
+        {
+          "id": "C",
+          "text": "Commercial weekend coaching classes open to outside students for a separate fee"
+        },
+        {
+          "id": "D",
+          "text": "Renting the school playground to a private cricket academy"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Entry 66(a) exempts services provided BY an educational institution strictly TO its own students, faculty, and staff — covering tuition, admission, exam fees, and education-linked facilities like hostel/boarding or transport bundled as a composite supply.",
+      "wrongOptionsNote": "(B), (C), and (D) are supplies to outsiders or commercial coaching outside Entry 66(a), and attract 18% GST if the registration threshold is crossed.",
+      "sourceCitation": "Notification No. 12/2017-CT(R), Entry 66(a); Notes Sec. 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "entry-66a",
+        "outward-supply",
+        "composite-supply"
+      ],
+      "highYield": true,
+      "revisionTip": "66(a) = School → Own students/faculty/staff (Nil); School → Outsiders (18% taxable!)."
+    },
+    {
+      "id": "taxgst-83",
+      "number": 83,
+      "category": "management-finance",
+      "subtopic": "Entry 66(b)(i)–(iii) Inward Services",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A private security agency and a housekeeping contractor supply services INSIDE an educational institution. Under Entry 66(b)(i)–(iii), for which category of institutions are transport, catering, security, cleaning, and housekeeping input services exempt from GST?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All educational institutions including universities, IITs, and degree colleges"
+        },
+        {
+          "id": "B",
+          "text": "Only Government schools (private unaided schools pay 18%)"
+        },
+        {
+          "id": "C",
+          "text": "Only residential boarding schools"
+        },
+        {
+          "id": "D",
+          "text": "Institutions providing pre-school education and education up to higher secondary school (Class XII) or equivalent"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "By the proviso to Entry 66(b), sub-items (i) transportation of students/faculty/staff, (ii) catering including mid-day meals, and (iii) security/cleaning/housekeeping performed in the institution are exempt ONLY for pre-schools and schools up to higher secondary (Class XII) — whether government or recognised private schools. Colleges and universities pay 18% GST on these three categories.",
+      "wrongOptionsNote": "(A) Colleges and universities are excluded from sub-items (i)–(iii). (B) Unlike Entry 66A (affiliation), Entry 66(b) covers both government and recognised private schools up to Class XII. (C) Covers day schools as well as residential schools.",
+      "sourceCitation": "Notification No. 12/2017-CT(R), Entry 66(b) proviso; Notes Sec. 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "entry-66b",
+        "security-housekeeping",
+        "higher-secondary"
+      ],
+      "highYield": true,
+      "revisionTip": "66(b)(i)-(iii): Pre-school to Class XII ONLY (both Govt & Private); Colleges pay 18%!"
+    },
+    {
+      "id": "taxgst-84",
+      "number": 84,
+      "category": "management-finance",
+      "subtopic": "Entry 66(b)(iv) Higher Education Nuance",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Following Notification No. 2/2018-Central Tax (Rate) dated 25 January 2018, how does Entry 66(b)(iv) — services relating to ADMISSION to, or CONDUCT OF EXAMINATION by, an educational institution — apply to colleges and universities?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is taxable at 18% for colleges and universities, just like security and catering"
+        },
+        {
+          "id": "B",
+          "text": "It is exempt from GST for colleges and universities as well, because the higher-secondary restriction applies only to sub-items (i), (ii), and (iii)"
+        },
+        {
+          "id": "C",
+          "text": "It is exempt only for universities with 51%+ government funding"
+        },
+        {
+          "id": "D",
+          "text": "It was completely deleted under GST 2.0 on 22 September 2025"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Important statutory nuance: Notification No. 2/2018-CT(R) amended the proviso to Entry 66(b) so that the \"up to higher secondary school\" restriction applies ONLY to sub-items (i) transport, (ii) catering, and (iii) security/cleaning/housekeeping. Consequently, sub-item (iv) — admission and examination-conduct input services (printing question papers, online exam hosting, evaluation) — IS exempt for colleges and universities too! (Note: simplified summaries sometimes lump (iv) with (i)–(iii).)",
+      "wrongOptionsNote": "(A) Overstates the proviso restriction by ignoring the 2018 amendment. (C) Funding share is irrelevant under Entry 66(b)(iv). (D) Entry 66(b)(iv) remains fully in force under GST 2.0.",
+      "sourceCitation": "Notification No. 12/2017-CT(R) as amended by Notif. No. 2/2018-CT(R)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "entry-66b-iv",
+        "examinations",
+        "colleges",
+        "statutory-nuance"
+      ],
+      "highYield": true,
+      "revisionTip": "Statutory precision: 66(b)(i)–(iii) = Schools up to XII only; 66(b)(iv) Admission/Exam = ALL education incl. universities!"
+    },
+    {
+      "id": "taxgst-85",
+      "number": 85,
+      "category": "management-finance",
+      "subtopic": "Mid-Day Meal GST Exemption",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "As clarified by the 43rd GST Council meeting (28 May 2021) and CBIC Circular No. 149/05/2021-GST (17 June 2021), catering services supplied to schools — including mid-day meals (PM POSHAN) — are exempt from GST:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Irrespective of whether funded by government grants or corporate (CSR) donations"
+        },
+        {
+          "id": "B",
+          "text": "Only when funded 100% directly from the Consolidated Fund of India"
+        },
+        {
+          "id": "C",
+          "text": "Only when prepared inside the school kitchen by government cooks"
+        },
+        {
+          "id": "D",
+          "text": "Only up to ₹5 lakh annual contract value"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The 43rd GST Council (28.05.2021) and CBIC Circular No. 149/05/2021-GST (17.06.2021) clarified that serving food including mid-day meals to educational institutions (pre-school to higher secondary) and Anganwadis under Entry 66(b)(ii) is exempt from GST regardless of funding source — government grants OR corporate CSR donations.",
+      "wrongOptionsNote": "(B) Expressly rejected by the 43rd GST Council clarification. (C) Outsourced central-kitchen NGOs/caterers supplying schools are covered. (D) No ₹5 lakh monetary cap exists.",
+      "sourceCitation": "43rd GST Council (28.05.2021); CBIC Circular No. 149/05/2021-GST; Notes Sec. 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "mid-day-meal",
+        "43rd-gst-council",
+        "csr-donation"
+      ],
+      "highYield": true,
+      "revisionTip": "Mid-day meal / school catering = Exempt regardless of funding (Govt grant OR CSR donation)."
+    },
+    {
+      "id": "taxgst-86",
+      "number": 86,
+      "category": "management-finance",
+      "subtopic": "Entry 66A (Affiliation Services)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Entry 66A — inserted into Notification No. 12/2017-CT(R) by Notification No. 08/2024-Central Tax (Rate) effective 10 October 2024 — grants Nil GST to affiliation services provided by Central/State Educational Boards to which category of schools?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All CBSE and ICSE affiliated schools, both government and private unaided"
+        },
+        {
+          "id": "B",
+          "text": "Private international schools only"
+        },
+        {
+          "id": "C",
+          "text": "Schools established, owned, or controlled by the Central/State Government, UT, local authority, Governmental authority, or Government entity"
+        },
+        {
+          "id": "D",
+          "text": "Private coaching institutes seeking board recognition"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Notification No. 08/2024-CT(R) (dated 8 October 2024, effective 10 October 2024) inserted Entry 66A (Heading 9992), exempting board affiliation services provided to Government, UT, local-authority, Governmental-authority, or Government-entity schools. Private unaided schools remain outside Entry 66A.",
+      "wrongOptionsNote": "(A) Private unaided schools are NOT covered by Entry 66A. (B) International/private schools pay GST on board affiliation fees. (D) Coaching institutes are commercial and fully taxable.",
+      "sourceCitation": "Notification No. 08/2024-CT(R) dated 08.10.2024 (w.e.f. 10.10.2024); Notes Sec. 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "entry-66a",
+        "affiliation",
+        "govt-schools",
+        "10-oct-2024"
+      ],
+      "highYield": true,
+      "revisionTip": "Entry 66A (w.e.f. 10.10.2024) = Board Affiliation to GOVT schools = Nil (Private unaided NOT exempt!)."
+    },
+    {
+      "id": "taxgst-87",
+      "number": 87,
+      "category": "management-finance",
+      "subtopic": "Donations & Non-Supply Receipts",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "An alumnus donates ₹2,00,000 unconditionally to a government school’s library fund with no commercial advertising, naming obligation, or reciprocal supply required. What is the GST liability on this donation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18% GST as miscellaneous receipt"
+        },
+        {
+          "id": "B",
+          "text": "5% GST under merit slab"
+        },
+        {
+          "id": "C",
+          "text": "No GST, because an unconditional donation is not a \"supply\" under GST law"
+        },
+        {
+          "id": "D",
+          "text": "2% GST TDS must be paid by the school"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Voluntary, unconditional donations received by a school without consideration linked to a reciprocal taxable supply (e.g., commercial sponsorship/advertisement) do NOT constitute a \"supply\" under Section 7 of the CGST Act, and hence attract NO GST.",
+      "wrongOptionsNote": "(A) and (B) wrongly treat charitable donations as taxable supplies. (D) GST TDS applies to contractual procurement payments by deductors, not incoming donations.",
+      "sourceCitation": "CGST Act, 2017, s. 7; Unit V Ch. 9 Study Notes, Sec. 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "donations",
+        "not-a-supply",
+        "gst-basics"
+      ],
+      "highYield": false,
+      "revisionTip": "Unconditional donation to school = NOT a supply → No GST."
+    },
+    {
+      "id": "taxgst-88",
+      "number": 88,
+      "category": "management-finance",
+      "subtopic": "Taxable Outward Services by School",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A school periodically rents out its air-conditioned auditorium to external NGOs, corporates, and cultural groups for non-educational events, collecting ₹25 lakh in fees in a Tax Year. What is the correct GST position?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Taxable (18%) outside Entry 66, and registration is required since aggregate taxable turnover exceeds the ₹20 lakh service threshold"
+        },
+        {
+          "id": "B",
+          "text": "Fully exempt under Entry 66(a), because the owner is an educational institution"
+        },
+        {
+          "id": "C",
+          "text": "Exempt if less than 10 events are held per year"
+        },
+        {
+          "id": "D",
+          "text": "Always Nil-rated as a government immovable property"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Entry 66(a) covers services only to the school’s own students, faculty, and staff. Letting out an auditorium/playground to outsiders is a separate taxable commercial supply (18% GST). Because ₹25 lakh exceeds the ₹20 lakh service registration threshold (₹10 lakh in special-category States), GST registration and tax collection apply.",
+      "wrongOptionsNote": "(B) Exemption depends on nature and recipient of the supply, not merely the supplier’s institutional label. (C) No 10-event exemption exists. (D) Commercial renting of auditoriums is not Nil-rated.",
+      "sourceCitation": "Notification No. 12/2017-CT(R), Entry 66(a); CGST Act s. 22; Notes Sec. 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "auditorium-rent",
+        "entry-66a",
+        "taxable-supply"
+      ],
+      "highYield": true,
+      "revisionTip": "Renting hall/ground to outsiders = Taxable (18%) once registration threshold (₹20L/₹10L) is crossed."
+    },
+    {
+      "id": "taxgst-89",
+      "number": 89,
+      "category": "management-finance",
+      "subtopic": "Entry 66(b) Billing-Direction Caution",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "Why must a school Principal verify WHO is billed by an external school-bus transport or catering vendor (as flagged by an Authority for Advance Ruling reported in September 2025)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because Entry 66(b) exempts services billed directly to students, whereas bills raised to the school attract 18%"
+        },
+        {
+          "id": "B",
+          "text": "Because Entry 66(b) covers specified services supplied TO the educational institution; if a vendor bills students directly rather than the school, exemption may be denied"
+        },
+        {
+          "id": "C",
+          "text": "Because only bills addressed to the District Collector qualify for Entry 66(b)"
+        },
+        {
+          "id": "D",
+          "text": "Because inter-State vendor bills are never eligible for Entry 66(b)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Entry 66(b) specifically exempts transport/catering supplied TO the educational institution (which then provides composite transport/hostel to students under 66(a)). An AAR ruling reported in September 2025 cautioned that where private transport/catering vendors contract with and bill students directly, Entry 66(b) exemption may not apply.",
+      "wrongOptionsNote": "(A) Reverses the legal direction. (C) Bills should be in the school’s name, not the District Collector’s. (D) Inter-State vs intra-State does not destroy Entry 66(b) exemption.",
+      "sourceCitation": "Entry 66(b); AAR Sept 2025 Caution; Unit V Ch. 9 Study Notes, Sec. 10 Exam Trap",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "aar-2025",
+        "entry-66b",
+        "billing-trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Direction matters: Vendor → School (66(b) Nil); Vendor → Students directly (risk of losing 66(b)!)."
+    },
+    {
+      "id": "taxgst-90",
+      "number": 90,
+      "category": "management-finance",
+      "subtopic": "Principal Audit of Vendor GST Invoices",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "A Principal of a Government Senior Secondary School (Classes I–XII) audits four vendor invoices charging 18% GST. On which of the following invoices should the Principal QUESTION/REJECT the 18% GST charge because GST exemption applies?\n1. Security agency invoice for guards deployed inside the school premises.\n2. Housekeeping contractor invoice for daily classroom and washroom cleaning.\n3. CBSE affiliation fee invoice billed to the Government school (post-10 October 2024).\n4. Annual maintenance invoice for upgrading the school’s air conditioners.\nSelect the correct answer using the code given below:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2, 3 and 4"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3 only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Invoices 1 and 2 are exempt under Entry 66(b)(iii) (security/cleaning/housekeeping performed in schools up to higher secondary). Invoice 3 is exempt under Entry 66A (effective 10.10.2024, board affiliation to government schools). Invoice 4 (AC repair/AMC) is NOT inside Entry 66 and is properly taxable at 18%.",
+      "wrongOptionsNote": "(A) Omits Entry 66A affiliation exemption for government schools. (B) and (C) erroneously assume routine AC maintenance/AMC is exempt under Entry 66.",
+      "sourceCitation": "Notification No. 12/2017-CT(R), Entries 66(b)(iii) & 66A; Notes Sec. 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "invoice-audit",
+        "entry-66b",
+        "entry-66a",
+        "ddo-scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Audit check: Exempt (Security, Housekeeping, Transport, Catering, Govt Affiliation); Taxable (AC AMC, civil works, IT)."
+    },
+    {
+      "id": "taxgst-91",
+      "number": 91,
+      "category": "management-finance",
+      "subtopic": "GST TDS Deductors (Section 51)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which of the following entities are mandatorily required to deduct GST TDS under Section 51 of the CGST Act, 2017 (read with notified categories)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Central/State Government departments or establishments, local authorities, governmental agencies, and notified persons (e.g., PSUs, bodies with ≥51% government equity/control, and notified metal-scrap buyers)"
+        },
+        {
+          "id": "B",
+          "text": "Every private shopkeeper with turnover above ₹40 lakh"
+        },
+        {
+          "id": "C",
+          "text": "Only Ministries of the Central Government located in New Delhi"
+        },
+        {
+          "id": "D",
+          "text": "Every registered service supplier under the composition scheme"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 51 specifies Central/State Government departments or establishments, local authorities, governmental agencies, and Government-notified categories — including authorities/boards/bodies set up with ≥51% Government equity or control, government-established societies, PSUs, and (notified w.e.f. Oct 2024) registered buyers of metal scrap.",
+      "wrongOptionsNote": "(B) Ordinary private businesses do NOT deduct GST TDS (except specifically notified categories like metal scrap). (C) Extends nationwide to State/UT departments, local authorities, and PSUs. (D) Composition taxpayers are not general GST TDS deductors.",
+      "sourceCitation": "CGST Act, 2017, s. 51(1) & CBIC Notifications; Notes Sec. 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gst-tds",
+        "section-51",
+        "deductors"
+      ],
+      "highYield": true,
+      "revisionTip": "Sec 51 Deductors: Govt depts, Local authorities, Govt agencies, PSUs / ≥51% Govt control (+ metal scrap buyers)."
+    },
+    {
+      "id": "taxgst-92",
+      "number": 92,
+      "category": "management-finance",
+      "subtopic": "GST TDS Threshold Trap (₹2.5 Lakh)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A notified government establishment awards a single taxable supply contract with a base taxable value of ₹2,40,000 plus 18% GST (₹43,200), making the gross invoice value ₹2,83,200. How much GST TDS must be deducted under Section 51?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹5,664 (2% of ₹2,83,200)"
+        },
+        {
+          "id": "B",
+          "text": "₹4,800 (2% of ₹2,40,000)"
+        },
+        {
+          "id": "C",
+          "text": "₹664 (2% of the excess ₹33,200)"
+        },
+        {
+          "id": "D",
+          "text": "Nil (₹0), because the taxable value excluding GST does not exceed ₹2,50,000"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 51 expressly tests the total value of supply UNDER A CONTRACT EXCLUDING GST/cess. Here, base taxable value is ₹2,40,000, which is ≤ ₹2,50,000 — even though the GST-inclusive invoice (₹2,83,200) exceeds ₹2.5 lakh! Hence NO GST TDS is deductible.",
+      "wrongOptionsNote": "(A) Double error: checks gross value AND calculates 2% on GST itself. (B) Triggers TDS erroneously on ₹2,40,000. (C) GST TDS has no marginal excess formula.",
+      "sourceCitation": "CGST Act, 2017, s. 51(1) Explanation; Notes Sec. 12 & 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "gst-tds",
+        "threshold-trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Trap: Compare ₹2.5 lakh against TAXABLE VALUE (EXCLUDING GST), NOT gross bill!"
+    },
+    {
+      "id": "taxgst-93",
+      "number": 93,
+      "category": "management-finance",
+      "subtopic": "GST TDS Rate & Inter-State Split",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A notified government school/office in Maharashtra receives taxable laboratory furniture from a registered supplier in Gujarat (inter-State supply) under a contract of taxable value ₹3,50,000 + 18% IGST (₹63,000) = ₹4,13,000 total. What GST TDS must be deducted?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹3,500 CGST + ₹3,500 SGST"
+        },
+        {
+          "id": "B",
+          "text": "₹7,000 IGST (2% of ₹3,50,000 taxable value)"
+        },
+        {
+          "id": "C",
+          "text": "₹8,260 IGST (2% of ₹4,13,000 gross value)"
+        },
+        {
+          "id": "D",
+          "text": "₹3,500 IGST (1% of ₹3,50,000)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Because Maharashtra to Gujarat is an inter-State supply and the taxable contract value (₹3,50,000) exceeds ₹2,50,000, flat 2% IGST TDS is deducted on the taxable value EXCLUDING GST: 2% × ₹3,50,000 = ₹7,000 IGST. (Had it been intra-State, it would be 1% CGST ₹3,500 + 1% SGST ₹3,500.)",
+      "wrongOptionsNote": "(A) Applies the intra-State CGST+SGST split to an inter-State transaction. (C) Wrongly includes 18% IGST in the TDS base. (D) Halves the statutory 2% rate.",
+      "sourceCitation": "CGST Act, 2017, s. 51; IGST Act, 2017, s. 20; calculation verified",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "igst-tds",
+        "inter-state"
+      ],
+      "highYield": true,
+      "revisionTip": "GST TDS = 1% CGST + 1% SGST (intra-State) OR 2% IGST (inter-State) on taxable value ex-GST."
+    },
+    {
+      "id": "taxgst-94",
+      "number": 94,
+      "category": "management-finance",
+      "subtopic": "GST TDS Exclusions",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In which of the following contracts is GST TDS under Section 51 NOT required to be deducted?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A taxable ₹4 lakh civil renovation contract within the same State"
+        },
+        {
+          "id": "B",
+          "text": "A taxable ₹3 lakh inter-State computer supply contract"
+        },
+        {
+          "id": "C",
+          "text": "A contract for supply of diesel/petrol (goods outside GST), OR an exempt supply under Entry 66(b), OR a contract ≤ ₹2.5 lakh taxable value"
+        },
+        {
+          "id": "D",
+          "text": "A taxable ₹5 lakh contract with a private limited company"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "GST TDS under Section 51 does NOT apply when: (1) total taxable value under the contract is ≤ ₹2.5 lakh, (2) the supply itself is exempt from GST (e.g., school security/housekeeping/mid-day meal under Entry 66(b)), or (3) the items are outside GST (petrol, diesel, crude oil, natural gas, ATF, liquor for human consumption). (It is also not deducted where location of supplier and place of supply are in a different State/UT from the recipient’s registration.)",
+      "wrongOptionsNote": "(A), (B), and (D) are all taxable supplies exceeding ₹2.5 lakh where GST TDS strictly applies regardless of whether the supplier is a company or individual.",
+      "sourceCitation": "CGST Act, 2017, s. 51; Unit V Ch. 9 Study Notes, Sec. 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gst-tds",
+        "exclusions",
+        "exempt-supply"
+      ],
+      "highYield": true,
+      "revisionTip": "No GST TDS on: ≤₹2.5L taxable | Exempt supplies (e.g., Entry 66(b)) | Non-GST goods (petrol/diesel/liquor)."
+    },
+    {
+      "id": "taxgst-95",
+      "number": 95,
+      "category": "management-finance",
+      "subtopic": "GST TDS Payment & GSTR-7 Filing",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "With reference to GST TDS deposit and Form GSTR-7 under Section 51 and Rule 66 of the CGST Rules, consider the following statements:\n1. Deducted GST TDS must be deposited via challan GST PMT-06 and Form GSTR-7 must be filed by the 10th of the succeeding month.\n2. Sequential filing is mandatory: a deductor cannot file GSTR-7 for a month if an earlier month’s GSTR-7 remains pending.\n3. GSTR-7 is a quarterly return filed only when actual deductions occur.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 are correct. GST TDS deposit (via GST PMT-06) and invoice-wise Form GSTR-7 are due by the 10th of the next month, with strict sequential filing enforced on the GST portal. Statement 3 is WRONG because GSTR-7 is a MONTHLY return (not quarterly), and a NIL GSTR-7 must still be filed for months with no deductions (note: nil late fee is waived!).",
+      "wrongOptionsNote": "(B), (C), and (D) erroneously include Statement 3 — Forms 138/140 (Income-tax) are quarterly, whereas GSTR-7 is strictly monthly.",
+      "sourceCitation": "CGST Act, 2017, s. 51(2) & s. 39(3); Rule 66; Notes Sec. 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gstr-7",
+        "pmt-06",
+        "sequential-filing",
+        "10th"
+      ],
+      "highYield": true,
+      "revisionTip": "GSTR-7 = MONTHLY, due 10th of next month, challan PMT-06, sequential filing mandatory (even NIL)."
+    },
+    {
+      "id": "taxgst-96",
+      "number": 96,
+      "category": "management-finance",
+      "subtopic": "Form GSTR-7A & Electronic Cash Ledger",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Once a government deductor files Form GSTR-7, how does the supplier (deductee) receive credit for the GST TDS deducted, and which certificate is generated on the GST portal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Form 131; credit flows into the supplier’s electronic credit ledger (ITC)"
+        },
+        {
+          "id": "B",
+          "text": "Form GSTR-7A; credit flows into the supplier’s electronic CASH ledger"
+        },
+        {
+          "id": "C",
+          "text": "Form GSTR-2B; refunded automatically to the supplier’s bank account"
+        },
+        {
+          "id": "D",
+          "text": "Form 168; adjustable only against Income Tax"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Upon filing GSTR-7, Form GSTR-7A is system-generated electronically for the supplier on the GST portal (earlier required physically within 5 days; penalty sub-section 51(4) was omitted w.e.f. 1 January 2021). Critically, the deducted TDS credits to the supplier’s ELECTRONIC CASH LEDGER (NOT electronic credit ledger), usable for discharging GST liabilities.",
+      "wrongOptionsNote": "(A) Form 131 is Income-tax non-salary certificate, and GST TDS credits to CASH ledger, not ITC credit ledger! (C) GSTR-2B is an ITC auto-drafted statement. (D) Form 168 is Income-tax AS statement.",
+      "sourceCitation": "CGST Act, 2017, s. 51(3) & (5); Rule 66(3); Notes Sec. 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gstr-7a",
+        "electronic-cash-ledger",
+        "rule-66"
+      ],
+      "highYield": true,
+      "revisionTip": "GSTR-7 → GSTR-7A (auto-generated) → Supplier’s ELECTRONIC CASH LEDGER (not credit ledger!)."
+    },
+    {
+      "id": "taxgst-97",
+      "number": 97,
+      "category": "management-finance",
+      "subtopic": "GSTR-7 Late Fee & Interest (Notif. 23/2024)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "What interest rate applies to delayed deposit of deducted GST TDS under Section 51(6), and what late-fee rationalisation was introduced for delayed filing of Form GSTR-7 under Notification No. 23/2024-Central Tax (effective 1 November 2024)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12% p.a. interest; late fee ₹200/day capped at TDS amount"
+        },
+        {
+          "id": "B",
+          "text": "18% p.a. interest; late fee capped at ₹100/day CGST (max ₹5,000) with no Nil-return waiver"
+        },
+        {
+          "id": "C",
+          "text": "18% p.a. interest; late fee rationalised to ₹25/day CGST (max ₹1,000 CGST), and completely waived for Nil GSTR-7 returns"
+        },
+        {
+          "id": "D",
+          "text": "1.5% per month or part of month; no late fee ever applies to government departments"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Delayed deposit of GST TDS attracts 18% p.a. interest under Section 50(1)/51(6). For delayed filing of Form GSTR-7, while the statutory ceiling in Section 47 (and omitted s. 51(4) referenced in older study notes) was ₹100/day max ₹5,000, CBIC Notification No. 23/2024-CT (dated 08.10.2024, effective 01.11.2024, superseding Notif. 22/2021-CT) rationalised the CGST late fee to ₹25/day capped at ₹1,000 per return — and COMPLETELY waived late fee for Nil GSTR-7 returns! (Matching SGST applies under respective State notifications.)",
+      "wrongOptionsNote": "(A) Mixes Income-tax Section 427 fee (₹200/day) and wrong interest rate. (B) States the un-rationalised statutory ceiling/legacy note figure rather than Notification No. 23/2024-CT. (D) Government deductors remain subject to late fee on non-Nil delayed GSTR-7.",
+      "sourceCitation": "Notification No. 23/2024-CT (08.10.2024, w.e.f. 01.11.2024); CGST Act s. 47 & s. 51(6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "notification-23-2024",
+        "gstr-7",
+        "late-fee",
+        "interest-18"
+      ],
+      "highYield": true,
+      "revisionTip": "Statutory cap ₹100/day (max ₹5k) vs Notif. 23/2024-CT (w.e.f. 01.11.2024): ₹25/day CGST (max ₹1,000), Nil = ZERO fee; Interest = 18% p.a.!"
+    },
+    {
+      "id": "taxgst-98",
+      "number": 98,
+      "category": "management-finance",
+      "subtopic": "Integrated Dual-TDS Calculation (IT + GST)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A government institution (notified GST TDS deductor) awards an intra-State, non-exempt classroom-renovation contract to a Pvt. Ltd. company. The tax invoice shows taxable value ₹4,00,000 + 9% CGST (₹36,000) + 9% SGST (₹36,000) = ₹4,72,000 total (GST shown separately). Assuming valid PAN, calculate Income-tax TDS (Sec 393(1)), GST TDS (Sec 51), and the NET amount payable to the contractor.",
+      "options": [
+        {
+          "id": "A",
+          "text": "IT TDS ₹8,000; GST TDS ₹8,000 (₹4,000 CGST + ₹4,000 SGST); Net payable ₹4,56,000"
+        },
+        {
+          "id": "B",
+          "text": "IT TDS ₹9,440; GST TDS ₹9,440; Net payable ₹4,53,120"
+        },
+        {
+          "id": "C",
+          "text": "IT TDS ₹8,000; GST TDS ₹0 (only one TDS law applies); Net payable ₹4,64,000"
+        },
+        {
+          "id": "D",
+          "text": "IT TDS ₹4,000; GST TDS ₹8,000; Net payable ₹4,60,000"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Income-tax TDS and GST TDS are completely separate statutes and a single bill can attract BOTH! When GST is shown separately on the invoice, IT TDS is computed on base value excluding GST (per CBDT Circular No. 23/2017): 2% (company, old 194C / Sec 393(1) Sl. 6(i)) × ₹4,00,000 = ₹8,000. GST TDS (Sec 51, contract > ₹2.5L ex-GST): 1% CGST (₹4,000) + 1% SGST (₹4,000) = ₹8,000. Net payment = ₹4,72,000 − ₹8,000 − ₹8,000 = ₹4,56,000.",
+      "wrongOptionsNote": "(B) Wrongly computes both 2% TDS rates on the GST-inclusive gross value of ₹4,72,000. (C) Mistakenly assumes IT TDS and GST TDS are mutually exclusive. (D) Applies the 1% individual contractor rate to a Pvt. Ltd. company.",
+      "sourceCitation": "IT Act 2025 s. 393(1); CBDT Circular 23/2017; CGST Act s. 51; Notes Sec. 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "dual-tds",
+        "integrated-scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "A single taxable bill (>₹2.5L) can attract BOTH IT TDS (2% ex-GST) + GST TDS (2% ex-GST)!"
+    },
+    {
+      "id": "taxgst-99",
+      "number": 99,
+      "category": "management-finance",
+      "subtopic": "Anti-Splitting Rule (GFR + GST TDS)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "To avoid crossing the ₹2,50,000 GST TDS threshold under Section 51 (and higher tender approval), an assistant proposes splitting a single ₹3,20,000 (ex-GST) painting contract with one supplier into two separate purchase orders of ₹1,60,000 each on the same day. What is the correct decision of the Principal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Approve the split to reduce paperwork and avoid GSTR-7 filing"
+        },
+        {
+          "id": "B",
+          "text": "Approve the split only if two different cheques are issued"
+        },
+        {
+          "id": "C",
+          "text": "Reject the split — splitting a demand to avoid financial/TDS thresholds violates GFR 2017 (Chapter 6, Rule 157) and Section 51 compliance"
+        },
+        {
+          "id": "D",
+          "text": "Approve the split but deduct 1% GST TDS instead of 2%"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Splitting a single procurement demand into smaller purchase orders to evade statutory thresholds — whether procurement sanction/tender limits under GFR 2017, Chapter 6 (Rule 157; old GFR 2005 Rule 148; cross-referenced in the Unit V GFR notes) or the ₹2.5 lakh contract threshold under Section 51 CGST Act — is strictly prohibited and constitutes a serious financial irregularity noted in audit.",
+      "wrongOptionsNote": "(A) Convenience never overrides GFR or statutory tax law. (B) Issuing separate cheques does not legalise artificial contract splitting. (D) There is no 1% optional GST TDS rate.",
+      "sourceCitation": "GFR 2017, Ch. 6 (Rule 157); CGST Act, 2017, s. 51; Notes Sec. 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "anti-splitting",
+        "gfr-chapter-4",
+        "ddo-ethics"
+      ],
+      "highYield": true,
+      "revisionTip": "Never split a purchase order to dodge GFR tender rules or the ₹2.5L GST TDS limit!"
+    },
+    {
+      "id": "taxgst-100",
+      "number": 100,
+      "category": "management-finance",
+      "subtopic": "Income-tax TDS vs GST TDS Comparison",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match each compliance parameter in List I with the correct pair of values (Income-tax TDS vs GST TDS) in List II:\nList I:\n1. Monthly deposit date\n2. Return periodicity & form\n3. Standard TDS rate\n4. TDS certificate issued\nList II:\nP. Quarterly (Forms 138/140) vs Monthly (GSTR-7)\nQ. Varies (1%/2%/10%/salary slabs) vs Flat 2%\nR. 7th (March: 30 April) vs 10th\nS. Forms 130/131 vs Form GSTR-7A",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–P, 2–R, 3–Q, 4–S"
+        },
+        {
+          "id": "B",
+          "text": "1–R, 2–P, 3–S, 4–Q"
+        },
+        {
+          "id": "C",
+          "text": "1–Q, 2–P, 3–R, 4–S"
+        },
+        {
+          "id": "D",
+          "text": "1–R, 2–P, 3–Q, 4–S"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Master comparison summary: Deposit due date → 7th (March: 30 April) for Income-tax TDS vs 10th for GST TDS (R); Return → Quarterly Forms 138/140 vs Monthly GSTR-7 (P); Rate → Variable (1%/2%/10%/slabs) vs Flat 2% (Q); Certificate → Form 130 (annual) / Form 131 (quarterly) vs Form GSTR-7A (S).",
+      "wrongOptionsNote": "(A), (B), and (C) swap the deposit dates, returns, rates, or certificates between the two statutes.",
+      "sourceCitation": "Income-tax Act, 2025 & CGST Act, 2017; Notes Sec. 12 Table",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "match",
+        "comparison",
+        "it-tds-vs-gst-tds"
+      ],
+      "highYield": true,
+      "revisionTip": "7th vs 10th | Quarterly 138/140 vs Monthly GSTR-7 | 130/131 vs GSTR-7A | Variable vs Flat 2%!"
+    }
+  ]
+}

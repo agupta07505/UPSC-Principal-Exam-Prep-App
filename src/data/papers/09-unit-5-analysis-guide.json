@@ -1,0 +1,3933 @@
+{
+  "title": "Unit-V Analysis & Allied Laws",
+  "subtitle": "100 High-Yield MCQs • Syllabus Map & Non-Core Acts",
+  "sourceMaterialName": "UNIT 5 ROAD MAP MANAGEMENT AND FINANCIAL MANAGEMENT.pdf",
+  "coverStyle": "geometric-white",
+  "examConfig": {
+    "durationMinutes": 100,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "u5an-1",
+      "number": 1,
+      "category": "management-finance",
+      "subtopic": "Unit-V Syllabus Basis & Scope",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "According to Appendix-I of the UPSC Principal/Vice-Principal CRT syllabus cited in Reference Material #09, what is the official title of Unit-V?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Office Procedure and Secretarial Management"
+        },
+        {
+          "id": "B",
+          "text": "Personnel Rules, Rights and School Safety"
+        },
+        {
+          "id": "C",
+          "text": "Educational Policies and School Governance"
+        },
+        {
+          "id": "D",
+          "text": "Management and Financial Administration"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Appendix-I of the CRT syllabus officially titles Unit-V as \"Management and Financial Administration.\" Reference Material #09 uses this exact heading as the benchmark to separate core Unit-V subjects from allied laws and Unit-VI topics.",
+      "wrongOptionsNote": "A refers to Unit-VI (Office Procedure). B and C are invented umbrella titles and do not match the official Appendix-I heading for Unit-V.",
+      "sourceCitation": "Reference Material #09: Analysis of Unit-V (Appendix-I CRT Syllabus), pp. 3–4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "unit-v",
+        "appendix-i",
+        "syllabus-mapping"
+      ],
+      "highYield": true,
+      "revisionTip": "Unit-V = Management & Financial Administration; Unit-VI = Office Procedure."
+    },
+    {
+      "id": "u5an-2",
+      "number": 2,
+      "category": "management-finance",
+      "subtopic": "Unit-V Syllabus Basis & Scope",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which of the following best reflects the working definition of Unit-V (\"Management and Financial Administration\") given in Reference Material #09?",
+      "options": [
+        {
+          "id": "A",
+          "text": "How a Principal manages curriculum transaction, pedagogy, continuous evaluation, and classroom discipline"
+        },
+        {
+          "id": "B",
+          "text": "How a Principal handles public grievances, RTI disclosures, school admissions, and child rights compliance"
+        },
+        {
+          "id": "C",
+          "text": "How a Principal manages people, service conditions, government money, budget, expenditure, financial benefits, and statutory financial compliance"
+        },
+        {
+          "id": "D",
+          "text": "How a Principal manages physical infrastructure, disaster mock drills, building safety codes, and school transport"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Page 3 of Reference Material #09 explicitly frames Unit-V as how a Principal manages people, service conditions, government money, budget, expenditure, financial benefits, and statutory financial compliance. Every core topic in Parts A, B, and C maps to this definition.",
+      "wrongOptionsNote": "A covers pedagogy and evaluation. B lists non-core transparency and admission areas placed outside Unit-V. D covers school safety and disaster management (MoE/NCPCR/NDMA).",
+      "sourceCitation": "Reference Material #09: Purpose of this Document, p. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "unit-v",
+        "scope",
+        "principal-role"
+      ],
+      "highYield": true,
+      "revisionTip": "Core Unit-V pillar test: people, service rules, money, budget, benefits, statutory financial compliance."
+    },
+    {
+      "id": "u5an-3",
+      "number": 3,
+      "category": "management-finance",
+      "subtopic": "Three-Column Topic Analysis",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "How many total chapters/topics were evaluated in the Final Three-Column Analysis table of Reference Material #09, and how were they classified before the editorial addition of GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19 topics: 10 related (core), 7 not related, and 2 conditional/not primary Unit-V"
+        },
+        {
+          "id": "B",
+          "text": "19 topics: 11 related (core), 6 not related, and 2 conditional"
+        },
+        {
+          "id": "C",
+          "text": "18 topics: 10 related (core) and 8 not related"
+        },
+        {
+          "id": "D",
+          "text": "20 topics: 12 related (core), 5 not related, and 3 conditional"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The visual Final Three-Column Analysis table contains 19 rows: 10 topics marked as related to Unit-V (3 starred as very important + 7 standard related), 7 marked not related (X), and 2 marked conditional/not main Unit-V (RTI Act 2005 and General DoE Circulars). Adding GFR 2017 editorially brings the recommended core structure to 11 chapters.",
+      "wrongOptionsNote": "B double-counts GFR 2017 inside the original 19-row table, where GFR 2017 was absent. C and D give incorrect totals of rows analysed in the PDF table.",
+      "sourceCitation": "Reference Material #09: Final Three-Column Analysis table, p. 4 (unit5_roadmap-4.png)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "three-column-analysis",
+        "unit-v",
+        "syllabus-mapping"
+      ],
+      "highYield": true,
+      "revisionTip": "19 listed rows = 10 Core (3 starred + 7 regular) + 7 Out + 2 Conditional; + GFR 2017 = 11 Core."
+    },
+    {
+      "id": "u5an-4",
+      "number": 4,
+      "category": "management-finance",
+      "subtopic": "Editorial Observations",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): General Financial Rules (GFR), 2017 is recommended as a core Unit-V chapter even though it did not appear as a separate line in the supplied suggested chapter list.\nReason (R): Government financial rules covering procurement, sanctions, expenditure, stores, and financial control are central to a Principal's Financial Administration role.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 5 (\"Important Editorial Observation\") expressly states that GFR 2017 was omitted from the initial suggested list but must be added as a core \"Very High\" priority Unit-V chapter precisely because procurement, sanctions, stores, and financial control define the official \"Financial Administration\" heading.",
+      "wrongOptionsNote": "B wrongly denies the causal link explicitly stated in the editorial note. C and D contradict the document's core editorial finding on GFR 2017.",
+      "sourceCitation": "Reference Material #09: Section 5 Important Editorial Observation",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "editorial-observation",
+        "unit-v"
+      ],
+      "highYield": true,
+      "revisionTip": "GFR 2017 = absent from raw list, inserted editorially as Very High Priority under Part B."
+    },
+    {
+      "id": "u5an-5",
+      "number": 5,
+      "category": "management-finance",
+      "subtopic": "Recommended Chapter Structure",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In the recommended 11-chapter structure for Unit-V, which three thematic Parts are used to organise the syllabus logically without repetition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Part A: School Safety; Part B: Budget & Audit; Part C: Service Conduct"
+        },
+        {
+          "id": "B",
+          "text": "Part A: Constitutional Rights; Part B: Procurement; Part C: Office Procedure"
+        },
+        {
+          "id": "C",
+          "text": "Part A: Educational Planning; Part B: Accounting Standards; Part C: Welfare Laws"
+        },
+        {
+          "id": "D",
+          "text": "Part A: Management & Personnel Administration; Part B: Financial Administration; Part C: Employee Financial Benefits"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Reference Material #09 organises the 11 core Unit-V chapters into Part A (4 chapters: Management & Personnel Administration), Part B (5 chapters: Financial Administration), and Part C (2 chapters: Employee Financial Benefits).",
+      "wrongOptionsNote": "A, B, and C wrongly pull in non-Unit-V themes (School Safety, Constitutional Rights, Office Procedure) or misname the three official Parts.",
+      "sourceCitation": "Reference Material #09: Recommended Final Chapter Structure & Core Unit-5 Topics (p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "chapter-structure",
+        "part-a-b-c",
+        "unit-v"
+      ],
+      "highYield": true,
+      "revisionTip": "Unit-V = 4 (Part A) + 5 (Part B) + 2 (Part C) = 11 Core Chapters."
+    },
+    {
+      "id": "u5an-6",
+      "number": 6,
+      "category": "management-finance",
+      "subtopic": "Recommended Chapter Structure",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each Core Unit-V chapter (Column I) with its correct Part in the recommended structure (Column II):\n1. Contract Labour (Regulation & Abolition) Act, 1970\n2. Income Tax & GST — Basic Knowledge\n3. CCS (Pension) Rules, 2021 & NPS\n4. Medical Attendance Rules & CGHS",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–Part B, 2–Part B, 3–Part C, 4–Part A"
+        },
+        {
+          "id": "B",
+          "text": "1–Part A, 2–Part B, 3–Part C, 4–Part C"
+        },
+        {
+          "id": "C",
+          "text": "1–Part A, 2–Part C, 3–Part B, 4–Part C"
+        },
+        {
+          "id": "D",
+          "text": "1–Part C, 2–Part B, 3–Part C, 4–Part A"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Part A contains CCS (CCA), CCS (Conduct), FR & SR, and Contract Labour Act 1970. Part B contains GFR 2017, School Budget, TA Rules, LTC Rules, and Income Tax & GST. Part C contains CCS (Pension) Rules 2021 & NPS, plus Medical Attendance Rules & CGHS.",
+      "wrongOptionsNote": "A swaps Contract Labour Act and CGHS into wrong Parts. C misplaces Income Tax & GST and Pension Rules. D puts Contract Labour Act in Part C and CGHS in Part A.",
+      "sourceCitation": "Reference Material #09: Core Unit-5 Topics (Part A, Part B, Part C), p. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "part-a-b-c",
+        "match",
+        "unit-v"
+      ],
+      "highYield": true,
+      "revisionTip": "Part C has ONLY 2 chapters: Pension Rules 2021 + NPS, and Medical Attendance + CGHS."
+    },
+    {
+      "id": "u5an-7",
+      "number": 7,
+      "category": "management-finance",
+      "subtopic": "Three-Column Topic Analysis",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which three topics from the original 19-row Three-Column Analysis table received the special starred rating \"Very Important — Related\" (even before adding GFR 2017)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Contract Labour Act, 1970; Principles of School Budget; TA Rules"
+        },
+        {
+          "id": "B",
+          "text": "CCS (CCA) Rules, 1965; CCS (Conduct) Rules, 1964; FR & SR"
+        },
+        {
+          "id": "C",
+          "text": "TA Rules; LTC Rules; Medical Attendance Rules & CGHS"
+        },
+        {
+          "id": "D",
+          "text": "Principles of School Budget; Income Tax & GST basics; CCS (Pension) Rules, 2021 & NPS"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "In the visual Hindi/English table (unit5_roadmap-4.png), only three rows carry the star icon: Principles of School Budget, Basic Knowledge of Income Tax & GST for School Administration, and CCS (Pension) Rules 2021 & NPS.",
+      "wrongOptionsNote": "B lists three topics marked with the regular green tick in the table (later elevated to Very High in Section 4 Priority Matrix). A and C list regular green-tick topics, not the starred trio.",
+      "sourceCitation": "Reference Material #09: Final Three-Column Analysis Table (unit5_roadmap-4.png)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "starred-topics",
+        "priority",
+        "unit-v"
+      ],
+      "highYield": true,
+      "revisionTip": "Three starred rows in the table: School Budget, Income Tax & GST, Pension 2021 + NPS."
+    },
+    {
+      "id": "u5an-8",
+      "number": 8,
+      "category": "management-finance",
+      "subtopic": "Priority Matrix",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In Section 4 (\"Priority-wise Preparation for UPSC Principal\"), how are the 11 Core Unit-V topics distributed across Very High, High, and Moderate priority tiers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 Very High, 4 High, 3 Moderate"
+        },
+        {
+          "id": "B",
+          "text": "5 Very High, 5 High, 1 Moderate"
+        },
+        {
+          "id": "C",
+          "text": "6 Very High, 4 High, 1 Moderate"
+        },
+        {
+          "id": "D",
+          "text": "7 Very High, 3 High, 1 Moderate"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 4 classifies 6 topics as Very High (GFR 2017, School Budget, CCS CCA, CCS Conduct, FR & SR, Pension Rules 2021 + NPS), 4 as High (TA Rules, LTC Rules, Income Tax & GST, Medical Attendance & CGHS), and 1 as Moderate (Contract Labour Act, 1970).",
+      "wrongOptionsNote": "A, B, and D miscount the tiers. Notably, Income Tax & GST was starred in the initial table but placed in the \"High\" tier (not Very High) in the final Section 4 priority matrix.",
+      "sourceCitation": "Reference Material #09: Section 4 Priority-wise Preparation Table",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "priority-matrix",
+        "unit-v",
+        "exam-strategy"
+      ],
+      "highYield": true,
+      "revisionTip": "Priority count = 6 Very High + 4 High + 1 Moderate (Contract Labour Act)."
+    },
+    {
+      "id": "u5an-9",
+      "number": 9,
+      "category": "management-finance",
+      "subtopic": "Priority Matrix",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which single Core Unit-V topic is assigned \"Moderate\" priority in Section 4 of Reference Material #09?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Leave Travel Concession (LTC) Rules"
+        },
+        {
+          "id": "B",
+          "text": "Medical Attendance Rules & CGHS"
+        },
+        {
+          "id": "C",
+          "text": "Income Tax & GST — Basic Knowledge"
+        },
+        {
+          "id": "D",
+          "text": "Contract Labour (Regulation & Abolition) Act, 1970"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Contract Labour (Regulation & Abolition) Act, 1970 is the sole topic rated \"Moderate\" priority in Section 4, covering outsourcing/contractual manpower, contractor obligations, wages, and statutory compliance.",
+      "wrongOptionsNote": "A (LTC Rules), B (Medical Attendance & CGHS), and C (Income Tax & GST) are all rated \"High\" priority in Section 4.",
+      "sourceCitation": "Reference Material #09: Section 4 Priority-wise Preparation Table",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "contract-labour",
+        "priority-matrix",
+        "unit-v"
+      ],
+      "highYield": true,
+      "revisionTip": "Only Moderate-priority core Unit-V topic = Contract Labour (R&A) Act, 1970."
+    },
+    {
+      "id": "u5an-10",
+      "number": 10,
+      "category": "management-finance",
+      "subtopic": "Priority Matrix",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements about the classification of Income Tax & GST in Reference Material #09:\n1. In the Three-Column Analysis table, it is starred as \"Very Important — Related\" because it covers TDS, GST basics, deductions, and financial transactions.\n2. In the Section 4 Priority Matrix, it is placed under the \"High\" priority tier.\n3. In the Recommended Chapter Structure, it is placed inside Part C (Employee Financial Benefits).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 accurately reflect the document: starred in the Three-Column Analysis table and placed in the \"High\" tier of Section 4. Statement 3 is incorrect because Income Tax & GST is Chapter 9 under Part B (Financial Administration), not Part C.",
+      "wrongOptionsNote": "B, C, and D incorrectly endorse statement 3. Part C only holds CCS (Pension) Rules 2021 & NPS and Medical Attendance Rules & CGHS.",
+      "sourceCitation": "Reference Material #09: Analysis Table, Section 3 & Section 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "income-tax-gst",
+        "part-b",
+        "unit-v"
+      ],
+      "highYield": true,
+      "revisionTip": "Income Tax & GST = Part B (Ch. 9), starred in table, High priority in Section 4."
+    },
+    {
+      "id": "u5an-11",
+      "number": 11,
+      "category": "management-finance",
+      "subtopic": "Exclusion Rationale",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Why are \"Office Procedure & Office Management\" and \"File Management, Correspondence, Noting & Drafting\" kept outside Core Unit-V in Reference Material #09?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because they are not part of the UPSC Principal/Vice-Principal CRT syllabus at all"
+        },
+        {
+          "id": "B",
+          "text": "Because modern schools only use e-Office and do not require file rules"
+        },
+        {
+          "id": "C",
+          "text": "Because Appendix-I lists Office Procedure as a separate Unit-VI, making it a secretarial rather than Financial Administration area"
+        },
+        {
+          "id": "D",
+          "text": "Because they fall exclusively under the Finance Ministry's GFR 2017 annexures"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rows 1 and 2 of the Three-Column Analysis explain that Office Procedure is a separate unit (Unit-VI) in Appendix-I, and filing/correspondence/noting/drafting are secretarial procedure topics rather than core Financial Administration.",
+      "wrongOptionsNote": "A is false—they are very much in the syllabus under Unit-VI. B is inaccurate because e-Office still follows CSMOP rules. D confuses Unit-VI with GFR 2017.",
+      "sourceCitation": "Reference Material #09: Final Three-Column Analysis Rows 1–2 & p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "office-procedure",
+        "unit-vi",
+        "exclusion-rationale"
+      ],
+      "highYield": true,
+      "revisionTip": "Never drop Office Procedure—study it separately under Unit-VI!"
+    },
+    {
+      "id": "u5an-12",
+      "number": 12,
+      "category": "management-finance",
+      "subtopic": "Conditional Inclusions",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which two topics are flagged with a warning/caution (\"Not main Unit-V\" / \"Generally not; selected portion\") rather than a flat exclusion in the Three-Column Analysis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "POSH & POCSO Acts, and Human Rights"
+        },
+        {
+          "id": "B",
+          "text": "Delhi Government School Admission Guidelines, and MoE/NCPCR/NDMA Guidelines"
+        },
+        {
+          "id": "C",
+          "text": "RTI Act, 2005, and General DoE Circulars & Guidelines"
+        },
+        {
+          "id": "D",
+          "text": "Constitutional Provisions for PwBD/EWS/SC/ST, and Office Procedure"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "RTI Act 2005 (\"Not main Unit-V\") may enter Unit-V only for a specific financial-disclosure angle, and General DoE Circulars (\"Generally not; selected portion\") may enter only where they address budget, grants, expenditure, procurement, or financial delegation.",
+      "wrongOptionsNote": "A, B, and D list topics marked cleanly with a red cross (\"Not related\") in the analysis table.",
+      "sourceCitation": "Reference Material #09: Three-Column Analysis Rows 10 & 18; p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti",
+        "doe-circulars",
+        "conditional-inclusion"
+      ],
+      "highYield": true,
+      "revisionTip": "Two yellow-warning rows: RTI (financial disclosure only) & DoE Circulars (finance/grants/procurement only)."
+    },
+    {
+      "id": "u5an-13",
+      "number": 13,
+      "category": "management-finance",
+      "subtopic": "Non-Core Topics Placement",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each excluded topic (Column I) with its recommended placement outside Core Unit-V per Page 5 of Reference Material #09 (Column II):\n1. POSH & POCSO Acts\n2. MoE / NCPCR / NDMA Guidelines\n3. PwBD / EWS / SC / ST Provisions\n4. Delhi Government School Admission Guidelines",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–Admission administration; 2–Constitutional/social justice; 3–Child protection/workplace safety; 4–Disaster management"
+        },
+        {
+          "id": "B",
+          "text": "1–Workplace safety/child protection/legal compliance; 2–Constitutional/social justice; 3–School safety/disaster management; 4–Admission administration"
+        },
+        {
+          "id": "C",
+          "text": "1–Constitutional/social justice; 2–School safety/disaster management; 3–Legal compliance; 4–Unit-VI Office Procedure"
+        },
+        {
+          "id": "D",
+          "text": "1–Child protection/workplace safety/legal compliance; 2–School safety, disaster management & child protection; 3–Constitutional/education-rights/social-justice; 4–Admission/school administration"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Page 5 maps POSH/POCSO to child protection/workplace safety/legal compliance; MoE/NCPCR/NDMA to school safety/disaster management/child protection; PwBD/EWS/SC/ST to constitutional/education-rights/social-justice; and Delhi Govt School Admission Guidelines to admission/school administration.",
+      "wrongOptionsNote": "A, B, and C scramble the recommended placement buckets from page 5 of Reference Material #09.",
+      "sourceCitation": "Reference Material #09: Topics to Keep Outside the Core Unit-5, p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "non-core-placement",
+        "match",
+        "unit-v"
+      ],
+      "highYield": false,
+      "revisionTip": "Page 5 merges the 2 Office Procedure rows so 9 excluded rows become 8 non-core topic groups."
+    },
+    {
+      "id": "u5an-14",
+      "number": 14,
+      "category": "management-finance",
+      "subtopic": "Core Topic Inclusion Logic",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Part A (Management & Personnel Administration) of Core Unit-V:\n1. CCS (CCA) Rules, 1965 is included because disciplinary proceedings, penalties, suspension, appeals, and review are core Principal functions.\n2. CCS (Conduct) Rules, 1964 covers integrity, conflict of interest, gifts, and private trade.\n3. Fundamental & Supplementary Rules (FR & SR) serve both service administration and financial administration.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "2 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All three statements directly match the rationale in the Three-Column Analysis: CCS (CCA) covers disciplinary/personnel administration, CCS (Conduct) governs employee integrity/gifts/conflict of interest, and FR & SR link service conditions with pay, allowances, joining, transfer, leave, and financial entitlements.",
+      "wrongOptionsNote": "A, B, and D leave out one valid statement explicitly cited in Rows 3–5 of Reference Material #09.",
+      "sourceCitation": "Reference Material #09: Three-Column Analysis Rows 3–5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ccs-cca",
+        "ccs-conduct",
+        "fr-sr",
+        "part-a"
+      ],
+      "highYield": true,
+      "revisionTip": "All three service rules (CCA, Conduct, FR & SR) carry \"Very High\" priority in Unit-V."
+    },
+    {
+      "id": "u5an-15",
+      "number": 15,
+      "category": "management-finance",
+      "subtopic": "Editorial Observations",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Why does the document include \"CCS (Pension) Rules, 2021 & NPS\" under Part C even though an earlier suggested list might not exhaustively group retirement benefits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because pension rules are governed by the RTI Act transparency clauses"
+        },
+        {
+          "id": "B",
+          "text": "Because they naturally fit under Employee Financial Benefits and directly concern retirement benefits and employee financial planning"
+        },
+        {
+          "id": "C",
+          "text": "Because they apply only to contract labour outsourced through school contractors"
+        },
+        {
+          "id": "D",
+          "text": "Because pension disputes are heard exclusively by the NHRC"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 5 notes that CCS (Pension) Rules, 2021 and NPS fit naturally under Employee Financial Benefits (Part C) and should not be omitted merely because a raw chapter list is not exhaustive. They carry \"Very High\" priority.",
+      "wrongOptionsNote": "A confuses pension rules with RTI. C wrongly restricts them to contract labour (who fall under Contract Labour Act 1970 / EPF/ESIC). D is legally incorrect.",
+      "sourceCitation": "Reference Material #09: Section 5 Editorial Observation & Analysis Row 16",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension-2021",
+        "nps",
+        "part-c"
+      ],
+      "highYield": true,
+      "revisionTip": "Both GFR 2017 (Part B) and Pension 2021/NPS (Part C) are highlighted in Section 5 Editorial Note."
+    },
+    {
+      "id": "u5an-16",
+      "number": 16,
+      "category": "management-finance",
+      "subtopic": "Scenario: Syllabus Prioritisation",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A UPSC Vice-Principal aspirant has only one week left before the exam and wants to revise strictly the \"Very High\" priority Core Unit-V topics recommended in Section 4. Which combination should the candidate prioritise?",
+      "options": [
+        {
+          "id": "A",
+          "text": "GFR 2017, School Budget, CCS (CCA), CCS (Conduct), FR & SR, and Pension Rules 2021 + NPS"
+        },
+        {
+          "id": "B",
+          "text": "TA Rules, LTC Rules, Contract Labour Act, RTI Act, POSH Act, and NDMA Guidelines"
+        },
+        {
+          "id": "C",
+          "text": "GFR 2017, TA Rules, LTC Rules, Income Tax & GST, CGHS, and Delhi Admission Guidelines"
+        },
+        {
+          "id": "D",
+          "text": "School Budget, Office Procedure, Human Rights, Constitution Art 21A, POCSO, and DoE Circulars"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Option A lists the exact 6 \"Very High\" priority Core Unit-V chapters from Section 4 of Reference Material #09.",
+      "wrongOptionsNote": "B mixes High, Moderate, and non-Core Unit-V topics. C substitutes High-priority and excluded admission topics for CCA, Conduct, FR & SR, and Pension. D consists mostly of non-Core Unit-V topics.",
+      "sourceCitation": "Reference Material #09: Section 4 Priority-wise Preparation Table",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "priority-matrix",
+        "revision-strategy",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Very High 6: GFR, Budget, CCA, Conduct, FR & SR, Pension/NPS."
+    },
+    {
+      "id": "u5an-17",
+      "number": 17,
+      "category": "management-finance",
+      "subtopic": "Non-Core Topics Mapping",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "How many distinct topic items appear on Page 5 (\"Topics to Keep Outside the Core Unit-5\") of Reference Material #09?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 items"
+        },
+        {
+          "id": "B",
+          "text": "10 items"
+        },
+        {
+          "id": "C",
+          "text": "8 items"
+        },
+        {
+          "id": "D",
+          "text": "11 items"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Page 5 lists 8 consolidated non-core topic groups: (1) Office Procedure/File Management/Drafting, (2) RTI Act 2005, (3) POSH & POCSO, (4) MoE/NCPCR/NDMA School Safety Guidelines, (5) PwBD/EWS/SC/ST Constitutional Provisions, (6) Human Rights, (7) Delhi Govt School Admission Guidelines, and (8) General DoE Circulars.",
+      "wrongOptionsNote": "A undercounts. B confuses it with the 10 original core rows. D confuses it with the 11 final core Unit-V chapters.",
+      "sourceCitation": "Reference Material #09: Topics to Keep Outside the Core Unit-5, p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "non-core-topics",
+        "unit-v",
+        "overview"
+      ],
+      "highYield": false,
+      "revisionTip": "11 Core Unit-V chapters (p. 4) vs 8 Outside-Unit-V topic groups (p. 5)."
+    },
+    {
+      "id": "u5an-18",
+      "number": 18,
+      "category": "management-finance",
+      "subtopic": "Three-Column Topic Analysis",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Why does Reference Material #09 classify \"Contract Labour (Regulation & Abolition) Act, 1970\" as a relevant Unit-V topic despite being a labour statute?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because it governs school curriculum outsourcing and textbook printing royalties"
+        },
+        {
+          "id": "B",
+          "text": "Because it covers outsourced manpower, contractor obligations, wages, and statutory compliance — combining establishment, administrative, and financial compliance"
+        },
+        {
+          "id": "C",
+          "text": "Because teachers appointed by UPSC are covered under Contract Labour wages"
+        },
+        {
+          "id": "D",
+          "text": "Because it replaces CCS (CCA) Rules for permanent government school staff"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Row 11 of the Three-Column Analysis explicitly places the Contract Labour (R&A) Act, 1970 inside Unit-V because schools engage outsourced/contractual manpower (security, housekeeping, etc.), making contractor obligations, wages, and statutory compliance an establishment + administrative + financial responsibility of the Principal.",
+      "wrongOptionsNote": "A misrepresents the Act's scope. C and D are false: permanent UPSC-recruited teachers are governed by CCS rules, not the Contract Labour Act.",
+      "sourceCitation": "Reference Material #09: Three-Column Analysis Row 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "contract-labour",
+        "outsourcing",
+        "part-a"
+      ],
+      "highYield": true,
+      "revisionTip": "Contract Labour Act 1970 = Part A, Moderate priority, outsourced manpower & wage compliance."
+    },
+    {
+      "id": "u5an-19",
+      "number": 19,
+      "category": "management-finance",
+      "subtopic": "Core Topic Inclusion Logic",
+      "type": "assertion-reason",
+      "difficulty": "easy",
+      "stem": "Assertion (A): Reference Material #09 deliberately refuses to silently convert every administratively useful topic into a Unit-V Financial Administration topic.\nReason (R): Syllabus-oriented classification prevents repetition and keeps exam preparation aligned with Appendix-I and Previous Year Question Papers.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Page 3 explicitly declares that the classification is intentionally syllabus-oriented based on Appendix-I and available PYQs, and does not silently convert every useful administrative topic into Financial Administration. This produces a logical, non-repetitive, exam-oriented study plan.",
+      "wrongOptionsNote": "B fails to recognise the direct reason stated in the Purpose & Section 3 notes. C and D contradict the document.",
+      "sourceCitation": "Reference Material #09: Purpose of this Document (p. 3) & Section 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "editorial-rationale",
+        "pyq-based",
+        "unit-v"
+      ],
+      "highYield": false,
+      "revisionTip": "Allied laws are STILL tested in the exam—just under their proper syllabus units, not Core Unit-V."
+    },
+    {
+      "id": "u5an-20",
+      "number": 20,
+      "category": "management-finance",
+      "subtopic": "Unit-V vs Allied Scope",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "During an audit review, a Principal checks: (i) an official tour TA/DA reimbursement bill, (ii) a CGHS medical claim, (iii) a school building fire-evacuation mock drill report, and (iv) an RTI disclosure of the annual budget. Which of these strictly belongs to Core Unit-V rather than allied/non-core frameworks?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) and (iii) only"
+        },
+        {
+          "id": "B",
+          "text": "(ii) and (iii) only"
+        },
+        {
+          "id": "C",
+          "text": "(iii) and (iv) only"
+        },
+        {
+          "id": "D",
+          "text": "(i) and (ii) only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "TA/DA claims (TA Rules, Part B) and CGHS medical reimbursement claims (Medical Attendance Rules & CGHS, Part C) are core Unit-V financial administration topics. Fire-evacuation mock drills fall under NDMA/MoE School Safety guidelines, and RTI falls primarily outside Core Unit-V (included only as a specific financial-disclosure angle).",
+      "wrongOptionsNote": "A, B, and C include (iii) fire-evacuation drill (explicitly excluded School Safety/NDMA) or (iv) RTI (warning: not main Unit-V).",
+      "sourceCitation": "Reference Material #09: Three-Column Analysis Rows 6, 9, 10, 14",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ta-rules",
+        "cghs",
+        "classification",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "TA, LTC, Medical/CGHS = core financial claims (Unit-V). Mock drills = School Safety (non-Unit-V)."
+    },
+    {
+      "id": "u5an-21",
+      "number": 21,
+      "category": "office-procedure",
+      "subtopic": "CSMOP Authority & Edition",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which department publishes and maintains the Central Secretariat Manual of Office Procedure (CSMOP), whose 16th Edition (2022) emphasises paperless workflows via e-Office v7.0?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Department of Expenditure (Ministry of Finance)"
+        },
+        {
+          "id": "B",
+          "text": "Department of Administrative Reforms and Public Grievances (DARPG)"
+        },
+        {
+          "id": "C",
+          "text": "National Archives of India (Ministry of Culture)"
+        },
+        {
+          "id": "D",
+          "text": "Cabinet Secretariat"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The CSMOP is compiled and updated by the Department of Administrative Reforms and Public Grievances (DARPG), under the Ministry of Personnel, Public Grievances and Pensions. The 16th Edition (2022) integrates e-Office v7.0, delayering, and digitised CRUs.",
+      "wrongOptionsNote": "A issues GFR 2017 and financial orders. C advises on archival preservation and Category A/B 25-year reviews. D handles Allocation/Transaction of Business Rules.",
+      "sourceCitation": "CSMOP 2022 (16th Edition), DARPG, Ministry of Personnel, Public Grievances & Pensions",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "csmop-2022",
+        "darpg",
+        "e-office"
+      ],
+      "highYield": true,
+      "revisionTip": "CSMOP = DARPG (DoPT/MoPPG&P); 16th Edition = 2022 (e-Office v7.0)."
+    },
+    {
+      "id": "u5an-22",
+      "number": 22,
+      "category": "office-procedure",
+      "subtopic": "Noting & Channel of Submission",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under CSMOP guidelines for delayering and faster decision-making, the number of levels a file traverses before reaching the decision-making authority should normally NOT exceed:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two levels"
+        },
+        {
+          "id": "B",
+          "text": "Six levels"
+        },
+        {
+          "id": "C",
+          "text": "Four levels"
+        },
+        {
+          "id": "D",
+          "text": "Eight levels"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "To eliminate bureaucratic delay, CSMOP stipulates that the channel of submission on a file should generally not exceed four levels (for example, ASO/Dealing Hand → Section Officer → Under/Deputy Secretary → Joint/Additional Secretary/Secretary).",
+      "wrongOptionsNote": "A is too narrow for standard multi-tier examination (though Desk Officer system reduces layers further). B and D contradict CSMOP delayering norms.",
+      "sourceCitation": "CSMOP 2022 (16th Edition): Delayering & Levels of Submission",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "csmop-2022",
+        "delayering",
+        "noting"
+      ],
+      "highYield": true,
+      "revisionTip": "CSMOP max levels of submission = 4 (delayering norm)."
+    },
+    {
+      "id": "u5an-23",
+      "number": 23,
+      "category": "office-procedure",
+      "subtopic": "Forms of Official Communication",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which form of official communication under CSMOP is written strictly in the third person and bears NO salutation (e.g., \"Sir\") or subscription (e.g., \"Yours faithfully\")?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Office Memorandum (OM)"
+        },
+        {
+          "id": "B",
+          "text": "Demi-Official (D.O.) Letter"
+        },
+        {
+          "id": "C",
+          "text": "Formal Official Letter"
+        },
+        {
+          "id": "D",
+          "text": "Gazette Notification"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "An Office Memorandum (OM) is used for corresponding with other Ministries/Departments, communicating decisions, or issuing instructions to internal employees. It is written in the third person without any salutation or complimentary close, ending with the signing officer's name and designation.",
+      "wrongOptionsNote": "B (D.O. letter) uses first person (\"I\"), personal salutation (\"Dear...\"), and \"Yours sincerely\". C (Letter) uses \"Sir/Madam\" and \"Yours faithfully\". D publishes statutory rules/appointments in the Gazette.",
+      "sourceCitation": "CSMOP 2022, Chapter VIII: Forms of Written Communication",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "office-memorandum",
+        "drafting",
+        "csmop-2022"
+      ],
+      "highYield": true,
+      "revisionTip": "OM = 3rd person, no salutation, no \"Yours faithfully\"."
+    },
+    {
+      "id": "u5an-24",
+      "number": 24,
+      "category": "office-procedure",
+      "subtopic": "Forms of Official Communication",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the official communication form (Column I) with its primary purpose under CSMOP 2022 (Column II):\n1. Demi-Official (D.O.) Letter\n2. Resolution\n3. Notification\n4. Endorsement",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–Statutory rules in Gazette; 2–Forwarding copy to others; 3–Cordial personal attention; 4–Public policy announcement"
+        },
+        {
+          "id": "B",
+          "text": "1–Public policy announcement; 2–Statutory rules/orders; 3–Forwarding copy to subordinate office; 4–First-person informal note"
+        },
+        {
+          "id": "C",
+          "text": "1–Forwarding copy for action; 2–Internal leave/work distribution; 3–Personal attention of peer officer; 4–Sanctioning expenditure"
+        },
+        {
+          "id": "D",
+          "text": "1–Cordial interchange/personal attention between officers; 2–Public policy announcement or setting up committees (Gazette); 3–Statutory rules/orders & gazetted appointments (Gazette); 4–Forwarding copies for information/necessary action"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "D.O. letters are written in first person for personal attention/informal interchange (usually within 1–2 hierarchical levels). Resolutions announce important public policies or constitute commissions/committees in the Gazette. Notifications promulgate statutory rules/orders and gazetted postings in the Gazette. Endorsements forward copies (\"Copy forwarded to...\").",
+      "wrongOptionsNote": "A, B, and C mix up the four formats. Note that internal leave/work distribution uses an \"Office Order\", and financial sanctions use an \"Order\".",
+      "sourceCitation": "CSMOP 2022, Chapter VIII: Forms of Written Communication",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "drafting",
+        "forms-of-communication",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Notification = statutory rules/gazetted postings; Resolution = policy decisions/committees."
+    },
+    {
+      "id": "u5an-25",
+      "number": 25,
+      "category": "office-procedure",
+      "subtopic": "Forms of Official Communication",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A Principal needs to issue an internal document distributing duties among PGTs and granting routine earned leave to a clerk. Which CSMOP communication form is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Resolution"
+        },
+        {
+          "id": "B",
+          "text": "Demi-Official Letter"
+        },
+        {
+          "id": "C",
+          "text": "Notification"
+        },
+        {
+          "id": "D",
+          "text": "Office Order"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under CSMOP, an \"Office Order\" is used for routine internal administrative matters within an office, such as granting regular leave, distributing work among staff, or internal transfers.",
+      "wrongOptionsNote": "A (Resolution) and C (Notification) are published in the Gazette of India for policy announcements and statutory rules/gazetted postings respectively. B (D.O. letter) is for peer-level personal-attention correspondence.",
+      "sourceCitation": "CSMOP 2022, Chapter VIII: Office Order vs Order",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "office-order",
+        "drafting",
+        "school-admin"
+      ],
+      "highYield": true,
+      "revisionTip": "Office Order = internal routine work/leave; Order = financial sanctions/disciplinary final orders."
+    },
+    {
+      "id": "u5an-26",
+      "number": 26,
+      "category": "office-procedure",
+      "subtopic": "Record Retention Schedule",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under the CSMOP / Public Records Act, 1993 physical record retention classification, what distinguishes Category \"A\" files from Category \"B\" files?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Category A files are kept for 10 years, whereas Category B files are kept for 5 years"
+        },
+        {
+          "id": "B",
+          "text": "Category A files are preserved permanently AND microfilmed/digitised due to historical/precious value, whereas Category B files are preserved permanently WITHOUT microfilming"
+        },
+        {
+          "id": "C",
+          "text": "Category A files are confidential, whereas Category B files are top secret"
+        },
+        {
+          "id": "D",
+          "text": "Category A files are reviewed every 3 years, whereas Category B files are destroyed after 10 years"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Both Category A and Category B files are meant for permanent preservation and reviewed at their 25th year in consultation with the National Archives of India (NAI). Category A (\"Keep and Microfilm\") holds precious/historical originals to minimise physical handling; Category B (\"Keep, do not Microfilm\") holds permanent administrative precedents.",
+      "wrongOptionsNote": "A and D describe time-limited Category C files (C-10, C-5, C-3, C-1). C confuses retention categories with security classifications (Top Secret, Secret, Confidential).",
+      "sourceCitation": "CSMOP 2022 / Public Records Act, 1993: Record Retention Categories A, B, C",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "record-retention",
+        "category-a-b",
+        "nai"
+      ],
+      "highYield": true,
+      "revisionTip": "A = Keep + Microfilm (permanent); B = Keep only (permanent); C = Specified period (1, 3, 5, 10 yrs)."
+    },
+    {
+      "id": "u5an-27",
+      "number": 27,
+      "category": "office-procedure",
+      "subtopic": "Record Retention Schedule",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "For calculating the retention age of files before review/weeding out under CSMOP, from which point is the age counted for Category \"C\" files versus Categories \"A\" and \"B\" files?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All categories are counted from the end of the financial year in which audit concludes"
+        },
+        {
+          "id": "B",
+          "text": "Category C: from the year of opening; Categories A & B: from the year of closing/recording"
+        },
+        {
+          "id": "C",
+          "text": "All categories are counted from the date of the last incoming receipt"
+        },
+        {
+          "id": "D",
+          "text": "Category C: from the year of closing/recording; Categories A & B: from the year of opening"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "CSMOP rules compute the retention period of Category \"C\" (C-1, C-3, C-5, C-10) files from the year of closing/recording. For permanent Categories \"A\" and \"B\", the 25-year review age is reckoned from the year the file was opened.",
+      "wrongOptionsNote": "B reverses the statutory rule. A and C invent incorrect reckoning dates not recognised by DARPG/NAI instructions.",
+      "sourceCitation": "CSMOP 2022: Recording, Review and Weeding Out of Files",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "record-retention",
+        "category-c",
+        "weeding-out"
+      ],
+      "highYield": true,
+      "revisionTip": "Category C ticks from closing/recording; A & B tick from opening (25-yr NAI review)."
+    },
+    {
+      "id": "u5an-28",
+      "number": 28,
+      "category": "office-procedure",
+      "subtopic": "Record Retention Schedule",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A school's C-5 administrative file closed in 2021 completes its 5-year retention period in 2026. However, a High Court writ petition and a pending RTI appeal directly relate to notes inside that file. What must the Head of Office do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Destroy the file immediately because C-5 retention automatically mandates shredding after 5 years"
+        },
+        {
+          "id": "B",
+          "text": "Transfer the file directly to the National Archives of India without court notice"
+        },
+        {
+          "id": "C",
+          "text": "Retain the file and DO NOT destroy it until the court proceeding, inquiry, or RTI obligation concludes"
+        },
+        {
+          "id": "D",
+          "text": "Scan only the cover sheet and destroy all original noting sheets"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under CSMOP and Public Records guidelines, even when a Category C file reaches its prescribed expiry period, it must NOT be destroyed if an ongoing court proceeding, departmental inquiry, Commission of Inquiry, or active RTI/legal obligation pertains to its contents.",
+      "wrongOptionsNote": "A risks contempt/obstruction of justice and Section 20 RTI liability. B applies to historical Category A/B records after 25 years. D unlawfully destroys primary evidence.",
+      "sourceCitation": "CSMOP 2022 / Public Records Rules: Protection Clause for Record Retention",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "record-retention",
+        "litigation-hold",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "No destruction during active court case, inquiry, audit para, or RTI obligation."
+    },
+    {
+      "id": "u5an-29",
+      "number": 29,
+      "category": "office-procedure",
+      "subtopic": "File Management & Part Files",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding Part Files and File Management under CSMOP:\n1. A Part File may be opened only when the main file is temporarily unavailable/held up elsewhere and urgent simultaneous action is needed.\n2. Once the main file returns, the Part File must be merged into it as soon as possible.\n3. Category C files requiring retention beyond 10 years can stay as Category C-15 without upgrading to Category B.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Statements 1 and 2 accurately state the CSMOP rule on Part Files. Statement 3 is incorrect: Category C maximum retention is 10 years (C-10); if a file exceptionally merits retention beyond 10 years, it must be upgraded to Category B.",
+      "wrongOptionsNote": "A, C, and D incorrectly accept \"C-15\", which does not exist in CSMOP (sub-categories are only C-1, C-3, C-5, and C-10).",
+      "sourceCitation": "CSMOP 2022: Part Files & Category C Sub-classifications",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "part-file",
+        "category-c",
+        "csmop-2022"
+      ],
+      "highYield": true,
+      "revisionTip": "Max Category C = C-10; beyond 10 years requires upgrade to Category B."
+    },
+    {
+      "id": "u5an-30",
+      "number": 30,
+      "category": "office-procedure",
+      "subtopic": "Noting Principles",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which of the following is a sound principle of official noting under CSMOP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reproducing the entire incoming letter verbatim in the note sheet before commenting"
+        },
+        {
+          "id": "B",
+          "text": "Writing anonymous notes without officer designation to ensure objectivity"
+        },
+        {
+          "id": "C",
+          "text": "Avoiding lengthy summaries of papers already placed in the file, citing relevant rules/precedents precisely, and clearly stating the point for decision"
+        },
+        {
+          "id": "D",
+          "text": "Signing notes only on the right-hand correspondence side of the file"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Good noting avoids verbatim reproduction of existing receipts, flags relevant rules/precedents concisely, analyses options objectively, and concludes with a clear action/decision point. Notes belong on the noting portion (left side of physical files) and must carry initials/signature, name, designation, and date.",
+      "wrongOptionsNote": "A wastes time and obscures the decision issue. B violates accountability. D mixes up noting side (left, green/white noting sheets) and correspondence side (right).",
+      "sourceCitation": "CSMOP 2022: Principles of Noting",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "noting",
+        "drafting",
+        "office-procedure"
+      ],
+      "highYield": false,
+      "revisionTip": "Notes = concise, rule-based, decision-focused, left-hand side of physical file."
+    },
+    {
+      "id": "u5an-31",
+      "number": 31,
+      "category": "office-procedure",
+      "subtopic": "e-Office & Digitised CRU",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In CSMOP 2022's paperless workflow under e-Office v7.0, what is the primary function of the Central Registration Unit (CRU)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Approving financial sanctions above ₹10 lakh across ministries"
+        },
+        {
+          "id": "B",
+          "text": "Receiving physical dak, scanning it immediately into digital e-receipts, and routing it electronically to concerned sections"
+        },
+        {
+          "id": "C",
+          "text": "Hearing second appeals under the Right to Information Act, 2005"
+        },
+        {
+          "id": "D",
+          "text": "Maintaining employee service books for pension calculation exclusively"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Digitised CRUs serve as the single entry point for incoming physical communications (\"dak\"), scanning them upon receipt into electronic receipts (e-receipts) inside e-Office so files move digitally from inception.",
+      "wrongOptionsNote": "A is a financial power under DFPR/GFR. C is the role of the CIC/SIC. D is handled by Establishment/Accounts sections (now moving to e-HRMS).",
+      "sourceCitation": "CSMOP 2022 (16th Edition): Central Registration Unit & e-Office v7.0",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cru",
+        "e-office",
+        "dak-handling"
+      ],
+      "highYield": true,
+      "revisionTip": "CRU converts physical dak into e-receipts inside e-Office."
+    },
+    {
+      "id": "u5an-32",
+      "number": 32,
+      "category": "office-procedure",
+      "subtopic": "Desk Officer System",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): The Desk Officer System promoted in CSMOP reduces multi-layered noting for designated routine or functional items.\nReason (R): It assigns direct functional responsibility to designated officers (such as Under Secretaries/Section Officers) to examine and dispose of cases independently at the desk level.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under the Desk Officer System, cases bypass traditional clerk-to-SO-to-US chains because a single qualified officer handles receipt, examination, drafting, and disposal (or direct submission to a senior officer) for a defined subject portfolio.",
+      "wrongOptionsNote": "B wrongly breaks the direct explanation. C and D contradict CSMOP's institutional design for the Desk Officer System.",
+      "sourceCitation": "CSMOP 2022: Desk Officer System & Delayering",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "desk-officer",
+        "delayering",
+        "csmop-2022"
+      ],
+      "highYield": false,
+      "revisionTip": "Desk Officer System = fewer hands, faster disposal, direct functional ownership."
+    },
+    {
+      "id": "u5an-33",
+      "number": 33,
+      "category": "office-procedure",
+      "subtopic": "Inter-Departmental (I.D.) Note",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which CSMOP written communication tool is conventionally used internally between different Ministries or Departments to seek views, technical advice, concurrence, or clarifications on a file?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Public Notification"
+        },
+        {
+          "id": "B",
+          "text": "Gazette Resolution"
+        },
+        {
+          "id": "C",
+          "text": "Inter-Departmental (I.D.) Note (formerly U.O. Note)"
+        },
+        {
+          "id": "D",
+          "text": "Press Communique"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "An Inter-Departmental (I.D.) Note (earlier termed Unofficial / U.O. Note) is used between departments or branches to seek concurrence, comments, advice, or factual clarifications without initiating formal external correspondence.",
+      "wrongOptionsNote": "A and B are Gazette publications meant for external statutory/policy communication. D is issued to the media for official public announcements.",
+      "sourceCitation": "CSMOP 2022, Chapter VIII: Inter-Departmental Note",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "id-note",
+        "uo-note",
+        "drafting"
+      ],
+      "highYield": true,
+      "revisionTip": "I.D. Note (formerly U.O. Note) = internal inter-department advice/concurrence."
+    },
+    {
+      "id": "u5an-34",
+      "number": 34,
+      "category": "office-procedure",
+      "subtopic": "Urgency Gradings & Security Classification",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements about urgency gradings and security classifications in office procedure:\n1. Urgency gradings (e.g., \"Immediate\", \"Priority\") indicate speed of disposal, NOT level of secrecy.\n2. Security classifications (Top Secret, Secret, Confidential) restrict unauthorised access based on sensitivity.\n3. Every \"Immediate\" communication is automatically treated as \"Top Secret\".\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Urgency grading governs turnaround priority, whereas security classification governs confidentiality and custody. A routine non-confidential circular can be \"Immediate\", and a \"Top Secret\" policy file need not carry an \"Immediate\" tag.",
+      "wrongOptionsNote": "B, C, and D accept statement 3, which conflates urgency with confidentiality—a classic office-procedure error.",
+      "sourceCitation": "CSMOP 2022: Urgency Gradings & Departmental Security Instructions",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "urgency-grading",
+        "security-classification",
+        "office-procedure"
+      ],
+      "highYield": false,
+      "revisionTip": "Urgency = speed; Security classification = secrecy. Never mix the two."
+    },
+    {
+      "id": "u5an-35",
+      "number": 35,
+      "category": "office-procedure",
+      "subtopic": "Master Circulars & Docketing",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Why does CSMOP 2022 encourage Ministries and Departments to consolidate scattered legacy orders into \"Master Circulars\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "To bypass Parliamentary scrutiny of statutory rules under the Gazette"
+        },
+        {
+          "id": "B",
+          "text": "To replace the RTI Act proactive disclosure requirement under Section 4(1)(b)"
+        },
+        {
+          "id": "C",
+          "text": "To eliminate the need for recording file numbers under functional filing heads"
+        },
+        {
+          "id": "D",
+          "text": "To provide a single updated, accessible reference of prevailing instructions, reducing ambiguity and research time"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Master Circulars consolidate numerous fragmented, amended, or legacy administrative orders on a subject into a single authoritative, easily retrievable document—boosting transparency, accuracy, and knowledge management.",
+      "wrongOptionsNote": "A and B are legally impossible—Master Circulars cannot override Parliament or statutory RTI obligations. C is wrong because functional file numbering remains mandatory.",
+      "sourceCitation": "CSMOP 2022 (16th Edition): Knowledge Management & Master Circulars",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "master-circular",
+        "knowledge-management",
+        "csmop-2022"
+      ],
+      "highYield": false,
+      "revisionTip": "Master Circular = one consolidated reference for scattered legacy instructions."
+    },
+    {
+      "id": "u5an-36",
+      "number": 36,
+      "category": "office-procedure",
+      "subtopic": "RTI Proactive Disclosure (Section 4)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 4(1)(b) of the RTI Act, 2005, how many categories of proactive disclosure manuals must every public authority publish and periodically update?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 manuals"
+        },
+        {
+          "id": "B",
+          "text": "12 manuals"
+        },
+        {
+          "id": "C",
+          "text": "17 manuals"
+        },
+        {
+          "id": "D",
+          "text": "21 manuals"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 4(1)(b) lists 17 items (clauses (i) to (xvii))—including organisational structure, powers/duties, decision-making norms, monthly remuneration, allocated budgets, subsidies, and PIO details—that public authorities must publish suo motu so citizens have minimum resort to formal RTI requests.",
+      "wrongOptionsNote": "A, B, and D give incorrect counts (21 is the number of specified disabilities under the RPwD Act 2016, a common distractor).",
+      "sourceCitation": "RTI Act, 2005, Section 4(1)(b)(i)–(xvii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-2005",
+        "section-4",
+        "proactive-disclosure"
+      ],
+      "highYield": true,
+      "revisionTip": "RTI Sec 4(1)(b) = 17 suo motu manuals (including budget allocation & employee pay!)."
+    },
+    {
+      "id": "u5an-37",
+      "number": 37,
+      "category": "office-procedure",
+      "subtopic": "RTI Transfer (Section 6(3))",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A citizen submits an RTI application to the Principal (PIO) of a government school seeking information held exclusively by the Zonal DDE office. Within what maximum time limit must the PIO transfer the application to the concerned public authority under Section 6(3) of the RTI Act, 2005?",
+      "options": [
+        {
+          "id": "A",
+          "text": "48 hours from receipt"
+        },
+        {
+          "id": "B",
+          "text": "Within 5 days from the date of receipt"
+        },
+        {
+          "id": "C",
+          "text": "Within 10 days from the date of receipt"
+        },
+        {
+          "id": "D",
+          "text": "Within 15 days from the date of receipt"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 6(3) requires the PIO to transfer the application (or relevant part) to the other public authority as soon as practicable, and in no case later than 5 days from the date of receipt, informing the applicant immediately.",
+      "wrongOptionsNote": "A (48 hours) applies to life-or-liberty requests u/s 7(1). C (10 days) is the window for a third party to make representations u/s 11(2). D (15 days) has no basis under Sec 6(3).",
+      "sourceCitation": "RTI Act, 2005, Section 6(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-2005",
+        "section-6-3",
+        "transfer"
+      ],
+      "highYield": true,
+      "revisionTip": "RTI Sec 6(3) transfer = max 5 days + immediately notify applicant."
+    },
+    {
+      "id": "u5an-38",
+      "number": 38,
+      "category": "office-procedure",
+      "subtopic": "RTI Disposal Timelines (Section 7)",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each RTI request type (Column I) with its statutory disposal deadline (Column II):\n1. Normal request received directly by PIO\n2. Request concerning life or liberty of a person\n3. Normal request received via Assistant PIO (Sec 5(2))\n4. Request involving third-party information (Sec 11(3))",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–30 days; 2–48 hours; 3–35 days; 4–40 days"
+        },
+        {
+          "id": "B",
+          "text": "1–30 days; 2–24 hours; 3–40 days; 4–45 days"
+        },
+        {
+          "id": "C",
+          "text": "1–15 days; 2–48 hours; 3–20 days; 4–30 days"
+        },
+        {
+          "id": "D",
+          "text": "1–30 days; 2–72 hours; 3–35 days; 4–60 days"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 7(1) sets 30 days for normal requests and 48 hours for life/liberty. Section 5(2) proviso adds 5 days (=35 days) when routed via an Assistant PIO. Section 11(3) sets 40 days for a final decision on third-party information (notice in 5 days, representation in 10 days).",
+      "wrongOptionsNote": "B cites 24 hours (wrong; that is POCSO Sec 19 police reporting to CWC) and 45 days (wrong here; 45 days is Sec 24 human rights proviso). C and D contain invented deadlines.",
+      "sourceCitation": "RTI Act, 2005, Sections 5(2), 7(1) & 11(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-2005",
+        "timelines",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "RTI clock: 48 hrs (life/liberty) | 30 d (normal) | 35 d (APIO) | 40 d (3rd party) | 45 d (Sec 24 HR)."
+    },
+    {
+      "id": "u5an-39",
+      "number": 39,
+      "category": "office-procedure",
+      "subtopic": "RTI Fees & Delay Consequences",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 7(6) of the RTI Act, 2005, what happens if a Public Authority fails to comply with the prescribed statutory time limit for furnishing information?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The application is automatically rejected and the applicant must re-apply with double fee"
+        },
+        {
+          "id": "B",
+          "text": "The applicant is entitled to ₹250 per day directly from the school fund"
+        },
+        {
+          "id": "C",
+          "text": "The PIO must refund the ₹10 application fee within 24 hours"
+        },
+        {
+          "id": "D",
+          "text": "The requested information must be provided free of charge (no additional copying/inspection fee)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 7(6) states clearly that where a public authority fails to comply with the time limits specified in Section 7(1), the person making the request shall be provided the information free of charge.",
+      "wrongOptionsNote": "A contradicts Section 7(2) (deemed refusal, not rejection needing re-application). B confuses the ₹250/day statutory penalty paid to the Commission/government u/s 20(1) with applicant compensation. C misstates the fee rule.",
+      "sourceCitation": "RTI Act, 2005, Section 7(6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-2005",
+        "section-7-6",
+        "free-info"
+      ],
+      "highYield": true,
+      "revisionTip": "Missed RTI deadline = information MUST be supplied FREE of cost u/s 7(6)."
+    },
+    {
+      "id": "u5an-40",
+      "number": 40,
+      "category": "office-procedure",
+      "subtopic": "RTI Fee Rules (Central)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under the Central RTI Rules, 2012, consider the following statements about fees:\n1. The initial application fee is ₹10, and Below Poverty Line (BPL) applicants are exempt.\n2. Photocopying charges are ₹2 for each page created or copied in A4 or A3 size.\n3. For inspection of records, there is no fee for the first hour, and ₹5 for each subsequent hour (or fraction thereof).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All three fee rules match the Central RTI Rules, 2012: ₹10 application fee (BPL exempt u/s 7(5) proviso), ₹2 per A4/A3 page, and record inspection free for the first hour followed by ₹5 per subsequent hour (or fraction thereof).",
+      "wrongOptionsNote": "A, B, and D exclude valid statutory fee figures prescribed under the RTI Rules, 2012.",
+      "sourceCitation": "RTI Rules, 2012 (DoPT), Rules 3–4; RTI Act Section 7(5)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-rules-2012",
+        "fees",
+        "bpl"
+      ],
+      "highYield": true,
+      "revisionTip": "Central RTI fees: ₹10 app (BPL ₹0), ₹2/page A4-A3, inspection 1st hr free then ₹5/hr."
+    },
+    {
+      "id": "u5an-41",
+      "number": 41,
+      "category": "office-procedure",
+      "subtopic": "RTI Exemptions (Section 8)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which provision of the RTI Act, 2005 empowers a public authority to allow access to otherwise exempt information if the larger public interest in disclosure outweighs the harm to protected interests?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 6(2)"
+        },
+        {
+          "id": "B",
+          "text": "Section 20(2)"
+        },
+        {
+          "id": "C",
+          "text": "Section 11(1)"
+        },
+        {
+          "id": "D",
+          "text": "Section 8(2)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 8(2) contains the celebrated \"public interest override\": notwithstanding anything in the Official Secrets Act, 1923 or exemptions under Section 8(1), a public authority may allow access if public interest in disclosure outweighs the harm to protected interests.",
+      "wrongOptionsNote": "A bars asking the applicant for reasons for requesting information. C governs third-party notice procedure. B empowers recommending disciplinary action against a persistently defaulting PIO.",
+      "sourceCitation": "RTI Act, 2005, Section 8(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-2005",
+        "section-8-2",
+        "public-interest-override"
+      ],
+      "highYield": true,
+      "revisionTip": "Sec 8(2) = Public Interest Override (even over Official Secrets Act, 1923!)."
+    },
+    {
+      "id": "u5an-42",
+      "number": 42,
+      "category": "office-procedure",
+      "subtopic": "RTI 20-Year Rule (Section 8(3))",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Section 8(3) of the RTI Act, 2005, information relating to occurrences or events that took place 20 years before the date of the request must generally be disclosed, EXCEPT information protected under which clauses of Section 8(1)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Clauses (a), (c), and (i) — sovereignty/security, parliamentary privilege, and Cabinet papers"
+        },
+        {
+          "id": "B",
+          "text": "Clauses (d), (e), and (j) — trade secrets, fiduciary info, and personal info"
+        },
+        {
+          "id": "C",
+          "text": "Clauses (f), (g), and (h) — foreign govt confidence, safety of source, and investigation"
+        },
+        {
+          "id": "D",
+          "text": "No exceptions apply; every record older than 20 years is automatically disclosed"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 8(3) mandates disclosure of events occurring 20 years prior, carving out ONLY three ongoing exceptions: clauses (a) (sovereignty, integrity, security, foreign relations), (c) (breach of privilege of Parliament/State Legislature), and (i) (Cabinet papers/deliberations).",
+      "wrongOptionsNote": "B and C list clauses that ARE overridden after 20 years. D overstates Section 8(3) by ignoring the three statutory carve-outs.",
+      "sourceCitation": "RTI Act, 2005, Section 8(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-2005",
+        "section-8-3",
+        "20-year-rule"
+      ],
+      "highYield": true,
+      "revisionTip": "20-year disclosure rule u/s 8(3): ONLY (a), (c), (i) remain exempt."
+    },
+    {
+      "id": "u5an-43",
+      "number": 43,
+      "category": "office-procedure",
+      "subtopic": "RTI & DPDP Act, 2023 Amendment",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which statutory enactment amended Section 8(1)(j) of the RTI Act, 2005 (via Section 44(3)) to broaden the exemption for \"information which relates to personal information\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Information Technology (Amendment) Act, 2008"
+        },
+        {
+          "id": "B",
+          "text": "RTI (Amendment) Act, 2019"
+        },
+        {
+          "id": "C",
+          "text": "Bharatiya Sakshya Adhiniyam, 2023"
+        },
+        {
+          "id": "D",
+          "text": "Digital Personal Data Protection (DPDP) Act, 2023"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 44(3) of the Digital Personal Data Protection (DPDP) Act, 2023 substituted Section 8(1)(j) of the RTI Act, 2005 so that it exempts \"information which relates to personal information\"—removing the earlier privacy/public-activity qualifier and proviso that expressly permitted disclosure when larger public interest justified it.",
+      "wrongOptionsNote": "A predates the DPDP overhaul. B (RTI Amendment Act 2019) only altered tenure, salaries, and allowances of CIC/SIC commissioners. C deals with rules of evidence.",
+      "sourceCitation": "Digital Personal Data Protection Act, 2023, Section 44(3) (amending RTI Act Sec 8(1)(j))",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "dpdp-2023",
+        "section-8-1-j",
+        "rti-2005"
+      ],
+      "highYield": true,
+      "revisionTip": "DPDP Act 2023 Sec 44(3) amended RTI Sec 8(1)(j) — hot exam question!"
+    },
+    {
+      "id": "u5an-44",
+      "number": 44,
+      "category": "office-procedure",
+      "subtopic": "RTI Appeals (Section 19)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What are the statutory deadlines to file (i) a First Appeal to the First Appellate Authority (FAA) and (ii) a Second Appeal to the CIC/SIC under Section 19 of the RTI Act, 2005?",
+      "options": [
+        {
+          "id": "A",
+          "text": "First Appeal: 15 days; Second Appeal: 60 days"
+        },
+        {
+          "id": "B",
+          "text": "First Appeal: 45 days; Second Appeal: 90 days"
+        },
+        {
+          "id": "C",
+          "text": "First Appeal: 30 days; Second Appeal: 90 days"
+        },
+        {
+          "id": "D",
+          "text": "First Appeal: 30 days; Second Appeal: 60 days"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 19(1) gives 30 days from receipt of decision (or expiry of PIO window) to file a First Appeal; the FAA decides it within 30 days (extendable to 45 days with written reasons). Section 19(3) gives 90 days to file a Second Appeal before the CIC or SIC.",
+      "wrongOptionsNote": "A and D understate the Second Appeal window (90 days, not 60). B confuses the FAA's maximum disposal period (45 days) with the applicant's filing period (30 days).",
+      "sourceCitation": "RTI Act, 2005, Sections 19(1), 19(3) & 19(6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-2005",
+        "section-19",
+        "appeals"
+      ],
+      "highYield": true,
+      "revisionTip": "RTI appeals: 1st Appeal = 30 d (disposal 30–45 d); 2nd Appeal = 90 d."
+    },
+    {
+      "id": "u5an-45",
+      "number": 45,
+      "category": "office-procedure",
+      "subtopic": "RTI Penalties (Section 20)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 20(1) of the RTI Act, 2005, what monetary penalty may the CIC/SIC impose on a PIO who delays or malafidely denies information without reasonable cause?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹100 per day, capped at ₹10,000"
+        },
+        {
+          "id": "B",
+          "text": "₹500 per day, capped at ₹50,000"
+        },
+        {
+          "id": "C",
+          "text": "₹250 per day, capped at ₹25,000"
+        },
+        {
+          "id": "D",
+          "text": "Flat fine of ₹50,000 with mandatory dismissal"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 20(1) mandates a penalty of ₹250 each day till the application is received or information furnished, subject to a maximum cap of ₹25,000, after giving the PIO a reasonable opportunity of being heard. Under Section 20(2), persistent default also invites recommendation of disciplinary action.",
+      "wrongOptionsNote": "A understates the statutory penalty. B and D borrow the ₹50,000 employer non-compliance penalty from POSH Act 2013 Section 26.",
+      "sourceCitation": "RTI Act, 2005, Section 20(1) & 20(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-2005",
+        "section-20",
+        "penalty"
+      ],
+      "highYield": true,
+      "revisionTip": "RTI Sec 20(1) = ₹250/day, max ₹25,000; burden of proof lies on the PIO!"
+    },
+    {
+      "id": "u5an-46",
+      "number": 46,
+      "category": "office-procedure",
+      "subtopic": "RTI Exempt Organisations (Section 24)",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): Intelligence and security organisations listed in the Second Schedule of the RTI Act, 2005 enjoy absolute immunity from disclosing ANY information.\nReason (R): Under the proviso to Section 24(1), allegations of corruption and human rights violations are NOT excluded from the Act, and human rights information must be supplied within 45 days after CIC/SIC approval.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Assertion (A) is FALSE because immunity is NOT absolute. Reason (R) accurately states the proviso to Section 24(1): corruption and human rights violation allegations are expressly covered, with a 45-day deadline and prior CIC/SIC approval for human rights violations.",
+      "wrongOptionsNote": "A, B, and C wrongly treat Assertion (A) as true despite the major statutory carve-out in Section 24(1).",
+      "sourceCitation": "RTI Act, 2005, Section 24(1) Proviso & Second Schedule",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-2005",
+        "section-24",
+        "human-rights"
+      ],
+      "highYield": true,
+      "revisionTip": "Sec 24 Second Schedule exemption has 2 exceptions: Corruption & Human Rights (45 d + CIC approval)."
+    },
+    {
+      "id": "u5an-47",
+      "number": 47,
+      "category": "office-procedure",
+      "subtopic": "RTI Amendment Act, 2019",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What major change was introduced by the Right to Information (Amendment) Act, 2019?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It removed the ₹10 application fee for all Indian citizens"
+        },
+        {
+          "id": "B",
+          "text": "It empowered the Central Government to prescribe the term of office, salaries, allowances, and service conditions of CIC and SIC Information Commissioners"
+        },
+        {
+          "id": "C",
+          "text": "It extended the normal PIO disposal period from 30 days to 60 days"
+        },
+        {
+          "id": "D",
+          "text": "It abolished the First Appellate Authority tier within public authorities"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Before 2019, Sections 13 and 16 fixed a 5-year tenure and equated salaries/allowances of the Chief Information Commissioner and Information Commissioners to the Election Commission. The 2019 Amendment empowered the Central Government to prescribe these terms by rules.",
+      "wrongOptionsNote": "A, C, and D are fabricated changes that never occurred in the 2019 Amendment.",
+      "sourceCitation": "Right to Information (Amendment) Act, 2019 (amending Sections 13, 16 & 27)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-amendment-2019",
+        "cic",
+        "sic"
+      ],
+      "highYield": true,
+      "revisionTip": "RTI 2019 Amendment = Centre prescribes tenure & pay of CIC/IC/SCIC/SIC."
+    },
+    {
+      "id": "u5an-48",
+      "number": 48,
+      "category": "office-procedure",
+      "subtopic": "RTI Burden of Proof & Applicant Rights",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements under the RTI Act, 2005:\n1. Under Section 6(2), an applicant is NOT required to give any reason for requesting the information or personal details other than contact information.\n2. Under Section 19(5), in appeal proceedings, the onus to prove that denial of a request was justified lies on the PIO.\n3. Under Section 20(1), in penalty proceedings, the burden of proving that he acted reasonably and diligently lies on the PIO.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "All three are foundational accountability pillars of the RTI Act: applicants need give no reason (Sec 6(2)), PIOs bear the burden of justifying denial in appeals (Sec 19(5)), and PIOs bear the burden of proving reasonable diligence in penalty proceedings (Sec 20(1) proviso).",
+      "wrongOptionsNote": "B, C, and D wrongly omit one of these three explicit statutory protections.",
+      "sourceCitation": "RTI Act, 2005, Sections 6(2), 19(5) & 20(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-2005",
+        "burden-of-proof",
+        "section-6-2"
+      ],
+      "highYield": true,
+      "revisionTip": "Citizen gives NO reason (Sec 6(2)); PIO bears burden of proof (Sec 19(5) & 20(1))."
+    },
+    {
+      "id": "u5an-49",
+      "number": 49,
+      "category": "office-procedure",
+      "subtopic": "RTI Severability (Section 10)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A citizen requests copies of a school procurement file under RTI. Two pages contain exempt commercial trade secrets, while the remaining 18 pages contain non-exempt tender evaluation summaries and final sanction orders. Under Section 10 of the RTI Act, 2005, how should the PIO respond?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reject the entire 20-page file outright citing Section 8(1)(d)"
+        },
+        {
+          "id": "B",
+          "text": "Disclose the non-exempt 18 pages after severing the exempt portions, and inform the applicant in writing of the partial disclosure, reasons, and appeal rights"
+        },
+        {
+          "id": "C",
+          "text": "Forward all 20 pages without redaction to avoid penalty under Section 20"
+        },
+        {
+          "id": "D",
+          "text": "Hold the application indefinitely until the vendor signs an affidavit"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 10 (Severability) allows access to the part of the record that does not contain exempt information and can reasonably be severed from the exempt part, accompanied by a written notice stating partial access, reasons, officer details, and appeal rights.",
+      "wrongOptionsNote": "A violates Section 10. C wrongfully exposes exempt trade secrets protected u/s 8(1)(d) without Section 11 notice. D violates Section 7(1) timelines.",
+      "sourceCitation": "RTI Act, 2005, Section 10 (Severability)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-2005",
+        "section-10",
+        "severability",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Sec 10 = sever exempt parts, disclose the rest with written reasons."
+    },
+    {
+      "id": "u5an-50",
+      "number": 50,
+      "category": "office-procedure",
+      "subtopic": "RTI Financial-Disclosure Angle (Unit-V Link)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "According to Reference Material #09, under which specific circumstance can the RTI Act, 2005 be referenced while studying Core Unit-V (Financial Administration)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When studying criminal trials under the Bharatiya Nyaya Sanhita"
+        },
+        {
+          "id": "B",
+          "text": "When studying teacher recruitment exam syllabi"
+        },
+        {
+          "id": "C",
+          "text": "When studying school admission draw-of-lots software"
+        },
+        {
+          "id": "D",
+          "text": "When studying a specific financial-disclosure angle (such as proactive budget/subsidy/expenditure disclosures u/s 4(1)(b))"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Page 5 of Reference Material #09 states that RTI belongs primarily with transparency/office-administration material, and should be included in Unit-V ONLY when a specific financial-disclosure angle is being examined—for instance, Section 4(1)(b)(xi)–(xii) budget allocations, disbursements, and subsidy programmes.",
+      "wrongOptionsNote": "A, B, and C have no financial-disclosure connection to Unit-V.",
+      "sourceCitation": "Reference Material #09: Page 5 & RTI Act, 2005 Section 4(1)(b)(xi)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rti-2005",
+        "unit-v-link",
+        "financial-disclosure"
+      ],
+      "highYield": false,
+      "revisionTip": "RTI links to Unit-V only via financial disclosure (budget, expenditure, subsidies)."
+    },
+    {
+      "id": "u5an-51",
+      "number": 51,
+      "category": "office-procedure",
+      "subtopic": "POSH Act, 2013: Internal Committee",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 4 of the POSH Act, 2013, every employer with at least how many employees must constitute an Internal Committee (IC), and what minimum share of its nominated members must be women?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 or more employees; at least one-half (50%) women"
+        },
+        {
+          "id": "B",
+          "text": "20 or more employees; at least one-third (33%) women"
+        },
+        {
+          "id": "C",
+          "text": "5 or more employees; all members must be women"
+        },
+        {
+          "id": "D",
+          "text": "50 or more employees; at least 75% women"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 4(1) mandates an Internal Committee (IC) at every workplace/administrative unit employing 10 or more workers, headed by a senior-level woman Presiding Officer, with at least 2 employee members, 1 external NGO/domain member, and at least one-half of total members being women. Its term cannot exceed 3 years.",
+      "wrongOptionsNote": "B, C, and D give incorrect workforce thresholds and gender composition rules. Workplaces with fewer than 10 workers fall under the District Local Committee (Sec 6).",
+      "sourceCitation": "POSH Act, 2013, Section 4(1)–(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "posh-2013",
+        "internal-committee",
+        "section-4"
+      ],
+      "highYield": true,
+      "revisionTip": "POSH IC: ≥10 employees | Presiding Officer = senior woman | 1 external member | ≥50% women | max 3-yr term."
+    },
+    {
+      "id": "u5an-52",
+      "number": 52,
+      "category": "office-procedure",
+      "subtopic": "POSH Act, 2013: Statutory Timelines",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match each procedural stage under the POSH Act, 2013 (Column I) with its statutory time limit (Column II):\n1. Filing written complaint (initial window, Sec 9)\n2. Completion of inquiry by IC (Sec 11)\n3. Submission of inquiry report to employer (Sec 13(1))\n4. Employer action on IC recommendations (Sec 13(4))",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–90 days; 2–60 days; 3–15 days; 4–30 days"
+        },
+        {
+          "id": "B",
+          "text": "1–6 months; 2–90 days; 3–7 working days; 4–45 days"
+        },
+        {
+          "id": "C",
+          "text": "1–3 months (+3 months extendable); 2–90 days; 3–10 days; 4–60 days"
+        },
+        {
+          "id": "D",
+          "text": "1–30 days; 2–45 days; 3–10 days; 4–90 days"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "POSH statutory clock: complaint within 3 months of incident/last incident (extendable by another 3 months with recorded reasons, Sec 9); inquiry completed in 90 days (Sec 11); report submitted within 10 days (Sec 13(1)); employer acts within 60 days (Sec 13(4)). Appeals u/s 18 also have 90 days.",
+      "wrongOptionsNote": "A, B, and D scramble these core deadlines (note: 7 working days is the Rule 7 time to send complaint copy to the respondent, who then gets 10 working days to reply).",
+      "sourceCitation": "POSH Act, 2013, Sections 9, 11, 13(1) & 13(4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "posh-2013",
+        "timelines",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "POSH clock: 3m (+3m) → 90d inquiry → 10d report → 60d employer action → 90d appeal."
+    },
+    {
+      "id": "u5an-53",
+      "number": 53,
+      "category": "office-procedure",
+      "subtopic": "POSH Act, 2013: Local Committee (Section 6)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A female teacher working at a small private coaching/play-school unit with only 6 staff members alleges sexual harassment by the owner/employer himself. Which body has jurisdiction to receive and inquire into her complaint under the POSH Act, 2013?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An ad-hoc committee formed by the owner"
+        },
+        {
+          "id": "B",
+          "text": "The Local Committee (LC) constituted by the District Officer under Section 6"
+        },
+        {
+          "id": "C",
+          "text": "The Central Information Commission (CIC)"
+        },
+        {
+          "id": "D",
+          "text": "No committee has jurisdiction because the unit has fewer than 10 employees"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Section 6 of the POSH Act, 2013, the District Officer constitutes a Local Committee (LC) specifically for establishments having fewer than 10 workers (where no IC is required) AND for cases where the complaint is against the employer himself.",
+      "wrongOptionsNote": "A creates an obvious conflict of interest and is unlawful. C handles RTI appeals. D leaves domestic/small-unit workers unprotected, contradicting Section 6.",
+      "sourceCitation": "POSH Act, 2013, Section 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "posh-2013",
+        "local-committee",
+        "section-6",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "LC (Sec 6) = <10 workers, unorganised sector, domestic workers, OR complaint vs employer."
+    },
+    {
+      "id": "u5an-54",
+      "number": 54,
+      "category": "office-procedure",
+      "subtopic": "POSH Act, 2013: Conciliation (Section 10)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 10 of the POSH Act, 2013, which condition STRICTLY applies to pre-inquiry conciliation between the aggrieved woman and the respondent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The employer may initiate conciliation even if the complainant refuses"
+        },
+        {
+          "id": "B",
+          "text": "Monetary settlement is the preferred method to close minor complaints quickly"
+        },
+        {
+          "id": "C",
+          "text": "Conciliation may only be initiated at the request of the aggrieved woman, and NO monetary settlement shall be made as its basis"
+        },
+        {
+          "id": "D",
+          "text": "A formal inquiry must still be conducted even after successful conciliation"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 10(1) permits conciliation ONLY at the request of the aggrieved woman before initiating an inquiry, and its proviso expressly forbids any monetary settlement as the basis of conciliation. Once recorded and forwarded, no further inquiry is conducted (Sec 10(4)).",
+      "wrongOptionsNote": "A violates complainant consent. B directly violates the statutory ban on monetary settlements. D contradicts Section 10(4).",
+      "sourceCitation": "POSH Act, 2013, Section 10(1)–(4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "posh-2013",
+        "section-10",
+        "conciliation"
+      ],
+      "highYield": true,
+      "revisionTip": "Sec 10 conciliation = ONLY on woman's request + ZERO monetary settlement."
+    },
+    {
+      "id": "u5an-55",
+      "number": 55,
+      "category": "office-procedure",
+      "subtopic": "POSH Act, 2013: Interim Relief (Section 12)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "During the pendency of a POSH inquiry, if the IC recommends interim leave to the aggrieved woman under Section 12 of the Act, what is the maximum period of such leave and how is it treated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Up to 30 days, deducted from her Earned Leave account"
+        },
+        {
+          "id": "B",
+          "text": "Up to 6 months, treated as Extraordinary Leave without pay"
+        },
+        {
+          "id": "C",
+          "text": "Up to 90 working days, adjusted against Commuted Leave"
+        },
+        {
+          "id": "D",
+          "text": "Up to 3 months, IN ADDITION to the leave she would otherwise be entitled to"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under Section 12(1)–(2), on written request of the aggrieved woman, the IC/LC may recommend transfer, grant of leave up to 3 months, or other prescribed relief (such as restraining the respondent from reporting on her work performance). That leave is strictly in addition to any regular leave entitlement.",
+      "wrongOptionsNote": "A, B, and C give incorrect durations and unlawfully debit the complainant's regular leave or salary.",
+      "sourceCitation": "POSH Act, 2013, Section 12(1)–(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "posh-2013",
+        "section-12",
+        "interim-relief"
+      ],
+      "highYield": true,
+      "revisionTip": "POSH interim leave (Sec 12) = up to 3 months, EXTRA (not deducted from EL/CL/HPL)."
+    },
+    {
+      "id": "u5an-56",
+      "number": 56,
+      "category": "office-procedure",
+      "subtopic": "POSH Act, 2013: Malicious Complaints & Confidentiality",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding Sections 14 and 16 of the POSH Act, 2013:\n1. Under Section 14, mere inability to substantiate a complaint or provide adequate proof automatically attracts punishment for a false complaint.\n2. Under Section 16, publishing or disclosing the identity of the aggrieved woman, respondent, witnesses, or inquiry contents is prohibited.\n3. Breach of Section 16 confidentiality attracts a penalty of ₹5,000 under the POSH Rules.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statement 1 is FALSE: Section 14 explicitly states that mere inability to substantiate a complaint or give adequate proof does NOT attract action—malicious intent must be established. Statements 2 and 3 accurately reflect Section 16 confidentiality and Rule 12's ₹5,000 penalty.",
+      "wrongOptionsNote": "B, C, and D incorrectly endorse statement 1, which is a critical safeguard in Section 14.",
+      "sourceCitation": "POSH Act, 2013, Sections 14 & 16; POSH Rules, 2013, Rule 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "posh-2013",
+        "section-14",
+        "section-16",
+        "confidentiality"
+      ],
+      "highYield": true,
+      "revisionTip": "Unproven ≠ false (Sec 14)! Sec 16 breach = ₹5,000 penalty (Rule 12)."
+    },
+    {
+      "id": "u5an-57",
+      "number": 57,
+      "category": "office-procedure",
+      "subtopic": "POSH Act, 2013: Penalties & Annual Report",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 26 of the POSH Act, 2013, what is the penalty if an employer fails to constitute an Internal Committee or violates provisions of the Act for the FIRST offence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fine up to ₹25,000"
+        },
+        {
+          "id": "B",
+          "text": "Fine up to ₹50,000"
+        },
+        {
+          "id": "C",
+          "text": "Imprisonment up to 1 year and ₹1,00,000 fine"
+        },
+        {
+          "id": "D",
+          "text": "Immediate cancellation of school recognition on first default"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 26(1) prescribes a fine up to ₹50,000 for the first offence. For a subsequent/repeat offence (Sec 26(2)), the penalty doubles (twice the punishment) and may extend to cancellation, withdrawal, or non-renewal of business licence/registration.",
+      "wrongOptionsNote": "A confuses ₹25,000 (RTI Sec 20 max cap). C overstates the statutory punishment. D (cancellation of licence/registration) applies to repeat offences u/s 26(2).",
+      "sourceCitation": "POSH Act, 2013, Section 26(1)–(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "posh-2013",
+        "section-26",
+        "penalty"
+      ],
+      "highYield": true,
+      "revisionTip": "POSH Sec 26: 1st offence = up to ₹50,000; repeat = 2× penalty + licence/registration risk."
+    },
+    {
+      "id": "u5an-58",
+      "number": 58,
+      "category": "office-procedure",
+      "subtopic": "POSH Act, 2013: Annual Report (Section 21)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 21 of the POSH Act, 2013 read with Rule 14, to whom must the Internal Committee submit its Annual Report for each calendar year, and which key pendency figure must it disclose?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only to the State Women's Commission; cases pending over 30 days"
+        },
+        {
+          "id": "B",
+          "text": "Only to the Police Commissioner; FIRs filed during the year"
+        },
+        {
+          "id": "C",
+          "text": "To the Employer and the District Officer; number of cases pending for more than 90 days"
+        },
+        {
+          "id": "D",
+          "text": "To the NHRC; number of conciliatory monetary settlements"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 21 mandates an annual report each calendar year submitted to both the employer and the District Officer. Rule 14 specifies it must disclose complaints received, disposed of, pending beyond 90 days, workshops/awareness programmes held, and nature of action taken.",
+      "wrongOptionsNote": "A and B misidentify the statutory recipients and pendency threshold. D falsely cites NHRC and monetary settlements (banned u/s 10).",
+      "sourceCitation": "POSH Act, 2013, Section 21; POSH Rules, 2013, Rule 14",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "posh-2013",
+        "section-21",
+        "annual-report"
+      ],
+      "highYield": false,
+      "revisionTip": "POSH Annual Report (Sec 21): Employer + District Officer; disclose cases pending >90 days."
+    },
+    {
+      "id": "u5an-59",
+      "number": 59,
+      "category": "office-procedure",
+      "subtopic": "POCSO Act, 2012: Definition & Scope",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 2(1)(d) of the Protection of Children from Sexual Offences (POCSO) Act, 2012, who is defined as a \"child\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Any person below the age of 14 years consistent with Article 21A"
+        },
+        {
+          "id": "B",
+          "text": "Only a female below the age of 18 years"
+        },
+        {
+          "id": "C",
+          "text": "Any student below the age of 16 years enrolled in school"
+        },
+        {
+          "id": "D",
+          "text": "Any person below the age of 18 years (gender-neutral)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "POCSO Act, 2012 is gender-neutral: Section 2(1)(d) defines a \"child\" as any person below the age of 18 years, protecting both boys and girls equally, whether enrolled in school or not.",
+      "wrongOptionsNote": "B wrongly restricts protection to females. A and C confuse the 18-year threshold with RTE/Art 21A (6–14 years) or juvenile trial nuances (16–18 heinous offences under JJ Act 2015).",
+      "sourceCitation": "POCSO Act, 2012, Section 2(1)(d)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pocso-2012",
+        "child-definition",
+        "gender-neutral"
+      ],
+      "highYield": true,
+      "revisionTip": "POCSO child = ANY person <18 yrs (boys AND girls)."
+    },
+    {
+      "id": "u5an-60",
+      "number": 60,
+      "category": "office-procedure",
+      "subtopic": "POCSO Act, 2012: Mandatory Reporting (Section 19)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Class IX student confides in a teacher about alleged sexual abuse by a school support staff member. The Principal wants to \"handle it quietly through an internal committee first\" without informing the police to avoid harming the school's reputation. Under Sections 19 and 21 of the POCSO Act, 2012, what is the legal position?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Permissible if the parents sign a written request asking for an internal inquiry only"
+        },
+        {
+          "id": "B",
+          "text": "Permissible as long as the POSH Internal Committee completes its inquiry within 90 days"
+        },
+        {
+          "id": "C",
+          "text": "Unlawful: Section 19 mandates immediate reporting to SJPU or local police; failure by the head of an institution attracts imprisonment up to 1 year AND a fine under Section 21(2)"
+        },
+        {
+          "id": "D",
+          "text": "Unlawful, but punishable only with a ₹5,000 administrative fine under school rules"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 19(1) imposes mandatory reporting to the Special Juvenile Police Unit (SJPU) or local police on anyone with knowledge or apprehension of a POCSO offence. Under Section 21(2), any person in charge of an institution (including a Principal/school head) who fails to report an offence against a child under their control faces up to 1 year imprisonment AND a fine. Internal school inquiries can NEVER replace statutory police reporting.",
+      "wrongOptionsNote": "A and B violate statutory mandatory reporting (POSH covers adult workplace harassment of women; POCSO covers criminal child sexual abuse). D cites the Rule 12 POSH confidentiality fine, not Section 21(2).",
+      "sourceCitation": "POCSO Act, 2012, Sections 19(1) & 21(1)–(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pocso-2012",
+        "section-19",
+        "section-21",
+        "mandatory-reporting",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "POCSO Sec 21: General failure = up to 6m / fine / both; Head of Institution (Sec 21(2)) = up to 1 yr + fine!"
+    },
+    {
+      "id": "u5an-61",
+      "number": 61,
+      "category": "office-procedure",
+      "subtopic": "POCSO Act, 2012: 24-Hour Duty & Child Welfare",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Once a POCSO offence is reported to the local police or SJPU, within what time limit must the police arrange immediate care/protection for the child AND report the matter to the Child Welfare Committee (CWC) and Special Court under Section 19?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Within 24 hours"
+        },
+        {
+          "id": "B",
+          "text": "Within 48 hours"
+        },
+        {
+          "id": "C",
+          "text": "Within 72 hours"
+        },
+        {
+          "id": "D",
+          "text": "Within 7 working days"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Sections 19(5) and 19(6) require the SJPU or local police to make immediate arrangements for care and protection (such as emergency medical care or shelter) and report the matter to the Child Welfare Committee (CWC) and the Special Court/Court of Session within 24 hours.",
+      "wrongOptionsNote": "B (48 hrs) is RTI life-and-liberty time limit. C (72 hrs) is incorrect. D (7 working days) relates to POSH complaint copy service under Rule 7.",
+      "sourceCitation": "POCSO Act, 2012, Section 19(5)–(6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pocso-2012",
+        "cwc",
+        "24-hours"
+      ],
+      "highYield": true,
+      "revisionTip": "POCSO police duty u/s 19(5)-(6): care/protection + inform CWC & Special Court within 24 hrs."
+    },
+    {
+      "id": "u5an-62",
+      "number": 62,
+      "category": "office-procedure",
+      "subtopic": "POCSO Act, 2012: False Complaints & Media Privacy",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements under the POCSO Act, 2012:\n1. Under Section 22(2), NO punishment shall be imposed on a child for making a false complaint or providing false information.\n2. Under Section 22(3), an adult who makes a false complaint against a child knowing it is false faces imprisonment up to 1 year, or fine, or both.\n3. Under Section 23, disclosing a child's identity (including name, school, photo, or family details) in the media is punishable with imprisonment of 6 months to 1 year, or fine, or both.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three provisions accurately reproduce Sections 22 and 23 of the POCSO Act, 2012: children are immune from false-complaint penalties (Sec 22(2)), adults falsely accusing a child face up to 1 year/fine/both (Sec 22(3)), and media identity disclosure carries 6 months–1 year imprisonment or fine or both (Sec 23(4)).",
+      "wrongOptionsNote": "A, B, and C omit valid statutory safeguards explicitly contained in Sections 22 and 23.",
+      "sourceCitation": "POCSO Act, 2012, Sections 22 & 23",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pocso-2012",
+        "section-22",
+        "section-23",
+        "child-privacy"
+      ],
+      "highYield": true,
+      "revisionTip": "Sec 22: child NEVER punished for false info! Sec 23: media identity leak = 6m–1 yr."
+    },
+    {
+      "id": "u5an-63",
+      "number": 63,
+      "category": "office-procedure",
+      "subtopic": "POCSO Act, 2012: Child-Friendly Procedures",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which procedural safeguard is mandated under Section 24 of the POCSO Act, 2012 while the police record the statement of a child victim?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statement must be recorded inside the police lock-up in the presence of the accused"
+        },
+        {
+          "id": "B",
+          "text": "Statement must be recorded at the child's residence or place of choice, preferably by a woman police officer not below Sub-Inspector rank, NOT in uniform"
+        },
+        {
+          "id": "C",
+          "text": "Statement may be recorded only by a male Inspector in full uniform for authenticity"
+        },
+        {
+          "id": "D",
+          "text": "Child may be detained overnight at the police station to complete verification"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 24 protects the child against secondary trauma: statement is recorded at the child's residence/place of choice, as far as practicable by a woman officer not below Sub-Inspector rank, without uniform, ensuring the child never comes into contact with the accused and is never detained at a police station at night.",
+      "wrongOptionsNote": "A, C, and D directly violate Section 24's child-friendly mandates.",
+      "sourceCitation": "POCSO Act, 2012, Section 24(1)–(4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pocso-2012",
+        "section-24",
+        "child-friendly"
+      ],
+      "highYield": true,
+      "revisionTip": "Sec 24: residence/choice | woman SI+ | NO uniform | NO contact with accused | NO night detention."
+    },
+    {
+      "id": "u5an-64",
+      "number": 64,
+      "category": "office-procedure",
+      "subtopic": "POCSO Act, 2012: Special Courts & Trials",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Sections 28, 29, and 35 of the POCSO Act, 2012, which of the following pairs of statutory provisions is CORRECT?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Special Court: Court of Session (Sec 28); Trial completion target: as far as possible within 1 year of taking cognizance (Sec 35(2))"
+        },
+        {
+          "id": "B",
+          "text": "Special Court: Judicial Magistrate First Class (Sec 28); Trial completion target: 3 years"
+        },
+        {
+          "id": "C",
+          "text": "Presumption of innocence applies strictly with zero reverse onus (Sec 29); Evidence of child recorded within 90 days"
+        },
+        {
+          "id": "D",
+          "text": "Special Court: Family Court (Sec 28); Trial completion target: 60 days"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 28 directs the State Government (with Chief Justice of the High Court) to designate a Court of Session as Special Court. Section 35(1) sets 30 days to record the child's evidence, and Section 35(2) sets a 1-year target to complete the trial from taking cognizance. Section 29 creates a rebuttable statutory presumption of offence for Secs 3, 5, 7, and 9.",
+      "wrongOptionsNote": "B and D name wrong courts and wrong timelines. C misstates Section 29 (it creates a rebuttable presumption of guilt once foundational facts are laid) and confuses 90 days with 30 days for child evidence.",
+      "sourceCitation": "POCSO Act, 2012, Sections 28, 29 & 35",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pocso-2012",
+        "special-court",
+        "section-28",
+        "section-35"
+      ],
+      "highYield": true,
+      "revisionTip": "POCSO Special Court = Sessions Court (Sec 28); child evidence = 30 d; trial = 1 yr (Sec 35)."
+    },
+    {
+      "id": "u5an-65",
+      "number": 65,
+      "category": "office-procedure",
+      "subtopic": "POCSO (Amendment) Act, 2019",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): The POCSO (Amendment) Act, 2019 introduced the death penalty as an enhanced maximum punishment for aggravated penetrative sexual assault.\nReason (R): The 2019 Amendment also formally inserted the statutory definition of \"child pornography\" under Section 2(1)(da) and strengthened punishments for using children for pornographic purposes.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Both statements are factually TRUE highlights of the 2019 Amendment Act. However, inserting the definition of child pornography under Section 2(1)(da) is a separate reform from introducing the death penalty for aggravated penetrative sexual assault (Sec 6), so R does NOT explain A.",
+      "wrongOptionsNote": "A wrongly claims a causal link between the two independent 2019 amendments. C and D wrongly reject one of the valid 2019 Amendment facts.",
+      "sourceCitation": "POCSO (Amendment) Act, 2019, Sections 2(1)(da) & 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pocso-2019",
+        "aggravated-assault",
+        "assertion-reason"
+      ],
+      "highYield": true,
+      "revisionTip": "POCSO 2019: death penalty u/s 6 + Sec 2(1)(da) definition + JJ Act 2015 alignment."
+    },
+    {
+      "id": "u5an-66",
+      "number": 66,
+      "category": "educational-policies",
+      "subtopic": "Supreme Court Jurisprudence on School Safety",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which landmark Supreme Court judgment (triggered by the 2004 Kumbakonam school fire tragedy that claimed 93 children's lives) held that the Right to Education under Article 21A includes the right to a safe school environment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Avinash Mehrotra v. Union of India (2009)"
+        },
+        {
+          "id": "B",
+          "text": "Vishaka v. State of Rajasthan (1997)"
+        },
+        {
+          "id": "C",
+          "text": "Janhit Abhiyan v. Union of India (2022)"
+        },
+        {
+          "id": "D",
+          "text": "Indra Sawhney v. Union of India (1992)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "In Avinash Mehrotra v. Union of India (2009, WP(C) No. 483/2004), the Supreme Court ruled that Article 21A is meaningless without safe buildings and mandated strict adherence to National Building Code (NBC) fire and life safety standards, ban on inflammable roofs, and evacuation drills.",
+      "wrongOptionsNote": "B (Vishaka) led to workplace sexual harassment guidelines/POSH Act. C upheld the 103rd Amendment (10% EWS quota). D dealt with OBC reservation and the 50% cap.",
+      "sourceCitation": "Avinash Mehrotra v. Union of India, (2009) 6 SCC 398",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "avinash-mehrotra",
+        "kumbakonam",
+        "school-safety"
+      ],
+      "highYield": true,
+      "revisionTip": "Kumbakonam fire (2004) → Avinash Mehrotra (2009) → Safe school = Part of Art 21A."
+    },
+    {
+      "id": "u5an-67",
+      "number": 67,
+      "category": "educational-policies",
+      "subtopic": "NDMA School Safety Policy Guidelines (2016)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which core framework forms the statutory backbone of the NDMA National School Safety Policy Guidelines (2016)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Contract Labour (Regulation & Abolition) Act, 1970"
+        },
+        {
+          "id": "B",
+          "text": "Disaster Management Act, 2005"
+        },
+        {
+          "id": "C",
+          "text": "Protection of Human Rights Act, 1993"
+        },
+        {
+          "id": "D",
+          "text": "Public Records Act, 1993"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "NDMA operates under the Disaster Management Act, 2005, and its National School Safety Policy Guidelines (2016) are mandatory policy directives promoting structural & non-structural safety, School Disaster Management Plans (SDMPs), mock drills, and mainstreaming DRR into school curricula.",
+      "wrongOptionsNote": "A, C, and D govern outsourced labour, human rights commissions, and public file archival respectively.",
+      "sourceCitation": "NDMA National School Safety Policy Guidelines, 2016 (Disaster Management Act, 2005)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ndma-2016",
+        "sdmp",
+        "disaster-management"
+      ],
+      "highYield": true,
+      "revisionTip": "NDMA 2016 = DM Act 2005 | SDMP + Structural/Non-structural safety + Mock drills."
+    },
+    {
+      "id": "u5an-68",
+      "number": 68,
+      "category": "educational-policies",
+      "subtopic": "Structural vs Non-Structural Mitigation",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "During a pre-monsoon school safety audit under NDMA 2016 guidelines, a Principal anchors tall steel almirahs to walls, secures ceiling fans and laboratory shelves, and removes glass obstacles from stairwells. Which category of disaster mitigation do these actions represent?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Structural retrofitting of load-bearing columns"
+        },
+        {
+          "id": "B",
+          "text": "Post-disaster financial compensation"
+        },
+        {
+          "id": "C",
+          "text": "Non-structural safety mitigation"
+        },
+        {
+          "id": "D",
+          "text": "Curricular evaluation reform"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under NDMA School Safety Guidelines, securing fixtures, furniture, ceiling fans, blackboards, lab equipment, and exit corridors constitutes NON-structural safety mitigation, distinct from structural safety (seismic/load-bearing soundness of pillars, roofs, and foundations).",
+      "wrongOptionsNote": "A refers to modifying the primary building skeleton itself. B and D do not describe physical fixture mitigation.",
+      "sourceCitation": "NDMA National School Safety Policy Guidelines, 2016: Structural & Non-Structural Safety",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ndma-2016",
+        "non-structural-safety",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Pillars/roof/NBC = Structural; fans/almirahs/lab shelves/exit paths = Non-structural."
+    },
+    {
+      "id": "u5an-69",
+      "number": 69,
+      "category": "educational-policies",
+      "subtopic": "MoE Guidelines on School Safety & Security (2021)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements about the Ministry of Education (MoE) Guidelines on School Safety and Security (October 2021):\n1. They were issued pursuant to Supreme Court directions in Writ Petition No. 136 of 2017 to fix accountability on school managements.\n2. They adopt a three-pronged approach: safe facilities, disaster risk reduction, and protection from violence, abuse, and neglect.\n3. They apply exclusively to Central Government schools like KVS and NVS, exempting private unaided schools.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "MoE Guidelines (Oct 2021) cover ALL schools—government, government-aided, and private unaided—and explicitly link administrative and legal accountability of school heads/managements across three pillars: facilities, DRR (NDMA), and child protection (NCPCR/POCSO).",
+      "wrongOptionsNote": "B, C, and D incorrectly endorse statement 3. Private unaided schools are fully covered.",
+      "sourceCitation": "MoE (DoSEL) Guidelines on School Safety and Security, October 2021",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "moe-2021",
+        "school-safety",
+        "accountability"
+      ],
+      "highYield": true,
+      "revisionTip": "MoE 2021 = ALL schools (Govt + Aided + Private) | 3 pillars | fixes management accountability."
+    },
+    {
+      "id": "u5an-70",
+      "number": 70,
+      "category": "educational-policies",
+      "subtopic": "Interconnection: NDMA vs NCPCR vs MoE",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match each national body/document (Column I) with its primary school safety focus (Column II):\n1. NDMA Guidelines (2016)\n2. NCPCR School Safety Manual\n3. MoE Guidelines (2021)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–Child rights & anti-bullying; 2–Institutional legal accountability; 3–Earthquake/fire drills"
+        },
+        {
+          "id": "B",
+          "text": "1–Disaster risk reduction, structural safety & emergency response; 2–Child rights, psychological safety & protection from abuse/corporal punishment; 3–Accountability framework integrating both for school heads/managements"
+        },
+        {
+          "id": "C",
+          "text": "1–Fee regulation; 2–Teacher pay parity; 3–Budget allocation"
+        },
+        {
+          "id": "D",
+          "text": "1–EWS admissions; 2–Gazette notifications; 3–Record retention"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "NDMA 2016 leads disaster risk reduction and structural/non-structural safety; NCPCR focuses on child rights, emotional/physical/cyber protection and POCSO/JJ alignment; MoE 2021 ties both together into an enforceable management-accountability framework.",
+      "wrongOptionsNote": "A swaps the three mandates. C mixes in DSEAR/Unit-V finance terms. D pulls in RTI/Unit-VI/admission concepts.",
+      "sourceCitation": "NDMA 2016; NCPCR School Safety Manual; MoE Guidelines 2021",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ndma",
+        "ncpcr",
+        "moe-2021",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "NDMA = Disasters | NCPCR = Child Rights & Abuse | MoE 2021 = Accountability glue."
+    },
+    {
+      "id": "u5an-71",
+      "number": 71,
+      "category": "educational-policies",
+      "subtopic": "NCPCR Statutory Basis & Mandate",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under which Act was the National Commission for Protection of Child Rights (NCPCR) established, and what age group falls within its statutory definition of a child?",
+      "options": [
+        {
+          "id": "A",
+          "text": "RTE Act, 2009; 6 to 14 years"
+        },
+        {
+          "id": "B",
+          "text": "POCSO Act, 2012; 0 to 16 years"
+        },
+        {
+          "id": "C",
+          "text": "Protection of Human Rights Act, 1993; 0 to 18 years"
+        },
+        {
+          "id": "D",
+          "text": "Commissions for Protection of Child Rights (CPCR) Act, 2005; 0 to 18 years"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "NCPCR is a statutory body set up in 2007 under the Commissions for Protection of Child Rights (CPCR) Act, 2005. It defines a child as a person aged 0 to 18 years and also monitors RTE Act (Sec 31) and POCSO Act (Sec 44) implementation.",
+      "wrongOptionsNote": "A gives the RTE Act (6–14 yrs scope). B misnames the establishing statute and age ceiling. C established NHRC/SHRC, not NCPCR.",
+      "sourceCitation": "CPCR Act, 2005; RTE Act Sec 31; POCSO Act Sec 44",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ncpcr",
+        "cpcr-act-2005",
+        "child-rights"
+      ],
+      "highYield": true,
+      "revisionTip": "NCPCR = CPCR Act 2005 (0–18 yrs); monitors BOTH RTE & POCSO!"
+    },
+    {
+      "id": "u5an-72",
+      "number": 72,
+      "category": "educational-policies",
+      "subtopic": "Corporal Punishment Prohibition",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which section of the Right of Children to Free and Compulsory Education (RTE) Act, 2009 explicitly prohibits physical punishment and mental harassment of a child?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 12(1)(c)"
+        },
+        {
+          "id": "B",
+          "text": "Section 17"
+        },
+        {
+          "id": "C",
+          "text": "Section 21"
+        },
+        {
+          "id": "D",
+          "text": "Section 29"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 17(1) of the RTE Act, 2009 bars subjecting any child to physical punishment or mental harassment, and Section 17(2) mandates disciplinary action under applicable service rules against offenders. Corporal punishment is also penalised under Section 82 of the JJ Act, 2015.",
+      "wrongOptionsNote": "A deals with the 25% EWS/DG quota in unaided schools. C provides for School Management Committees (SMCs). D governs curriculum and evaluation procedures.",
+      "sourceCitation": "RTE Act, 2009, Section 17; Juvenile Justice (Care & Protection of Children) Act, 2015, Section 82",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rte-2009",
+        "section-17",
+        "corporal-punishment"
+      ],
+      "highYield": true,
+      "revisionTip": "Zero corporal punishment = RTE Sec 17 + JJ Act Sec 82."
+    },
+    {
+      "id": "u5an-73",
+      "number": 73,
+      "category": "educational-policies",
+      "subtopic": "School Safety Protocols (Support Staff & Transit)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which preventive protocol is specifically emphasised in the MoE (2021) and NCPCR school safety guidelines for engaging outsourced bus drivers, conductors, security guards, and canteen vendors?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Installing hidden cameras inside student changing rooms and toilets"
+        },
+        {
+          "id": "B",
+          "text": "Exempting contracted staff from school safety rules since they are not permanent teachers"
+        },
+        {
+          "id": "C",
+          "text": "Allowing drivers to swap duties informally without informing the Principal"
+        },
+        {
+          "id": "D",
+          "text": "Mandatory police/background verification and character checks before engagement, along with visitor logs and CCTV in vulnerable zones"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "MoE 2021 and NCPCR guidelines mandate thorough police/antecedent verification for all teaching and non-teaching staff (including bus crew, guards, and vendors), visitor registers, and CCTV coverage in vulnerable common areas (never private spaces).",
+      "wrongOptionsNote": "B and C create severe negligence liability. A violates child privacy and bodily dignity.",
+      "sourceCitation": "MoE Guidelines on School Safety and Security, 2021; NCPCR Manual",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "moe-2021",
+        "police-verification",
+        "cctv",
+        "transit-safety"
+      ],
+      "highYield": true,
+      "revisionTip": "Police verification + CCTV (common/vulnerable zones only, NEVER washrooms) + visitor logs."
+    },
+    {
+      "id": "u5an-74",
+      "number": 74,
+      "category": "educational-policies",
+      "subtopic": "School Disaster Management Plan (SDMP)",
+      "type": "assertion-reason",
+      "difficulty": "easy",
+      "stem": "Assertion (A): Every school is expected to maintain an updated School Disaster Management Plan (SDMP) and conduct periodic mock drills involving students and staff.\nReason (R): Under the NDMA 2016 guidelines, hazard maps, evacuation routes, emergency contact lists, and role assignments reduce panic and casualties during earthquakes, fires, or floods.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "An SDMP operationalises disaster preparedness at the school level—defining evacuation routes, assembly points, first-aid teams, fire safety roles, and emergency phone numbers—and periodic mock drills verify readiness under NDMA 2016.",
+      "wrongOptionsNote": "B denies the direct rationale for SDMPs and mock drills. C and D contradict NDMA 2016 policy.",
+      "sourceCitation": "NDMA National School Safety Policy Guidelines, 2016: SDMP",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "sdmp",
+        "mock-drills",
+        "ndma-2016"
+      ],
+      "highYield": false,
+      "revisionTip": "SDMP = Hazard map + Evacuation route + Assigned roles + Periodic mock drills."
+    },
+    {
+      "id": "u5an-75",
+      "number": 75,
+      "category": "educational-policies",
+      "subtopic": "Unit-V Exclusion Check: School Safety",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In Reference Material #09's Three-Column Analysis, why are MoE, NCPCR, and NDMA school safety guidelines placed OUTSIDE Core Unit-V?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because Principals have zero legal responsibility for student safety"
+        },
+        {
+          "id": "B",
+          "text": "Because they fall under School Safety, Child Protection, and Disaster Management rather than Financial Administration"
+        },
+        {
+          "id": "C",
+          "text": "Because they are exclusively college-level UGC regulations"
+        },
+        {
+          "id": "D",
+          "text": "Because they were repealed in 2023"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Row 14 and Page 5 of Reference Material #09 keep MoE/NCPCR/NDMA guidelines outside Core Unit-V strictly because their domain is School Safety, Child Protection, and Disaster Management—not Financial Administration.",
+      "wrongOptionsNote": "A is completely false (MoE 2021 expressly fixes head-of-school accountability). C and D are factually wrong.",
+      "sourceCitation": "Reference Material #09: Three-Column Analysis Row 14 & p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "unit-v-link",
+        "school-safety",
+        "exclusion"
+      ],
+      "highYield": false,
+      "revisionTip": "Excluded from Unit-V ≠ unimportant for Principals; just outside Financial Admin."
+    },
+    {
+      "id": "u5an-76",
+      "number": 76,
+      "category": "educational-policies",
+      "subtopic": "103rd Constitutional Amendment & EWS",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which Constitutional Amendment Act inserted Articles 15(6) and 16(6) enabling up to 10% reservation for Economically Weaker Sections (EWS) in educational institutions and public employment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "86th Constitutional Amendment Act, 2002"
+        },
+        {
+          "id": "B",
+          "text": "101st Constitutional Amendment Act, 2016"
+        },
+        {
+          "id": "C",
+          "text": "102nd Constitutional Amendment Act, 2018"
+        },
+        {
+          "id": "D",
+          "text": "103rd Constitutional Amendment Act, 2019"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The 103rd Constitutional Amendment Act, 2019 inserted Articles 15(6) and 16(6) to empower the State to provide up to 10% reservation for EWS citizens outside the existing SC, ST, and OBC reservation categories.",
+      "wrongOptionsNote": "A (86th, 2002) inserted Article 21A (free & compulsory education, 6–14 yrs) and revised Art 45 / 51A(k). B (101st) introduced GST. C (102nd) gave constitutional status to NCBC (Art 338B).",
+      "sourceCitation": "Constitution of India, 103rd Amendment Act, 2019 (Articles 15(6) & 16(6))",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "103rd-amendment",
+        "ews",
+        "articles-15-6-16-6"
+      ],
+      "highYield": true,
+      "revisionTip": "86th = Art 21A | 102nd = NCBC (338B) | 103rd = EWS 10% (Art 15(6) & 16(6))."
+    },
+    {
+      "id": "u5an-77",
+      "number": 77,
+      "category": "educational-policies",
+      "subtopic": "Janhit Abhiyan Case (EWS Validity)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In Janhit Abhiyan v. Union of India (2022), by what majority did the Supreme Court uphold the validity of the 103rd Constitutional Amendment Act, 2019 providing 10% EWS reservation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unanimous 5:0 majority"
+        },
+        {
+          "id": "B",
+          "text": "3:2 majority"
+        },
+        {
+          "id": "C",
+          "text": "4:1 majority"
+        },
+        {
+          "id": "D",
+          "text": "7:2 majority"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A 5-judge Constitution Bench upheld the 103rd Amendment by a 3:2 majority, holding that economic criteria alone can justify affirmative action, excluding SC/ST/OBC from EWS does not violate the Basic Structure, and the 50% ceiling applies to SEBC/caste-based reservations rather than being an inflexible bar against EWS.",
+      "wrongOptionsNote": "A, C, and D give incorrect bench split numbers.",
+      "sourceCitation": "Janhit Abhiyan v. Union of India, (2022) 2022 SCC OnLine SC 1540",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "janhit-abhiyan",
+        "ews",
+        "basic-structure"
+      ],
+      "highYield": true,
+      "revisionTip": "Janhit Abhiyan (2022): 3:2 upheld 103rd Amendment (10% EWS quota)."
+    },
+    {
+      "id": "u5an-78",
+      "number": 78,
+      "category": "educational-policies",
+      "subtopic": "Articles 21A, 45 & 46",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match each Constitutional Article (Column I) with its core educational/social-justice mandate (Column II):\n1. Article 21A\n2. Article 45\n3. Article 46\n4. Article 338A",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–ECCE below 6 yrs; 2–Free education 6–14 yrs; 3–NCST; 4–SC/ST weaker sections DPSP"
+        },
+        {
+          "id": "B",
+          "text": "1–Free education 6–18 yrs; 2–Free education 6–14 yrs; 3–NCBC; 4–Minority script protection"
+        },
+        {
+          "id": "C",
+          "text": "1–Abolition of untouchability; 2–EWS 10% quota; 3–Minority educational institutions; 4–NCSC"
+        },
+        {
+          "id": "D",
+          "text": "1–Free & compulsory education (6–14 yrs, FR); 2–Early childhood care & education (below 6 yrs, DPSP); 3–Promote educational & economic interests of SC/ST & weaker sections (DPSP); 4–National Commission for Scheduled Tribes"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Article 21A guarantees free & compulsory education for ages 6–14 (Fundamental Right, 86th Amendment 2002). Article 45 covers ECCE for children below 6 years (DPSP). Article 46 directs promotion of educational and economic interests of SC/ST & weaker sections (DPSP). Article 338A establishes NCST (inserted by 89th Amendment 2003).",
+      "wrongOptionsNote": "A swaps 21A/45 and 46/338A. C confuses Arts 17, 15(6), 30, and 338. B wrongly claims Art 21A goes up to 18 yrs (that age band belongs to RPwD Act 2016 Sec 31!).",
+      "sourceCitation": "Constitution of India, Articles 21A, 45, 46 & 338A",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "article-21a",
+        "article-45",
+        "article-46",
+        "ncst",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Art 21A = 6–14 (FR) | Art 45 = <6 (DPSP) | Art 46 = SC/ST & weaker (DPSP) | 338/338A/338B = SC/ST/BC."
+    },
+    {
+      "id": "u5an-79",
+      "number": 79,
+      "category": "educational-policies",
+      "subtopic": "RPwD Act, 2016: Disabilities & Benchmark",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "The Rights of Persons with Disabilities (RPwD) Act, 2016 expanded the list of specified disabilities from 7 (under the 1995 Act) to how many, and what defines a \"person with benchmark disability\" under Section 2(r)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14 disabilities; not less than 50%"
+        },
+        {
+          "id": "B",
+          "text": "21 disabilities; not less than 40%"
+        },
+        {
+          "id": "C",
+          "text": "18 disabilities; not less than 35%"
+        },
+        {
+          "id": "D",
+          "text": "25 disabilities; not less than 40%"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Aligning India with the UNCRPD, the RPwD Act, 2016 expanded specified disabilities from 7 to 21 (including acid attack victims, dwarfism, thalassemia, hemophilia, sickle cell disease, autism spectrum disorder, specific learning disabilities, etc.) and defines benchmark disability under Section 2(r) as not less than 40%.",
+      "wrongOptionsNote": "A, C, and D give incorrect disability counts and benchmark percentages.",
+      "sourceCitation": "RPwD Act, 2016, Section 2(r) & Schedule",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rpwd-2016",
+        "21-disabilities",
+        "benchmark-disability"
+      ],
+      "highYield": true,
+      "revisionTip": "RPwD 2016: 7 → 21 disabilities | Benchmark = ≥40% (Sec 2(r))."
+    },
+    {
+      "id": "u5an-80",
+      "number": 80,
+      "category": "educational-policies",
+      "subtopic": "RPwD Act, 2016: Education & Job Quotas",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statutory entitlements under the RPwD Act, 2016:\n1. Section 31 grants every child with a benchmark disability free education from 6 to 18 years of age.\n2. Section 32 mandates not less than 5% reservation in government and government-aided higher educational institutions (with upper age relaxation of 5 years).\n3. Section 34 mandates not less than 4% reservation in government establishments for persons with benchmark disabilities.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All three statutory figures are exact: free education 6–18 yrs (Sec 31, broader than RTE's 6–14 yrs!), ≥5% reservation in higher education with 5-year upper age relaxation (Sec 32), and ≥4% reservation in government jobs (Sec 34, increased from 3% under the 1995 Act).",
+      "wrongOptionsNote": "A, B, and D omit one exact statutory entitlement under the RPwD Act, 2016.",
+      "sourceCitation": "RPwD Act, 2016, Sections 31, 32 & 34",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rpwd-2016",
+        "section-31",
+        "section-32",
+        "section-34"
+      ],
+      "highYield": true,
+      "revisionTip": "RPwD 31–32–34: Free ed 6–18 yrs | Higher ed ≥5% (+5 yr age) | Govt jobs ≥4%."
+    },
+    {
+      "id": "u5an-81",
+      "number": 81,
+      "category": "educational-policies",
+      "subtopic": "RPwD Act, 2016: School Duties (Secs 16–17)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Sections 16 and 17 of the RPwD Act, 2016, how often must the appropriate government conduct surveys of school-going children to identify children with disabilities, and up to what age are free books/learning materials and assistive devices supplied?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every 5 years; up to 18 years of age"
+        },
+        {
+          "id": "B",
+          "text": "Every 10 years (with Census); up to 14 years of age"
+        },
+        {
+          "id": "C",
+          "text": "Every 2 years; up to 16 years of age"
+        },
+        {
+          "id": "D",
+          "text": "Every 3 years; up to 21 years of age"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 17(a) mandates a survey of school-going children every 5 years to identify children with disabilities and assess their special needs. Section 17(g) guarantees free books, appropriate learning materials, and assistive devices to students with benchmark disabilities up to 18 years of age.",
+      "wrongOptionsNote": "B, C, and D state inaccurate survey intervals and age caps (mixing up Census/RTE age limits).",
+      "sourceCitation": "RPwD Act, 2016, Sections 16 & 17(a), (g)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rpwd-2016",
+        "section-16",
+        "section-17",
+        "inclusive-education"
+      ],
+      "highYield": true,
+      "revisionTip": "RPwD Sec 17: Survey every 5 yrs; free books/assistive devices up to 18 yrs."
+    },
+    {
+      "id": "u5an-82",
+      "number": 82,
+      "category": "educational-policies",
+      "subtopic": "Constitutional Amendments for SC/ST/OBC",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match each Constitutional Amendment (Column I) with its exact educational/reservation provision (Column II):\n1. 1st Amendment Act, 1951\n2. 93rd Amendment Act, 2005\n3. 89th Amendment Act, 2003\n4. 102nd Amendment Act, 2018",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–Art 338A (NCST); 2–Art 15(4); 3–Art 338B (NCBC); 4–Art 15(5)"
+        },
+        {
+          "id": "B",
+          "text": "1–Art 15(5) private unaided institutions; 2–Art 15(4) SEBC; 3–Art 16(6) EWS; 4–Art 21A"
+        },
+        {
+          "id": "C",
+          "text": "1–Art 15(4) special provisions for SEBC/SC/ST; 2–Art 15(5) admission to educational institutions including private unaided (non-minority); 3–Art 338A bifurcating NCSC & NCST; 4–Art 338B constitutional status to NCBC"
+        },
+        {
+          "id": "D",
+          "text": "1–Art 16(4A) SC/ST promotion; 2–Art 16(4B) backlog; 3–Art 15(4); 4–Art 338"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "1st Amendment (1951) added Art 15(4); 93rd Amendment (2005) added Art 15(5) covering private unaided non-minority institutions; 89th Amendment (2003) bifurcated Art 338 into NCSC (338) and NCST (338A); 102nd Amendment (2018) gave NCBC constitutional status under Art 338B.",
+      "wrongOptionsNote": "A, B, and D mix up Amendment numbers and Articles (note: Art 16(4A) was 77th Amendment; 16(4B) backlog rule was 81st Amendment).",
+      "sourceCitation": "Constitution of India: 1st, 89th, 93rd & 102nd Amendment Acts",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "constitutional-amendments",
+        "sc-st-obc",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "1st=15(4) | 77th=16(4A) | 81st=16(4B) | 86th=21A | 89th=338A | 93rd=15(5) | 102nd=338B | 103rd=15(6)/16(6)."
+    },
+    {
+      "id": "u5an-83",
+      "number": 83,
+      "category": "educational-policies",
+      "subtopic": "Minority Institutions & Reservation Exclusion",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which category of educational institutions is expressly EXCLUDED from the reservation mandate under Articles 15(5) and 15(6) of the Constitution of India?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Government-funded State Universities"
+        },
+        {
+          "id": "B",
+          "text": "Private unaided non-minority schools and colleges"
+        },
+        {
+          "id": "C",
+          "text": "Minority educational institutions referred to in Article 30(1)"
+        },
+        {
+          "id": "D",
+          "text": "Central Government Kendriya Vidyalayas"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Both Article 15(5) (SC/ST/SEBC admissions) and Article 15(6) (EWS admissions) explicitly exclude minority educational institutions protected under Article 30(1) from state-imposed reservation quotas.",
+      "wrongOptionsNote": "A, B, and D are all covered under the enabling clauses of Articles 15(5) and 15(6).",
+      "sourceCitation": "Constitution of India, Articles 15(5), 15(6) & 30(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "article-30",
+        "minority-institutions",
+        "article-15-5"
+      ],
+      "highYield": true,
+      "revisionTip": "Art 30(1) minority institutions are EXEMPT from Art 15(5), Art 15(6) & RTE Sec 12(1)(c)."
+    },
+    {
+      "id": "u5an-84",
+      "number": 84,
+      "category": "educational-policies",
+      "subtopic": "Untouchability & Non-Discrimination",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which pair of Fundamental Rights specifically abolishes untouchability and prohibits denial of admission into State-maintained or State-aided educational institutions on grounds only of religion, race, caste, or language?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 17 and Article 29(2)"
+        },
+        {
+          "id": "B",
+          "text": "Article 14 and Article 45"
+        },
+        {
+          "id": "C",
+          "text": "Article 19(1)(a) and Article 46"
+        },
+        {
+          "id": "D",
+          "text": "Article 21 and Article 51A"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Article 17 abolishes \"untouchability\" and forbids its practice in any form (an absolute right enforceable against private individuals too). Article 29(2) forbids denying admission to any citizen into an educational institution maintained by or receiving aid out of State funds on grounds only of religion, race, caste, language, or any of them.",
+      "wrongOptionsNote": "B, C, and D pair general rights or non-enforceable DPSPs/Fundamental Duties (45, 46, 51A).",
+      "sourceCitation": "Constitution of India, Articles 17 & 29(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "article-17",
+        "article-29-2",
+        "equality"
+      ],
+      "highYield": true,
+      "revisionTip": "Art 17 = Untouchability abolished | Art 29(2) = No admission denial in State/aided schools."
+    },
+    {
+      "id": "u5an-85",
+      "number": 85,
+      "category": "educational-policies",
+      "subtopic": "Scenario: Inclusive Education Duty",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A recognized government school refuses admission to a 13-year-old student with 45% locomotor disability on the ground that the campus lacks ramps and accessible washrooms. Which statement is legally correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The refusal is valid until the PWD department allocates special funds"
+        },
+        {
+          "id": "B",
+          "text": "The refusal is valid because free education under the Constitution stops once the child uses mobility aids"
+        },
+        {
+          "id": "C",
+          "text": "The refusal violates Article 21A, the RTE Act, and Sections 16 & 31 of the RPwD Act, 2016; the school must admit without discrimination and arrange reasonable accommodation/accessibility"
+        },
+        {
+          "id": "D",
+          "text": "The child can only apply to a private special school after paying full tuition"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "At 45% (≥40%), the child has a benchmark disability. Under RPwD Act 2016 Sections 16 and 31 (plus Art 21A/RTE Act), government-funded and recognised institutions MUST admit children with disabilities without discrimination, provide inclusive education, ensure accessible infrastructure, and provide reasonable accommodations.",
+      "wrongOptionsNote": "A, B, and D unlawfully deny fundamental and statutory inclusive education rights.",
+      "sourceCitation": "RPwD Act, 2016, Sections 16 & 31; Constitution Article 21A",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rpwd-2016",
+        "reasonable-accommodation",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "No disability-based denial of admission; school must adapt, not reject the child."
+    },
+    {
+      "id": "u5an-86",
+      "number": 86,
+      "category": "educational-policies",
+      "subtopic": "NHRC Tenure & Age Limit (2019 Amendment)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Following the Protection of Human Rights (Amendment) Act, 2019, what is the tenure and upper age limit of the NHRC Chairperson and full-time members?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 years or 70 years of age, whichever is earlier; not eligible for reappointment"
+        },
+        {
+          "id": "B",
+          "text": "3 years or 70 years of age, whichever is earlier; eligible for reappointment"
+        },
+        {
+          "id": "C",
+          "text": "3 years or 65 years of age, whichever is earlier; not eligible for reappointment"
+        },
+        {
+          "id": "D",
+          "text": "6 years or 65 years of age, whichever is earlier; eligible for one reappointment"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The 2019 Amendment reduced the tenure of the NHRC Chairperson and members from 5 years to 3 years (or until attaining age 70 years, whichever is earlier) and removed the previous 5-year limit on reappointment, making them eligible for reappointment.",
+      "wrongOptionsNote": "A cites the pre-2019 5-year term. C gives the SHRC/wrong 65-year age cap. D confuses terms of bodies like CAG/UPSC.",
+      "sourceCitation": "Protection of Human Rights Act, 1993 (as amended in 2019), Section 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nhrc",
+        "2019-amendment",
+        "tenure"
+      ],
+      "highYield": true,
+      "revisionTip": "NHRC post-2019 = 3 yrs OR 70 yrs + eligible for reappointment."
+    },
+    {
+      "id": "u5an-87",
+      "number": 87,
+      "category": "educational-policies",
+      "subtopic": "NHRC Chairperson & Full-Time Members",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements about NHRC composition after the 2019 Amendment:\n1. A person who has been either a Chief Justice OR a Judge of the Supreme Court is eligible to be appointed as NHRC Chairperson.\n2. The number of full-time members with knowledge/practical experience of human rights was increased from 2 to 3, of whom at least ONE must be a woman.\n3. Only a retired Chief Justice of India can be appointed as NHRC Chairperson.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Before 2019, only a former Chief Justice of India could chair the NHRC. The 2019 Amendment expanded eligibility to include a former Judge of the Supreme Court as well, and raised non-judicial expert full-time members from 2 to 3 (requiring at least one woman). Statement 3 reflects the repealed pre-2019 law.",
+      "wrongOptionsNote": "B, C, and D incorrectly keep the obsolete pre-2019 Chairperson restriction.",
+      "sourceCitation": "Protection of Human Rights (Amendment) Act, 2019, Section 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nhrc",
+        "composition",
+        "2019-amendment"
+      ],
+      "highYield": true,
+      "revisionTip": "NHRC 2019: Chair = former CJI OR SC Judge; 3 expert members (≥1 woman) + 1 SC Judge + 1 HC CJ."
+    },
+    {
+      "id": "u5an-88",
+      "number": 88,
+      "category": "educational-policies",
+      "subtopic": "NHRC Ex-Officio (Deemed) Members",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which set of THREE chairpersons/commissioners was newly added as ex-officio (deemed) members of the NHRC by the 2019 Amendment, taking total ex-officio members from 4 to 7?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chairpersons of NCSC, NCST, and NCW"
+        },
+        {
+          "id": "B",
+          "text": "Chairpersons of CIC, CVC, and UPSC"
+        },
+        {
+          "id": "C",
+          "text": "Chairpersons of NCM, Law Commission, and Finance Commission"
+        },
+        {
+          "id": "D",
+          "text": "Chairpersons of NCBC, NCPCR, and the Chief Commissioner for Persons with Disabilities"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Originally, the 4 ex-officio members were the Chairpersons of NCM, NCSC, NCST, and NCW. The 2019 Amendment added 3 more: Chairperson of NCBC, Chairperson of NCPCR, and the Chief Commissioner for Persons with Disabilities (total = 7 ex-officio members).",
+      "wrongOptionsNote": "A lists three of the original four ex-officio members. B and C list unrelated constitutional/statutory heads.",
+      "sourceCitation": "Protection of Human Rights (Amendment) Act, 2019, Section 3(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nhrc",
+        "ex-officio-members",
+        "2019-amendment"
+      ],
+      "highYield": true,
+      "revisionTip": "NHRC 3 new deemed members (2019): NCBC + NCPCR + CCPwD (total 4 → 7)."
+    },
+    {
+      "id": "u5an-89",
+      "number": 89,
+      "category": "educational-policies",
+      "subtopic": "NHRC Selection Committee (Section 4)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 4 of the Protection of Human Rights Act, 1993, who among the following is NOT a member of the 6-member Selection Committee recommending NHRC appointments?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prime Minister (Chairperson of the Selection Committee)"
+        },
+        {
+          "id": "B",
+          "text": "Speaker of the Lok Sabha"
+        },
+        {
+          "id": "C",
+          "text": "Chief Justice of India"
+        },
+        {
+          "id": "D",
+          "text": "Deputy Chairman of the Rajya Sabha"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The 6-member Selection Committee comprises: (1) Prime Minister (Chair), (2) Speaker of Lok Sabha, (3) Union Home Minister, (4) Leader of Opposition in Lok Sabha, (5) Leader of Opposition in Rajya Sabha, and (6) Deputy Chairman of Rajya Sabha. The Chief Justice of India is NOT on the committee (only consulted if a sitting SC Judge or HC CJ is being appointed!).",
+      "wrongOptionsNote": "A, B, and D are all statutory members of the Section 4 Selection Committee.",
+      "sourceCitation": "Protection of Human Rights Act, 1993, Section 4(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nhrc",
+        "selection-committee",
+        "section-4"
+      ],
+      "highYield": true,
+      "revisionTip": "CJI is NOT in NHRC Selection Committee (only consulted for sitting judges)."
+    },
+    {
+      "id": "u5an-90",
+      "number": 90,
+      "category": "educational-policies",
+      "subtopic": "NHRC One-Year Limitation (Section 36(2))",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A citizen files a complaint before the NHRC in December 2026 alleging a human rights violation by a public authority that occurred in June 2025 (18 months earlier). Under Section 36(2) of the Protection of Human Rights Act, 1993, what is the statutory bar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "NHRC/SHRC shall NOT inquire into any matter after the expiry of 1 year from the date on which the violation is alleged to have been committed"
+        },
+        {
+          "id": "B",
+          "text": "NHRC can inquire into violations up to 3 years old automatically"
+        },
+        {
+          "id": "C",
+          "text": "NHRC can inquire up to 20 years back under the RTI Section 8(3) rule"
+        },
+        {
+          "id": "D",
+          "text": "No limitation period exists under the 1993 Act"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 36(2) imposes a strict 1-year statutory limitation period: neither the NHRC nor a State Human Rights Commission shall inquire into any matter after the expiry of one year from the date of the alleged violation. (Sec 36(1) also bars inquiring into matters already pending before an SHRC or another statutory commission.)",
+      "wrongOptionsNote": "B and D are legally wrong. C confuses Section 8(3) of the RTI Act (20-year disclosure rule).",
+      "sourceCitation": "Protection of Human Rights Act, 1993, Section 36(1)–(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nhrc",
+        "section-36-2",
+        "limitation-period",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "NHRC Sec 36(2) = strict 1-year limitation from date of alleged violation."
+    },
+    {
+      "id": "u5an-91",
+      "number": 91,
+      "category": "educational-policies",
+      "subtopic": "NHRC Action Taken Report (Secs 18 & 19)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Within what period must the concerned government/authority forward its comments and Action Taken Report (ATR) on NHRC recommendations in (i) general human rights cases (Sec 18) and (ii) Armed Forces cases (Sec 19)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) 15 days; (ii) 1 month"
+        },
+        {
+          "id": "B",
+          "text": "(i) 2 months; (ii) 6 months"
+        },
+        {
+          "id": "C",
+          "text": "(i) 1 month; (ii) 3 months"
+        },
+        {
+          "id": "D",
+          "text": "(i) 3 months; (ii) 1 month"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under Section 18(e), the concerned Government or authority must forward comments and action taken/proposed within 1 month (or extended time allowed). For Armed Forces cases under Section 19(2), the Central Government must inform the Commission of action taken within 3 months.",
+      "wrongOptionsNote": "A and B cite incorrect periods. D reverses the two statutory windows.",
+      "sourceCitation": "Protection of Human Rights Act, 1993, Sections 18(e) & 19(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nhrc",
+        "section-18",
+        "section-19",
+        "atr"
+      ],
+      "highYield": true,
+      "revisionTip": "NHRC ATR: 1 month (general, Sec 18) | 3 months (Armed Forces, Sec 19)."
+    },
+    {
+      "id": "u5an-92",
+      "number": 92,
+      "category": "educational-policies",
+      "subtopic": "NHRC Nature of Powers & Functions",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): The NHRC can directly convict and imprison an erring public servant for human rights violations.\nReason (R): NHRC's powers under Section 18 are recommendatory in nature — it can recommend prosecution, disciplinary action, compensation, or interim relief, and can approach the Supreme Court or High Courts for writs/directions.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Assertion (A) is FALSE: the NHRC is NOT a criminal trial court and cannot punish or imprison violators directly. Reason (R) accurately describes Section 18: its findings and orders are recommendatory (though it possesses civil-court powers for summoning/evidence during inquiry under Sec 13).",
+      "wrongOptionsNote": "A, B, and C wrongly assume NHRC holds direct sentencing powers.",
+      "sourceCitation": "Protection of Human Rights Act, 1993, Sections 12, 13 & 18",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nhrc",
+        "recommendatory-powers",
+        "section-18"
+      ],
+      "highYield": true,
+      "revisionTip": "NHRC = Civil-court inquiry powers (Sec 13), RECOMMENDATORY remedies (Sec 18), NO criminal sentencing."
+    },
+    {
+      "id": "u5an-93",
+      "number": 93,
+      "category": "educational-policies",
+      "subtopic": "NHRC Establishment & Paris Principles",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "The Protection of Human Rights Act, 1993 is a statutory framework reflecting which international benchmark, and in which month/year was the NHRC formally established in India?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kyoto Protocol; January 1995"
+        },
+        {
+          "id": "B",
+          "text": "Paris Principles (1991); October 1993"
+        },
+        {
+          "id": "C",
+          "text": "Doha Declaration; August 1992"
+        },
+        {
+          "id": "D",
+          "text": "Basel Accords; December 1996"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "NHRC was constituted on 12 October 1993 under the Protection of Human Rights Act, 1993 in conformity with the UN Paris Principles (1991) governing national human rights institutions. In Reference Material #09, Human Rights is placed outside Core Unit-V under constitutional/legal/social frameworks.",
+      "wrongOptionsNote": "A deals with climate change. C concerns WTO/trade IP. D governs banking capital norms.",
+      "sourceCitation": "Protection of Human Rights Act, 1993; Paris Principles (1991); Ref. Material #09 p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nhrc",
+        "paris-principles",
+        "1993"
+      ],
+      "highYield": false,
+      "revisionTip": "NHRC = 12 Oct 1993 (statutory, NOT constitutional) | Paris Principles 1991."
+    },
+    {
+      "id": "u5an-94",
+      "number": 94,
+      "category": "management-finance",
+      "subtopic": "DoE Circulars: Selective Unit-V Inclusion",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "According to Reference Material #09, which type of Delhi Directorate of Education (DoE) circulars may selectively be included inside Unit-V rather than creating a full Unit-V chapter on all general DoE circulars?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Circulars relating to school uniform colours, picnic timetables, and sports day invitations"
+        },
+        {
+          "id": "B",
+          "text": "Circulars relating to budget, grants, expenditure, procurement, or financial delegation"
+        },
+        {
+          "id": "C",
+          "text": "Circulars announcing summer vacation extensions and winter timings"
+        },
+        {
+          "id": "D",
+          "text": "Circulars regarding annual magazine themes and essay competitions"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Row 18 and Page 5 of Reference Material #09 explicitly instruct aspirants NOT to turn general DoE circulars into a full Unit-V chapter; select ONLY those circulars touching budget, grants, expenditure, procurement, or financial delegation.",
+      "wrongOptionsNote": "A, C, and D concern routine academic/operational circulars with no direct Financial Administration scope.",
+      "sourceCitation": "Reference Material #09: Three-Column Analysis Row 18 & p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "doe-circulars",
+        "financial-delegation",
+        "unit-v"
+      ],
+      "highYield": true,
+      "revisionTip": "DoE circulars in Unit-V = ONLY budget, grants, expenditure, procurement, financial delegation."
+    },
+    {
+      "id": "u5an-95",
+      "number": 95,
+      "category": "management-finance",
+      "subtopic": "DSEAR 1973: Financial Returns & Fee Control",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under the Delhi School Education Act & Rules (DSEAR), 1973, which provision requires every unaided recognised private school to submit annual financial returns, audited balance sheets, and fee statements to the Director of Education to prevent profiteering?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 180 of DSER, 1973"
+        },
+        {
+          "id": "B",
+          "text": "Rule 120 of DSER, 1973"
+        },
+        {
+          "id": "C",
+          "text": "Section 12(1)(c) of RTE Act, 2009"
+        },
+        {
+          "id": "D",
+          "text": "Section 21 of POSH Act, 2013"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 180 of the Delhi School Education Rules, 1973 requires unaided recognised private schools to submit annual returns, audited accounts, balance sheets, and fee statements to the DoE—supporting financial transparency and compliance with Section 10 pay parity and Section 17 fee regulation.",
+      "wrongOptionsNote": "B (Rule 120) governs major disciplinary penalty procedure. C mandates the 25% EWS/DG quota. D requires an annual POSH report.",
+      "sourceCitation": "Delhi School Education Rules, 1973, Rule 180; DSE Act, 1973, Section 17",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "dsear-1973",
+        "rule-180",
+        "financial-returns"
+      ],
+      "highYield": true,
+      "revisionTip": "DSER Rule 180 = Unaided schools' annual returns/audited accounts; Rule 120 = Major penalties."
+    },
+    {
+      "id": "u5an-96",
+      "number": 96,
+      "category": "management-finance",
+      "subtopic": "DSEAR 1973: Section 10 Pay Parity & Sec 8(2)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements under the Delhi School Education Act, 1973:\n1. Section 10(1) mandates pay scales, allowances, pension, gratuity, and medical benefits of recognised private school employees shall not be less than corresponding government school employees.\n2. Section 8(2) mandates prior approval of the Director of Education before dismissal, removal, or reduction in rank of an employee of a recognised private school.\n3. Appeals against such orders under Section 8(3) lie directly before the Delhi School Tribunal (DST).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three are foundational pillars of DSEAR 1973: pay/benefit parity (Sec 10(1)), mandatory prior DoE approval before dismissal/removal/demotion (Sec 8(2)), and appellate remedy before the Delhi School Tribunal (Sec 8(3)).",
+      "wrongOptionsNote": "A, B, and C omit valid core protections of recognised private school staff in Delhi.",
+      "sourceCitation": "Delhi School Education Act, 1973, Sections 8(2), 8(3) & 10(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "dsea-1973",
+        "section-10",
+        "section-8-2",
+        "dst"
+      ],
+      "highYield": true,
+      "revisionTip": "DSEA: Sec 10 = pay parity | Sec 8(2) = prior DoE approval | Sec 8(3) = DST appeal."
+    },
+    {
+      "id": "u5an-97",
+      "number": 97,
+      "category": "educational-policies",
+      "subtopic": "RTE Section 12(1)(c): Delhi 25% Breakdown",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 12(1)(c) of the RTE Act, 2009 as implemented by Delhi DoE admission guidelines, how is the 25% entry-level reservation quota in private unaided non-minority schools subdivided?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20% EWS/DG + 5% CWSN"
+        },
+        {
+          "id": "B",
+          "text": "22% EWS/DG + 3% CWSN"
+        },
+        {
+          "id": "C",
+          "text": "15% EWS + 10% DG (no separate CWSN share)"
+        },
+        {
+          "id": "D",
+          "text": "10% EWS + 10% DG + 5% minority students"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Delhi DoE guidelines split the mandatory 25% entry-level RTE quota (Nursery/Pre-School, KG/Pre-Primary, and Class I) into 22% for EWS & Disadvantaged Groups (DG) and 3% exclusively for Children with Special Needs (CWSN).",
+      "wrongOptionsNote": "A confuses higher-education RPwD quota (5%). C and D misstate Delhi's statutory sub-quota allocation (minority schools are exempt from Sec 12(1)(c)).",
+      "sourceCitation": "RTE Act, 2009, Section 12(1)(c); Delhi DoE EWS/DG/CWSN Admission Guidelines",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rte-sec-12-1-c",
+        "delhi-doe",
+        "ews-dg-cwsn"
+      ],
+      "highYield": true,
+      "revisionTip": "Delhi 25% entry quota = 22% EWS/DG + 3% CWSN."
+    },
+    {
+      "id": "u5an-98",
+      "number": 98,
+      "category": "educational-policies",
+      "subtopic": "Delhi DoE EWS Income Limit & Process",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under updated Delhi Government/DoE notifications for EWS category admissions in private unaided schools, what annual family income ceiling applies, and how are seats allotted?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Below ₹5 lakh per annum; centralised online portal with computerised draw of lots"
+        },
+        {
+          "id": "B",
+          "text": "Below ₹1 lakh per annum; individual school interviews and merit tests"
+        },
+        {
+          "id": "C",
+          "text": "Below ₹8 lakh per annum; first-come-first-served physical queues at schools"
+        },
+        {
+          "id": "D",
+          "text": "Below ₹2 lakh per annum; random lottery conducted privately by each school's PTA"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Following administrative revisions from the earlier ₹1 lakh cap (and interim judicial adjustments), Delhi raised the EWS annual family income eligibility limit to below ₹5 lakh per annum. Admissions are strictly centralised through the DoE online portal via a transparent computerised draw of lots (screening tests/interviews are banned under RTE Sec 13).",
+      "wrongOptionsNote": "B cites the obsolete ₹1 lakh cap and illegal interviews. C mixes up the central ₹8 lakh EWS income benchmark used in UPSC/central jobs. D cites wrong limit and non-centralised lottery.",
+      "sourceCitation": "GNCTD / DoE Delhi EWS Admission Notifications & RTE Act Section 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "delhi-doe",
+        "ews-income-limit",
+        "draw-of-lots"
+      ],
+      "highYield": true,
+      "revisionTip": "Delhi EWS income ceiling = <₹5 lakh/yr (central EWS job limit = ₹8 lakh — don't confuse!)."
+    },
+    {
+      "id": "u5an-99",
+      "number": 99,
+      "category": "educational-policies",
+      "subtopic": "Delhi DoE Entry-Level Age Criteria",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Delhi DoE entry-level admission guidelines, what are the standard age bands for Nursery (Pre-School), KG (Pre-Primary), and Class I, and what upper age relaxation applies to CWSN applicants?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nursery: 2–4, KG: 3–5, Class I: 4–6; no relaxation for CWSN"
+        },
+        {
+          "id": "B",
+          "text": "Nursery: 3–5, KG: 4–6, Class I: 5–7; 2-year upper age relaxation for CWSN"
+        },
+        {
+          "id": "C",
+          "text": "Nursery: 4–6, KG: 5–7, Class I: 6–8; 5-year upper age relaxation for CWSN"
+        },
+        {
+          "id": "D",
+          "text": "Nursery: 3–4, KG: 4–5, Class I: 5–6; 1-year lower age relaxation for CWSN"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Delhi DoE entry-level age criteria run Nursery (3 to 5 years), KG (4 to 6 years), and Class I (5 to 7 years), with an additional 2-year upper age relaxation for CWSN applicants (up to 7, 8, and 9 years respectively).",
+      "wrongOptionsNote": "A, C, and D give incorrect class-wise entry bands or misstate CWSN upper age relaxation (5-year relaxation applies to RPwD higher education u/s 32, not nursery entry).",
+      "sourceCitation": "Delhi DoE Entry-Level Admission Guidelines (EWS/DG/CWSN)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "delhi-doe",
+        "age-criteria",
+        "cwsn"
+      ],
+      "highYield": false,
+      "revisionTip": "DoE entry age: 3–5 / 4–6 / 5–7 (+2 yrs upper for CWSN)."
+    },
+    {
+      "id": "u5an-100",
+      "number": 100,
+      "category": "educational-policies",
+      "subtopic": "DSEAR 1973: School Takeover & DG Definition",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding Delhi's school governance and admission framework:\n1. Under Delhi DoE guidelines, Disadvantaged Group (DG) includes SC, ST, OBC (NCL), orphans, transgender children, and children living with HIV.\n2. Under Section 20 of the DSEA, 1973, the Administrator may take over management of a recognised school for grave mismanagement, EXCEPT minority schools (protected under Section 21).\n3. In Reference Material #09, Delhi Government School Admission Guidelines are classified inside Core Unit-V as a \"Very High\" priority financial topic.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 are accurate: Delhi's DG definition covers SC/ST/OBC-NCL, orphans, transgender children, and children living with HIV; Section 20 empowers takeover of mismanaged recognised schools, while Section 21 exempts minority schools. Statement 3 is FALSE: Reference Material #09 explicitly keeps Delhi School Admission Guidelines OUTSIDE Core Unit-V (under admission/school administration).",
+      "wrongOptionsNote": "B, C, and D endorse statement 3, contradicting Row 19 and Page 5 of Reference Material #09.",
+      "sourceCitation": "Delhi DoE Guidelines; DSEA 1973, Sections 20–21; Ref. Material #09 Row 19 & p. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "dsea-1973",
+        "section-20",
+        "dg-category",
+        "unit-v-link"
+      ],
+      "highYield": true,
+      "revisionTip": "DSEA Sec 20 takeover excludes minority schools (Sec 21); Admissions stay OUTSIDE Unit-V!"
+    }
+  ]
+}

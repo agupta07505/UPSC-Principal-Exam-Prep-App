@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import {
   CheckCircle2,
+  Database,
   Download,
   ExternalLink,
   Eye,
@@ -12,6 +13,7 @@ import {
   X,
 } from 'lucide-react';
 import type { AppSettings } from '../types/schema';
+import type { MongoHealth } from '../db/mongoSync';
 import {
   listAvailableGeminiModels,
   type GeminiModelInfo,
@@ -19,6 +21,8 @@ import {
 
 interface SettingsModalProps {
   settings: AppSettings;
+  mongoHealth: MongoHealth;
+  onSyncMongo: () => Promise<{ ok: boolean; message: string }>;
   onSave: (updated: AppSettings) => void;
   onExportBackup: () => Promise<void>;
   onImportBackup: (file: File) => Promise<void>;
@@ -27,6 +31,8 @@ interface SettingsModalProps {
 
 export function SettingsModal({
   settings,
+  mongoHealth,
+  onSyncMongo,
   onSave,
   onExportBackup,
   onImportBackup,
@@ -46,6 +52,10 @@ export function SettingsModal({
     ok: boolean;
     message: string;
   } | null>(null);
+  const [syncingMongo, setSyncingMongo] = useState(false);
+  const [syncMsg, setSyncMsg] = useState<{ ok: boolean; message: string } | null>(
+    null
+  );
 
   const backupInputRef = useRef<HTMLInputElement>(null);
 
@@ -243,6 +253,69 @@ export function SettingsModal({
                 </select>
               </div>
             </div>
+          </section>
+
+          <hr className="border-slate-100" />
+
+          <section className="space-y-2.5">
+            <div className="flex items-center justify-between gap-2">
+              <h3 className="flex items-center gap-1.5 text-[13.5px] font-bold text-slate-900">
+                <Database className="h-4 w-4 text-[#2f6fed]" />
+                MongoDB Sync
+              </h3>
+              <span
+                className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${
+                  mongoHealth.connected
+                    ? 'bg-emerald-50 text-emerald-700'
+                    : 'bg-slate-100 text-slate-600'
+                }`}
+              >
+                <span
+                  className={`h-1.5 w-1.5 rounded-full ${
+                    mongoHealth.connected ? 'bg-emerald-500' : 'bg-slate-400'
+                  }`}
+                />
+                {mongoHealth.connected ? 'Connected' : 'Local Only'}
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="text-[12px] text-slate-500">
+                {mongoHealth.connected
+                  ? `Database: ${mongoHealth.dbName || 'prepnotes'}`
+                  : mongoHealth.reason || 'Set MONGODB_URI in .env to enable sync.'}
+              </span>
+              <button
+                type="button"
+                disabled={syncingMongo}
+                onClick={async () => {
+                  setSyncingMongo(true);
+                  setSyncMsg(null);
+                  try {
+                    const res = await onSyncMongo();
+                    setSyncMsg(res);
+                  } finally {
+                    setSyncingMongo(false);
+                  }
+                }}
+                className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 px-3.5 py-1.5 text-[12px] font-medium text-slate-700 hover:bg-slate-50 disabled:opacity-50"
+              >
+                {syncingMongo ? (
+                  <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                ) : (
+                  <RefreshCw className="h-3.5 w-3.5" />
+                )}
+                Sync Now
+              </button>
+            </div>
+            {syncMsg && (
+              <p
+                className={`text-[12px] ${
+                  syncMsg.ok ? 'text-emerald-700' : 'text-rose-600'
+                }`}
+              >
+                {syncMsg.message}
+              </p>
+            )}
           </section>
 
           <hr className="border-slate-100" />

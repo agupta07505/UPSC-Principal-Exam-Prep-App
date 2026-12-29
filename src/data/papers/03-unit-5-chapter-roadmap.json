@@ -1,0 +1,4020 @@
+{
+  "title": "Unit-V Roadmap & Core Chapters",
+  "subtitle": "100 High-Yield MCQs • Budget, Pension/NPS, CGHS & Ch 1-11",
+  "sourceMaterialName": "Road Map.docx",
+  "coverStyle": "academic-cream",
+  "examConfig": {
+    "durationMinutes": 100,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "rmap-1",
+      "number": 1,
+      "category": "management-finance",
+      "subtopic": "Unit-V Roadmap Architecture",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In the recommended final chapter structure for Unit-V of the UPSC Principal/Vice-Principal CRT, how are the 11 chapters distributed across Parts A, B, and C respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Part A: 3 chapters; Part B: 5 chapters; Part C: 3 chapters"
+        },
+        {
+          "id": "B",
+          "text": "Part A: 4 chapters; Part B: 4 chapters; Part C: 3 chapters"
+        },
+        {
+          "id": "C",
+          "text": "Part A: 5 chapters; Part B: 4 chapters; Part C: 2 chapters"
+        },
+        {
+          "id": "D",
+          "text": "Part A: 4 chapters; Part B: 5 chapters; Part C: 2 chapters"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The Unit-V roadmap organizes 11 chapters into 3 logical Parts: Part A (Management & Personnel Administration) has Chapters 1–4; Part B (Financial Administration) has Chapters 5–9; and Part C (Employee Financial Benefits) has Chapters 10–11.",
+      "wrongOptionsNote": "A, B, and C miscount the chapters; Part B holds 5 chapters (GFR 2017, School Budget, TA, LTC, and IT & GST), leaving 4 in Part A and 2 in Part C.",
+      "sourceCitation": "Unit-V Recommended Final Chapter Structure (Road Map.docx)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "unit-5-structure",
+        "parts-abc"
+      ],
+      "highYield": true,
+      "revisionTip": "Remember the 4-5-2 split across Personnel (A), Finance (B), and Benefits (C)."
+    },
+    {
+      "id": "rmap-2",
+      "number": 2,
+      "category": "management-finance",
+      "subtopic": "Unit-V Roadmap Architecture",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match each Part of the Unit-V Roadmap (List-I) with its correct heading and chapter span (List-II):\n\nList-I\n1. Part A\n2. Part B\n3. Part C\n\nList-II\n(p) Financial Administration (Ch 5–9)\n(q) Employee Financial Benefits (Ch 10–11)\n(r) Management & Personnel Administration (Ch 1–4)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(r), 2-(p), 3-(q)"
+        },
+        {
+          "id": "B",
+          "text": "1-(p), 2-(r), 3-(q)"
+        },
+        {
+          "id": "C",
+          "text": "1-(r), 2-(q), 3-(p)"
+        },
+        {
+          "id": "D",
+          "text": "1-(q), 2-(p), 3-(r)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Part A covers Management & Personnel Administration (Chapters 1–4), Part B covers Financial Administration (Chapters 5–9), and Part C covers Employee Financial Benefits (Chapters 10–11).",
+      "wrongOptionsNote": "B swaps Parts A and B; C swaps Parts B and C; D places Employee Financial Benefits under Part A instead of Part C.",
+      "sourceCitation": "Unit-V Recommended Final Chapter Structure (Road Map.docx)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "match",
+        "unit-5-parts"
+      ],
+      "highYield": true,
+      "revisionTip": "A = Admin/Personnel (1-4), B = Budget/Finance (5-9), C = Care/Benefits (10-11)."
+    },
+    {
+      "id": "rmap-3",
+      "number": 3,
+      "category": "management-finance",
+      "subtopic": "Part A Personnel Chapters",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Part A (Management & Personnel Administration) of the Unit-V Roadmap:\n1. Chapter 1 covers CCS (CCA) Rules, 1965, while Chapter 2 covers CCS (Conduct) Rules, 1964.\n2. Fundamental & Supplementary Rules (FR & SR) are placed as Chapter 3.\n3. The Contract Labour (Regulation & Abolition) Act, 1970 is placed in Part B because it involves contractor billing.\n\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Statements 1 and 2 are exact matches with the roadmap: Ch 1 is CCS (CCA) Rules, 1965; Ch 2 is CCS (Conduct) Rules, 1964; Ch 3 is FR & SR. Statement 3 is wrong because Contract Labour (R&A) Act, 1970 is Chapter 4 under Part A (Management & Personnel Administration), not Part B.",
+      "wrongOptionsNote": "A omits correct statement 2; B and D wrongly accept statement 3, which misplaces Chapter 4 into Part B.",
+      "sourceCitation": "Unit-V Roadmap, Part A, Chapters 1–4 (Road Map.docx)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "part-a",
+        "contract-labour"
+      ],
+      "highYield": true,
+      "revisionTip": "Outsourced workforce governance (Contract Labour Act) sits in Part A as Ch 4."
+    },
+    {
+      "id": "rmap-4",
+      "number": 4,
+      "category": "management-finance",
+      "subtopic": "Part B vs Part C Classification",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which of the following chapters is placed under Part B (Financial Administration) rather than Part C (Employee Financial Benefits) in the Unit-V Roadmap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CCS (Pension) Rules, 2021 & National Pension System (NPS)"
+        },
+        {
+          "id": "B",
+          "text": "Medical Attendance Rules & CGHS"
+        },
+        {
+          "id": "C",
+          "text": "Contract Labour (Regulation & Abolition) Act, 1970"
+        },
+        {
+          "id": "D",
+          "text": "Income Tax & GST — Basic Knowledge for School Administration"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Chapter 9 — \"Income Tax & GST — Basic Knowledge for School Administration\" — is the fifth and final chapter of Part B (Financial Administration), dealing with tax compliance, TDS, and GST duties of a school administrator.",
+      "wrongOptionsNote": "A (Ch 10) and B (Ch 11) belong to Part C (Employee Financial Benefits), while C (Ch 4) belongs to Part A.",
+      "sourceCitation": "Unit-V Roadmap, Parts B & C (Road Map.docx)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "part-b",
+        "taxation"
+      ],
+      "highYield": false,
+      "revisionTip": "Part B ends with Ch 9 (Income Tax & GST); Part C starts with Ch 10 (Pension & NPS)."
+    },
+    {
+      "id": "rmap-5",
+      "number": 5,
+      "category": "management-finance",
+      "subtopic": "Conduct vs CCA Integration",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): In the Unit-V Roadmap, CCS (CCA) Rules, 1965 (Ch 1) and CCS (Conduct) Rules, 1964 (Ch 2) are maintained as distinct chapters despite working together in disciplinary administration.\nReason (R): CCS (Conduct) Rules prescribe the substantive code of ethics and prohibited acts, whereas CCS (CCA) Rules lay down the procedure for suspension, inquiry, penalties, and appeals.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both statements are accurate and causally linked. Conduct Rules (1964) define \"what counts as misconduct\" (substantive norms), while CCA Rules (1965) define \"how to proceed against misconduct\" (procedural mechanism for suspension, inquiry, penalty, and appeal). Separating them makes study non-repetitive and exam-oriented.",
+      "wrongOptionsNote": "B fails to recognize that the substantive-vs-procedural division directly explains why both rules are separate chapters; C and D incorrectly deny true statutory distinctions.",
+      "sourceCitation": "Unit-V Roadmap, Ch 1–2; CCS (Conduct) Rules, 1964 & CCS (CCA) Rules, 1965",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "cca-vs-conduct",
+        "assertion-reason"
+      ],
+      "highYield": true,
+      "revisionTip": "Conduct = Dos & Don’ts (1964); CCA = Charge, Conduct of inquiry & Action (1965)."
+    },
+    {
+      "id": "rmap-6",
+      "number": 6,
+      "category": "management-finance",
+      "subtopic": "Cross-Chapter Scenario Integration",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A government school Principal engages a private agency deploying 25 housekeeping workers on an annual contract worth ₹18 lakh. While clearing the agency’s monthly bill, which sequence of Unit-V chapters MUST the Principal integrate to remain legally and financially compliant?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ch 4 (Contract Labour Act), Ch 5 (GFR 2017), and Ch 9 (Income Tax & GST)"
+        },
+        {
+          "id": "B",
+          "text": "Ch 1 (CCA Rules), Ch 7 (TA Rules), and Ch 10 (Pension Rules)"
+        },
+        {
+          "id": "C",
+          "text": "Ch 2 (Conduct Rules), Ch 8 (LTC Rules), and Ch 11 (CGHS)"
+        },
+        {
+          "id": "D",
+          "text": "Ch 3 (FR & SR), Ch 6 (School Budget), and Ch 11 (CS(MA) Rules)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Engaging 25 outsourced workers invokes Ch 4 (Contract Labour R&A Act, 1970 — registration, licensing, wage verification); awarding and paying an ₹18 lakh contract invokes Ch 5 (GFR 2017 — GeM bidding above ₹10 lakh & voucher control); and deducting IT TDS (Sec 194C) plus GST TDS (Sec 51, contract >₹2.5 lakh) invokes Ch 9.",
+      "wrongOptionsNote": "B, C, and D relate to regular employee discipline, travel/LTC, pension, or medical rules, none of which govern third-party housekeeping vendor billing.",
+      "sourceCitation": "Cross-Chapter Integration: Unit-V Roadmap Ch 4, 5 & 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "scenario",
+        "outsourcing",
+        "compliance"
+      ],
+      "highYield": true,
+      "revisionTip": "Vendor contract checklist = Labour Act (Ch 4) + GFR/GeM (Ch 5) + TDS/GST (Ch 9)."
+    },
+    {
+      "id": "rmap-7",
+      "number": 7,
+      "category": "management-finance",
+      "subtopic": "Chronology of Unit-V Enactments",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which of the following gives the CORRECT chronological order (oldest to newest) of the core rules and statutes featured across the 11-chapter Unit-V Roadmap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CCS (Conduct) Rules → CS (MA) Rules → CCS (CCA) Rules → Contract Labour Act → GFR → CCS (Pension) Rules"
+        },
+        {
+          "id": "B",
+          "text": "CS (MA) Rules → CCS (CCA) Rules → CCS (Conduct) Rules → GFR → Contract Labour Act → CCS (Pension) Rules"
+        },
+        {
+          "id": "C",
+          "text": "CS (MA) Rules → CCS (Conduct) Rules → CCS (CCA) Rules → Contract Labour Act → GFR → CCS (Pension) Rules"
+        },
+        {
+          "id": "D",
+          "text": "CS (MA) Rules → CCS (Conduct) Rules → Contract Labour Act → CCS (CCA) Rules → CCS (Pension) Rules → GFR"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Exact years: CS (MA) Rules (1944) → CCS (Conduct) Rules (1964) → CCS (CCA) Rules (1965) → Contract Labour (R&A) Act (1970) → GFR (2017) → CCS (Pension) Rules (2021).",
+      "wrongOptionsNote": "A puts Conduct (1964) before CS(MA) (1944); B swaps CCA (1965) and Conduct (1964) and GFR (2017) with Contract Labour (1970); D misorders Contract Labour and Pension Rules.",
+      "sourceCitation": "Unit-V Roadmap Statutes & Rules Compendium",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "chronology",
+        "statutes"
+      ],
+      "highYield": true,
+      "revisionTip": "Timeline hook: 1944 → 1964 → 1965 → 1970 → 2017 → 2021 (and UPS 2025)."
+    },
+    {
+      "id": "rmap-8",
+      "number": 8,
+      "category": "management-finance",
+      "subtopic": "Chapter-to-Source Mapping",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match the Unit-V Roadmap chapters (List-I) with their primary governing frameworks or core focus areas (List-II):\n\nList-I\n1. Chapter 6\n2. Chapter 9\n3. Chapter 10\n4. Chapter 11\n\nList-II\n(p) DoPPW rules, qualifying service, gratuity & PFRDA\n(q) Budget cycle, ZBB, re-appropriation & March rush\n(r) AMA, FMA, empanelled hospitals & ward entitlement\n(s) TDS Sections 192/194C/194J & CGST Section 51",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(q), 2-(r), 3-(p), 4-(s)"
+        },
+        {
+          "id": "B",
+          "text": "1-(s), 2-(q), 3-(p), 4-(r)"
+        },
+        {
+          "id": "C",
+          "text": "1-(q), 2-(s), 3-(r), 4-(p)"
+        },
+        {
+          "id": "D",
+          "text": "1-(q), 2-(s), 3-(p), 4-(r)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ch 6 = Principles of School Budget (q); Ch 9 = Income Tax & GST (s); Ch 10 = CCS (Pension) Rules, 2021 & NPS (p); Ch 11 = Medical Attendance Rules & CGHS (r).",
+      "wrongOptionsNote": "A swaps Ch 9 and Ch 11; B swaps Ch 6 and Ch 9; C swaps Ch 10 and Ch 11.",
+      "sourceCitation": "Unit-V Roadmap, Chapters 6, 9, 10 & 11 (Road Map.docx)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "match",
+        "core-chapters"
+      ],
+      "highYield": true,
+      "revisionTip": "Ch 6, 10, 11 are the three high-weight chapters without standalone PDFs in the reference bundle."
+    },
+    {
+      "id": "rmap-9",
+      "number": 9,
+      "category": "management-finance",
+      "subtopic": "Superannuation Cross-Chapter Flow",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A regular PGT appointed in 1998 is retiring on superannuation next month. While issuing the final settlement file, the Principal verifies: (i) No-Demand Certificate for school lab stock, (ii) Earned Leave encashment up to 300 days, (iii) retirement gratuity up to ₹25 lakh, and (iv) lifetime CGHS card deduction. Which chapters correspond to (i), (ii), (iii), and (iv) in exact order?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ch 5, Ch 3, Ch 10, Ch 11"
+        },
+        {
+          "id": "B",
+          "text": "Ch 6, Ch 8, Ch 10, Ch 11"
+        },
+        {
+          "id": "C",
+          "text": "Ch 5, Ch 8, Ch 9, Ch 11"
+        },
+        {
+          "id": "D",
+          "text": "Ch 4, Ch 3, Ch 10, Ch 7"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "(i) Stock verification / No-Demand Certificate falls under GFR 2017 (Ch 5); (ii) 300-day retirement EL encashment falls under Leave Rules / FR & SR (Ch 3); (iii) Retirement gratuity ceiling of ₹25 lakh falls under CCS (Pension) Rules, 2021 (Ch 10); (iv) Lifetime CGHS card falls under Medical Attendance & CGHS (Ch 11).",
+      "wrongOptionsNote": "B confuses 300-day retirement EL encashment with Ch 8 (LTC encashment is 60-day career cap); C puts gratuity in Ch 9 (tax); D maps stock NDC to Ch 4 and CGHS to Ch 7.",
+      "sourceCitation": "Unit-V Roadmap Cross-Chapter Integration (Ch 3, 5, 10 & 11)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "superannuation",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Retirement dossier = GFR NDC (Ch 5) + Leave (Ch 3) + Pension/DCRG (Ch 10) + CGHS (Ch 11)."
+    },
+    {
+      "id": "rmap-10",
+      "number": 10,
+      "category": "management-finance",
+      "subtopic": "Logical Sequencing Rationale",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Which of the following statements accurately capture the pedagogical design of the Unit-V Roadmap?\n1. Part A establishes the employee lifecycle, conduct, discipline, and service conditions before introducing financial controls.\n2. Part B progresses from overarching public-finance rules (GFR) and budgeting to operational allowances (TA, LTC) and statutory taxation.\n3. Part C consolidates long-term post-service and welfare entitlements (Pension/NPS and Medical/CGHS).\n\nSelect the correct answer using the code below:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three statements accurately reflect why the roadmap calls the order \"logical, non-repetitive and exam-oriented\": Personnel & Service Law (Part A) → Institutional Financial Administration (Part B) → Employee Financial Benefits (Part C).",
+      "wrongOptionsNote": "A, B, and C each omit one valid design pillar of the three-part roadmap.",
+      "sourceCitation": "Unit-V Recommended Final Chapter Structure (Road Map.docx)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "design-logic",
+        "statement"
+      ],
+      "highYield": false,
+      "revisionTip": "Think People → Purse → Protection (Parts A → B → C)."
+    },
+    {
+      "id": "rmap-11",
+      "number": 11,
+      "category": "management-finance",
+      "subtopic": "Suspension Cross-Chapter Effects",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Vice-Principal is placed under suspension pending a major-penalty departmental inquiry. Which combination correctly links the governing rule and Unit-V chapter for (i) suspension order & 90-day review, and (ii) subsistence allowance during suspension?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) FR 53 — Ch 3; (ii) Rule 10, CCS (CCA) Rules — Ch 1"
+        },
+        {
+          "id": "B",
+          "text": "(i) Rule 10, CCS (CCA) Rules — Ch 1; (ii) FR 53 — Ch 3"
+        },
+        {
+          "id": "C",
+          "text": "(i) Rule 14, CCS (CCA) Rules — Ch 1; (ii) Rule 8, CCS (Pension) Rules — Ch 10"
+        },
+        {
+          "id": "D",
+          "text": "(i) Rule 3, CCS (Conduct) Rules — Ch 2; (ii) GFR Rule 21 — Ch 5"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Suspension and its mandatory 90-day review are governed by Rule 10 of CCS (CCA) Rules, 1965 (Ch 1), while subsistence allowance paid during suspension is governed by FR 53 under Fundamental Rules (Ch 3).",
+      "wrongOptionsNote": "A transposes the two rules; C confuses suspension with major-penalty inquiry (Rule 14) and pension withholding (Rule 8); D cites unrelated general conduct and financial propriety rules.",
+      "sourceCitation": "CCS (CCA) Rules, 1965 Rule 10; FR 53; Unit-V Roadmap Ch 1 & 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "suspension",
+        "fr53",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 10 (Ch 1) puts you under suspension; FR 53 (Ch 3) pays subsistence allowance."
+    },
+    {
+      "id": "rmap-12",
+      "number": 12,
+      "category": "management-finance",
+      "subtopic": "Placement of Tax Basics",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Basic knowledge of Income Tax & GST is placed under Part B (Financial Administration) rather than Part C (Employee Financial Benefits).\nReason (R): A school Principal acting as DDO must handle statutory tax deduction at source (TDS) on salaries, vendor contracts, and GST-applicable supplies alongside budgeting and GFR expenditure.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Taxation (Ch 9) is an operational financial-compliance duty performed by the school DDO/HOE on both payroll (Sec 192) and procurement contracts (Sec 194C/194J, CGST Sec 51), which is why it belongs squarely in Financial Administration (Part B).",
+      "wrongOptionsNote": "B denies the direct functional link between DDO tax compliance and Part B placement; C and D contradict the statutory duties of a school DDO.",
+      "sourceCitation": "Unit-V Roadmap, Ch 9 (Road Map.docx); Income Tax Act & CGST Act",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "taxation",
+        "ddo",
+        "assertion-reason"
+      ],
+      "highYield": false,
+      "revisionTip": "IT & GST are DDO compliance duties, so they sit with GFR & Budget in Part B."
+    },
+    {
+      "id": "rmap-13",
+      "number": 13,
+      "category": "management-finance",
+      "subtopic": "Penalty-to-Pension Linkage",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "When a major penalty of \"Compulsory Retirement\" is imposed on a government teacher under Rule 11(vii) of CCS (CCA) Rules, 1965 (Ch 1), which corresponding provision in CCS (Pension) Rules, 2021 (Ch 10) governs the resulting pensionary benefit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 41 — Compassionate Allowance"
+        },
+        {
+          "id": "B",
+          "text": "Rule 33 — Superannuation Pension"
+        },
+        {
+          "id": "C",
+          "text": "Rule 40 — Compulsory Retirement Pension"
+        },
+        {
+          "id": "D",
+          "text": "Rule 43 — Voluntary Retirement"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Penalty-based compulsory retirement under CCS (CCA) Rules triggers Rule 40 (Compulsory Retirement Pension) of CCS (Pension) Rules, 2021, allowing not less than two-thirds and up to full superannuation pension (subject to the ₹9,000 minimum floor, with ≥10 years service).",
+      "wrongOptionsNote": "A (Rule 41) applies only on dismissal or removal (not compulsory retirement); B (Rule 33) applies on normal age-based retirement; D (Rule 43) applies to employee-initiated VRS after 20 years.",
+      "sourceCitation": "CCS (CCA) Rules, 1965 Rule 11; CCS (Pension) Rules, 2021 Rule 40",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "cca",
+        "pension",
+        "rule-40"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 40 = Compulsory Retirement (2/3 to full); Rule 41 = Dismissal/Removal Compassionate Allowance (max 2/3)."
+    },
+    {
+      "id": "rmap-14",
+      "number": 14,
+      "category": "management-finance",
+      "subtopic": "Death-in-Service Integration",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "When a permanent Central Government school employee governed by the Old Pension Scheme dies while in service with 14 years of qualifying service, consider the following statements linking Ch 10 and Ch 11:\n1. The family is eligible for Death Gratuity under Rule 45 without needing a separate 5-year minimum service condition.\n2. Enhanced Family Pension at 50% of last pay is payable for 10 years under Rule 50.\n3. Eligible family members lose all CGHS medical coverage immediately on the employee’s death.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 2 only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Statement 1 is true (Death Gratuity has no minimum 5-year qualifying service; for 11 to <20 years, it is 20 times emoluments, capped at ₹25 lakh). Statement 2 is true (death-in-service enhanced family pension is 50% for 10 years). Statement 3 is false because family pensioners and eligible dependents continue to be eligible for CGHS coverage (or FMA in non-CGHS areas).",
+      "wrongOptionsNote": "A, B, and C wrongly treat statement 3 as correct; family pensioners retain post-death CGHS/medical rights upon registration and subscription.",
+      "sourceCitation": "CCS (Pension) Rules, 2021 Rules 45 & 50; CGHS Rules",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "death-in-service",
+        "family-pension",
+        "cghs"
+      ],
+      "highYield": true,
+      "revisionTip": "Death in service: Death Gratuity (no min service) + 50% Enhanced FP (10 yrs) + CGHS continues."
+    },
+    {
+      "id": "rmap-15",
+      "number": 15,
+      "category": "management-finance",
+      "subtopic": "Part B Operational Linkages",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each school administrative action (List-I) with the primary Part B chapter that governs it (List-II):\n\nList-I\n1. Issuing an LTC advance for 10 days’ EL encashment and rail fare\n2. Submitting a Composite Transfer Grant bill on interstate posting\n3. Avoiding March rush and surrendering unspent school funds\n4. Buying 15 lab microscopes through the GeM portal\n\nList-II\n(p) Ch 5 — GFR, 2017\n(q) Ch 6 — Principles of School Budget\n(r) Ch 7 — TA Rules\n(s) Ch 8 — LTC Rules",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(s), 2-(r), 3-(q), 4-(p)"
+        },
+        {
+          "id": "B",
+          "text": "1-(r), 2-(s), 3-(q), 4-(p)"
+        },
+        {
+          "id": "C",
+          "text": "1-(s), 2-(r), 3-(p), 4-(q)"
+        },
+        {
+          "id": "D",
+          "text": "1-(p), 2-(r), 3-(q), 4-(s)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "LTC advance/EL encashment → Ch 8 (LTC Rules); Composite Transfer Grant → Ch 7 (TA Rules); Avoiding March rush & surrendering savings → Ch 6 (Principles of School Budget); GeM procurement → Ch 5 (GFR, 2017).",
+      "wrongOptionsNote": "B confuses LTC with TA; C swaps Budget (Ch 6) and GFR procurement (Ch 5); D puts LTC under GFR and GeM under LTC.",
+      "sourceCitation": "Unit-V Roadmap, Part B Chapters 5–8 (Road Map.docx)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "roadmap",
+        "part-b",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "GeM = Ch 5; Budget/March Rush = Ch 6; Transfer/Tour = Ch 7; Home/All-India LTC = Ch 8."
+    },
+    {
+      "id": "rmap-16",
+      "number": 16,
+      "category": "management-finance",
+      "subtopic": "Budget Concept & Constitutional Basis",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which Article of the Constitution of India mandates laying the \"Annual Financial Statement\" (commonly known as the Union Budget) before both Houses of Parliament for the financial year from 1 April to 31 March?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 110"
+        },
+        {
+          "id": "B",
+          "text": "Article 116"
+        },
+        {
+          "id": "C",
+          "text": "Article 115"
+        },
+        {
+          "id": "D",
+          "text": "Article 112"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Article 112 of the Constitution requires the President to lay the Annual Financial Statement of estimated receipts and expenditure for each financial year (1 April to 31 March) before Parliament. Notably, the word \"budget\" does not appear in the Constitution.",
+      "wrongOptionsNote": "Article 110 defines Money Bills; Article 116 covers Votes on Account, Votes of Credit, and Exceptional Grants; Article 115 covers Supplementary, Additional, and Excess Grants.",
+      "sourceCitation": "Constitution of India, Article 112; Unit-V Ch 6 (School Budget)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "article-112",
+        "constitution"
+      ],
+      "highYield": true,
+      "revisionTip": "Art 112 = AFS (Budget), Art 114 = Appropriation, Art 115 = Supplementary, Art 116 = Vote on Account."
+    },
+    {
+      "id": "rmap-17",
+      "number": 17,
+      "category": "management-finance",
+      "subtopic": "School Budgeting Cycle",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "What is the correct sequential order of the four standard phases of a government school’s budgeting cycle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Approval → Formulation → Audit → Execution"
+        },
+        {
+          "id": "B",
+          "text": "Execution → Formulation → Approval → Audit"
+        },
+        {
+          "id": "C",
+          "text": "Formulation (Preparation) → Enactment (Approval) → Execution (Implementation) → Audit & Evaluation"
+        },
+        {
+          "id": "D",
+          "text": "Formulation → Audit → Execution → Enactment"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Every public and school budget follows a four-stage cyclical process: (1) Formulation/Preparation of Budget Estimates, (2) Approval/Enactment & Fund Allocation, (3) Execution & Expenditure Control during the FY, and (4) Accounting, Audit & Performance Evaluation — which feeds back into next year’s estimates.",
+      "wrongOptionsNote": "A, B, and D place approval, execution, or audit out of logical and statutory sequence.",
+      "sourceCitation": "Principles of School Budget & GFR 2017 Ch 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "budget-cycle",
+        "school-finance"
+      ],
+      "highYield": false,
+      "revisionTip": "FE-EA cycle: Formulation → Enactment → Execution → Audit."
+    },
+    {
+      "id": "rmap-18",
+      "number": 18,
+      "category": "management-finance",
+      "subtopic": "Line-Item / Incremental Budgeting",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Traditional line-item (incremental) budgeting ensures strong input control over objects of expenditure such as salaries, stationery, and electricity.\nReason (R): However, it often perpetuates wasteful recurring outlays because it treats the previous year’s expenditure baseline as automatically justified and rarely evaluates actual educational outcomes.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "C",
+          "text": "A is false, but R is true"
+        },
+        {
+          "id": "D",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Both statements are factually correct! Line-item budgeting excels at accountability for inputs/heads (A is true), and its chief drawback is baseline inertia without outcome evaluation (R is true). However, R states a limitation rather than explaining why line-item budgeting gives strong input control — so R is NOT the correct explanation of A.",
+      "wrongOptionsNote": "A wrongly treats a drawback (R) as the cause of input control (A); B and C wrongly deny true textbook properties of line-item budgeting.",
+      "sourceCitation": "Public Financial Management — Principles of School Budget (Ch 6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "line-item",
+        "incremental",
+        "assertion-reason"
+      ],
+      "highYield": true,
+      "revisionTip": "Line-item = tight input control, weak outcome scrutiny; watch \"but/however\" in A-R items!"
+    },
+    {
+      "id": "rmap-19",
+      "number": 19,
+      "category": "management-finance",
+      "subtopic": "Zero-Based Budgeting (ZBB)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Zero-Based Budgeting (ZBB):\n1. It was pioneered in the early 1970s by Peter Pyhrr at Texas Instruments.\n2. Every department or decision unit must justify its entire budget from scratch each cycle using \"decision packages\" ranked by priority.\n3. In India, the Ministry of Finance directed Central Ministries to adopt ZBB starting with the 1986–87 / 1987–88 budget cycle (after a 1983 pilot in DST).\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "All three statements are verified historical and technical facts: Peter Pyhrr created ZBB (later popularized by Jimmy Carter); it requires justifying all activities from a zero base via ranked decision packages; India piloted it in DST in 1983 and issued the July 10, 1986 Finance Ministry circular adopting ZBB across Central Ministries.",
+      "wrongOptionsNote": "A, C, and D each exclude one accurate statement about ZBB’s origin, method, or Indian adoption.",
+      "sourceCitation": "Ministry of Finance Circular (10 July 1986); Public Budgeting Principles",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "zbb",
+        "peter-pyhrr",
+        "1986-87"
+      ],
+      "highYield": true,
+      "revisionTip": "ZBB = Peter Pyhrr (1970) + Decision Packages + DST 1983 + India-wide 1986-87."
+    },
+    {
+      "id": "rmap-20",
+      "number": 20,
+      "category": "management-finance",
+      "subtopic": "Types of Budgeting Comparison",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each budgeting approach (List-I) with its defining primary focus (List-II):\n\nList-I\n1. Line-Item Budgeting\n2. Performance Budgeting\n3. PPBS (Programme Budgeting)\n4. Zero-Based Budgeting\n5. Outcome Budgeting\n\nList-II\n(p) Multi-year strategic objectives linking Planning, Programming & Budgeting\n(q) Tangible socio-economic impact achieved from public outlays (Outlay → Output → Outcome)\n(r) Objects of expenditure / input heads (salaries, supplies, maintenance)\n(s) Physical activities, unit costs, and measurable work outputs\n(t) Re-justifying every programme from base zero via cost-benefit ranking",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(s), 2-(r), 3-(p), 4-(t), 5-(q)"
+        },
+        {
+          "id": "B",
+          "text": "1-(r), 2-(s), 3-(t), 4-(p), 5-(q)"
+        },
+        {
+          "id": "C",
+          "text": "1-(r), 2-(s), 3-(p), 4-(t), 5-(q)"
+        },
+        {
+          "id": "D",
+          "text": "1-(r), 2-(q), 3-(p), 4-(t), 5-(s)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Line-Item → inputs/objects (r); Performance → outputs/unit costs (s); PPBS → multi-year Planning-Programming-Budgeting (p); ZBB → zero-base justification (t); Outcome → tangible developmental impact (q).",
+      "wrongOptionsNote": "A swaps Line-Item and Performance; B swaps PPBS and ZBB; D swaps Performance and Outcome.",
+      "sourceCitation": "Principles of School & Public Budgeting (Unit-V Ch 6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "match",
+        "ppbs",
+        "performance",
+        "outcome"
+      ],
+      "highYield": true,
+      "revisionTip": "Line=Input, Performance=Output, Outcome=Impact, PPBS=Long-term goals, ZBB=From zero."
+    },
+    {
+      "id": "rmap-21",
+      "number": 21,
+      "category": "management-finance",
+      "subtopic": "Performance vs Programme Budgeting",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What distinguishes PPBS (Planning, Programming, Budgeting System) most sharply from traditional Performance Budgeting in educational administration?",
+      "options": [
+        {
+          "id": "A",
+          "text": "PPBS prohibits any measurement of student learning or school targets"
+        },
+        {
+          "id": "B",
+          "text": "PPBS focuses on long-term strategic planning and comparing alternative multi-year programmes to achieve stated objectives"
+        },
+        {
+          "id": "C",
+          "text": "PPBS is exclusively used for cash-basis petty office expenses"
+        },
+        {
+          "id": "D",
+          "text": "PPBS eliminates the need for legislative or school-committee budget approval"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Performance budgeting is largely management-oriented and tracks efficiency/unit costs of current-year activities (e.g., cost per student trained), whereas PPBS integrates long-range strategic planning and systems analysis across multi-year horizons to pick the most cost-effective alternative programme.",
+      "wrongOptionsNote": "A, C, and D misrepresent PPBS: it explicitly uses measurable objectives, applies to major multi-year programmes (not petty cash), and still requires formal approval.",
+      "sourceCitation": "Public Administration & Principles of School Budget (Ch 6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "ppbs",
+        "performance-budgeting"
+      ],
+      "highYield": false,
+      "revisionTip": "Performance = efficiency of doing the job; PPBS = choosing the right multi-year programme."
+    },
+    {
+      "id": "rmap-22",
+      "number": 22,
+      "category": "management-finance",
+      "subtopic": "Outcome Budget (2005–06)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A District Education Office allocates ₹50 lakh to build smart classrooms (Financial Outlay), installs 25 interactive boards with trained teachers (Physical Deliverable), and records a 14% rise in Grade 10 STEM proficiency within one year (Result). Under India’s Outcome Budget framework (introduced in 2005–06), what is the 14% proficiency rise classified as?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Output"
+        },
+        {
+          "id": "B",
+          "text": "Outlay"
+        },
+        {
+          "id": "C",
+          "text": "Outcome"
+        },
+        {
+          "id": "D",
+          "text": "Appropriation"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "In the Outcome Budget framework (introduced by GoI in 2005–06), ₹50 lakh is the Outlay (financial input), 25 installed boards/trained teachers are the Outputs (immediate physical deliverables), and the 14% improvement in STEM proficiency is the Outcome (measurable end-result/impact).",
+      "wrongOptionsNote": "A refers to physical deliverables like boards installed; B refers to the financial sum sanctioned; D is parliamentary/statutory authorization to spend.",
+      "sourceCitation": "Outcome Budget Framework, Ministry of Finance (2005–06)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "outcome-budget",
+        "2005-06",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Money = Outlay → Asset/Activity = Output → Real-world Improvement = Outcome."
+    },
+    {
+      "id": "rmap-23",
+      "number": 23,
+      "category": "management-finance",
+      "subtopic": "Vote on Account",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Article 116(1)(a) of the Constitution, what is a \"Vote on Account\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A special grant to meet unexpected war-time emergencies without specifying exact services"
+        },
+        {
+          "id": "B",
+          "text": "Transfer of funds from one sub-head to another inside the same Grant"
+        },
+        {
+          "id": "C",
+          "text": "Regularization of money spent in excess of grants after the financial year ends"
+        },
+        {
+          "id": "D",
+          "text": "An advance grant passed by Parliament enabling the Government to meet routine expenditure pending completion of the full Budget passing process"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A Vote on Account (Article 116(1)(a)) grants advance authorization (conventionally for 2 months, i.e., one-sixth of estimated annual expenditure) so essential government operations such as salaries continue smoothly until the full Appropriation Act is passed.",
+      "wrongOptionsNote": "A defines Vote of Credit (Art 116(1)(b)); B defines Re-appropriation (GFR Rule 65); C defines Excess Grant (Art 115(1)(b)).",
+      "sourceCitation": "Constitution of India, Article 116(1)(a)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "vote-on-account",
+        "article-116"
+      ],
+      "highYield": true,
+      "revisionTip": "Vote on Account = interim advance (usually 2 months = 1/6th of budget) under Art 116."
+    },
+    {
+      "id": "rmap-24",
+      "number": 24,
+      "category": "management-finance",
+      "subtopic": "Article 115 Grants",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each grant type under Article 115 / GFR Rule 66 (List-I) with the situation in which it is sought (List-II):\n\nList-I\n1. Supplementary Grant\n2. Additional Grant\n3. Excess Grant\n4. Token Grant\n\nList-II\n(p) When actual expenditure in a closed financial year exceeded the granted amount\n(q) When funds already authorized for a particular service during the current year prove insufficient\n(r) Nominal ₹1,000 vote when a \"New Service\" is fully funded through re-appropriation of savings\n(s) When a need arises during the current year for expenditure on a New Service not contemplated in the Annual Financial Statement",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(q), 2-(s), 3-(p), 4-(r)"
+        },
+        {
+          "id": "B",
+          "text": "1-(s), 2-(q), 3-(p), 4-(r)"
+        },
+        {
+          "id": "C",
+          "text": "1-(q), 2-(p), 3-(s), 4-(r)"
+        },
+        {
+          "id": "D",
+          "text": "1-(q), 2-(s), 3-(r), 4-(p)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Supplementary Grant (q) tops up an insufficient existing service; Additional Grant (s) funds a New Service during the current year; Excess Grant (p) regularizes overspending after the FY ends (vetted by PAC); Token Grant (r) is a symbolic sum (₹1,000) to obtain Parliament’s approval for a New Service funded via existing savings.",
+      "wrongOptionsNote": "B swaps Supplementary and Additional; C swaps Additional and Excess; D swaps Excess and Token.",
+      "sourceCitation": "Constitution of India, Article 115; GFR 2017 Rules 63 & 66",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "article-115",
+        "gfr-66",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Shortfall = Supplementary; New mid-year = Additional; Post-FY overspend = Excess; Symbolic = Token."
+    },
+    {
+      "id": "rmap-25",
+      "number": 25,
+      "category": "management-finance",
+      "subtopic": "Token Supplementary Grant",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Why does the Government seek a \"Token Grant\" of ₹1,000 (or ₹1 lakh) from Parliament when sufficient savings already exist within the same Grant to finance a newly announced school scheme?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because departments are banned from spending more than ₹1,000 on any new scheme"
+        },
+        {
+          "id": "B",
+          "text": "To obtain formal Parliamentary authorization for a \"New Service\" since savings cannot be unilaterally diverted to an unapproved service"
+        },
+        {
+          "id": "C",
+          "text": "To bypass the Comptroller and Auditor General (CAG) audit of the scheme"
+        },
+        {
+          "id": "D",
+          "text": "To convert Revenue Expenditure into Charged Expenditure permanently"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Article 115 and GFR Rule 63/66, funds cannot be spent on a \"New Service\" or \"New Instrument of Service\" without Parliament’s approval. When the full cost can be met by re-appropriating savings inside the same Grant, a nominal Token Grant is presented simply to secure legislative approval.",
+      "wrongOptionsNote": "A misreads the nominal token amount as a spending cap; C and D are constitutionally invalid purposes.",
+      "sourceCitation": "GFR 2017 Rules 63 & 66; Parliamentary Financial Procedure",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "token-grant",
+        "new-service"
+      ],
+      "highYield": false,
+      "revisionTip": "Token Grant = ₹1,000 symbolic vote to legitimize a \"New Service\" funded from savings."
+    },
+    {
+      "id": "rmap-26",
+      "number": 26,
+      "category": "management-finance",
+      "subtopic": "Re-appropriation of Funds (GFR Rule 65)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "With reference to Re-appropriation of Funds under GFR 2017 Rule 65 and the Delegation of Financial Powers Rules (DFPR), consider the following statements:\n1. Re-appropriation means transferring savings from one unit of appropriation to meet anticipated excess in another unit within the same Grant.\n2. Funds may be freely re-appropriated between Charged Expenditure and Voted Expenditure by a Head of Department.\n3. Re-appropriation across two separate Grants or between Revenue and Capital sections generally cannot be done by a Department without Parliamentary/competent authorization.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Statements 1 and 3 are correct under GFR Rule 65 and DFPR. Statement 2 is strictly prohibited: Charged Expenditure and Voted Expenditure can NEVER be inter-re-appropriated by an executive authority; re-appropriation is restricted to valid units within the same Grant and same section (Voted-to-Voted, Charged-to-Charged).",
+      "wrongOptionsNote": "A, B, and D wrongly permit Charged↔Voted re-appropriation, which violates constitutional budget sanctity.",
+      "sourceCitation": "GFR 2017, Rule 65; DFPR",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "re-appropriation",
+        "gfr-65"
+      ],
+      "highYield": true,
+      "revisionTip": "Re-appropriation stays INSIDE the same Grant; never cross Charged↔Voted or Revenue↔Capital."
+    },
+    {
+      "id": "rmap-27",
+      "number": 27,
+      "category": "management-finance",
+      "subtopic": "Surrender of Savings & Rule of Lapse",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Under GFR 2017 Rule 62, anticipated savings in a sanctioned Grant must be surrendered immediately to the Ministry of Finance and cannot be held in reserve for future years.\nReason (R): Parliamentary appropriations follow the Rule of Lapse, under which any unspent balance at the close of the financial year on 31 March automatically lapses to the Government.",
+      "options": [
+        {
+          "id": "A",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Both A and R are true, and R directly explains A. Because of the Rule of Lapse (annuality principle), unspent sums expire at midnight on 31 March. Therefore, departments cannot park savings as reserves for next year and must surrender foreseen savings promptly under GFR Rule 62.",
+      "wrongOptionsNote": "A wrongly denies the Rule of Lapse; B ignores the direct causal link between annual lapse and mandatory surrender; D wrongly denies GFR Rule 62.",
+      "sourceCitation": "GFR 2017, Rule 62 (Surrender of Savings)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "gfr-62",
+        "rule-of-lapse",
+        "surrender"
+      ],
+      "highYield": true,
+      "revisionTip": "Annuality → Rule of Lapse (31 March) → Surrender savings early (GFR Rule 62)."
+    },
+    {
+      "id": "rmap-28",
+      "number": 28,
+      "category": "management-finance",
+      "subtopic": "March Rush & MEP/QEP",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "In the last ten days of March, a school Principal hurriedly orders ₹3 lakh worth of unprioritized sports gear solely to prevent the annual allocation from lapsing. Under GFR 2017 Rule 62, how is this practice classified, and which tool is designed to prevent it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prudent cash management; encouraged under Audit Guidelines"
+        },
+        {
+          "id": "B",
+          "text": "Valid re-appropriation; regulated by Article 110"
+        },
+        {
+          "id": "C",
+          "text": "Temporary advance; permitted without vouchers"
+        },
+        {
+          "id": "D",
+          "text": "Breach of financial propriety (\"March Rush\"); curbed through Monthly/Quarterly Expenditure Plans (MEP/QEP)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "GFR Rule 62 explicitly warns that a \"rush of expenditure,\" particularly in the closing months of the financial year solely to avoid lapse of funds, is a breach of financial propriety. Ministries enforce phased spending through Monthly/Quarterly Expenditure Plans (MEP/QEP) and cash management ceilings.",
+      "wrongOptionsNote": "A, B, and C wrongly justify hasty year-end spending; spending merely to exhaust a grant violates financial propriety and economy.",
+      "sourceCitation": "GFR 2017, Rule 62(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "march-rush",
+        "gfr-62",
+        "mep-qep"
+      ],
+      "highYield": true,
+      "revisionTip": "March Rush = explicit breach of financial propriety under GFR Rule 62; prevent with MEP/QEP."
+    },
+    {
+      "id": "rmap-29",
+      "number": 29,
+      "category": "management-finance",
+      "subtopic": "Canons of Financial Propriety (Rule 21)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under GFR 2017 Rule 21 (Standards of Financial Propriety), consider the following statements:\n1. Every officer incurring expenditure must exercise the same vigilance as a person of ordinary prudence would exercise in spending his/her own money.\n2. An authority may sanction expenditure that indirectly benefits itself if the amount is below ₹50,000.\n3. Public money should not be spent for the benefit of a particular person or section unless legally obligatory or part of recognized policy/custom.\n4. Allowances granted to meet expenditure should not become a source of profit to the recipient.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 3 and 4 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1, 3, and 4 are exact Canons of Financial Propriety under GFR Rule 21. Statement 2 is FALSE: NO authority shall exercise its powers of sanctioning expenditure to pass an order which will directly or indirectly be to its own advantage — regardless of the rupee amount!",
+      "wrongOptionsNote": "B, C, and D incorrectly include statement 2; there is no ₹50,000 exemption for self-benefiting sanctions.",
+      "sourceCitation": "GFR 2017, Rule 21 (Standards of Financial Propriety)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "gfr-21",
+        "financial-propriety"
+      ],
+      "highYield": true,
+      "revisionTip": "4 Canons (Rule 21): Ordinary Prudence • Zero Self-Benefit • No Private Favours • No Profit from Allowances."
+    },
+    {
+      "id": "rmap-30",
+      "number": 30,
+      "category": "management-finance",
+      "subtopic": "Charged vs Voted Expenditure",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which of the following correctly describes \"Expenditure Charged upon the Consolidated Fund of India\" under Articles 112(3) and 113(1)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It can be neither discussed nor voted upon by Parliament"
+        },
+        {
+          "id": "B",
+          "text": "It covers all school teacher salaries in Kendriya Vidyalayas"
+        },
+        {
+          "id": "C",
+          "text": "It must be passed through a Cut Motion before release"
+        },
+        {
+          "id": "D",
+          "text": "It is non-votable by Parliament, though it may be discussed in either House"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under Article 113(1), expenditure charged upon the Consolidated Fund of India (e.g., emoluments of the President, SC judges, CAG, debt charges) is NOT submitted to the vote of Parliament, though nothing prevents its discussion in either House.",
+      "wrongOptionsNote": "A wrongly bans discussion; B is wrong because school salaries are Voted expenditure; C confuses Charged with Voted demands (Cut Motions apply only to Voted demands).",
+      "sourceCitation": "Constitution of India, Articles 112(3) & 113(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "charged-expenditure",
+        "article-113"
+      ],
+      "highYield": false,
+      "revisionTip": "Charged = Discuss YES, Vote NO; Voted = Discuss YES, Vote YES (Cut Motions apply)."
+    },
+    {
+      "id": "rmap-31",
+      "number": 31,
+      "category": "management-finance",
+      "subtopic": "Three Constitutional Funds",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each Government of India fund (List-I) with its Constitutional Article and withdrawal requirement (List-II):\n\nList-I\n1. Consolidated Fund of India\n2. Public Account of India\n3. Contingency Fund of India\n\nList-II\n(p) Article 266(2) — Government acts as banker (e.g., PF, small savings); no Parliamentary appropriation needed\n(q) Article 267(1) — Placed at disposal of the President (corpus ₹30,000 crore) for unforeseen advances pending authorization\n(r) Article 266(1) — All revenues, loans & repayments; withdrawal requires Appropriation Act",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(q), 2-(p), 3-(r)"
+        },
+        {
+          "id": "B",
+          "text": "1-(r), 2-(q), 3-(p)"
+        },
+        {
+          "id": "C",
+          "text": "1-(r), 2-(p), 3-(q)"
+        },
+        {
+          "id": "D",
+          "text": "1-(p), 2-(r), 3-(q)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Consolidated Fund = Art 266(1) (r); Public Account = Art 266(2) (p); Contingency Fund = Art 267(1) (q, governed operationally by GFR Rule 67; corpus raised to ₹30,000 crore via Finance Act, 2021).",
+      "wrongOptionsNote": "A swaps Consolidated and Contingency Funds; B swaps Public Account and Contingency Fund; D swaps Consolidated Fund and Public Account.",
+      "sourceCitation": "Constitution of India, Articles 266 & 267; GFR 2017 Rule 67",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "funds",
+        "article-266",
+        "article-267"
+      ],
+      "highYield": true,
+      "revisionTip": "266(1) Consolidated (Bill needed) • 266(2) Public Account (PF/banker) • 267(1) Contingency (₹30k cr emergency)."
+    },
+    {
+      "id": "rmap-32",
+      "number": 32,
+      "category": "management-finance",
+      "subtopic": "Principles of a Sound School Budget",
+      "type": "statement",
+      "difficulty": "easy",
+      "stem": "Consider the following principles of sound public and school budgeting:\n1. Unity and Comprehensiveness — all receipts and expenditures are shown together without hidden off-budget pockets.\n2. Annuality (Periodicity) — authority to spend is normally valid for a single financial year.\n3. Gross Budgeting — receipts and expenditures are shown in gross figures rather than netting off receipts against outlays.\n4. Rigid Secrecy — budget proposals should never be shared with school department heads or SMCs even after approval.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Unity/Comprehensiveness, Annuality, and Gross Budgeting are core canons of sound budgeting. Statement 4 violates the principle of Transparency and Participatory School Budgeting (SMCs/department heads must be involved for effective execution and accountability).",
+      "wrongOptionsNote": "B, C, and D incorrectly include statement 4 (\"Rigid Secrecy\"), which contradicts modern transparent school governance.",
+      "sourceCitation": "Principles of School Budget (Unit-V Ch 6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "principles",
+        "gross-budgeting"
+      ],
+      "highYield": false,
+      "revisionTip": "Good budget = Comprehensive, Annual, Accurate, Transparent, Gross (never net-off)."
+    },
+    {
+      "id": "rmap-33",
+      "number": 33,
+      "category": "management-finance",
+      "subtopic": "School Budget Re-allocation Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "During the January review of a school’s budget, the Principal finds ₹80,000 anticipated savings under the \"Office Contingency\" sub-head and an urgent ₹80,000 shortfall under \"Laboratory Equipment\" within the same Voted Grant. What is the legally proper course of action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Buy lab equipment quietly and book the bill under the Office Contingency head"
+        },
+        {
+          "id": "B",
+          "text": "Keep the ₹80,000 withdrawn in cash in the school safe to spend in April"
+        },
+        {
+          "id": "C",
+          "text": "Seek formal re-appropriation sanction from the competent authority under GFR Rule 65 / DFPR before incurring the lab expenditure"
+        },
+        {
+          "id": "D",
+          "text": "Request the vendor to split and post-date the invoice to the next financial year"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under GFR Rule 65 and DFPR, shifting anticipated savings from one sub-head to cover a shortfall in another within the same Grant requires formal re-appropriation sanction from the competent authority (e.g., Head of Department/Ministry as delegated) before spending.",
+      "wrongOptionsNote": "A constitutes misbooking/misappropriation of head; B is illegal parking of lapsed funds in cash; D falsifies accounting period (cash-basis distortion).",
+      "sourceCitation": "GFR 2017, Rule 65 & Rule 62; DFPR",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "scenario",
+        "re-appropriation",
+        "misbooking"
+      ],
+      "highYield": true,
+      "revisionTip": "Never misbook bills or park cash — always obtain formal re-appropriation or surrender savings."
+    },
+    {
+      "id": "rmap-34",
+      "number": 34,
+      "category": "management-finance",
+      "subtopic": "Gross Budgeting & School Receipts",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A government school collects ₹1.2 lakh as miscellaneous examination/tuition receipts that are required to be credited to the Consolidated Fund. To repair a broken boundary wall urgently, the Principal uses ₹60,000 directly from the cash collected and deposits only the remaining ₹60,000 into the Treasury. Which financial rule/principle has been violated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zero-Based Budgeting principle"
+        },
+        {
+          "id": "B",
+          "text": "Gross Budgeting and Prompt Deposit of Government Receipts (no unauthorized retention/netting off)"
+        },
+        {
+          "id": "C",
+          "text": "Vote on Account restriction under Article 116"
+        },
+        {
+          "id": "D",
+          "text": "Income Tax Section 194J threshold"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under GFR rules on Government receipts (and the Gross Budgeting principle), all public moneys received must be brought into account in full and promptly deposited into the Government Account/Treasury without deduction or direct appropriation for expenditure.",
+      "wrongOptionsNote": "A is a budgeting technique; C deals with interim Parliamentary grants; D deals with professional TDS — none govern treasury deposit of school receipts.",
+      "sourceCitation": "GFR 2017 (Receipt of Government Moneys); Gross Budgeting Principle",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "gross-budgeting",
+        "receipts",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Gross rule: Deposit 100% of Government receipts first; spend only against sanctioned budget!"
+    },
+    {
+      "id": "rmap-35",
+      "number": 35,
+      "category": "management-finance",
+      "subtopic": "BE, RE, Actuals & Expenditure Control",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In a government school’s annual budget sheet prepared under GFR 2017 Rules 50 and 56, what do the standard three comparative columns — \"Actuals\", \"BE\", and \"RE\" — represent for a budget year (say, 2026–27)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Actuals of previous completed year (2024–25), Budget Estimates & Revised Estimates of current year (2025–26), and Budget Estimates of upcoming year (2026–27)"
+        },
+        {
+          "id": "B",
+          "text": "Advance Estimates, Reserve Estimates, and Audit Estimates of the next three years"
+        },
+        {
+          "id": "C",
+          "text": "Only projected student enrollment figures for three consecutive academic sessions"
+        },
+        {
+          "id": "D",
+          "text": "Only capital assets without recurring salary expenditure"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Standard Union/School budget statements follow a three-year horizon: Actuals of the last completed FY (2024–25), both Budget Estimates (BE) and Revised Estimates (RE) of the ongoing FY (2025–26), and proposed Budget Estimates (BE) for the ensuing FY (2026–27).",
+      "wrongOptionsNote": "B invents non-existent terms; C and D omit the actual fiscal columns and revenue/recurring items required under GFR Rule 50.",
+      "sourceCitation": "GFR 2017, Rules 50 & 56 (Budget Estimates & Control over Expenditure)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "budget",
+        "be-re-actuals",
+        "gfr-50",
+        "gfr-56"
+      ],
+      "highYield": false,
+      "revisionTip": "Budget sheet shows 3 FYs: Last FY Actuals • Current FY BE & RE • Next FY BE."
+    },
+    {
+      "id": "rmap-36",
+      "number": 36,
+      "category": "management-finance",
+      "subtopic": "CCS (Pension) Rules, 2021 Applicability",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "The Central Civil Services (Pension) Rules, 2021 were notified on 20 December 2021 replacing the earlier 1972 Rules. To which category of Central Government civil servants do these rules primarily apply?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All Central Government employees including those recruited in 2024"
+        },
+        {
+          "id": "B",
+          "text": "Central Government civil servants appointed on or before 31 December 2003 (Old Pension Scheme)"
+        },
+        {
+          "id": "C",
+          "text": "Only Defence personnel and Railway operational staff"
+        },
+        {
+          "id": "D",
+          "text": "Only contractual staff engaged under the Contract Labour Act, 1970"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "CCS (Pension) Rules, 2021 (notified by DoPPW on 20 December 2021, superseding CCS (Pension) Rules, 1972) govern Central Government civil employees appointed on or before 31 December 2003 (plus covered cases opted under specific orders for pre-2004 vacancies).",
+      "wrongOptionsNote": "A ignores the 1 January 2004 NPS cut-off; C is wrong because Defence and Railways have separate pension codes; D excludes contractual workers.",
+      "sourceCitation": "CCS (Pension) Rules, 2021 (DoPPW Notification dated 20.12.2021)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "ccs-pension-2021",
+        "ops",
+        "applicability"
+      ],
+      "highYield": true,
+      "revisionTip": "CCS (Pension) Rules, 2021 (20 Dec 2021) replaced 1972 Rules for pre-01.01.2004 appointees."
+    },
+    {
+      "id": "rmap-37",
+      "number": 37,
+      "category": "management-finance",
+      "subtopic": "Amount of Pension (Rule 44)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under Rule 44 of the CCS (Pension) Rules, 2021, consider the following statements regarding superannuation pension:\n1. Minimum qualifying service required to earn a regular monthly pension is 10 years.\n2. The pension amount is fixed at 50% of Emoluments (last pay drawn, Rule 31) OR 50% of Average Emoluments (last 10 months, Rule 32), whichever is more beneficial to the employee.\n3. Pro-rata reduction applies if a retiring employee has 25 years of qualifying service instead of 33 years.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 are exact under Rule 44. Statement 3 is FALSE: since the 6th CPC (continued in 7th CPC and 2021 Rules), the 33-year requirement for FULL pension (50%) was abolished — anyone completing 10 years of qualifying service receives full 50% pension (subject to minimum ₹9,000 / maximum ₹1,25,000)!",
+      "wrongOptionsNote": "B, C, and D wrongly revive the pre-2006 pro-rata rule requiring 33 years for full pension (33 years still caps Retirement Gratuity at 16.5×, NOT pension!).",
+      "sourceCitation": "CCS (Pension) Rules, 2021, Rules 31, 32 & 44",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "rule-44",
+        "emoluments",
+        "qualifying-service"
+      ],
+      "highYield": true,
+      "revisionTip": "Full 50% pension needs just 10 yrs (not 33 yrs!). 33 yrs applies to max Gratuity (16.5×)."
+    },
+    {
+      "id": "rmap-38",
+      "number": 38,
+      "category": "management-finance",
+      "subtopic": "Pension Floor & Ceiling (7th CPC)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under the CCS (Pension) Rules, 2021 (7th CPC structure), what are the absolute minimum and maximum monthly basic pension amounts (excluding Dearness Relief)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minimum ₹3,500; Maximum ₹75,000"
+        },
+        {
+          "id": "B",
+          "text": "Minimum ₹9,000; Maximum ₹75,000"
+        },
+        {
+          "id": "C",
+          "text": "Minimum ₹9,000; Maximum ₹1,25,000"
+        },
+        {
+          "id": "D",
+          "text": "Minimum ₹10,000; Maximum ₹1,25,000"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under 7th CPC / CCS (Pension) Rules, 2021, minimum monthly basic pension (and minimum family pension) is ₹9,000, and maximum monthly basic pension (50% of highest pay ₹2,50,000) is ₹1,25,000 (plus DR).",
+      "wrongOptionsNote": "A uses the pre-7th CPC minimum (₹3,500); B cites ₹75,000, which is the cap for ordinary (30%) family pension, not basic pension; D uses ₹10,000, which is the minimum assured payout under UPS (2025), not OPS.",
+      "sourceCitation": "CCS (Pension) Rules, 2021, Rule 44",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "minimum-pension",
+        "maximum-pension",
+        "7th-cpc"
+      ],
+      "highYield": true,
+      "revisionTip": "OPS Min = ₹9,000 | Max Basic/Enhanced FP = ₹1,25,000 | Max Ordinary FP (30%) = ₹75,000."
+    },
+    {
+      "id": "rmap-39",
+      "number": 39,
+      "category": "management-finance",
+      "subtopic": "Qualifying Service Rounding & Calculation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "Teacher X retires on superannuation with 9 years and 9 months of actual qualifying service. Teacher Y applies for Voluntary Retirement (Rule 43) with 19 years and 10 months of actual qualifying service. Which statement is CORRECT under CCS (Pension) Rules, 2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both X and Y get rounded up — X gets pension and Y gets VRS"
+        },
+        {
+          "id": "B",
+          "text": "X’s service rounds up to 20 half-yearly periods (10 years), making X eligible for pension; Y is NOT eligible for Rule 43 VRS because 3-month rounding does not apply to the 20-year VRS threshold"
+        },
+        {
+          "id": "C",
+          "text": "Neither X nor Y gets rounded up — both are ineligible"
+        },
+        {
+          "id": "D",
+          "text": "Only Y gets rounded up to 20 years, while X receives only service gratuity"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "For standard pension eligibility (Rule 44), a fraction of a year equal to 3 months or more counts as one completed six-monthly period — so 9 yrs 9 months = 20 half-years = 10 years (eligible for pension!). Conversely, Rule 43 expressly bars rounding for Voluntary Retirement: the employee must ACTUALLY complete full 20 years of qualifying service.",
+      "wrongOptionsNote": "A ignores the Rule 43 bar on rounding; C ignores the 3-month rounding rule for superannuation pension; D reverses the legal position.",
+      "sourceCitation": "CCS (Pension) Rules, 2021, Rule 43 & Rule 44",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "rounding",
+        "rule-43",
+        "vrs",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "9 yrs 9 mos → rounded to 10 yrs (Superannuation YES). 19 yrs 10 mos → NOT rounded (VRS Rule 43 NO)!"
+    },
+    {
+      "id": "rmap-40",
+      "number": 40,
+      "category": "management-finance",
+      "subtopic": "Additional Pension (Rule 44(6))",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Under Rule 44(6) of the CCS (Pension) Rules, 2021, match the age bracket of a super senior pensioner (List-I) with the additional percentage of basic pension admissible from the 1st day of the month in which the age is attained (List-II):\n\nList-I\n1. 80 years to less than 85 years\n2. 85 years to less than 90 years\n3. 90 years to less than 95 years\n4. 95 years to less than 100 years\n5. 100 years or more\n\nList-II\n(p) 40%\n(q) 20%\n(r) 100%\n(s) 30%\n(t) 50%",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(q), 2-(s), 3-(p), 4-(t), 5-(r)"
+        },
+        {
+          "id": "B",
+          "text": "1-(q), 2-(p), 3-(s), 4-(t), 5-(r)"
+        },
+        {
+          "id": "C",
+          "text": "1-(s), 2-(q), 3-(p), 4-(t), 5-(r)"
+        },
+        {
+          "id": "D",
+          "text": "1-(q), 2-(s), 3-(p), 4-(r), 5-(t)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 44(6) additional pension quantum: 80–<85 = 20%; 85–<90 = 30%; 90–<95 = 40%; 95–<100 = 50%; 100+ = 100% of basic pension/family pension, payable from the 1st day of the calendar month in which the milestone is completed.",
+      "wrongOptionsNote": "B swaps 30% and 40%; C starts at 30%; D swaps 50% and 100% for the 95+ and 100+ brackets.",
+      "sourceCitation": "CCS (Pension) Rules, 2021, Rule 44(6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "additional-pension",
+        "rule-44-6",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Age ladder: 80→20%, 85→30%, 90→40%, 95→50%, 100→100% (paid from 1st of birth month)."
+    },
+    {
+      "id": "rmap-41",
+      "number": 41,
+      "category": "management-finance",
+      "subtopic": "DCRG Ceiling ₹25 Lakh (2024 Update)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Following Dearness Allowance reaching 50% under the 7th CPC, the maximum ceiling for Retirement Gratuity and Death Gratuity for Central Government employees was enhanced by 25% — from ₹20 lakh to what amount, and with effect from which date?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹22.5 lakh w.e.f. 1 July 2023"
+        },
+        {
+          "id": "B",
+          "text": "₹25 lakh w.e.f. 1 April 2024"
+        },
+        {
+          "id": "C",
+          "text": "₹30 lakh w.e.f. 1 January 2024"
+        },
+        {
+          "id": "D",
+          "text": "₹25 lakh w.e.f. 1 January 2024"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "As notified by DoPPW, once DA reached 50% w.e.f. 1 January 2024, the maximum ceiling for Retirement Gratuity and Death Gratuity increased automatically by 25% from ₹20 lakh to ₹25 lakh under CCS (Pension) Rules, 2021 and CCS (Payment of Gratuity under NPS) Rules, 2021.",
+      "wrongOptionsNote": "A gives the wrong figure and date; B gives the wrong effective date (it is 1 Jan 2024, not 1 Apr 2024); C exaggerates the hike as 50% (₹30L) instead of 25% (₹25L).",
+      "sourceCitation": "DoPPW OM (7th CPC DA 50% trigger); CCS (Pension) Rules, 2021 Rule 45",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "dcrg",
+        "gratuity",
+        "25-lakh",
+        "2024-update"
+      ],
+      "highYield": true,
+      "revisionTip": "DCRG cap = ₹25 Lakh w.e.f. 1 Jan 2024 (25% jump on 50% DA; Central Govt civil rules only)."
+    },
+    {
+      "id": "rmap-42",
+      "number": 42,
+      "category": "management-finance",
+      "subtopic": "Retirement Gratuity Formula (Rule 45)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Principal retires on 30 June 2025 after 30 years of qualifying service (60 completed 6-monthly periods), drawing Basic Pay ₹1,00,000 and DA at 50% (₹50,000). What is the Retirement Gratuity payable under Rule 45 of CCS (Pension) Rules, 2021?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹15,00,000"
+        },
+        {
+          "id": "B",
+          "text": "₹20,00,000"
+        },
+        {
+          "id": "C",
+          "text": "₹22,50,000"
+        },
+        {
+          "id": "D",
+          "text": "₹25,00,000"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Emoluments for gratuity = Basic Pay + DA = ₹1,00,000 + ₹50,000 = ₹1,50,000. Formula = (1/4) × Emoluments × Completed 6-monthly periods = (1/4) × ₹1,50,000 × 60 = ₹22,50,000. Since ₹22,50,000 is below the enhanced ₹25,00,000 ceiling (w.e.f. 1 Jan 2024), the full ₹22,50,000 is payable!",
+      "wrongOptionsNote": "A mistakenly excludes DA (uses ₹1,00,000 only); B wrongly applies the old ₹20 lakh ceiling; D applies the ₹25 lakh cap even though the calculated sum is ₹22.5 lakh (cap applies only if formula exceeds ₹25L).",
+      "sourceCitation": "CCS (Pension) Rules, 2021, Rule 45 & DoPPW ₹25L OM (2024)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "gratuity",
+        "calculation",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Gratuity = ¼ × (Basic + DA) × half-years, max 16.5× emoluments, capped at ₹25 lakh."
+    },
+    {
+      "id": "rmap-43",
+      "number": 43,
+      "category": "management-finance",
+      "subtopic": "Death Gratuity Slabs (Rule 45)",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the length of qualifying service of a deceased government servant (List-I) with the admissible Death Gratuity multiplier under Rule 45 of CCS (Pension) Rules, 2021 (List-II, subject to ₹25 lakh ceiling):\n\nList-I\n1. Less than 1 year\n2. 1 year or more but less than 5 years\n3. 5 years or more but less than 11 years\n4. 11 years or more but less than 20 years\n5. 20 years or more\n\nList-II\n(p) 12 times of emoluments\n(q) 2 times of emoluments\n(r) Half of emoluments per completed 6-monthly period (max 33 times)\n(s) 6 times of emoluments\n(t) 20 times of emoluments",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(q), 2-(s), 3-(p), 4-(t), 5-(r)"
+        },
+        {
+          "id": "B",
+          "text": "1-(s), 2-(q), 3-(p), 4-(t), 5-(r)"
+        },
+        {
+          "id": "C",
+          "text": "1-(q), 2-(p), 3-(s), 4-(t), 5-(r)"
+        },
+        {
+          "id": "D",
+          "text": "1-(q), 2-(s), 3-(t), 4-(p), 5-(r)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 45 Death Gratuity slabs: <1 yr → 2×; 1 to <5 yrs → 6×; 5 to <11 yrs → 12×; 11 to <20 yrs → 20×; 20+ yrs → ½ × emoluments × completed 6-monthly periods (max 33× emoluments). Overall monetary cap = ₹25 lakh (w.e.f. 1 Jan 2024).",
+      "wrongOptionsNote": "B swaps 2× and 6×; C swaps 6× and 12×; D swaps 12× and 20×.",
+      "sourceCitation": "CCS (Pension) Rules, 2021, Rule 45",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "death-gratuity",
+        "rule-45",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Death Gratuity slab song: 2 – 6 – 12 – 20 – max 33× (cap ₹25L)."
+    },
+    {
+      "id": "rmap-44",
+      "number": 44,
+      "category": "management-finance",
+      "subtopic": "Family Pension Rates & Duration (Rule 50)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Family Pension under Rule 50 of CCS (Pension) Rules, 2021:\n1. Ordinary family pension is 30% of last pay, subject to a minimum of ₹9,000 and a maximum of ₹75,000 per month.\n2. On death of a government servant while in service, enhanced family pension at 50% of last pay is payable for 10 years.\n3. On death of a pensioner after retirement, enhanced family pension is payable for 7 years or until the deceased would have attained age 67 years, whichever is LATER.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Statements 1 and 2 are exact. Statement 3 has a classic UPSC trap word (\"LATER\" instead of \"EARLIER\"): after retirement, enhanced family pension (50%, capped at authorized retirement pension) is payable for 7 years OR up to the date the pensioner would have turned 67, whichever is EARLIER.",
+      "wrongOptionsNote": "A, C, and D fall for the \"whichever is later\" trap in statement 3.",
+      "sourceCitation": "CCS (Pension) Rules, 2021, Rule 50",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "family-pension",
+        "rule-50",
+        "enhanced-rate"
+      ],
+      "highYield": true,
+      "revisionTip": "Enhanced FP: Death in service = 10 yrs; Death after retirement = 7 yrs or age 67 (whichever EARLIER)."
+    },
+    {
+      "id": "rmap-45",
+      "number": 45,
+      "category": "management-finance",
+      "subtopic": "Family Pension Eligibility & 2024 Amendment",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A female Central Government school teacher governed by CCS (Pension) Rules, 2021 has pending divorce proceedings and a domestic-violence case filed against her husband. Under the January 2024 amendment to Rule 50 of CCS (Pension) Rules, 2021, what right does she hold regarding family pension nomination?",
+      "options": [
+        {
+          "id": "A",
+          "text": "She cannot alter nomination under any circumstances until the final divorce decree is granted"
+        },
+        {
+          "id": "B",
+          "text": "She must nominate her parents in mandatory preference over both her husband and her children"
+        },
+        {
+          "id": "C",
+          "text": "She loses entitlement to ordinary family pension benefits automatically"
+        },
+        {
+          "id": "D",
+          "text": "She may submit a written request nominating her eligible child/children for family pension in precedence to her husband"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "In January 2024, DoPPW amended Rule 50 of CCS (Pension) Rules, 2021 to allow a female government servant/pensioner facing pending divorce proceedings or cases under domestic violence/anti-dowry laws to nominate her eligible child/children for family pension in precedence to her spouse (subject to prescribed conditions).",
+      "wrongOptionsNote": "A describes the pre-2024 restriction; B misstates the beneficiary priority (children precede parents); C has no legal basis.",
+      "sourceCitation": "DoPPW Amendment to CCS (Pension) Rules, 2021, Rule 50 (Jan 2024)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "family-pension",
+        "rule-50",
+        "2024-amendment",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Jan 2024 amendment: Female employee in divorce/DV/dowry cases can place eligible children ahead of husband."
+    },
+    {
+      "id": "rmap-46",
+      "number": 46,
+      "category": "management-finance",
+      "subtopic": "Commutation of Pension",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): A pensioner retiring on superannuation may commute up to 40% of basic pension into a lump sum without medical examination if applied for within one year of retirement.\nReason (R): After commutation, Dearness Relief (DR) continues to be calculated and paid only on the reduced (60%) uncommuted balance of the basic pension.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Assertion A is completely TRUE (40% max commutation; no medical exam within 1 year of retirement). Reason R is FALSE: Dearness Relief (DR) continues to be calculated and paid on 100% of the ORIGINAL uncommuted basic pension — NOT on the reduced balance!",
+      "wrongOptionsNote": "A, B, and D wrongly accept the false claim that DR drops proportionally after commutation.",
+      "sourceCitation": "CCS (Commutation of Pension) Rules, 1981 & CCS (Pension) Rules, 2021",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "commutation",
+        "dearness-relief",
+        "assertion-reason"
+      ],
+      "highYield": true,
+      "revisionTip": "Commute max 40%; medical exam waived ≤1 yr; DR is ALWAYS paid on 100% original basic pension!"
+    },
+    {
+      "id": "rmap-47",
+      "number": 47,
+      "category": "management-finance",
+      "subtopic": "Restoration of Commuted Pension",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "After how many years is the commuted portion of a Central Government pension automatically restored to 100%, and what happens if the pensioner dies before that restoration period ends?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 years; remaining recovery is deducted from family pension"
+        },
+        {
+          "id": "B",
+          "text": "15 years; remaining recovery is waived and full family pension is paid without commutation deduction"
+        },
+        {
+          "id": "C",
+          "text": "15 years; spouse must repay the balance lump sum to the Treasury"
+        },
+        {
+          "id": "D",
+          "text": "20 years; restoration applies only after medical fitness certification"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The commuted portion of pension is restored after 15 years from the date of reduction / lump-sum credit. If the pensioner dies before completing 15 years, unpaid recovery ceases and family pension is paid independently with NO commutation deduction.",
+      "wrongOptionsNote": "A states 12 years and false recovery from family pension; C wrongly requires repayment by the spouse; D states 20 years and an imaginary medical certificate requirement.",
+      "sourceCitation": "CCS (Commutation of Pension) Rules, 1981",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "commutation",
+        "restoration",
+        "15-years"
+      ],
+      "highYield": true,
+      "revisionTip": "Commutation rule of thumb: 40% max • 1 yr no-medical • 15 yrs restoration • death waives balance."
+    },
+    {
+      "id": "rmap-48",
+      "number": 48,
+      "category": "management-finance",
+      "subtopic": "Special Retirements & Compassionate Allowance",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the pension/allowance rule under CCS (Pension) Rules, 2021 (List-I) with its key statutory condition (List-II):\n\nList-I\n1. Rule 39 — Invalid Pension\n2. Rule 40 — Compulsory Retirement Pension\n3. Rule 41 — Compassionate Allowance\n4. Rule 43 — Voluntary Retirement\n\nList-II\n(p) On dismissal/removal in deserving cases; capped at 2/3rd of admissible pension/gratuity\n(q) Permanent bodily/mental infirmity; admissible even with less than 10 years’ service\n(r) 20 full years of qualifying service with 3 months’ written notice\n(s) Imposed as penalty; not less than 2/3rd up to full admissible pension (min 10 years’ service)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(q), 2-(p), 3-(s), 4-(r)"
+        },
+        {
+          "id": "B",
+          "text": "1-(r), 2-(s), 3-(p), 4-(q)"
+        },
+        {
+          "id": "C",
+          "text": "1-(q), 2-(s), 3-(p), 4-(r)"
+        },
+        {
+          "id": "D",
+          "text": "1-(q), 2-(s), 3-(r), 4-(p)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 39 Invalid Pension (q, even <10 yrs); Rule 40 Compulsory Retirement Pension (s, 2/3 to full); Rule 41 Compassionate Allowance (p, max 2/3 on dismissal/removal); Rule 43 VRS (r, 20 full yrs + 3 mos notice).",
+      "wrongOptionsNote": "A swaps Rule 40 (min 2/3) and Rule 41 (max 2/3); B swaps Invalid and VRS; D swaps Compassionate Allowance and VRS.",
+      "sourceCitation": "CCS (Pension) Rules, 2021, Rules 39, 40, 41 & 43",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "rule-39",
+        "rule-40",
+        "rule-41",
+        "rule-43"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 39 = <10 yrs OK; Rule 40 = NOT < 2/3; Rule 41 = NOT > 2/3; Rule 43 = full 20 yrs + 3 mos notice."
+    },
+    {
+      "id": "rmap-49",
+      "number": 49,
+      "category": "management-finance",
+      "subtopic": "Withholding of Pension (Rule 8)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 8 of the CCS (Pension) Rules, 2021, who holds the power to withhold or withdraw a pensioner’s pension (in whole or part) for grave misconduct, and what is the time bar for instituting fresh departmental proceedings after retirement?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Head of Office; no time bar applies"
+        },
+        {
+          "id": "B",
+          "text": "The President; departmental proceedings cannot be instituted for any event occurring more than 4 years before institution"
+        },
+        {
+          "id": "C",
+          "text": "Accounts Officer (PAO); limited to events within 2 years of retirement"
+        },
+        {
+          "id": "D",
+          "text": "School Management Committee; limited to events within 1 year of retirement"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 8 vests the power to withhold/withdraw pension or gratuity exclusively in the President (after following prescribed consultation, e.g., UPSC). Fresh departmental proceedings post-retirement require Presidential sanction and cannot concern an event occurring more than 4 years prior to institution.",
+      "wrongOptionsNote": "A, C, and D name unauthorized authorities (HOO, PAO, SMC) and wrong limitation windows.",
+      "sourceCitation": "CCS (Pension) Rules, 2021, Rule 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "rule-8",
+        "president-power",
+        "4-year-bar"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 8 = ONLY President can cut pension; fresh post-retirement charge barred beyond 4 yrs."
+    },
+    {
+      "id": "rmap-50",
+      "number": 50,
+      "category": "management-finance",
+      "subtopic": "Pension Processing & Govt Dues (Rules 56–60, 67)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding processing of pension cases and recovery of dues under CCS (Pension) Rules, 2021:\n1. Rules 56 to 60 govern preparation, stages of processing, completion of pension papers, and forwarding of the pension case to the Accounts Officer.\n2. Under Rule 67, ascertainable Government dues (such as licence fee arrears for Government quarters) may be adjusted from retirement gratuity.\n3. Delay in pension processing by the Head of Office allows the employee to draw double the basic pension automatically from day one.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 accurately describe Rules 56–60 (pension processing workflow) and Rule 67 (adjustment/recovery of Government dues). Statement 3 is fabricated: delays may trigger provisional pension and interest on delayed gratuity, never automatic double pension.",
+      "wrongOptionsNote": "B, C, and D wrongly endorse statement 3 (\"double basic pension\").",
+      "sourceCitation": "CCS (Pension) Rules, 2021, Rules 56–60 & Rule 67",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pension",
+        "processing",
+        "rule-67",
+        "government-dues"
+      ],
+      "highYield": false,
+      "revisionTip": "Rules 56–60 = Pension paper pipeline; Rule 67 = Recover Govt dues from gratuity."
+    },
+    {
+      "id": "rmap-51",
+      "number": 51,
+      "category": "management-finance",
+      "subtopic": "NPS Fundamentals & Architecture",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which combination correctly states the effective date for Central Government civil recruits, the statutory regulator, and the unique 12-digit subscriber identifier under the National Pension System (NPS)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 January 2004; PFRDA (PFRDA Act, 2013); PRAN"
+        },
+        {
+          "id": "B",
+          "text": "1 April 2005; SEBI; UAN"
+        },
+        {
+          "id": "C",
+          "text": "1 January 2006; IRDAI; PPO"
+        },
+        {
+          "id": "D",
+          "text": "1 April 2004; RBI; PAN"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "NPS became mandatory for new Central Government civil recruits (excluding Armed Forces) joining on or after 1 January 2004. It is regulated by the Pension Fund Regulatory and Development Authority (PFRDA Act, 2013), and each subscriber gets a portable 12-digit Permanent Retirement Account Number (PRAN).",
+      "wrongOptionsNote": "B mixes EPFO’s UAN and SEBI; C mixes IRDAI and OPS PPO (Pension Payment Order); D mixes RBI and Income Tax PAN.",
+      "sourceCitation": "PFRDA Act, 2013; NPS Architecture (Unit-V Ch 10)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nps",
+        "pfrda",
+        "pran",
+        "2004"
+      ],
+      "highYield": true,
+      "revisionTip": "NPS = 01.01.2004 • PFRDA Act 2013 • 12-digit PRAN • Tier I (locked/tax) & Tier II (liquid)."
+    },
+    {
+      "id": "rmap-52",
+      "number": 52,
+      "category": "management-finance",
+      "subtopic": "NPS Government Contribution Rates",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding standard NPS contributions for Central Government employees (who remain in NPS rather than opting for UPS):\n1. The employee contributes 10% of Basic Pay + Dearness Allowance (DA).\n2. The Central Government contributes 14% of Basic Pay + DA (enhanced from 10% w.e.f. 1 April 2019).\n3. Under the New Tax Regime, the deduction for the Government’s 14% contribution under Section 80CCD(2) is completely disallowed.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Statements 1 and 2 are accurate. Statement 3 is FALSE: Section 80CCD(2) (employer contribution up to 14% of Basic+DA for Govt employees, subject to the ₹7.5 lakh combined annual employer-contribution cap) IS fully deductible even under the New Tax Regime!",
+      "wrongOptionsNote": "A, B, and D wrongly assume Sec 80CCD(2) is blocked in the New Tax Regime — only 80CCD(1) and 80CCD(1B) are blocked there.",
+      "sourceCitation": "MoF Notification (w.e.f. 01.04.2019); Income Tax Act Sec 80CCD(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nps",
+        "contribution",
+        "14-percent",
+        "80ccd2"
+      ],
+      "highYield": true,
+      "revisionTip": "NPS Govt = 10% self + 14% Govt; 80CCD(2) works in BOTH Old & New Tax Regimes!"
+    },
+    {
+      "id": "rmap-53",
+      "number": 53,
+      "category": "management-finance",
+      "subtopic": "NPS Exit & Withdrawal Rules (60:40 vs 2025 Non-Govt)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Central Government teacher under the standard NPS (not UPS) reaches superannuation at age 60 with an accumulated Tier-I corpus of ₹60 lakh. Under the applicable government-sector NPS exit rules, what is the MAXIMUM tax-free lump-sum withdrawal and MINIMUM mandatory annuity purchase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "80% lump sum (₹48 lakh) and 20% annuity (₹12 lakh)"
+        },
+        {
+          "id": "B",
+          "text": "60% lump sum (₹36 lakh) and 40% annuity (₹24 lakh)"
+        },
+        {
+          "id": "C",
+          "text": "50% lump sum (₹30 lakh) and 50% annuity (₹30 lakh)"
+        },
+        {
+          "id": "D",
+          "text": "100% lump sum (₹60 lakh) with zero annuity"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "For GOVERNMENT sector NPS subscribers exiting on superannuation with corpus >₹5 lakh, the rule remains 60% maximum tax-free lump sum (₹36 lakh) and 40% minimum annuity purchase (₹24 lakh). (Note: 100% lump sum applies only if corpus ≤₹5 lakh; the 2025 PFRDA 80:20 / ₹8 lakh exit liberalization applies to non-government All-Citizen/Corporate subscribers.)",
+      "wrongOptionsNote": "A wrongly applies the 2025 non-government PFRDA 80:20 amendment to a Central Government employee; C confuses pre-2018 proportions; D applies only to corpora ≤₹5 lakh.",
+      "sourceCitation": "PFRDA (Exits & Withdrawals under NPS) Regulations (Govt Sector & 2025 Amendments)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nps",
+        "withdrawal",
+        "60-40",
+        "annuity",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Govt NPS = 60:40 (100% if ≤₹5L); Non-Govt 2025 update = 80:20 (100% if ≤₹8L). Don’t mix them!"
+    },
+    {
+      "id": "rmap-54",
+      "number": 54,
+      "category": "management-finance",
+      "subtopic": "NPS Tier-I Partial Withdrawal",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which of the following correctly states the statutory limits for partial withdrawal from an NPS Tier-I account before retirement (for specified needs such as children’s higher education/marriage, house purchase, or major illness)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Up to 50% of total corpus including Government contribution; unlimited times"
+        },
+        {
+          "id": "B",
+          "text": "Up to 25% of Government contribution only; maximum 5 times"
+        },
+        {
+          "id": "C",
+          "text": "Up to 40% of total corpus after 1 year of joining; once in tenure"
+        },
+        {
+          "id": "D",
+          "text": "Up to 25% of the subscriber’s own contribution (excluding employer share); maximum 3 times during tenure"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "PFRDA permits partial withdrawal of up to 25% of the subscriber’s OWN contributions (excluding Government/employer contribution and investment returns) up to a maximum of 3 times during the entire tenure (after minimum 3 years of subscription, with standard gap rules subject to medical/specified exceptions).",
+      "wrongOptionsNote": "A and C exaggerate percentages and allow employer share; B wrongly targets Government contribution instead of subscriber’s own contribution.",
+      "sourceCitation": "PFRDA (Exits & Withdrawals under NPS) Regulations",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nps",
+        "partial-withdrawal",
+        "tier-1",
+        "25-percent"
+      ],
+      "highYield": true,
+      "revisionTip": "NPS partial withdrawal: 25% of OWN share • 3 yrs min • 3 times max."
+    },
+    {
+      "id": "rmap-55",
+      "number": 55,
+      "category": "management-finance",
+      "subtopic": "NPS Tax Deductions Matrix",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each Income Tax section related to NPS (List-I) with its correct deduction rule (List-II):\n\nList-I\n1. Section 80CCD(1)\n2. Section 80CCD(1B)\n3. Section 80CCD(2)\n\nList-II\n(p) Employer contribution (up to 14% Basic+DA for Govt); allowed in BOTH Old and New Tax Regimes\n(q) Exclusive additional self-contribution deduction up to ₹50,000; Old Tax Regime only\n(r) Employee’s own contribution (up to 10% salary) within the ₹1.5 lakh Section 80CCE cap; Old Tax Regime only",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(q), 2-(r), 3-(p)"
+        },
+        {
+          "id": "B",
+          "text": "1-(r), 2-(p), 3-(q)"
+        },
+        {
+          "id": "C",
+          "text": "1-(p), 2-(q), 3-(r)"
+        },
+        {
+          "id": "D",
+          "text": "1-(r), 2-(q), 3-(p)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "80CCD(1) = employee share within ₹1.5L 80CCE cap (Old Regime); 80CCD(1B) = extra ₹50,000 self contribution (Old Regime); 80CCD(2) = employer 14% share (BOTH Old & New Regimes).",
+      "wrongOptionsNote": "A swaps (1) and (1B); B swaps (1B) and (2); C swaps (1) and (2).",
+      "sourceCitation": "Income Tax Act, 1961 — Sections 80CCD(1), 80CCD(1B) & 80CCD(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "nps",
+        "income-tax",
+        "80ccd",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "80CCD(1)=inside ₹1.5L | (1B)=extra ₹50k | (2)=Employer 14% (ONLY one active in New Regime!)."
+    },
+    {
+      "id": "rmap-56",
+      "number": 56,
+      "category": "management-finance",
+      "subtopic": "Unified Pension Scheme (UPS) Notification & Effective Date",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "When was the Unified Pension Scheme (UPS) for Central Government employees officially notified by the Ministry of Finance, and from what date did it become operational?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Notified 24 January 2025; operational from 1 April 2025"
+        },
+        {
+          "id": "B",
+          "text": "Notified 1 April 2024; operational from 1 January 2025"
+        },
+        {
+          "id": "C",
+          "text": "Notified 15 August 2024; operational from 1 January 2026"
+        },
+        {
+          "id": "D",
+          "text": "Notified 2 October 2025; operational from 1 April 2026"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The Ministry of Finance (DFS) officially notified the Unified Pension Scheme vide Notification dated 24 January 2025 (F.No. FX-1/3/2024-PR), operationalized w.e.f. 1 April 2025 under PFRDA and CCS (Implementation of UPS under NPS) Rules, 2025 (with option deadline extended up to 30 November 2025).",
+      "wrongOptionsNote": "B, C, and D give incorrect notification and operationalization dates.",
+      "sourceCitation": "MoF (DFS) Notification dated 24.01.2025; CCS (Implementation of UPS under NPS) Rules, 2025",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ups",
+        "2025-update",
+        "notification",
+        "nps"
+      ],
+      "highYield": true,
+      "revisionTip": "UPS dates: Notified 24 Jan 2025 → Effective 1 Apr 2025 (option window extended to 30 Nov 2025)."
+    },
+    {
+      "id": "rmap-57",
+      "number": 57,
+      "category": "management-finance",
+      "subtopic": "UPS Assured Payout Rules",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the Assured Payout under the Unified Pension Scheme (UPS), 2025:\n1. Full assured payout equals 50% of the average basic pay drawn during the last 12 months before superannuation for a minimum qualifying service of 25 years.\n2. For qualifying service between 10 and 25 years, the payout is calculated proportionately.\n3. A minimum assured payout of ₹10,000 per month is guaranteed upon completing at least 10 years of service, indexed to Dearness Relief (DR).\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three statements are exact core pillars of UPS: 50% of last 12-month avg basic pay (for ≥25 yrs service), proportionate for 10–25 yrs, minimum ₹10,000/month (≥10 yrs), and DR inflation indexation aligned with AICPI-IW.",
+      "wrongOptionsNote": "A, B, and C each omit one valid statutory pillar of the UPS assured payout.",
+      "sourceCitation": "MoF UPS Notification (24.01.2025); PIB Press Release on UPS",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ups",
+        "assured-payout",
+        "50-percent",
+        "10000-min"
+      ],
+      "highYield": true,
+      "revisionTip": "UPS Assured Payout: 50% (12-mo avg) at 25 yrs • Min ₹10,000 at 10 yrs • DR-indexed!"
+    },
+    {
+      "id": "rmap-58",
+      "number": 58,
+      "category": "management-finance",
+      "subtopic": "UPS Contribution Split (10% + 18.5%)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under the Unified Pension Scheme (UPS), how are the employee and Central Government contributions structured as a percentage of Basic Pay + DA?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Employee: 0%; Government: 14%"
+        },
+        {
+          "id": "B",
+          "text": "Employee: 10%; Government: 14% (10% individual + 4% pool)"
+        },
+        {
+          "id": "C",
+          "text": "Employee: 10%; Government: 18.5% (10% matching individual corpus + 8.5% Pool Corpus)"
+        },
+        {
+          "id": "D",
+          "text": "Employee: 12%; Government: 12% matching EPF model"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under UPS, the employee contributes 10% (same as NPS), while the Central Government raises its total commitment from 14% to 18.5% — split into 10% matching contribution to the employee’s Individual Corpus and 8.5% additional contribution to a separate Pool Corpus funding assured payouts.",
+      "wrongOptionsNote": "A describes non-contributory OPS; B understates Government contribution at NPS’s 14%; D cites EPF-style 12%+12% rates.",
+      "sourceCitation": "CCS (Implementation of UPS under NPS) Rules, 2025; MoF Notification 24.01.2025",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ups",
+        "contribution",
+        "18.5-percent",
+        "pool-corpus"
+      ],
+      "highYield": true,
+      "revisionTip": "UPS = 10% (Employee) + 10% (Govt Individual) + 8.5% (Govt Pool) = 28.5% total."
+    },
+    {
+      "id": "rmap-59",
+      "number": 59,
+      "category": "management-finance",
+      "subtopic": "UPS Family Payout, Lump Sum & VRS",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Central Government teacher enrolled in UPS completes 20 years of qualifying service and opts for Voluntary Retirement (VRS) under the CCS (Implementation of UPS under NPS) Rules, 2025. Assuming average basic pay of the last 12 months is ₹75,000, what is the pro-rata monthly assured payout, and WHEN does it commence?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹37,500/month starting immediately after VRS"
+        },
+        {
+          "id": "B",
+          "text": "₹30,000/month commencing from the date the teacher would have normally superannuated"
+        },
+        {
+          "id": "C",
+          "text": "₹22,500/month starting after a 5-year cooling period"
+        },
+        {
+          "id": "D",
+          "text": "Zero assured payout because VRS requires 25 years of service"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Full assured payout = 50% × ₹75,000 = ₹37,500 (at 25 years). Under UPS VRS (permissible after 20 years), pro-rata payout = (20/25) × ₹37,500 = ₹30,000/month — and it commences ONLY from the date the employee would have superannuated normally! (If the subscriber dies before that date, the legally wedded spouse receives 60% assured family payout from the date of death.)",
+      "wrongOptionsNote": "A ignores the 20/25 pro-rata factor and start date; C uses an incorrect formula (30% instead of 40%); D wrongly denies the 20-year VRS provision notified under UPS Rules, 2025.",
+      "sourceCitation": "CCS (Implementation of UPS under NPS) Rules, 2025 (PIB / DoPPW)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ups",
+        "vrs",
+        "20-years",
+        "pro-rata",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "UPS extras: 60% Family Payout • 1/10th lump-sum per 6 mos (beyond gratuity) • VRS@20 = pro-rata from superannuation date."
+    },
+    {
+      "id": "rmap-60",
+      "number": 60,
+      "category": "management-finance",
+      "subtopic": "OPS vs NPS vs UPS Comparison",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Unlike OPS (CCS Pension Rules, 2021), which calculates full pension using the last month’s pay OR last 10-month average, UPS uses the average basic pay of the last 12 months and offers a 60% assured family payout.\nReason (R): UPS also grants a superannuation lump-sum payment equal to 1/10th of monthly emoluments (Basic+DA) for every completed 6 months of service, over and above retirement gratuity.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "C",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Both statements are completely accurate distinctions between OPS and UPS! However, the separate superannuation lump-sum benefit (R) is an independent additional feature of UPS, NOT the reason why UPS uses a 12-month basic pay average and 60% family payout (A).",
+      "wrongOptionsNote": "A mistakenly treats an independent benefit (R) as explaining the payout formula (A); B and D wrongly reject accurate statutory facts.",
+      "sourceCitation": "CCS (Pension) Rules, 2021 vs MoF UPS Notification (24.01.2025)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ops-vs-ups",
+        "lump-sum",
+        "family-payout",
+        "assertion-reason"
+      ],
+      "highYield": true,
+      "revisionTip": "OPS=10-mo/last pay & 30%/50% FP; UPS=12-mo avg (25 yrs) & 60% FP + 1/10th lump-sum!"
+    },
+    {
+      "id": "rmap-61",
+      "number": 61,
+      "category": "management-finance",
+      "subtopic": "CS (MA) Rules 1944 vs CGHS Coverage",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "What determines whether a serving Central Government school employee is governed by CGHS or by the Central Services (Medical Attendance) Rules, 1944?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Whether the employee belongs to Group A/B or Group C"
+        },
+        {
+          "id": "B",
+          "text": "Whether the employee resides/is posted within a CGHS-covered area (compulsory CGHS with monthly subscription) or outside a CGHS-covered area (CS(MA) Rules reimbursement, no monthly subscription)"
+        },
+        {
+          "id": "C",
+          "text": "Whether the employee opted for OPS or NPS"
+        },
+        {
+          "id": "D",
+          "text": "Whether the employee has completed 10 years of regular service"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Coverage is strictly area-based: Central Government employees residing in designated CGHS cities are compulsorily covered under CGHS (monthly subscription deducted), while those posted/residing outside CGHS areas are governed by CS (MA) Rules, 1944 (reimbursement via AMA/Govt/recognized hospitals, with no monthly CGHS deduction).",
+      "wrongOptionsNote": "A, C, and D incorrectly tie medical coverage to service group, pension scheme, or length of service.",
+      "sourceCitation": "CGHS Rules & CS (MA) Rules, 1944",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "cs-ma-1944",
+        "coverage"
+      ],
+      "highYield": true,
+      "revisionTip": "CGHS city = CGHS (monthly fee); Non-CGHS area = CS(MA) Rules 1944 (free, claim reimbursement)."
+    },
+    {
+      "id": "rmap-62",
+      "number": 62,
+      "category": "management-finance",
+      "subtopic": "CGHS Monthly Subscription Rates (7th CPC)",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each 7th CPC Pay Matrix Level band (List-I) with its current monthly CGHS subscription rate (List-II):\n\nList-I\n1. Levels 1 to 5\n2. Level 6\n3. Levels 7 to 11\n4. Level 12 and above\n\nList-II\n(p) ₹650\n(q) ₹1,000\n(r) ₹250\n(s) ₹450",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(r), 2-(s), 3-(p), 4-(q)"
+        },
+        {
+          "id": "B",
+          "text": "1-(r), 2-(p), 3-(s), 4-(q)"
+        },
+        {
+          "id": "C",
+          "text": "1-(s), 2-(r), 3-(p), 4-(q)"
+        },
+        {
+          "id": "D",
+          "text": "1-(r), 2-(s), 3-(q), 4-(p)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Active 7th CPC CGHS monthly subscriptions: Levels 1–5 = ₹250; Level 6 = ₹450; Levels 7–11 = ₹650; Level 12 and above = ₹1,000.",
+      "wrongOptionsNote": "B swaps Level 6 and Levels 7–11; C swaps Levels 1–5 and Level 6; D swaps Levels 7–11 and Level 12+.",
+      "sourceCitation": "MoHFW CGHS Subscription OM (7th CPC Pay Matrix)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "subscription",
+        "7th-cpc",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "CGHS fee ladder: L1–5: ₹250 | L6: ₹450 | L7–11: ₹650 | L12+: ₹1,000."
+    },
+    {
+      "id": "rmap-63",
+      "number": 63,
+      "category": "management-finance",
+      "subtopic": "CGHS Ward Entitlement (2022 OM)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "As per the MoHFW OM dated 28 October 2022 (revising the earlier 2017 thresholds), what are the CURRENT Basic Pay slabs determining General, Semi-Private, and Private Ward entitlement in CGHS-empanelled private hospitals?",
+      "options": [
+        {
+          "id": "A",
+          "text": "General: up to ₹47,600; Semi-Private: ₹47,601–₹63,100; Private: above ₹63,100"
+        },
+        {
+          "id": "B",
+          "text": "General: up to ₹30,000; Semi-Private: ₹30,001–₹45,000; Private: above ₹45,000"
+        },
+        {
+          "id": "C",
+          "text": "General: up to ₹50,500; Semi-Private: ₹50,501–₹78,800; Private: above ₹78,800"
+        },
+        {
+          "id": "D",
+          "text": "General: up to ₹36,500; Semi-Private: ₹36,501–₹50,500; Private: above ₹50,500"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "MoHFW OM No. S.11011/11/2016-CGHS(P)/EHS dated 28 October 2022 lowered and simplified ward entitlement slabs to: up to ₹36,500 → General Ward; ₹36,501 to ₹50,500 → Semi-Private Ward; above ₹50,500 → Private Ward.",
+      "wrongOptionsNote": "A cites the superseded January 2017 thresholds (₹47,600 / ₹63,100) — a classic exam trap! B and C list incorrect ranges.",
+      "sourceCitation": "MoHFW OM dated 28.10.2022 (CGHS Ward Entitlement)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "ward-entitlement",
+        "om-2022",
+        "basic-pay"
+      ],
+      "highYield": true,
+      "revisionTip": "Post-Oct 2022 Ward slabs: ≤₹36,500 (Gen) | ₹36,501–₹50,500 (Semi) | >₹50,500 (Private)!"
+    },
+    {
+      "id": "rmap-64",
+      "number": 64,
+      "category": "management-finance",
+      "subtopic": "CGHS Subscription & Ward Application",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A newly appointed Vice-Principal is placed in 7th CPC Pay Level 10 drawing Basic Pay ₹56,100 in a CGHS-covered city. What are the officer’s monthly CGHS subscription and private empanelled hospital ward entitlement?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹450/month; Semi-Private Ward"
+        },
+        {
+          "id": "B",
+          "text": "₹650/month; Semi-Private Ward"
+        },
+        {
+          "id": "C",
+          "text": "₹650/month; Private Ward"
+        },
+        {
+          "id": "D",
+          "text": "₹1,000/month; Private Ward"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pay Level 10 falls in the Levels 7–11 band → monthly subscription = ₹650. Basic Pay ₹56,100 exceeds ₹50,500 (under the active October 2022 OM) → Private Ward entitlement! (Under the superseded 2017 OM it would have been Semi-Private — a great reminder why knowing the 2022 revision matters.)",
+      "wrongOptionsNote": "A wrongly uses Level 6 subscription and old ward slab; B gets subscription right (₹650) but falls for the superseded ₹63,100 ward threshold; D uses Level 12+ subscription (₹1,000).",
+      "sourceCitation": "MoHFW CGHS Subscription OM & Ward Entitlement OM dated 28.10.2022",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "scenario",
+        "vice-principal",
+        "level-10"
+      ],
+      "highYield": true,
+      "revisionTip": "Subscription depends on Pay LEVEL; Ward entitlement depends on BASIC PAY!"
+    },
+    {
+      "id": "rmap-65",
+      "number": 65,
+      "category": "management-finance",
+      "subtopic": "CGHS Lifetime Card for Pensioners",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "How can a retiring Central Government pensioner obtain a lifetime validity CGHS card via a one-time lump-sum contribution?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pay 5 years (60 months) of subscription applicable to last Pay Level drawn"
+        },
+        {
+          "id": "B",
+          "text": "Pay 10 years (120 months) of subscription applicable to last Pay Level drawn"
+        },
+        {
+          "id": "C",
+          "text": "Pay 15 years (180 months) of subscription at a flat rate of ₹1,000/month"
+        },
+        {
+          "id": "D",
+          "text": "Pay zero contribution automatically on completion of 20 years of service"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Pensioners can obtain a CGHS card either on an annual payment basis or as a lifetime card by paying a one-time lump-sum equal to 10 years (120 months) of monthly contributions matching their last Pay Level drawn (e.g., Level 12 Principal = 120 × ₹1,000 = ₹1,20,000).",
+      "wrongOptionsNote": "A understates the multiplier (5 yrs instead of 10 yrs); C overstates it (15 yrs) and flattens pay levels; D wrongly assumes lifetime cards are free.",
+      "sourceCitation": "MoHFW CGHS Pensioner Guidelines",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "pensioner",
+        "lifetime-card",
+        "120-months"
+      ],
+      "highYield": true,
+      "revisionTip": "Lifetime CGHS card = 10 yrs × 12 mos = 120 months of last Pay Level subscription."
+    },
+    {
+      "id": "rmap-66",
+      "number": 66,
+      "category": "management-finance",
+      "subtopic": "Fixed Medical Allowance (FMA)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "What is the monthly Fixed Medical Allowance (FMA) payable to Central Government pensioners and family pensioners residing in non-CGHS areas who opt out of CGHS OPD facilities to cover day-to-day medical expenses?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹500 per month"
+        },
+        {
+          "id": "B",
+          "text": "₹750 per month"
+        },
+        {
+          "id": "C",
+          "text": "₹1,500 per month"
+        },
+        {
+          "id": "D",
+          "text": "₹1,000 per month"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under 7th CPC orders (revised from ₹500 to ₹1,000 w.e.f. 1 July 2017), eligible Central Government pensioners and family pensioners residing in non-CGHS areas receive a Fixed Medical Allowance (FMA) of ₹1,000 per month for routine OPD needs (while remaining eligible for IPD hospitalization under CGHS if enrolled).",
+      "wrongOptionsNote": "A cites the superseded pre-2017 rate (₹500); B and C are incorrect amounts.",
+      "sourceCitation": "DoPPW OM on Fixed Medical Allowance (7th CPC)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "fma",
+        "pensioner",
+        "1000-per-month"
+      ],
+      "highYield": true,
+      "revisionTip": "FMA = ₹1,000/month for non-CGHS pensioners (OPD only; no FMA for serving staff!)."
+    },
+    {
+      "id": "rmap-67",
+      "number": 67,
+      "category": "management-finance",
+      "subtopic": "Dependent Income Limit",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "With respect to dependency criteria for family members under CGHS and CS (MA) Rules, 1944, consider the following statements:\n1. A family member/parent is treated as wholly dependent if total monthly income from ALL sources (including pension/family pension) does not exceed ₹9,000 plus applicable Dearness Relief (DR).\n2. Dividend, rental income, or family pension is excluded when computing dependency income.\n3. Income limit does NOT apply to the spouse of the government employee for normal family definition.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statement 1 is exact (₹9,000 + DR per month from ALL sources). Statement 3 is accurate (a spouse is covered regardless of whether earning — subject to dual-govt-servant medical option rule against double claims). Statement 2 is FALSE: income from ALL sources, including pension, family pension, rent, and interest, counts toward the ₹9,000 + DR ceiling.",
+      "wrongOptionsNote": "B, C, and D wrongly accept statement 2; exclusions of pension/rent do not exist.",
+      "sourceCitation": "MoHFW OM on Dependent Income Limit (7th CPC); CGHS & CS(MA) Rules",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "cs-ma",
+        "dependent",
+        "income-limit"
+      ],
+      "highYield": true,
+      "revisionTip": "Dependency cap = ₹9,000 + DR/month from ALL sources (matches 7th CPC minimum pension!)."
+    },
+    {
+      "id": "rmap-68",
+      "number": 68,
+      "category": "management-finance",
+      "subtopic": "Dependent Children Age & Eligibility",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Vice-Principal has three children: (i) an unemployed, unmarried son aged 26; (ii) an unmarried, unemployed daughter aged 27; and (iii) a son aged 30 with a permanent physical disability rendering him unable to earn. Who among them remains eligible as a dependent beneficiary under CGHS / CS (MA) Rules?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) and (ii) only"
+        },
+        {
+          "id": "B",
+          "text": "(iii) only"
+        },
+        {
+          "id": "C",
+          "text": "(ii) and (iii) only"
+        },
+        {
+          "id": "D",
+          "text": "All three — (i), (ii) and (iii)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under CGHS & CS (MA) Rules: a dependent son is eligible only up to age 25, marriage, or starting to earn (whichever is earlier) — so son (i) aged 26 is INELIGIBLE. An unmarried dependent daughter has NO age ceiling until marriage or earning — so daughter (ii) is ELIGIBLE. A permanently disabled child unable to earn has NO age ceiling — so son (iii) is ELIGIBLE.",
+      "wrongOptionsNote": "A, B, and D either wrongly include the 26-year-old able-bodied son or wrongly exclude the unmarried daughter or disabled son.",
+      "sourceCitation": "CGHS & CS (MA) Rules, 1944 — Definition of Family",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "cs-ma",
+        "children-eligibility",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Son = till 25/earn/marry; Daughter = till earn/marry (no age cap); Disabled child = lifelong!"
+    },
+    {
+      "id": "rmap-69",
+      "number": 69,
+      "category": "management-finance",
+      "subtopic": "Medical Claim Submission Window",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under current Ministry of Health & Family Welfare guidelines for CS (MA) Rules, 1944 (and CGHS reimbursement claims), what is the prescribed time limit for submitting final medical reimbursement claims from the date of completion of treatment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 days"
+        },
+        {
+          "id": "B",
+          "text": "60 days"
+        },
+        {
+          "id": "C",
+          "text": "12 months"
+        },
+        {
+          "id": "D",
+          "text": "6 months"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "MoHFW enhanced the time limit for submitting medical reimbursement claims from the earlier 3 months to 6 months from the date of completion of treatment (delay beyond 6 months requires condonation by the competent Ministry/authority).",
+      "wrongOptionsNote": "A (30 days) applies to LTC with advance; B (60 days) applies to TA on tour/transfer; C (12 months) exceeds the permitted window without condonation.",
+      "sourceCitation": "MoHFW OM enhancing medical claim limit; CS (MA) Rules, 1944",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cs-ma",
+        "cghs",
+        "time-limit",
+        "6-months"
+      ],
+      "highYield": true,
+      "revisionTip": "Medical claim = 6 months (compare: Tour/Transfer TA = 60 days, LTC no-adv = 3 mos, LTC adv = 30 days)."
+    },
+    {
+      "id": "rmap-70",
+      "number": 70,
+      "category": "management-finance",
+      "subtopic": "AMA & Essentiality Certificate",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the Authorised Medical Attendant (AMA) under CS (MA) Rules, 1944:\n1. The AMA is normally a medical officer appointed/designated by the Government for employees in a non-CGHS station.\n2. Claims for reimbursement must be supported by the AMA’s prescription, original cash memos/bills, and a countersigned Essentiality Certificate (Form Med-97 / MRC).\n3. In routine non-emergency cases, an employee may bypass the AMA completely and get full reimbursement from any unapproved cosmetic clinic.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 summarize the core procedural backbone of CS (MA) Rules, 1944. Statement 3 is false: routine treatment requires AMA consultation/referral to Government or recognized hospitals, and cosmetic/non-essential procedures are not reimbursable.",
+      "wrongOptionsNote": "B, C, and D incorrectly validate statement 3.",
+      "sourceCitation": "CS (MA) Rules, 1944, Rules 2, 3 & 6 (Form Med-97)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cs-ma",
+        "ama",
+        "essentiality-certificate",
+        "med-97"
+      ],
+      "highYield": false,
+      "revisionTip": "Non-CGHS claim kit = AMA prescription + Essentiality Certificate (Med-97) + Original bills."
+    },
+    {
+      "id": "rmap-71",
+      "number": 71,
+      "category": "management-finance",
+      "subtopic": "Emergency Treatment Reimbursement",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): In genuine life-threatening emergencies (e.g., acute myocardial infarction or severe road accident), CGHS/CS(MA) beneficiaries may obtain immediate treatment at a private non-empanelled hospital without prior referral.\nReason (R): Under standard rules, reimbursement in such emergency cases is capped at approved CGHS/package rates unless full reimbursement is specially relaxed on individual merits by the competent Ministry/authority.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Both A and R are TRUE: emergency treatment at non-empanelled hospitals is permitted without prior referral (A), and reimbursement is generally restricted to CGHS package rates subject to special relaxation (R). However, the package-rate cap does NOT explain why prior referral is waived — saving life during an emergency explains A.",
+      "wrongOptionsNote": "A confuses a financial ceiling (R) with the life-saving rationale for A; C and D reject true rule provisions.",
+      "sourceCitation": "CGHS & CS (MA) Rules, 1944 — Emergency Treatment Guidelines",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "emergency",
+        "non-empanelled",
+        "assertion-reason"
+      ],
+      "highYield": true,
+      "revisionTip": "Emergency in private hospital: NO prior referral needed; bill paid at CGHS rates (relaxation rare)."
+    },
+    {
+      "id": "rmap-72",
+      "number": 72,
+      "category": "management-finance",
+      "subtopic": "Parents & Dual-Employee Option",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding inclusion of parents under CGHS / CS (MA) Rules:\n1. A female government employee may choose to include either her own dependent parents OR her dependent parents-in-law (not both sets simultaneously).\n2. When both husband and wife are Central Government employees, both can separately claim reimbursement for the exact same hospitalization bill of one parent.\n3. A dependent step-mother can be included only if the natural mother is not alive or otherwise ineligible (only one mother permitted).\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Statements 1 and 3 are accurate under MoHFW orders (female employees can opt for either parents or parents-in-law; only one parent set permitted). Statement 2 is FALSE: double reimbursement is strictly prohibited, and a joint declaration is submitted when both spouses are government servants.",
+      "wrongOptionsNote": "A, C, and D incorrectly allow double reimbursement on the same bill.",
+      "sourceCitation": "CGHS & CS (MA) Rules, 1944 — Parents Inclusion Orders",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "parents",
+        "dual-employee"
+      ],
+      "highYield": false,
+      "revisionTip": "Female staff: own parents OR in-laws (one set); dual-govt spouse: joint declaration, zero double claim."
+    },
+    {
+      "id": "rmap-73",
+      "number": 73,
+      "category": "management-finance",
+      "subtopic": "Non-CGHS Emergency During Leave",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Delhi-posted Principal (CGHS beneficiary) visits a rural town with no CGHS Wellness Centre during summer vacation and suffers an acute stroke requiring 5-day emergency hospitalization in a local private hospital. What should the Principal do to safeguard reimbursement eligibility?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accept that CGHS never covers medical emergencies outside Delhi"
+        },
+        {
+          "id": "B",
+          "text": "Get treated immediately, obtain an Emergency Certificate and itemized bills/discharge summary, and submit the claim within 6 months to the parent office/CGHS for reimbursement as per approved CGHS rates"
+        },
+        {
+          "id": "C",
+          "text": "Wait until returning to Delhi before accepting any stroke medication"
+        },
+        {
+          "id": "D",
+          "text": "Deduct the private hospital bill directly from the school’s PTA fund"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "CGHS beneficiaries experiencing a genuine life-threatening emergency in a non-CGHS town may undergo immediate hospitalization anywhere in India and claim post-facto reimbursement (generally capped at CGHS rates) by producing an Emergency Certificate, discharge summary, and itemized original bills within 6 months.",
+      "wrongOptionsNote": "A wrongly denies nationwide emergency protection; C endangers life needlessly; D constitutes gross financial misappropriation of PTA funds.",
+      "sourceCitation": "MoHFW CGHS Emergency Reimbursement Guidelines",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "scenario",
+        "emergency",
+        "leave"
+      ],
+      "highYield": true,
+      "revisionTip": "Emergency anywhere in India = treat first, collect Emergency Cert + itemized bills, file in 6 mos."
+    },
+    {
+      "id": "rmap-74",
+      "number": 74,
+      "category": "management-finance",
+      "subtopic": "Medical Advance Limit",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under CGHS and CS (MA) Rules, 1944, up to what percentage of the approved package rate (or estimated expenditure) may a Head of Office sanction as a Medical Advance for indoor treatment/major illness of an eligible beneficiary?",
+      "options": [
+        {
+          "id": "A",
+          "text": "25%"
+        },
+        {
+          "id": "B",
+          "text": "50%"
+        },
+        {
+          "id": "C",
+          "text": "75%"
+        },
+        {
+          "id": "D",
+          "text": "90%"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "To prevent financial hardship during major hospitalizations (e.g., cardiac, cancer, major surgery), competent authorities may sanction a medical advance up to 90% of the approved CGHS package rate (or estimated cost certified by the treating hospital/specialist), adjustable against the final settlement claim.",
+      "wrongOptionsNote": "A, B, and C understate the authorized 90% indoor medical advance limit.",
+      "sourceCitation": "MoHFW OM on Medical Advance (CGHS & CS(MA) Rules, 1944)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "cs-ma",
+        "medical-advance",
+        "90-percent"
+      ],
+      "highYield": false,
+      "revisionTip": "Medical advance = up to 90% of approved package rate (same 90% logic as LTC fare advance!)."
+    },
+    {
+      "id": "rmap-75",
+      "number": 75,
+      "category": "management-finance",
+      "subtopic": "Medical Benefits Quick-Revision Matrix",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match each medical-benefit term (List-I) with its correct statutory figure or rule (List-II):\n\nList-I\n1. Fixed Medical Allowance (FMA)\n2. Dependent Income Ceiling\n3. CS (MA) Claim Submission Limit\n4. CGHS Pensioner Lifetime Card\n5. Maximum Son Dependency Age\n\nList-II\n(p) 6 months from completion of treatment\n(q) 25 years (or earning/married, whichever earlier)\n(r) ₹1,000 per month\n(s) ₹9,000 + DR per month\n(t) 120 months’ (10 years’) subscription",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(r), 2-(s), 3-(p), 4-(t), 5-(q)"
+        },
+        {
+          "id": "B",
+          "text": "1-(s), 2-(r), 3-(p), 4-(t), 5-(q)"
+        },
+        {
+          "id": "C",
+          "text": "1-(r), 2-(s), 3-(q), 4-(t), 5-(p)"
+        },
+        {
+          "id": "D",
+          "text": "1-(r), 2-(p), 3-(s), 4-(t), 5-(q)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FMA = ₹1,000/month (r); Dependent income ceiling = ₹9,000 + DR/month (s); CS(MA) claim window = 6 months (p); CGHS lifetime card = 120 months (t); Dependent son max age = 25 years (q).",
+      "wrongOptionsNote": "B swaps FMA and dependent income; C swaps claim window and son age; D mixes income ceiling and claim limit.",
+      "sourceCitation": "CGHS & CS (MA) Rules, 1944 — Consolidated Parameters",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cghs",
+        "cs-ma",
+        "match",
+        "revision"
+      ],
+      "highYield": true,
+      "revisionTip": "Fast 5: FMA ₹1k • Dep ₹9k+DR • Claim 6 mos • Lifetime 120 mos • Son 25 yrs."
+    },
+    {
+      "id": "rmap-76",
+      "number": 76,
+      "category": "office-procedure",
+      "subtopic": "Ch 1: CCS (CCA) Rules — Suspension (Rule 10)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding suspension under Rule 10 of the CCS (CCA) Rules, 1965:\n1. A government servant detained in custody for a period exceeding 48 hours is deemed to have been placed under suspension from the date of detention.\n2. An order of suspension must be reviewed by the Suspension Review Committee before the expiry of 90 days; otherwise it becomes invalid thereafter.\n3. Suspension itself is listed as a minor penalty under Rule 11.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Statements 1 and 2 are exact under Rule 10(2) and Rule 10(6)/(7) (subsequent extensions max 180 days at a time). Statement 3 is FALSE: suspension is NOT a penalty — it is an interim administrative measure pending disciplinary proceedings!",
+      "wrongOptionsNote": "A, B, and D wrongly classify suspension as a minor penalty under Rule 11.",
+      "sourceCitation": "CCS (CCA) Rules, 1965, Rules 10 & 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cca-1965",
+        "rule-10",
+        "suspension",
+        "ch-1"
+      ],
+      "highYield": true,
+      "revisionTip": "Deemed suspension = >48 hrs custody; review ≤90 days; extend ≤180 days; NOT a penalty!"
+    },
+    {
+      "id": "rmap-77",
+      "number": 77,
+      "category": "office-procedure",
+      "subtopic": "Ch 1: CCS (CCA) Rules — Minor vs Major Penalties (Rule 11)",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each disciplinary penalty under Rule 11 of CCS (CCA) Rules, 1965 (List-I) with its correct classification (List-II):\n\nList-I\n1. Censure\n2. Withholding of increments without cumulative effect\n3. Reduction to a lower stage in time-scale for over 3 years (with cumulative effect)\n4. Compulsory retirement, Removal, or Dismissal\n\nList-II\n(p) Major penalty — severe (removal/dismissal disqualify/bar as applicable)\n(q) Minor penalty — lowest formal censure\n(r) Minor penalty — no permanent impact on pension\n(s) Major penalty — requires Rule 14 inquiry",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(q), 2-(s), 3-(r), 4-(p)"
+        },
+        {
+          "id": "B",
+          "text": "1-(r), 2-(q), 3-(s), 4-(p)"
+        },
+        {
+          "id": "C",
+          "text": "1-(q), 2-(r), 3-(p), 4-(s)"
+        },
+        {
+          "id": "D",
+          "text": "1-(q), 2-(r), 3-(s), 4-(p)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 11 divides penalties into Minor (i–iv, e.g., censure, withholding promotion, recovery of pecuniary loss, withholding increments without cumulative effect, or one-stage reduction ≤3 yrs without cumulative/pension effect) and Major (v–ix, e.g., reduction >3 yrs/cumulative, compulsory retirement, removal, dismissal).",
+      "wrongOptionsNote": "A wrongly swaps minor and major increment/reduction penalties; B swaps censure and increment withholding; C swaps the two major-penalty descriptions.",
+      "sourceCitation": "CCS (CCA) Rules, 1965, Rule 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cca-1965",
+        "rule-11",
+        "penalties",
+        "match",
+        "ch-1"
+      ],
+      "highYield": true,
+      "revisionTip": "Censure / recovery / ≤3-yr non-cumulative = Minor; cumulative / CR / Removal / Dismissal = Major."
+    },
+    {
+      "id": "rmap-78",
+      "number": 78,
+      "category": "office-procedure",
+      "subtopic": "Ch 1: CCS (CCA) Rules — Inquiry & Appeals",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under CCS (CCA) Rules, 1965, which rule prescribes the procedure for imposing MAJOR penalties, and what is the normal limitation period (Rule 25) for preferring an appeal against a penalty order?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 16; 30 days"
+        },
+        {
+          "id": "B",
+          "text": "Rule 14; 45 days"
+        },
+        {
+          "id": "C",
+          "text": "Rule 14; 90 days"
+        },
+        {
+          "id": "D",
+          "text": "Rule 19; 60 days"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 14 governs the elaborate inquiry procedure for Major Penalties (Rule 16 is for Minor Penalties; Rule 19 covers special summary procedures). Under Rule 25, an appeal must normally be submitted within 45 days from the date of receipt of the order appealed against.",
+      "wrongOptionsNote": "A cites Rule 16 (minor penalties) and 30 days; C misstates the appeal window as 90 days; D cites Rule 19 (special procedure) and 60 days.",
+      "sourceCitation": "CCS (CCA) Rules, 1965, Rules 14, 16 & 25",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cca-1965",
+        "rule-14",
+        "appeal",
+        "45-days",
+        "ch-1"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 14 = Major inquiry | Rule 16 = Minor | Rule 25 = 45-day Appeal window."
+    },
+    {
+      "id": "rmap-79",
+      "number": 79,
+      "category": "office-procedure",
+      "subtopic": "Ch 2: CCS (Conduct) Rules — Rule 3 & 3C",
+      "type": "statement",
+      "difficulty": "easy",
+      "stem": "Consider the following statements regarding the CCS (Conduct) Rules, 1964:\n1. Rule 3(1) mandates every government servant to maintain absolute integrity, devotion to duty, and do nothing unbecoming of a government servant.\n2. Rule 3C expressly prohibits sexual harassment of any woman at the workplace.\n3. Rule 3 applies exclusively during office hours and never covers conduct outside the school campus.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 are verbatim anchors of Rules 3(1) and 3C (aligned with the POSH Act, 2013). Statement 3 is FALSE: conduct \"unbecoming of a government servant\" (and Rule 3C workplace definitions including work-related visits/transport) extends beyond strict office-campus walls.",
+      "wrongOptionsNote": "B, C, and D wrongly confine ethical conduct duties strictly to school hours.",
+      "sourceCitation": "CCS (Conduct) Rules, 1964, Rules 3 & 3C",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "conduct-1964",
+        "rule-3",
+        "rule-3c",
+        "posh",
+        "ch-2"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 3(1) = Integrity, Devotion, Not unbecoming; Rule 3C = Zero sexual harassment at workplace."
+    },
+    {
+      "id": "rmap-80",
+      "number": 80,
+      "category": "office-procedure",
+      "subtopic": "Ch 2: CCS (Conduct) Rules — Gift Limits (Rule 13)",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match each gift-value threshold under Rule 13 of the CCS (Conduct) Rules, 1964 (including the August 2019 amendment) (List-I) with the exact post group and trigger condition (List-II):\n\nList-I\n1. ₹25,000\n2. ₹15,000\n3. ₹7,500\n4. ₹5,000\n5. ₹2,000\n\nList-II\n(p) Group C — prior sanction required in \"any other case\" (non-customary)\n(q) Group A — report to Govt if exceeded on weddings/customary occasions (near relatives/friends, no official dealings)\n(r) Group A or B — prior sanction required in \"any other case\" (revised from ₹1,500 in 2019)\n(s) Group B — report to Govt if exceeded on customary occasions\n(t) Group C — report to Govt if exceeded on customary occasions",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(q), 2-(s), 3-(t), 4-(p), 5-(r)"
+        },
+        {
+          "id": "B",
+          "text": "1-(q), 2-(t), 3-(s), 4-(r), 5-(p)"
+        },
+        {
+          "id": "C",
+          "text": "1-(s), 2-(q), 3-(t), 4-(r), 5-(p)"
+        },
+        {
+          "id": "D",
+          "text": "1-(q), 2-(s), 3-(t), 4-(r), 5-(p)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 13(2) customary occasions (report threshold): Group A = ₹25,000 (q); Group B = ₹15,000 (s); Group C = ₹7,500 (t). Rule 13(3) any other case (prior sanction threshold, revised Aug 2019): Group A/B = ₹5,000 (r, up from ₹1,500); Group C = ₹2,000 (p, up from ₹500).",
+      "wrongOptionsNote": "A swaps Group A/B and Group C non-customary thresholds; B swaps Group B and C customary thresholds; C swaps Group A and B customary thresholds.",
+      "sourceCitation": "CCS (Conduct) Rules, 1964, Rule 13 & DoPT Notification (06.08.2019)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "conduct-1964",
+        "rule-13",
+        "gifts",
+        "match",
+        "ch-2"
+      ],
+      "highYield": true,
+      "revisionTip": "Customary (report): A ₹25k • B ₹15k • C ₹7.5k | Other (sanction, 2019): A/B ₹5k • C ₹2k."
+    },
+    {
+      "id": "rmap-81",
+      "number": 81,
+      "category": "office-procedure",
+      "subtopic": "Ch 2: CCS (Conduct) Rules — Property Returns (Rule 18)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Group A Principal (Basic Pay ₹78,800) buys a laptop worth ₹1,80,000 from a retail store having NO official dealings with the school. Under Rule 18(3) of the CCS (Conduct) Rules, 1964, what is required?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No action, because laptops are movable electronic goods"
+        },
+        {
+          "id": "B",
+          "text": "Report the movable property transaction to the prescribed authority within one month, since its value exceeds two months’ basic pay (₹1,57,600)"
+        },
+        {
+          "id": "C",
+          "text": "Wait until the next Annual Immovable Property Return (31 January) and declare it there"
+        },
+        {
+          "id": "D",
+          "text": "Obtain prior written sanction from the President of India before purchasing"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Two months’ basic pay = 2 × ₹78,800 = ₹1,57,600. Since ₹1,80,000 exceeds ₹1,57,600, Rule 18(3) requires intimating the prescribed authority within 1 month of the transaction. (Prior sanction is required ONLY if the seller has official dealings with the officer; AIPR due by 31 January covers IMMOVABLE property.)",
+      "wrongOptionsNote": "A ignores Rule 18(3) movable property threshold; C mixes movable transaction intimation with annual immovable property return; D wrongly demands prior sanction when no official dealings exist.",
+      "sourceCitation": "CCS (Conduct) Rules, 1964, Rule 18(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "conduct-1964",
+        "rule-18",
+        "movable-property",
+        "scenario",
+        "ch-2"
+      ],
+      "highYield": true,
+      "revisionTip": "Movable > 2 mos Basic Pay → Report in 1 month (prior sanction if official dealings)!"
+    },
+    {
+      "id": "rmap-82",
+      "number": 82,
+      "category": "office-procedure",
+      "subtopic": "Ch 3: FR & SR — Subsistence Allowance (FR 53)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Fundamental Rule 53 (FR 53), what is the normal initial rate of subsistence allowance payable to a suspended government servant during the first 3 months, and by how much can it be revised thereafter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50% of pay (leave salary on half pay) + DA; thereafter increased up to 75% (by max 50% of allowance) or decreased up to 25% depending on cause of delay"
+        },
+        {
+          "id": "B",
+          "text": "100% of pay + DA permanently until inquiry ends"
+        },
+        {
+          "id": "C",
+          "text": "25% of pay without DA during the first 6 months"
+        },
+        {
+          "id": "D",
+          "text": "Zero allowance until reinstated with full exoneration"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 53 sets initial subsistence allowance at leave salary on half-pay (50% of pay) + proportionate DA. After 3 months, if prolonged for reasons NOT attributable to the employee, it may be increased by up to 50% of the initial allowance (reaching 75% of pay); if attributable to the employee, it may be reduced by up to 50% (down to 25% of pay).",
+      "wrongOptionsNote": "B pays full salary during suspension (wrong); C omits DA and halves the initial rate; D illegally denies subsistence.",
+      "sourceCitation": "Fundamental Rules (FR 53); Unit-V Ch 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "fr-sr",
+        "fr-53",
+        "subsistence-allowance",
+        "ch-3"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 53: Start 50% + DA; post-3 mos swing ±50% OF allowance → 25% (fault) to 75% (no fault)!"
+    },
+    {
+      "id": "rmap-83",
+      "number": 83,
+      "category": "office-procedure",
+      "subtopic": "Ch 3: FR & SR — Premature Retirement (FR 56(j))",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Under FR 56(j), the Government holds the absolute right to retire a Group A/B officer in public interest after attaining age 50 (if entered before age 35) or age 55, by giving 3 months’ notice or pay in lieu thereof.\nReason (R): Compulsory retirement under FR 56(j) is classified as a major statutory penalty under Rule 11 of the CCS (CCA) Rules, 1965.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Assertion A is TRUE (classic FR 56(j) public-interest review threshold with 3 months’ notice/pay). Reason R is FALSE: Courts and DoPT clearly affirm that premature retirement under FR 56(j) is NOT a penalty — it carries NO stigma and preserves full pensionary benefits earned so far.",
+      "wrongOptionsNote": "A, B, and D wrongly confuse administrative FR 56(j) premature retirement with penalty Compulsory Retirement under CCS (CCA) Rule 11(vii).",
+      "sourceCitation": "Fundamental Rule 56(j); DoPT Review Instructions",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "fr-sr",
+        "fr-56j",
+        "premature-retirement",
+        "ch-3"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 56(j) (50/55 yrs, 3 mos notice) = Public Interest, NOT a penalty (no stigma)!"
+    },
+    {
+      "id": "rmap-84",
+      "number": 84,
+      "category": "office-procedure",
+      "subtopic": "Ch 3: FR & SR — Pay Fixation on Promotion (FR 22)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A TGT in Pay Level 7 (drawing Basic Pay ₹50,500) is promoted as PGT in Pay Level 8 carrying higher duties and responsibilities, and opts for pay fixation from the date of promotion. What is the correct step under FR 22(I)(a)(1) (7th CPC Pay Matrix)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Place the teacher directly at the entry cell ₹47,600 of Level 8 (lower than current pay)"
+        },
+        {
+          "id": "B",
+          "text": "Grant one notional increment in Level 7, and then locate a cell equal to (or next higher than) that figure in Level 8"
+        },
+        {
+          "id": "C",
+          "text": "Double the basic pay automatically before moving to Level 8"
+        },
+        {
+          "id": "D",
+          "text": "Grant three advance increments in Level 7 and remain in Level 7"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under FR 22(I)(a)(1) read with CCS (Revised Pay) Rules, 2016, on promotion to a post involving higher duties, first move one cell down (one notional increment) in the existing Level (Level 7), then fix pay in the promoted Level (Level 8) at an equal cell, or if none exists, the immediate next higher cell.",
+      "wrongOptionsNote": "A unlawfully reduces pay on promotion; C and D invent unauthorized multi-increment rules.",
+      "sourceCitation": "FR 22(I)(a)(1); CCS (RP) Rules, 2016 Rule 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "fr-sr",
+        "fr-22",
+        "pay-fixation",
+        "promotion",
+        "ch-3"
+      ],
+      "highYield": true,
+      "revisionTip": "Promotion step: +1 cell in OLD Level → equal or next higher cell in NEW Level!"
+    },
+    {
+      "id": "rmap-85",
+      "number": 85,
+      "category": "office-procedure",
+      "subtopic": "Ch 4: Contract Labour Act — Threshold",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 1(4) of the Contract Labour (Regulation and Abolition) Act, 1970, the Act normally applies to every establishment and contractor employing how many workmen as contract labour on any day of the preceding 12 months?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 or more workmen"
+        },
+        {
+          "id": "B",
+          "text": "20 or more workmen"
+        },
+        {
+          "id": "C",
+          "text": "50 or more workmen"
+        },
+        {
+          "id": "D",
+          "text": "100 or more workmen"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The Contract Labour (R&A) Act, 1970 applies to every establishment and every contractor employing 20 or more workmen on any day of the preceding 12 months (subject to non-intermittent/non-casual work; note certain welfare amenities like a canteen trigger at 100+ contract workers).",
+      "wrongOptionsNote": "A is below the central threshold (10 applies to Factories with power, not Contract Labour Act); C (50) is wrong; D (100) is the canteen threshold under Section 16, not general Act applicability.",
+      "sourceCitation": "Contract Labour (R&A) Act, 1970, Section 1(4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "contract-labour",
+        "threshold",
+        "20-workmen",
+        "ch-4"
+      ],
+      "highYield": true,
+      "revisionTip": "Contract Labour Act threshold = 20+ workers (12 mos); Canteen (Sec 16) = 100+ workers."
+    },
+    {
+      "id": "rmap-86",
+      "number": 86,
+      "category": "office-procedure",
+      "subtopic": "Ch 4: Contract Labour Act — Key Sections",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each section of the Contract Labour (Regulation & Abolition) Act, 1970 (List-I) with its statutory subject (List-II):\n\nList-I\n1. Section 7\n2. Section 10\n3. Section 12\n4. Section 21\n\nList-II\n(p) Licensing of contractors\n(q) Registration of establishments (Principal Employer)\n(r) Responsibility for payment of wages\n(s) Prohibition of employment of contract labour by Appropriate Government",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(q), 2-(s), 3-(p), 4-(r)"
+        },
+        {
+          "id": "B",
+          "text": "1-(p), 2-(s), 3-(q), 4-(r)"
+        },
+        {
+          "id": "C",
+          "text": "1-(q), 2-(p), 3-(s), 4-(r)"
+        },
+        {
+          "id": "D",
+          "text": "1-(q), 2-(s), 3-(r), 4-(p)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 7 = Registration of establishments (Principal Employer); Section 10 = Prohibition of contract labour in core/perennial jobs; Section 12 = Licensing of contractors; Section 21 = Responsibility for payment of wages (with Principal Employer backstop under Sec 21(4)).",
+      "wrongOptionsNote": "B swaps Sec 7 (Registration) and Sec 12 (Licensing); C swaps Sec 10 and Sec 12; D swaps Sec 12 and Sec 21.",
+      "sourceCitation": "Contract Labour (R&A) Act, 1970, Sections 7, 10, 12 & 21",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "contract-labour",
+        "sections",
+        "match",
+        "ch-4"
+      ],
+      "highYield": true,
+      "revisionTip": "7 = Register PE • 10 = Ban/Prohibit • 12 = License Contractor • 21 = Pay Wages!"
+    },
+    {
+      "id": "rmap-87",
+      "number": 87,
+      "category": "office-procedure",
+      "subtopic": "Ch 4: Principal Employer Wage Liability (Sec 21(4))",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A private security agency supplying 22 guards to a large government school defaults on paying their wages for two consecutive months. Under Section 21(4) of the Contract Labour (R&A) Act, 1970, what is the statutory liability of the Principal Employer (school/head of establishment)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No liability whatsoever because guards signed contracts only with the agency"
+        },
+        {
+          "id": "B",
+          "text": "Pay only 25% ex-gratia charity from the school sports fund"
+        },
+        {
+          "id": "C",
+          "text": "Pay the unpaid wages (or balance) directly to the contract workers and recover the amount from the contractor’s pending bills/security deposit"
+        },
+        {
+          "id": "D",
+          "text": "Regularize all 22 guards immediately as permanent Group C civil servants"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under Section 21(4), if a contractor fails to make wage payment within the prescribed period or makes short payment, the Principal Employer is legally liable to pay the wages (or unpaid balance) in full and may recover the same from the contractor by deduction from any amount payable under the contract or as a debt payable.",
+      "wrongOptionsNote": "A ignores mandatory Sec 21(4) backstop liability; B misappropriates sports funds for partial charity; D confuses wage liability with automatic absorption (no automatic regularization!).",
+      "sourceCitation": "Contract Labour (R&A) Act, 1970, Section 21(4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "contract-labour",
+        "section-21",
+        "wages",
+        "scenario",
+        "ch-4"
+      ],
+      "highYield": true,
+      "revisionTip": "Contractor defaults on wages → Principal Employer pays FIRST, then deducts from contractor bill!"
+    },
+    {
+      "id": "rmap-88",
+      "number": 88,
+      "category": "management-finance",
+      "subtopic": "Ch 5: GFR 2017 Rule 149 (GeM — July 2024 Update)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "As amended by the Ministry of Finance OM No. F.1/3/2024-PPD dated 10 July 2024, consider the following monetary limits under GFR Rule 149 for procurement through the Government e-Marketplace (GeM):\n1. Up to ₹50,000: Direct online purchase from any available supplier meeting quality, specification, and delivery period.\n2. Above ₹50,000 and up to ₹10,00,000: Purchase from the L1 seller among available sellers of at least 3 different manufacturers on GeM.\n3. Above ₹10,00,000: Mandatory online bidding or reverse auction tool on GeM.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All three thresholds reflect the major July 10, 2024 GFR amendment (OM F.1/3/2024-PPD): Direct purchase doubled from ₹25,000 to ₹50,000; L1 comparison band doubled from ₹5 lakh to ₹10 lakh; mandatory online bidding/reverse auction now triggers above ₹10 lakh!",
+      "wrongOptionsNote": "A, B, and D each omit one verified post-July 2024 GeM procurement slab.",
+      "sourceCitation": "DoE OM No. F.1/3/2024-PPD dated 10.07.2024 (GFR 2017 Rule 149)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "gem",
+        "2024-amendment",
+        "ch-5"
+      ],
+      "highYield": true,
+      "revisionTip": "GeM (July 2024): ≤₹50k Direct | ₹50k–₹10L L1 (3 brands) | >₹10L Bid/RA! (Old: 25k/5L)."
+    },
+    {
+      "id": "rmap-89",
+      "number": 89,
+      "category": "management-finance",
+      "subtopic": "Ch 5: Non-GeM Thresholds (Rules 154, 155, 161, 162)",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Following the DoE OM dated 10 July 2024 amending GFR 2017 (for goods NOT available on GeM), match each procurement rule (List-I) with its revised monetary limit (List-II):\n\nList-I\n1. Rule 154 — Purchase without quotation\n2. Rule 155 — Local Purchase Committee (3-member LPC)\n3. Rule 162 — Limited Tender Enquiry (LTE)\n4. Rule 161 — Advertised Tender Enquiry (ATE)\n\nList-II\n(p) ₹50 lakh and above\n(q) Up to ₹50,000\n(r) Above ₹50,000 and up to ₹5 lakh\n(s) Up to ₹50 lakh",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(q), 2-(r), 3-(s), 4-(p)"
+        },
+        {
+          "id": "B",
+          "text": "1-(q), 2-(s), 3-(r), 4-(p)"
+        },
+        {
+          "id": "C",
+          "text": "1-(r), 2-(q), 3-(s), 4-(p)"
+        },
+        {
+          "id": "D",
+          "text": "1-(q), 2-(r), 3-(p), 4-(s)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "All four non-GeM procurement ceilings doubled on 10 July 2024: Rule 154 = up to ₹50,000 (was ₹25k); Rule 155 = >₹50,000 to ₹5 lakh (was ₹2.5L); Rule 162 LTE = up to ₹50 lakh (was ₹25L); Rule 161 ATE = ₹50 lakh and above (was ₹25L).",
+      "wrongOptionsNote": "B swaps LPC (₹5L) and LTE (₹50L); C swaps Rule 154 and Rule 155; D swaps LTE (\"up to ₹50L\") and ATE (\"₹50L and above\").",
+      "sourceCitation": "DoE OM No. F.1/3/2024-PPD dated 10.07.2024 (GFR Rules 154, 155, 161 & 162)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "2024-amendment",
+        "lpc",
+        "lte",
+        "ate",
+        "ch-5"
+      ],
+      "highYield": true,
+      "revisionTip": "July 2024 doubled ALL non-GeM caps: R154 ₹50k • R155 ₹5L • R162 ≤₹50L • R161 ≥₹50L!"
+    },
+    {
+      "id": "rmap-90",
+      "number": 90,
+      "category": "management-finance",
+      "subtopic": "Ch 5: Prohibition on Splitting of Demands",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "To avoid L1 comparison among three manufacturers on GeM, a school Principal divides an immediate requirement of three identical laser printers (total cost ₹1,20,000) into three separate direct-purchase orders of ₹40,000 each on the same day. Which GFR principle is violated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 149(viii) and Rule 157 — Prohibition of splitting of demands to avoid higher procurement approval/procedures"
+        },
+        {
+          "id": "B",
+          "text": "Rule 65 — Re-appropriation of funds across Grants"
+        },
+        {
+          "id": "C",
+          "text": "Rule 166 — Proprietary Article Certificate"
+        },
+        {
+          "id": "D",
+          "text": "Rule 45 — Gratuity ceiling"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both GFR Rule 149(viii) (for GeM) and Rule 157 (for non-GeM purchases) strictly prohibit splitting a single demand into smaller quantities/orders to bypass threshold rules or competitive bidding procedures.",
+      "wrongOptionsNote": "B covers budget transfers; C covers single-source proprietary buying; D is from CCS (Pension) Rules, not GFR.",
+      "sourceCitation": "GFR 2017, Rule 149(viii) & Rule 157",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "splitting-prohibition",
+        "scenario",
+        "ch-5"
+      ],
+      "highYield": true,
+      "revisionTip": "Splitting orders to stay under ₹50k / ₹10L / ₹50L = instant audit objection!"
+    },
+    {
+      "id": "rmap-91",
+      "number": 91,
+      "category": "management-finance",
+      "subtopic": "Ch 5: Single Tender Enquiry & PAC (Rule 166)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under GFR 2017 Rule 166 (Single Tender Enquiry), which certificate must be formally recorded by the competent authority when procuring a specialized educational software or scientific instrument known to be manufactured solely by one firm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No-Demand Certificate (NDC)"
+        },
+        {
+          "id": "B",
+          "text": "Essentiality Certificate (Form Med-97)"
+        },
+        {
+          "id": "C",
+          "text": "Last Pay Certificate (LPC)"
+        },
+        {
+          "id": "D",
+          "text": "Proprietary Article Certificate (PAC)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 166 permits Single Tender Enquiry from a single source in three cases: (i) known sole manufacturer supported by a recorded Proprietary Article Certificate (PAC), (ii) extreme urgency, or (iii) standardization of machinery/spare parts.",
+      "wrongOptionsNote": "A (NDC) is issued at retirement/transfer; B (Med-97) is for medical claims; C (LPC) records pay drawn on transfer.",
+      "sourceCitation": "GFR 2017, Rule 166 (Single Tender Enquiry)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-166",
+        "pac",
+        "ste",
+        "ch-5"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 166 STE = PAC (sole maker) OR extreme urgency OR standardization of spares."
+    },
+    {
+      "id": "rmap-92",
+      "number": 92,
+      "category": "management-finance",
+      "subtopic": "Ch 7: Composite Transfer Grant (CTG)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under 7th CPC Travelling Allowance (TA) Rules, what is the Composite Transfer Grant (CTG) payable on a public-interest transfer involving a change of station at a distance of 20 km or more (mainland India)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50% of last month’s Basic Pay + DA"
+        },
+        {
+          "id": "B",
+          "text": "80% of last month’s Basic Pay"
+        },
+        {
+          "id": "C",
+          "text": "100% of last month’s Basic Pay + DA"
+        },
+        {
+          "id": "D",
+          "text": "One-third (1/3rd) of last month’s Basic Pay"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under 7th CPC TA orders (DoE OM 2017), CTG is 80% of last month’s Basic Pay for transfers ≥20 km on mainland India; 100% of Basic Pay for transfers to/from Andaman & Nicobar and Lakshadweep islands; and 1/3rd of CTG rate for <20 km involving compulsory change of residence.",
+      "wrongOptionsNote": "A and C erroneously include DA; D confuses mainland ≥20 km transfers with short-distance (<20 km) transfers.",
+      "sourceCitation": "DoE TA Rules OM (7th CPC — Composite Transfer Grant)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ta-rules",
+        "ctg",
+        "80-percent",
+        "ch-7"
+      ],
+      "highYield": true,
+      "revisionTip": "CTG = 80% Basic Pay (≥20 km) | 100% (A&N / Lakshadweep) | 1/3rd of CTG (<20 km w/ house shift)."
+    },
+    {
+      "id": "rmap-93",
+      "number": 93,
+      "category": "management-finance",
+      "subtopic": "Ch 7: Daily Allowance Absence-Time Rule",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "With reference to Daily Allowance (food charges reimbursement) on official tour under 7th CPC TA Rules, consider the following duration-of-absence slabs:\n1. Absence from headquarters not exceeding 6 hours: 30% of daily allowance rate.\n2. Absence exceeding 6 hours but not exceeding 12 hours: 70% of daily allowance rate.\n3. Absence exceeding 12 hours: 100% of daily allowance rate.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three duration slabs under 7th CPC SR/TA Rules are exact: ≤6 hrs = 30%; >6 hrs to ≤12 hrs = 70%; >12 hrs = 100% of the admissible food reimbursement ceiling (paid on self-certification/declaration, while hotel accommodation requires actual bills).",
+      "wrongOptionsNote": "A, B, and C each omit one valid absence-time percentage slab.",
+      "sourceCitation": "DoE TA Rules OM (7th CPC — Daily Allowance)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ta-rules",
+        "daily-allowance",
+        "slabs",
+        "ch-7"
+      ],
+      "highYield": true,
+      "revisionTip": "Tour DA clock: ≤6 hrs → 30% | 6–12 hrs → 70% | >12 hrs → 100%!"
+    },
+    {
+      "id": "rmap-94",
+      "number": 94,
+      "category": "management-finance",
+      "subtopic": "Ch 7: TA Claim Submission Deadlines",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under GFR 2017 Rule 290 and subsequent Department of Expenditure OMs (March 2018 & June 2021), what are the time limits (from completion of journey) for submitting TA claims for (i) Tour/Transfer/Training, and (ii) Journey on Retirement?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 days for Tour/Transfer; 60 days for Retirement"
+        },
+        {
+          "id": "B",
+          "text": "60 days for Tour/Transfer/Training; 180 days (6 months) for Retirement"
+        },
+        {
+          "id": "C",
+          "text": "1 year for both Tour/Transfer and Retirement"
+        },
+        {
+          "id": "D",
+          "text": "90 days for Tour/Transfer; 365 days for Retirement"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "DoE OM dated 13 March 2018 slashed the TA claim submission limit from 1 year to 60 days for Tour, Transfer, Training, and Retirement; later, recognizing hardships for retirees, DoE (June 2021) restored/extended the limit for TA on Retirement specifically to 180 days (6 months).",
+      "wrongOptionsNote": "A and D state wrong windows; C reflects the obsolete pre-2018 1-year rule.",
+      "sourceCitation": "DoE OM dated 13.03.2018 & June 2021 (GFR Rule 290)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ta-rules",
+        "claim-limit",
+        "60-days",
+        "180-days",
+        "ch-7"
+      ],
+      "highYield": true,
+      "revisionTip": "TA claim clock: Tour/Transfer = 60 days; Retirement TA = 180 days (6 mos)."
+    },
+    {
+      "id": "rmap-95",
+      "number": 95,
+      "category": "management-finance",
+      "subtopic": "Ch 8: LTC Block Years (2022–2025 & 2026–2029)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under the CCS (LTC) Rules, 1988, regular employees follow 4-year block cycles (Home Town once in 2 years OR Anywhere in India once in 4 years). If an employee did NOT avail LTC during the 2022–2025 block, up to what date may it be carried over during the first year of the 2026–2029 block?",
+      "options": [
+        {
+          "id": "A",
+          "text": "31 March 2026"
+        },
+        {
+          "id": "B",
+          "text": "30 June 2026"
+        },
+        {
+          "id": "C",
+          "text": "Carry-over is prohibited in all circumstances"
+        },
+        {
+          "id": "D",
+          "text": "31 December 2026"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under the CCS (LTC) Rules, 1988 carry-over grace provision, an unavailed LTC from the previous 4-year block (2022–2025) may be availed during the FIRST calendar year of the next block (2026–2029), i.e., up to 31 December 2026.",
+      "wrongOptionsNote": "A and B confuse calendar year with financial/half year; C applies to fresh recruits in their first 8 years, NOT regular block employees.",
+      "sourceCitation": "CCS (LTC) Rules, 1988 — Rule 10 (Carry-over)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ltc",
+        "block-years",
+        "2026-2029",
+        "carry-over",
+        "ch-8"
+      ],
+      "highYield": true,
+      "revisionTip": "Regular LTC carries over by 1 calendar year (2022–25 grace ends 31 Dec 2026)!"
+    },
+    {
+      "id": "rmap-96",
+      "number": 96,
+      "category": "management-finance",
+      "subtopic": "Ch 8: Fresh Recruits LTC (First 8 Years)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A directly recruited PGT joins Central Government service on 1 July 2024. Under the special LTC scheme for fresh recruits (first 8 years), when does eligibility begin, and which years offer \"Anywhere in India\" (All India) LTC?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eligible immediately on joining; All India LTC in Years 1 and 5"
+        },
+        {
+          "id": "B",
+          "text": "Eligible after 1 year of continuous service; All India LTC in the 4th and 8th years (Years 1–3 and 5–7 are Home Town), with NO carry-forward"
+        },
+        {
+          "id": "C",
+          "text": "Eligible after 2 years; All India LTC every alternate year with unlimited carry-forward"
+        },
+        {
+          "id": "D",
+          "text": "Eligible after 5 years; only Home Town LTC allowed during the first 8 years"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Fresh recruits become eligible after 1 year of continuous regular service and get 8 annual occasions: Home Town in Years 1, 2, 3 → All India in Year 4 → Home Town in Years 5, 6, 7 → All India in Year 8. Unused occasions lapse each year (no carry-over).",
+      "wrongOptionsNote": "A, C, and D misstate the waiting period, the 3+1 pattern, and the no-carry-forward rule.",
+      "sourceCitation": "DoPT OMs on Fresh Recruits LTC; CCS (LTC) Rules, 1988",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ltc",
+        "fresh-recruits",
+        "8-years",
+        "scenario",
+        "ch-8"
+      ],
+      "highYield": true,
+      "revisionTip": "Fresh recruit LTC pattern: H–H–H–AI | H–H–H–AI (after 1 yr; lapses if unused!)."
+    },
+    {
+      "id": "rmap-97",
+      "number": 97,
+      "category": "management-finance",
+      "subtopic": "Ch 8: EL Encashment with LTC",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): A government employee availing LTC may encash up to 10 days of Earned Leave (EL) per occasion, capped at 60 days across the entire career, provided at least 30 days of EL remain after leave and encashment.\nReason (R): These 60 days of LTC leave encashment are subtracted from the 300-day retirement leave encashment limit under CCS (Leave) Rules, 1972.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is false, but R is true"
+        },
+        {
+          "id": "D",
+          "text": "A is true, but R is false"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Assertion A is 100% TRUE (10 days per occasion, 60 days career cap, min 30 days EL balance after deduction). Reason R is FALSE: the 60 days encashed with LTC are COMPLETELY SEPARATE and are NOT deducted from the 300-day EL encashment ceiling at retirement!",
+      "wrongOptionsNote": "A, B, and C wrongly accept the myth that LTC encashment cuts into the 300-day retirement ceiling.",
+      "sourceCitation": "CCS (Leave) Rules, 1972 Rule 38-A; CCS (LTC) Rules, 1988",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "ltc",
+        "leave-encashment",
+        "60-days",
+        "300-days",
+        "ch-8"
+      ],
+      "highYield": true,
+      "revisionTip": "LTC EL encashment: 10 max/trip • 60 max/career • 30 balance left • SEPARATE from 300 retirement cap!"
+    },
+    {
+      "id": "rmap-98",
+      "number": 98,
+      "category": "management-finance",
+      "subtopic": "Ch 9: New Tax Regime FY 2025–26 (AY 2026–27)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under the New Tax Regime for FY 2025–26 (AY 2026–27), combining the Section 87A rebate threshold and the Standard Deduction for salaried individuals, what is the maximum GROSS salary on which a salaried school teacher pays ZERO income tax?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹7.75 lakh"
+        },
+        {
+          "id": "B",
+          "text": "₹12.00 lakh"
+        },
+        {
+          "id": "C",
+          "text": "₹12.75 lakh"
+        },
+        {
+          "id": "D",
+          "text": "₹15.00 lakh"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "For FY 2025–26 (AY 2026–27), the New Tax Regime raised the Section 87A rebate limit (up to ₹60,000 rebate) to taxable income of ₹12.00 lakh and retained the ₹75,000 Standard Deduction — making gross salary up to ₹12.75 lakh completely tax-free!",
+      "wrongOptionsNote": "A reflects the old FY 2024–25 figure (₹7L + ₹75k); B forgets to add the ₹75,000 standard deduction to the ₹12L taxable limit; D overstates the zero-tax threshold.",
+      "sourceCitation": "Finance Act, 2025 — New Tax Regime (FY 2025–26 / AY 2026–27)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "income-tax",
+        "new-regime",
+        "12.75-lakh",
+        "fy-2025-26",
+        "ch-9"
+      ],
+      "highYield": true,
+      "revisionTip": "FY 2025–26 New Regime: ₹12L taxable (87A) + ₹75k Std Ded = ₹12.75L gross salary ZERO tax!"
+    },
+    {
+      "id": "rmap-99",
+      "number": 99,
+      "category": "management-finance",
+      "subtopic": "Ch 9: Income Tax TDS Sections for School DDO",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match each Income Tax TDS section applied by a school DDO (List-I) with its correct rate and annual/single-bill threshold (List-II):\n\nList-I\n1. Section 192\n2. Section 194C (Individuals/HUF vs Others)\n3. Section 194J (Professional vs Technical)\n\nList-II\n(p) 10% (professional) / 2% (technical); threshold ₹50,000 per FY (excl. GST if billed separately)\n(q) Salary TDS at applicable slab rates on estimated annual income\n(r) 1% (Individual/HUF) / 2% (Firm/Company); threshold ₹30,000 single or ₹1,00,000 aggregate per FY",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(q), 2-(p), 3-(r)"
+        },
+        {
+          "id": "B",
+          "text": "1-(q), 2-(r), 3-(p)"
+        },
+        {
+          "id": "C",
+          "text": "1-(r), 2-(q), 3-(p)"
+        },
+        {
+          "id": "D",
+          "text": "1-(p), 2-(r), 3-(q)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 192 = Salary TDS at slab rates (q); Section 194C = Contractors 1%/2%, ₹30k single or ₹1L aggregate (r); Section 194J = Professional 10% / Technical 2%, ₹50,000 threshold (p). Per CBDT Circular 23/2017, IT TDS excludes GST when GST is shown separately on the invoice.",
+      "wrongOptionsNote": "A swaps 194C and 194J; C swaps 192 and 194C; D swaps 192 and 194J.",
+      "sourceCitation": "Income Tax Act, 1961 (Secs 192, 194C, 194J) & CBDT Circular 23/2017",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "income-tax",
+        "tds",
+        "194c",
+        "194j",
+        "match",
+        "ch-9"
+      ],
+      "highYield": true,
+      "revisionTip": "192=Salary | 194C=Contract (1%/2%, ₹30k/₹1L) | 194J=Prof/Tech (10%/2%, ₹50k) — excl. GST!"
+    },
+    {
+      "id": "rmap-100",
+      "number": 100,
+      "category": "management-finance",
+      "subtopic": "Ch 9: GST TDS (Section 51, CGST Act)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Government school DDO awards an intra-state supply-and-installation contract for lab furniture with a taxable base value of ₹4,00,000 plus 18% GST (₹72,000; total invoice ₹4,72,000). Under Section 51 of the CGST Act, 2017, how much GST TDS must be deducted, and on what base amount?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Zero GST TDS, because school contracts are always exempt from Section 51"
+        },
+        {
+          "id": "B",
+          "text": "₹9,440 (2% of gross invoice ₹4,72,000 including GST)"
+        },
+        {
+          "id": "C",
+          "text": "₹8,000 — i.e., 2% total (1% CGST ₹4,000 + 1% SGST ₹4,000) on taxable value ₹4,00,000 excluding GST"
+        },
+        {
+          "id": "D",
+          "text": "₹40,000 — i.e., 10% flat IGST on taxable value"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under Section 51 of the CGST Act, 2017, notified government deductors must deduct 2% GST TDS (1% CGST + 1% SGST for intra-state, or 2% IGST for inter-state) whenever total value of taxable supply under a contract exceeds ₹2,50,000 (excluding GST). On ₹4,00,000, GST TDS = 1% CGST (₹4,000) + 1% SGST (₹4,000) = ₹8,000.",
+      "wrongOptionsNote": "A confuses GST exemption on educational services imparted by schools with GST TDS on taxable vendor supplies purchased by schools; B wrongly includes GST in the TDS base; D cites an imaginary 10% IGST rate.",
+      "sourceCitation": "CGST Act, 2017, Section 51 (GST TDS)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gst",
+        "section-51",
+        "gst-tds",
+        "2-percent",
+        "scenario",
+        "ch-9"
+      ],
+      "highYield": true,
+      "revisionTip": "GST TDS (Sec 51): Contract >₹2.5L (excl. GST) → 2% (1%+1% intra / 2% inter) on base value!"
+    }
+  ]
+}

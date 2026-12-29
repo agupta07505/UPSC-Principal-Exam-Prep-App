@@ -1,0 +1,3974 @@
+{
+  "title": "Ch 3: FR & SR Exam Notes",
+  "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+  "sourceMaterialName": "UNIT 5 CHAPTER 3 FR_SR_Exam_Notes_and_25_MCQs_Dewangan_Sir.pdf",
+  "coverStyle": "ruled-navy",
+  "examConfig": {
+    "durationMinutes": 100,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "frsr-1",
+      "number": 1,
+      "category": "office-procedure",
+      "subtopic": "FR & SR: Scope & Commencement",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Fundamental Rule 1 (FR 1), the Fundamental Rules governing Central Government servants came into force with effect from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 April 1921"
+        },
+        {
+          "id": "B",
+          "text": "26 January 1950"
+        },
+        {
+          "id": "C",
+          "text": "1 January 1924"
+        },
+        {
+          "id": "D",
+          "text": "1 January 1922"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "FR 1 explicitly lays down that the Fundamental Rules came into effect on 1 January 1922, making this one of the most frequently tested foundational dates in service-rule examinations.",
+      "wrongOptionsNote": "1 April 1921 confuses the financial year start with the rule commencement; 1 January 1924 confuses subsequent compilations; 26 January 1950 is the commencement of the Constitution of India, after which FR continued under Article 372/309.",
+      "sourceCitation": "Fundamental Rule 1 (FR 1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 1",
+        "commencement",
+        "1922"
+      ],
+      "highYield": true,
+      "revisionTip": "Anchor FR 1 to 1 January 1922 — pre-Constitution rules still operating today."
+    },
+    {
+      "id": "frsr-2",
+      "number": 2,
+      "category": "office-procedure",
+      "subtopic": "FR & SR: Scope & Commencement",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the extent of application of the Fundamental Rules (FR 2 and FR 3):\n1. The Fundamental Rules apply to all Government servants whose pay is debitable to Civil Estimates.\n2. The Fundamental Rules apply directly to personnel governed by the Army Regulations or Marine Regulations.\n3. Supplementary Rules (SR) are framed by the competent authority to supplement the Fundamental Rules.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "FR 2 extends the rules to all Government servants whose pay is debitable to Civil Estimates (and to any other class to which the President declares them applicable). FR 3 explicitly excludes Government servants subject to Army or Marine Regulations unless otherwise declared. Supplementary Rules complement FR on operational details like joining, TA, medical certificates, and service books.",
+      "wrongOptionsNote": "Statement 2 is incorrect because FR 3 expressly excludes personnel covered by Army and Marine Regulations, which have their own service codes.",
+      "sourceCitation": "Fundamental Rules 2 and 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 2",
+        "FR 3",
+        "civil-estimates",
+        "SR"
+      ],
+      "highYield": false,
+      "revisionTip": "FR 2 = Civil Estimates; FR 3 = NOT Army/Marine Regulations."
+    },
+    {
+      "id": "frsr-3",
+      "number": 3,
+      "category": "office-procedure",
+      "subtopic": "FR & SR: Power to Relax",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which Fundamental Rule empowers a Ministry or Department of the Government of India to relax the requirement of a rule in a case of undue hardship, provided reasons are recorded in writing and the Ministry of Finance concurs?",
+      "options": [
+        {
+          "id": "A",
+          "text": "FR 5"
+        },
+        {
+          "id": "B",
+          "text": "FR 6"
+        },
+        {
+          "id": "C",
+          "text": "FR 5-A"
+        },
+        {
+          "id": "D",
+          "text": "FR 7"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "FR 5-A (inserted in 1971) grants the power to relax any Fundamental Rule in a just and equitable manner when strict operation causes undue hardship. It requires two safeguards: reasons recorded in writing and the concurrence of the Ministry of Finance.",
+      "wrongOptionsNote": "FR 5 stands deleted and is a classic exam trap. FR 6 deals with delegation of powers (not relaxation). FR 7 deals with consultation with the Ministry of Finance before exercising or delegating powers.",
+      "sourceCitation": "Fundamental Rule 5-A (inserted 1971); FR 5 (deleted)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 5-A",
+        "FR 5",
+        "relaxation",
+        "hardship"
+      ],
+      "highYield": true,
+      "revisionTip": "Trap alert: FR 5 is deleted; undue hardship relaxation = FR 5-A + MoF concurrence."
+    },
+    {
+      "id": "frsr-4",
+      "number": 4,
+      "category": "office-procedure",
+      "subtopic": "FR & SR: Power to Relax",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): A Principal heading a Central Government school cannot invoke FR 5-A on his own authority to waive an inconvenient pay-fixation rule for a senior teacher.\nReason (R): Relaxation under FR 5-A requires action by a Ministry or Department of the Government with reasons recorded in writing and concurrence of the Ministry of Finance.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 5-A vests relaxation power exclusively at the level of a Ministry or Department of the Government, never in a Head of Office or DDO like a school Principal. Even a Ministry must record reasons in writing and obtain Ministry of Finance concurrence before dealing with the case in a just and equitable manner.",
+      "wrongOptionsNote": "Options (B), (C), and (D) fail because (R) states the exact statutory condition that bars a Principal from unilaterally relaxing Fundamental Rules.",
+      "sourceCitation": "Fundamental Rule 5-A",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 5-A",
+        "assertion-reason",
+        "Principal",
+        "DDO"
+      ],
+      "highYield": true,
+      "revisionTip": "Hardship waiver under FR 5-A = Ministry/Dept + written reasons + MoF concurrence."
+    },
+    {
+      "id": "frsr-5",
+      "number": 5,
+      "category": "office-procedure",
+      "subtopic": "FR & SR: Delegation & Interpretation",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (Fundamental Rule) with List-II (Subject Matter):\nList-I:\n1. FR 5\n2. FR 6\n3. FR 7\n4. FR 8\nList-II:\n(i) Consultation with the Ministry of Finance before exercising or delegating powers\n(ii) Deleted\n(iii) Power of interpretation reserved to the President\n(iv) Delegation of powers by the Central Government (excluding rule-making power)\nSelect the correct code:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(ii), 2-(iv), 3-(i), 4-(iii)"
+        },
+        {
+          "id": "B",
+          "text": "1-(ii), 2-(i), 3-(iv), 4-(iii)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iv), 2-(ii), 3-(i), 4-(iii)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iii), 2-(iv), 3-(i), 4-(ii)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 5 stands deleted. FR 6 allows the Central Government to delegate powers conferred by the FR to its officers (except rule-making powers and listed exceptions). FR 7 bars exercising or delegating powers without consulting the Ministry of Finance. FR 8 reserves the power of interpreting the FR to the President.",
+      "wrongOptionsNote": "Option (B) swaps FR 6 and FR 7. Option (C) assigns FR 5 as delegation. Option (D) swaps FR 5 and FR 8.",
+      "sourceCitation": "Fundamental Rules 5, 6, 7, and 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 6",
+        "FR 7",
+        "FR 8",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "5 = Deleted, 6 = Delegate, 7 = Finance consult, 8 = Interpret (President)."
+    },
+    {
+      "id": "frsr-6",
+      "number": 6,
+      "category": "office-procedure",
+      "subtopic": "FR & SR: Delegation & Interpretation",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under FR 8, the ultimate power of interpreting any provision of the Fundamental Rules is reserved exclusively to the:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Comptroller and Auditor-General of India"
+        },
+        {
+          "id": "B",
+          "text": "Union Public Service Commission"
+        },
+        {
+          "id": "C",
+          "text": "President of India"
+        },
+        {
+          "id": "D",
+          "text": "Cabinet Secretary"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "FR 8 unambiguously reserves the authority to interpret the Fundamental Rules to the President (exercised in practice through the competent nodal Ministry/Department such as DoPT or Department of Expenditure).",
+      "wrongOptionsNote": "The C&AG prescribes formats such as Service Book forms under SRs but does not hold FR 8 interpretation power. UPSC advises on recruitment/disciplinary matters, and the Cabinet Secretary coordinates administration.",
+      "sourceCitation": "Fundamental Rule 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 8",
+        "interpretation",
+        "President"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 8 = President interprets; FR 6 = Central Govt delegates."
+    },
+    {
+      "id": "frsr-7",
+      "number": 7,
+      "category": "office-procedure",
+      "subtopic": "FR & SR: Subject-Specific Rules",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Several major service subjects were carved out of the original Fundamental Rules into standalone CCS rules. Match List-I (Subject) with List-II (Governing Rule Set):\nList-I:\n1. Joining Time\n2. Pension (OPS)\n3. Revised Pay (7th CPC)\n4. Discipline & Appeals\nList-II:\n(i) CCS (CCA) Rules, 1965\n(ii) CCS (Joining Time) Rules, 1979\n(iii) CCS (Revised Pay) Rules, 2016\n(iv) CCS (Pension) Rules, 2021\nSelect the correct code:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(ii), 2-(iv), 3-(iii), 4-(i)"
+        },
+        {
+          "id": "B",
+          "text": "1-(iii), 2-(iv), 3-(ii), 4-(i)"
+        },
+        {
+          "id": "C",
+          "text": "1-(ii), 2-(i), 3-(iii), 4-(iv)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iv), 2-(ii), 3-(i), 4-(iii)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The standalone CCS replacements are: Leave — CCS (Leave) Rules, 1972; Joining Time — CCS (Joining Time) Rules, 1979; Pension — CCS (Pension) Rules, 2021 (notified 20 Dec 2021); Pay — CCS (Revised Pay) Rules, 2016; Discipline — CCS (CCA) Rules, 1965; and Conduct — CCS (Conduct) Rules, 1964.",
+      "wrongOptionsNote": "Options (B), (C), and (D) mismatch the rule years and subjects — especially swapping Joining Time (1979) with Revised Pay (2016) or Pension (2021) with CCA (1965).",
+      "sourceCitation": "FR & SR Companion CCS Rules",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "CCS-rules",
+        "joining-time",
+        "pension-2021",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Sequence by year: Conduct 1964 → CCA 1965 → Leave 1972 → JT 1979 → RP 2016 → Pension 2021."
+    },
+    {
+      "id": "frsr-8",
+      "number": 8,
+      "category": "office-procedure",
+      "subtopic": "FR & SR: Delegation & Interpretation",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "With reference to FR 6 and FR 7, consider the following statements:\n1. Under FR 6, the Central Government may delegate even its power to make new Fundamental Rules to Heads of Departments.\n2. Under FR 7, powers under the Fundamental Rules may ordinarily not be exercised or delegated without consulting the Ministry of Finance.\n3. The Ministry of Finance may specify by general or special order the cases in which its consent under FR 7 may be presumed.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "FR 6 expressly prohibits delegating the power to make rules (and certain reserved powers such as FR 44, 45-A, 83, 119). FR 7 requires consultation with the Ministry of Finance before exercising or delegating powers, while permitting the Ministry of Finance to grant presumed consent through general or special orders.",
+      "wrongOptionsNote": "Statement 1 is false because rule-making power is strictly non-delegable under FR 6.",
+      "sourceCitation": "Fundamental Rules 6 and 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 6",
+        "FR 7",
+        "MoF",
+        "delegation"
+      ],
+      "highYield": false,
+      "revisionTip": "FR 6 delegates executive powers, never rule-making powers."
+    },
+    {
+      "id": "frsr-9",
+      "number": 9,
+      "category": "office-procedure",
+      "subtopic": "FR & SR: Scope & Commencement",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A retired Army officer re-employed on a civil post whose pay is debited to the Civil Estimates claims that Fundamental Rules cannot apply to him because he is a former defence officer. As the dealing administrative officer, what is the correct legal position under FR 2 and FR 3?",
+      "options": [
+        {
+          "id": "A",
+          "text": "FR apply to him in the civil post because his pay is debitable to Civil Estimates, subject to re-employment pay rules"
+        },
+        {
+          "id": "B",
+          "text": "FR cannot apply because FR 3 permanently exempts all former defence personnel"
+        },
+        {
+          "id": "C",
+          "text": "Only Army Regulations apply to him until he completes 5 years in civil service"
+        },
+        {
+          "id": "D",
+          "text": "FR apply only after he signs a declaration waiving military pension"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 2 covers Government servants whose pay is debitable to Civil Estimates. FR 3 excludes serving personnel governed by Army or Marine Regulations — it is tied to the nature of the post/service debit head, not a permanent personal exemption following an ex-serviceman into a civil establishment.",
+      "wrongOptionsNote": "Options (B) and (C) misread FR 3 as a lifelong status exemption. Option (D) invents a non-existent waiver condition unrelated to FR 2/3.",
+      "sourceCitation": "Fundamental Rules 2 and 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 2",
+        "FR 3",
+        "scenario",
+        "re-employment"
+      ],
+      "highYield": false,
+      "revisionTip": "FR applicability tracks the post's debit head (Civil Estimates), not past service."
+    },
+    {
+      "id": "frsr-10",
+      "number": 10,
+      "category": "office-procedure",
+      "subtopic": "FR 9: Definitions",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which of the following items is NOT included within the definition of 'Pay' under FR 9(21)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Special pay"
+        },
+        {
+          "id": "B",
+          "text": "Personal pay"
+        },
+        {
+          "id": "C",
+          "text": "Overseas pay"
+        },
+        {
+          "id": "D",
+          "text": "House Rent Allowance (HRA)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "FR 9(21) defines 'pay' as the monthly amount drawn by a Government servant for a post held substantively or in an officiating capacity (including technical pay), plus overseas pay, special pay, personal pay, and any other emoluments classed as pay by the President. Compensatory allowances such as HRA, DA, and TA are NOT 'pay'.",
+      "wrongOptionsNote": "Special pay, personal pay, and overseas pay are all expressly included in FR 9(21)(a)(ii).",
+      "sourceCitation": "Fundamental Rule 9(21)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 9(21)",
+        "pay",
+        "allowances"
+      ],
+      "highYield": true,
+      "revisionTip": "Pay = Basic + Special + Personal + Overseas. Allowances (HRA/DA/TA) ≠ Pay."
+    },
+    {
+      "id": "frsr-11",
+      "number": 11,
+      "category": "office-procedure",
+      "subtopic": "FR 9: Definitions",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under FR 9(28), 'Substantive Pay' specifically excludes which of the following components?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pay of a permanent post held substantively"
+        },
+        {
+          "id": "B",
+          "text": "Pay of a tenure post held substantively"
+        },
+        {
+          "id": "C",
+          "text": "Special pay and personal pay"
+        },
+        {
+          "id": "D",
+          "text": "Time-scale pay of a regular substantive post"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "FR 9(28) defines substantive pay as the pay — other than special pay, personal pay, or emoluments classed as pay by the President under Rule 9(21)(a)(iii) — to which a Government servant is entitled on account of a post to which he has been appointed substantively or by reason of his substantive position in a cadre.",
+      "wrongOptionsNote": "Permanent post pay, tenure post pay (when held substantively), and substantive time-scale pay form the core of substantive pay rather than exclusions.",
+      "sourceCitation": "Fundamental Rule 9(28)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 9(28)",
+        "substantive-pay"
+      ],
+      "highYield": true,
+      "revisionTip": "Substantive pay = Regular post pay MINUS special pay & personal pay."
+    },
+    {
+      "id": "frsr-12",
+      "number": 12,
+      "category": "office-procedure",
+      "subtopic": "FR 9: Definitions",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (FR 9 Clause) with List-II (Term Defined):\nList-I:\n1. FR 9(5)\n2. FR 9(6)\n3. FR 9(23)\n4. FR 9(25)\nList-II:\n(i) Special pay (arduous nature of duties or specific addition to work/responsibility)\n(ii) Compensatory allowance (includes TA; meets personal expenditure due to special circumstances of duty)\n(iii) Duty (includes probation followed by confirmation and joining time)\n(iv) Personal pay (granted to save loss of substantive pay or on exceptional personal considerations)\nSelect the correct code:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(ii), 2-(iii), 3-(iv), 4-(i)"
+        },
+        {
+          "id": "B",
+          "text": "1-(ii), 2-(iv), 3-(iii), 4-(i)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iv), 2-(iii), 3-(ii), 4-(i)"
+        },
+        {
+          "id": "D",
+          "text": "1-(i), 2-(iii), 3-(iv), 4-(ii)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 9(5) defines compensatory allowance (granted to meet personal expenditure necessitated by special circumstances of duty; includes TA). FR 9(6) defines duty (includes probation if followed by confirmation, joining time, and specified training). FR 9(23) defines personal pay (saves loss of substantive pay on revision/non-penal reduction, or exceptional personal grounds). FR 9(25) defines special pay (arduous duties or added responsibility).",
+      "wrongOptionsNote": "Options (B), (C), and (D) swap clauses 9(5), 9(6), 9(23), and 9(25); remember personal pay (23) precedes special pay (25) alphabetically and numerically.",
+      "sourceCitation": "Fundamental Rules 9(5), 9(6), 9(23), 9(25)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 9",
+        "match",
+        "special-pay",
+        "personal-pay"
+      ],
+      "highYield": true,
+      "revisionTip": "9(23) = Personal pay (save loss); 9(25) = Special pay (arduous/extra work)."
+    },
+    {
+      "id": "frsr-13",
+      "number": 13,
+      "category": "office-procedure",
+      "subtopic": "FR 9: Definitions",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under FR 9(13), 'Lien' means the title of a Government servant to hold on a regular basis — either immediately or on termination of a period of absence — a:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Post held on probation before confirmation"
+        },
+        {
+          "id": "B",
+          "text": "Purely temporary post funded for one academic session"
+        },
+        {
+          "id": "C",
+          "text": "Permanent post (including a tenure post) to which he has been appointed regularly"
+        },
+        {
+          "id": "D",
+          "text": "Post held purely on ad-hoc or stop-gap arrangement"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "FR 9(13) defines lien as the title of a Government servant to hold on a regular basis a permanent post, including a tenure post, to which he has been appointed on a regular basis and on which he is not on probation. When fewer posts remain than lien-holders, the juniormost is liable to be reverted.",
+      "wrongOptionsNote": "A probationer does not acquire a lien until confirmation (not on probation). Temporary posts and ad-hoc arrangements carry no lien.",
+      "sourceCitation": "Fundamental Rule 9(13)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 9(13)",
+        "lien",
+        "probation"
+      ],
+      "highYield": true,
+      "revisionTip": "Lien = Title to regular post (NOT on probation); juniormost reverts if posts shrink."
+    },
+    {
+      "id": "frsr-14",
+      "number": 14,
+      "category": "office-procedure",
+      "subtopic": "FR 9: Definitions",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A PGT is temporarily placed to perform the duties of the post of Principal, on which another officer currently holds a lien. Under FR 9(19), the PGT is said to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hold a substantive appointment"
+        },
+        {
+          "id": "B",
+          "text": "Hold a dual lien"
+        },
+        {
+          "id": "C",
+          "text": "Officiate in the post"
+        },
+        {
+          "id": "D",
+          "text": "Be on foreign service"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under FR 9(19), a Government servant 'officiates' in a post when he performs the duties of a post on which another person holds a lien. The Government may also appoint a person to officiate in a vacant post on which no other person holds a lien.",
+      "wrongOptionsNote": "Substantive appointment grants a lien (FR 9(13)); dual lien is prohibited by FR 12-A; foreign service requires pay from outside the Consolidated Fund (FR 9(7)).",
+      "sourceCitation": "Fundamental Rule 9(19)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 9(19)",
+        "officiate",
+        "lien"
+      ],
+      "highYield": false,
+      "revisionTip": "Officiate = performing duties of a post where another holds lien (FR 9(19))."
+    },
+    {
+      "id": "frsr-15",
+      "number": 15,
+      "category": "office-procedure",
+      "subtopic": "FR 9: Definitions",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under FR 9(6), which of the following periods count as 'Duty'?\n1. Service as a probationer or apprentice, provided it is followed by confirmation.\n2. Joining time availed on transfer in public interest.\n3. A course of instruction or training in India treated as duty by competent authority.\n4. Unauthorised absence treated as dies-non.\nSelect the correct answer using the code given below:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "FR 9(6) includes service as a probationer/apprentice followed by confirmation, joining time, and notified courses of training/instruction treated as duty. Unauthorised absence treated as dies-non is expressly NOT duty (FR 17(1) proviso and FR 17-A).",
+      "wrongOptionsNote": "Any option containing item 4 is incorrect because dies-non breaks service/duty rather than counting as duty.",
+      "sourceCitation": "Fundamental Rule 9(6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 9(6)",
+        "duty",
+        "probation",
+        "joining-time"
+      ],
+      "highYield": true,
+      "revisionTip": "Duty = Probation (if confirmed) + Joining time + approved training."
+    },
+    {
+      "id": "frsr-16",
+      "number": 16,
+      "category": "office-procedure",
+      "subtopic": "FR 9: Definitions",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Government school Principal receives two payments during the year: (i) ₹15,000 from the Ministry of Education (Consolidated Fund of India) for preparing a one-time national curriculum module outside regular hours, and (ii) ₹8,000 from an autonomous university (outside the Consolidated Fund) for acting as an external examiner. Under FR 9, how are these two payments classified?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) Fee; (ii) Honorarium"
+        },
+        {
+          "id": "B",
+          "text": "(i) Special pay; (ii) Personal pay"
+        },
+        {
+          "id": "C",
+          "text": "(i) Honorarium; (ii) Fee"
+        },
+        {
+          "id": "D",
+          "text": "Both are classified as Honorarium"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The source of payment distinguishes Honorarium from Fee. Under FR 9(9), an honorarium is a recurring or non-recurring payment from the Consolidated Fund of India/State/UT for special work of an occasional or intermittent character. Under FR 9(6-A), a fee is a recurring or non-recurring payment from a source OTHER than the Consolidated Fund.",
+      "wrongOptionsNote": "Option (A) reverses the definitions. Option (B) confuses one-time remunerations with monthly pay elements (FR 9(25) and 9(23)). Option (D) ignores the funding source test.",
+      "sourceCitation": "Fundamental Rules 9(6-A) and 9(9)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 9(6-A)",
+        "FR 9(9)",
+        "honorarium",
+        "fee",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Source test: Consolidated Fund = Honorarium (9(9)); Outside Fund = Fee (9(6-A))."
+    },
+    {
+      "id": "frsr-17",
+      "number": 17,
+      "category": "office-procedure",
+      "subtopic": "FR 9: Definitions",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under FR 9(7), 'Foreign Service' means service in which a Government servant receives his pay with the sanction of Government from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A diplomatic mission of India situated abroad"
+        },
+        {
+          "id": "B",
+          "text": "The Contingency Fund of India only"
+        },
+        {
+          "id": "C",
+          "text": "A Central Ministry outside his parent cadre"
+        },
+        {
+          "id": "D",
+          "text": "Any source other than the Consolidated Fund of India, a State, or a Union Territory"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "In FR & SR terminology, 'Foreign Service' does NOT mean diplomatic posting overseas. Under FR 9(7), it means service paid from any source outside the Consolidated Fund of India, a State, or a Union Territory — such as a PSU, municipal body, university, or autonomous society.",
+      "wrongOptionsNote": "Option (A) is the common layperson trap (diplomatic service is paid from the Consolidated Fund). Option (C) is simply inter-ministerial deputation, not foreign service. Option (B) misstates the funding criterion.",
+      "sourceCitation": "Fundamental Rule 9(7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 9(7)",
+        "foreign-service"
+      ],
+      "highYield": true,
+      "revisionTip": "Foreign Service ≠ abroad! It means pay comes from OUTSIDE the Consolidated Fund."
+    },
+    {
+      "id": "frsr-18",
+      "number": 18,
+      "category": "office-procedure",
+      "subtopic": "FR 9: Definitions",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which statement accurately distinguishes 'Subsistence Grant' under FR 9(27) from 'Subsistence Allowance' under FR 53?",
+      "options": [
+        {
+          "id": "A",
+          "text": "FR 9(27) covers pay drawn during leave, whereas FR 53 covers pension"
+        },
+        {
+          "id": "B",
+          "text": "FR 9(27) applies only to Group A officers, whereas FR 53 applies to Group C staff"
+        },
+        {
+          "id": "C",
+          "text": "FR 9(27) defines a monthly grant to a Government servant receiving neither pay nor leave salary (distinguished conceptually from the specific suspension allowance governed by FR 53)"
+        },
+        {
+          "id": "D",
+          "text": "FR 9(27) and FR 53 are identical rules applicable solely to dismissed employees"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "FR 9(27) gives the generic definition of a subsistence grant as a monthly grant made to a Government servant who is not in receipt of pay or leave salary. The specific quantum, non-employment certificate requirement, and 3-month review mechanism for suspended employees are separately governed by FR 53.",
+      "wrongOptionsNote": "Options (A), (B), and (D) fabricate restrictions (group limits, leave salary, dismissed staff) that appear in neither FR 9(27) nor FR 53.",
+      "sourceCitation": "Fundamental Rules 9(27) and 53",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 9(27)",
+        "FR 53",
+        "subsistence-grant"
+      ],
+      "highYield": false,
+      "revisionTip": "FR 9(27) = generic definition (no pay/no leave salary); FR 53 = suspension allowance."
+    },
+    {
+      "id": "frsr-19",
+      "number": 19,
+      "category": "office-procedure",
+      "subtopic": "FR 9: Definitions",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under FR 9(30-A), a 'Tenure Post' is defined as a:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Temporary post created for less than 3 months"
+        },
+        {
+          "id": "B",
+          "text": "Supernumerary post created to protect seniority"
+        },
+        {
+          "id": "C",
+          "text": "Contractual post carrying consolidated remuneration without pay scale"
+        },
+        {
+          "id": "D",
+          "text": "Permanent post which an individual Government servant may not hold for more than a limited period"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "FR 9(30-A) defines a tenure post as a permanent post which an individual Government servant may not hold beyond a limited period (for example, certain fixed-tenure administrative appointments). A regular appointee can hold a lien on a tenure post under FR 9(13).",
+      "wrongOptionsNote": "Temporary, contractual, and supernumerary posts are distinct categories and are not defined as tenure posts under FR 9(30-A).",
+      "sourceCitation": "Fundamental Rule 9(30-A)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 9(30-A)",
+        "tenure-post"
+      ],
+      "highYield": false,
+      "revisionTip": "Tenure post = PERMANENT post with a LIMITED holding period per person."
+    },
+    {
+      "id": "frsr-20",
+      "number": 20,
+      "category": "office-procedure",
+      "subtopic": "FR 10–11: General Conditions",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Fundamental Rule 10 (FR 10), read with Supplementary Rules 3, 4, and 4-A, deals with the requirement of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Not holding two substantive posts simultaneously"
+        },
+        {
+          "id": "B",
+          "text": "Submitting an annual immovable property return"
+        },
+        {
+          "id": "C",
+          "text": "A medical certificate of health on appointment to Government service"
+        },
+        {
+          "id": "D",
+          "text": "Joining headquarters within 7 days of appointment"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "FR 10 stipulates that except as provided by rule, no person may be appointed to a post in Government service without a medical certificate of health (detailed in SR 3, 4, and 4-A regarding competent medical authority and exemptions).",
+      "wrongOptionsNote": "Option (A) is a famous exam trap confusing FR 10 with lien/dual-post rules (FR 12-A / FR 49). Options (B) and (D) belong to Conduct Rules and appointment letters, not FR 10.",
+      "sourceCitation": "Fundamental Rule 10; SR 3, 4, 4-A",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 10",
+        "medical-certificate",
+        "SR 3"
+      ],
+      "highYield": true,
+      "revisionTip": "Trap: FR 10 = Medical fitness certificate, NOT 'two posts'."
+    },
+    {
+      "id": "frsr-21",
+      "number": 21,
+      "category": "office-procedure",
+      "subtopic": "FR 10–11: General Conditions",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "During board examination season, a Principal assigns a PGT to supervise evening remedial classes and Sunday practical preparations without extra remuneration. The PGT demands overtime pay claiming school hours are over. Under which Fundamental Rule is the Principal's action legally supported?",
+      "options": [
+        {
+          "id": "A",
+          "text": "FR 11, because the whole time of a Government servant is at the disposal of the Government that pays him"
+        },
+        {
+          "id": "B",
+          "text": "FR 15(a), because he can be shifted to any lower post"
+        },
+        {
+          "id": "C",
+          "text": "FR 17-A, because refusal causes automatic dismissal"
+        },
+        {
+          "id": "D",
+          "text": "FR 49(v), because teaching on Sunday is holding a different cadre post"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 11 establishes the cardinal principle that the whole time of a Government servant is at the disposal of the Government which pays him, and he may be employed in any manner required by proper authority without claiming additional remuneration (unless specifically admissible under rule).",
+      "wrongOptionsNote": "FR 15(a) concerns transfer to a lower-pay post; FR 17-A concerns break in service for unauthorised absence/strikes; FR 49(v) concerns current charge of another post, not normal extra duty hours.",
+      "sourceCitation": "Fundamental Rule 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 11",
+        "whole-time",
+        "scenario",
+        "Principal"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 11 = Whole time at Govt's disposal (statutory basis for 'no extra pay for extra duty')."
+    },
+    {
+      "id": "frsr-22",
+      "number": 22,
+      "category": "office-procedure",
+      "subtopic": "FR 12-A–14-A: Lien Rules",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "What is the core rule laid down by FR 12-A regarding simultaneous liens?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A Government servant may retain up to two substantive liens within the same Ministry"
+        },
+        {
+          "id": "B",
+          "text": "On acquiring a lien on a new post, the Government servant ceases to hold the lien previously acquired on any other post"
+        },
+        {
+          "id": "C",
+          "text": "Lien automatically continues on the old post until retirement"
+        },
+        {
+          "id": "D",
+          "text": "Lien can be transferred to a spouse upon voluntary retirement"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "FR 12-A embodies the 'one-lien' rule: unless otherwise provided in the rules, a Government servant who acquires a lien on a post automatically ceases to hold the lien previously acquired on any other post.",
+      "wrongOptionsNote": "Options (A) and (C) directly contradict FR 12-A, and Option (D) is wholly fictitious.",
+      "sourceCitation": "Fundamental Rule 12-A",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 12-A",
+        "lien",
+        "one-lien"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 12-A = One person, one lien; new lien kills the old lien."
+    },
+    {
+      "id": "frsr-23",
+      "number": 23,
+      "category": "office-procedure",
+      "subtopic": "FR 12-A–14-A: Lien Rules",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under FR 13 (as amended in 1998), a Government servant retains his lien on a permanent post during which of the following circumstances?\n1. While on foreign service within the prescribed maximum limit.\n2. While on joining time on transfer to another post.\n3. While on leave.\n4. While under suspension.\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "FR 13 expressly preserves a Government servant's lien during all five listed situations: (a) while performing the duties of that post; (b) while on foreign service, holding a temporary post, or officiating in another post; (c) during joining time on transfer; (d) while on leave; and (e) while under suspension.",
+      "wrongOptionsNote": "Any option omitting foreign service (within limits), joining time, leave, or suspension misses one of FR 13's five protected clauses.",
+      "sourceCitation": "Fundamental Rule 13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 13",
+        "lien",
+        "suspension",
+        "foreign-service"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 13 retains lien in 5 states: Duty, Foreign service/Officiating/Temp, JT, Leave, Suspension."
+    },
+    {
+      "id": "frsr-24",
+      "number": 24,
+      "category": "office-procedure",
+      "subtopic": "FR 12-A–14-A: Lien Rules",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which of the following is an express proviso under FR 13 in which a Government servant does NOT retain his lien?",
+      "options": [
+        {
+          "id": "A",
+          "text": "While officiating in a higher post in the same department"
+        },
+        {
+          "id": "B",
+          "text": "While on immediate absorption in a post or service outside his cadre (from the date of absorption)"
+        },
+        {
+          "id": "C",
+          "text": "While on Extraordinary Leave on medical certificate for 6 months"
+        },
+        {
+          "id": "D",
+          "text": "While suspended pending departmental inquiry under CCA Rule 10"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The provisos inserted in FR 13 (vide DoPT Notification dated 9 February 1998, GSR 44) mandate that no lien shall be retained where a Government servant proceeds on immediate absorption basis to a post/service outside his cadre/department (from the date of absorption), or proceeds on foreign service/deputation beyond the maximum time limit prescribed by Government.",
+      "wrongOptionsNote": "Officiating, leave, and suspension are all expressly protected states for lien retention under FR 13(b), (d), and (e).",
+      "sourceCitation": "Fundamental Rule 13 (provisos, 1998 amendment)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 13",
+        "immediate-absorption",
+        "lien",
+        "1998"
+      ],
+      "highYield": true,
+      "revisionTip": "NO lien on (i) immediate absorption outside cadre, or (ii) deputation past max limit."
+    },
+    {
+      "id": "frsr-25",
+      "number": 25,
+      "category": "office-procedure",
+      "subtopic": "FR 12-A–14-A: Lien Rules",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding FR 14 and FR 14-A:\n1. Formal suspension of lien under FR 14 was deleted following the 1998 DoPT amendment (GSR 44 dated 9 February 1998).\n2. Under FR 14-A(a), except as provided in FR 13 and FR 14-A(d), a lien may in no circumstances be terminated if doing so leaves the Government servant without a lien upon a regular post.\n3. Under FR 14-A(d), a lien stands terminated on acquiring a lien on a permanent post outside the parent cadre.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The 1998 amendment streamlined lien rules by deleting FR 14 (abolishing formal lien suspension) and tightening FR 13. FR 14-A(a) protects an employee from being left lien-less, while FR 14-A(d) automatically terminates the old lien once a lien is acquired outside the parent cadre.",
+      "wrongOptionsNote": "Every option omitting one of the three statements overlooks an active post-1998 statutory safeguard on lien termination.",
+      "sourceCitation": "FR 14 (deleted 1998); FR 14-A(a) & (d)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 14",
+        "FR 14-A",
+        "lien",
+        "1998-amendment"
+      ],
+      "highYield": false,
+      "revisionTip": "1998 GSR 44 deleted FR 14; FR 14-A forbids leaving a regular employee without a lien."
+    },
+    {
+      "id": "frsr-26",
+      "number": 26,
+      "category": "office-procedure",
+      "subtopic": "FR 15: Transfer",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under FR 15(a), a Government servant may be transferred to a post carrying less pay than the pay of the post on which he holds a lien ONLY on which ground(s)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administrative convenience of the Head of Office"
+        },
+        {
+          "id": "B",
+          "text": "Account of inefficiency or misbehaviour, or on his own written request"
+        },
+        {
+          "id": "C",
+          "text": "Completion of 5 years at a single station"
+        },
+        {
+          "id": "D",
+          "text": "Temporary shortage of budget in the parent office"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "FR 15(a) strictly bars transferring a Government servant to a post carrying less pay than his lien post except in two situations: (1) on account of inefficiency or misbehaviour, or (2) on his own written request.",
+      "wrongOptionsNote": "Administrative convenience, tenure completion, and budget shortages never empower an authority to cut an officer's lien-level pay under FR 15(a).",
+      "sourceCitation": "Fundamental Rule 15(a)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 15(a)",
+        "transfer",
+        "lower-pay"
+      ],
+      "highYield": true,
+      "revisionTip": "Less-pay transfer (FR 15(a)) = ONLY inefficiency/misbehaviour OR own written request."
+    },
+    {
+      "id": "frsr-27",
+      "number": 27,
+      "category": "management-finance",
+      "subtopic": "FR 15(a) & FR 22(I)(a)(3): Pay Fixation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "An employee drawing ₹66,000 (Cell 12, Level 8; range ₹47,600–₹1,51,100) requests in writing a transfer to a lower post in Level 2 (whose maximum cell is ₹63,200). Under FR 15(a) read with FR 22(I)(a)(3), what initial pay will he draw in the lower post?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹66,000 protected as personal pay"
+        },
+        {
+          "id": "B",
+          "text": "₹63,200 (restricted to the maximum of the lower post/level)"
+        },
+        {
+          "id": "C",
+          "text": "₹47,600 (minimum of Level 8)"
+        },
+        {
+          "id": "D",
+          "text": "₹64,100 (next cell below ₹66,000)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under FR 22(I)(a)(3), when a Government servant is transferred on his own written request under FR 15(a) to a lower post whose maximum pay is LESS than the pay he was drawing in the higher post, his initial pay is restricted to the maximum of that lower post (here, ₹63,200).",
+      "wrongOptionsNote": "Option (A) wrongly grants personal pay protection on a voluntary downgrade. Option (C) uses Level 8's minimum instead of Level 2's maximum. Option (D) invents a step-down rule.",
+      "sourceCitation": "FR 15(a); FR 22(I)(a)(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 22(I)(a)(3)",
+        "FR 15(a)",
+        "own-request",
+        "calculation"
+      ],
+      "highYield": true,
+      "revisionTip": "Own-request transfer to lower max → capped at that lower maximum [FR 22(I)(a)(3)]."
+    },
+    {
+      "id": "frsr-28",
+      "number": 28,
+      "category": "office-procedure",
+      "subtopic": "FR 17 & FR 17-A: Pay & Break in Service",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding FR 17(1):\n1. Subject to exceptions in the rules, a Government servant begins to draw the pay and allowances attached to his tenure of a post with effect from the date he assumes the duties of that post.\n2. Pay and allowances cease to be drawn as soon as he ceases to discharge those duties.\n3. Under the proviso to FR 17(1), an officer absent from duty without any authority is entitled to half pay for up to 15 days.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 17(1) links commencement and cessation of pay and allowances directly to assuming and ceasing duties — which is why relieving orders must state forenoon or afternoon. Under its proviso, an officer absent without authority is entitled to NO pay and allowances (not half pay) for the period of absence.",
+      "wrongOptionsNote": "Statement 3 is false; unauthorised absence attracts zero pay and allowances ('no work, no pay'), irrespective of duration.",
+      "sourceCitation": "Fundamental Rule 17(1) & proviso",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 17(1)",
+        "unauthorised-absence",
+        "FN-AN"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 17(1): Duty starts/stops pay (mark FN/AN); unauthorised absence = ZERO pay."
+    },
+    {
+      "id": "frsr-29",
+      "number": 29,
+      "category": "office-procedure",
+      "subtopic": "FR 17 & FR 17-A: Pay & Break in Service",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under FR 17-A, unless otherwise decided by the competent authority, an unauthorised absence or illegal/concerted strike causes an interruption or break in service specifically for which set of purposes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "LTC, quasi-permanency, and eligibility to appear in departmental examinations"
+        },
+        {
+          "id": "B",
+          "text": "Only Annual Performance Appraisal Report (APAR) grading"
+        },
+        {
+          "id": "C",
+          "text": "Compulsory cancellation of residential accommodation and medical card"
+        },
+        {
+          "id": "D",
+          "text": "Permanent forfeiture of Provident Fund balance"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 17-A explicitly specifies that, unless condoned by the competent authority, an illegal strike, concerted action, or individual unauthorised absence/desertion causes a break in service for three enumerated purposes: Leave Travel Concession (LTC), quasi-permanency, and eligibility to appear in departmental examinations (without prejudice to Pension Rule provisions on forfeiture of past service).",
+      "wrongOptionsNote": "PF balance is never forfeited for unauthorised absence, nor is APAR or medical card automatically targeted under FR 17-A.",
+      "sourceCitation": "Fundamental Rule 17-A",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 17-A",
+        "break-in-service",
+        "LTC",
+        "strike"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 17-A break affects 3 things: LTC, Quasi-permanency, Departmental exams."
+    },
+    {
+      "id": "frsr-30",
+      "number": 30,
+      "category": "office-procedure",
+      "subtopic": "FR 18: Continuous Leave Limit",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under FR 18, unless the President decides otherwise in view of exceptional circumstances of the case, no Government servant shall be granted leave of any kind for a continuous period exceeding:",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 years"
+        },
+        {
+          "id": "B",
+          "text": "3 years"
+        },
+        {
+          "id": "C",
+          "text": "5 years"
+        },
+        {
+          "id": "D",
+          "text": "7 years"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "FR 18 establishes an absolute ceiling: no Government servant shall be granted leave of any kind for a continuous period exceeding five years, unless the President determines otherwise due to exceptional circumstances.",
+      "wrongOptionsNote": "2 years and 3 years confuse limits for specific leaves (such as Study Leave or CCL maxima); 7 years has no basis in FR 18.",
+      "sourceCitation": "Fundamental Rule 18",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 18",
+        "continuous-leave",
+        "5-years"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 18 = Max 5 years continuous leave of any kind (exception: President)."
+    },
+    {
+      "id": "frsr-31",
+      "number": 31,
+      "category": "management-finance",
+      "subtopic": "FR 22(I)(a)(1): Promotion Fixation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A PGT drawing ₹58,600 (Level 8, Cell 8) is promoted to a post in Level 10 and opts under FR 22(I)(a)(1) for fixation from the date of promotion. Given Level 8 Cell 9 = ₹60,400 and Level 10 Cells 2/3/4 = ₹57,800 / ₹59,500 / ₹61,300, what will be his fixed basic pay in Level 10?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹58,600 (Level 10, equal cell)"
+        },
+        {
+          "id": "B",
+          "text": "₹59,500 (Level 10, Cell 3)"
+        },
+        {
+          "id": "C",
+          "text": "₹60,400 (retained outside the matrix)"
+        },
+        {
+          "id": "D",
+          "text": "₹61,300 (Level 10, Cell 4)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under FR 22(I)(a)(1) read with Rule 13(i) of the CCS (Revised Pay) Rules, 2016: Step 1 — grant one notional increment by moving one cell down in the existing Level 8 (Cell 8 ₹58,600 → Cell 9 ₹60,400). Step 2 — locate ₹60,400 in Level 10. Since ₹60,400 does not exist between Cell 3 (₹59,500) and Cell 4 (₹61,300), place him at the next higher cell: Level 10, Cell 4 = ₹61,300.",
+      "wrongOptionsNote": "Option (A) omits the promotional increment. Option (B) picks the next LOWER cell (₹59,500) instead of higher. Option (C) ignores the rule requiring placement strictly in a valid cell of the promoted Level.",
+      "sourceCitation": "FR 22(I)(a)(1); CCS (RP) Rules 2016 Rule 13(i)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 22",
+        "pay-fixation",
+        "7th-CPC",
+        "calculation"
+      ],
+      "highYield": true,
+      "revisionTip": "Option 1: Move 1 cell down in OLD level → equal or NEXT HIGHER cell in NEW level."
+    },
+    {
+      "id": "frsr-32",
+      "number": 32,
+      "category": "management-finance",
+      "subtopic": "FR 22(I)(a)(1): Promotion Fixation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "An officer drawing ₹55,200 (Level 8, Cell 6; Date of Next Increment = 1 July 2026) is promoted to Level 10 on 1 April 2026 and exercises Option 2 (re-fixation from DNI) within one month. Given Level 8 Cells 7/8 = ₹56,900 / ₹58,600 and Level 10 Cells 1/2/3 = ₹56,100 / ₹57,800 / ₹59,500, what will be his (a) interim pay from 1 April 2026 and (b) final pay from 1 July 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(a) ₹56,100; (b) ₹57,800"
+        },
+        {
+          "id": "B",
+          "text": "(a) ₹56,100; (b) ₹59,500"
+        },
+        {
+          "id": "C",
+          "text": "(a) ₹57,800; (b) ₹59,500"
+        },
+        {
+          "id": "D",
+          "text": "(a) ₹55,200; (b) ₹57,800"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under FR 22(I)(a)(1) and DoPT OM dated 27.07.2017 (Option 2): From 1 April to 30 June 2026 (interim), place existing pay ₹55,200 at the equal or next higher cell in Level 10 → Cell 1 = ₹56,100 (no promotional increment yet). On DNI (1 July 2026), grant TWO increments in the old Level 8 (annual + promotional): Cell 6 (₹55,200) → Cell 7 (₹56,900) → Cell 8 (₹58,600). Locate ₹58,600 in Level 10 → since ₹57,800 < ₹58,600 < ₹59,500, fix at Level 10, Cell 3 = ₹59,500.",
+      "wrongOptionsNote": "Option (A) grants only one increment on DNI. Option (C) wrongly adds an increment during the interim period. Option (D) pays a figure below Level 10 Cell 1 minimum (₹56,100).",
+      "sourceCitation": "FR 22(I)(a)(1); DoPT OM No. 13/02/2017-Estt.(Pay-I) dt. 27.07.2017",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 22",
+        "Option-2",
+        "DNI",
+        "calculation"
+      ],
+      "highYield": true,
+      "revisionTip": "Option 2: Interim = equal/next higher cell (no +1). On DNI = +2 cells in OLD level → map to NEW level."
+    },
+    {
+      "id": "frsr-33",
+      "number": 33,
+      "category": "management-finance",
+      "subtopic": "FR 22(I)(a)(1): Promotion Option",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under FR 22(I)(a)(1) (as adapted for the 7th CPC), within what period must a promoted employee exercise the option to have his pay fixed either from the date of promotion or from the date of his next increment in the lower post?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 days from the date of promotion"
+        },
+        {
+          "id": "B",
+          "text": "Six months from the date of promotion"
+        },
+        {
+          "id": "C",
+          "text": "Three months from the date of promotion"
+        },
+        {
+          "id": "D",
+          "text": "One month from the date of promotion"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The employee must exercise the pay-fixation option in writing within ONE month from the date of promotion (or financial upgradation). Once exercised, the option is final.",
+      "wrongOptionsNote": "15 days is too short; 3 months is the notice period for voluntary/compulsory retirement (FR 56(j)/(k)); 6 months is the qualifying service period for increment and the advance review window under FR 56(j).",
+      "sourceCitation": "FR 22(I)(a)(1); DoPT OM dt. 27.07.2017",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 22",
+        "option",
+        "one-month"
+      ],
+      "highYield": true,
+      "revisionTip": "Promotion option window = 1 month (final once exercised)."
+    },
+    {
+      "id": "frsr-34",
+      "number": 34,
+      "category": "management-finance",
+      "subtopic": "FR 22(I)(a)(1): Promotion Option",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Which of the following appointments are NOT eligible for exercising the pay-fixation option under FR 22(I)(a)(1) / DoPT OM dated 27.07.2017?\n1. Direct recruitment to a higher post.\n2. Ad-hoc promotion.\n3. Appointment on deputation to an ex-cadre post.\n4. Regular promotion to a post carrying higher duties and responsibilities.\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 3 and 4 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "DoPT OM dated 27.07.2017 clarifies that the pay-fixation option under FR 22(I)(a)(1) is available on regular promotion/MACP carrying higher duties and responsibilities, and is NOT admissible for ad-hoc promotions, direct recruitment, or deputation to ex-cadre posts.",
+      "wrongOptionsNote": "Statement 4 is the primary eligible category, so any option containing 4 is wrong.",
+      "sourceCitation": "FR 22(I)(a)(1); DoPT OM dt. 27.07.2017",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 22",
+        "exclusions",
+        "deputation",
+        "ad-hoc"
+      ],
+      "highYield": false,
+      "revisionTip": "No FR 22 option for: Direct recruitment, Ad-hoc promotion, Ex-cadre deputation."
+    },
+    {
+      "id": "frsr-35",
+      "number": 35,
+      "category": "management-finance",
+      "subtopic": "FR 22(I)(a)(1): Promotion Fixation",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A TGT drawing ₹58,600 (Level 7, Cell 10) is promoted as PGT (Level 8) with effect from the date of promotion. Given Level 7 Cell 11 = ₹60,400 and Level 8 Cell 9 = ₹60,400 (Cell 10 = ₹62,200), what will be his fixed basic pay in Level 8 under FR 22(I)(a)(1)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹58,600 (Level 8, Cell 8)"
+        },
+        {
+          "id": "B",
+          "text": "₹60,400 (Level 8, Cell 9)"
+        },
+        {
+          "id": "C",
+          "text": "₹62,200 (Level 8, Cell 10)"
+        },
+        {
+          "id": "D",
+          "text": "₹64,100 (Level 8, Cell 11)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Moving one cell down in Level 7 gives Cell 11 = ₹60,400. Searching Level 8 shows an exact match at Cell 9 = ₹60,400. Because an identical cell exists, Rule 13(i) fixes the pay at ₹60,400 itself — NOT the next higher cell ₹62,200.",
+      "wrongOptionsNote": "Option (C) wrongly jumps to the next higher cell even when an exact match exists. Option (A) omits the promotional increment. Option (D) adds two increments without opting for DNI.",
+      "sourceCitation": "FR 22(I)(a)(1); CCS (RP) Rules 2016 Rule 13(i)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 22",
+        "exact-cell",
+        "TGT-PGT",
+        "calculation"
+      ],
+      "highYield": true,
+      "revisionTip": "Use next higher cell ONLY when no exact cell exists in the promoted Level."
+    },
+    {
+      "id": "frsr-36",
+      "number": 36,
+      "category": "office-procedure",
+      "subtopic": "FR 24: Withholding of Increment",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under FR 24, an annual increment is drawn as a matter of course unless withheld. When ordering the withholding of an increment (a minor penalty under CCS (CCA) Rule 11(iv)), the order MUST explicitly state:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only the employee's name and current Pay Level"
+        },
+        {
+          "id": "B",
+          "text": "Whether the employee is barred from Voluntary Retirement"
+        },
+        {
+          "id": "C",
+          "text": "Whether the employee loses his lien on the post"
+        },
+        {
+          "id": "D",
+          "text": "The period for which it is withheld and whether it will have the effect of postponing future increments"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "FR 24 mandates that an authority ordering withholding of an increment must state (1) the period for which it is withheld, and (2) whether the withholding shall have the effect of postponing future increments (cumulative vs. non-cumulative effect). Withholding of increments is a minor penalty under CCS (CCA) Rule 11(iv).",
+      "wrongOptionsNote": "Withholding of an increment does not remove lien or bar VRS; omitting the cumulative/non-cumulative effect renders the FR 24 penalty order defective.",
+      "sourceCitation": "Fundamental Rule 24; CCS (CCA) Rule 11(iv)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 24",
+        "increment",
+        "minor-penalty"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 24 order = MUST specify (i) period + (ii) whether future increments postponed."
+    },
+    {
+      "id": "frsr-37",
+      "number": 37,
+      "category": "management-finance",
+      "subtopic": "FR 26: Counting for Increment",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which of the following types of leave does NOT ordinarily count for annual increment under FR 26(b)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Extraordinary Leave taken otherwise than on medical certificate"
+        },
+        {
+          "id": "B",
+          "text": "Half Pay Leave"
+        },
+        {
+          "id": "C",
+          "text": "Commuted Leave"
+        },
+        {
+          "id": "D",
+          "text": "Earned Leave"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under FR 26(b), all leave counts for increments in the time-scale EXCEPT Extraordinary Leave (EOL) taken otherwise than on medical certificate (unless the President directs otherwise for causes beyond the employee's control or higher scientific/technical studies).",
+      "wrongOptionsNote": "Earned Leave, Half Pay Leave, and Commuted Leave all carry leave salary and count fully for annual increments under FR 26(b).",
+      "sourceCitation": "Fundamental Rule 26(b)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 26(b)",
+        "EOL",
+        "increment"
+      ],
+      "highYield": true,
+      "revisionTip": "Every leave counts for increment EXCEPT EOL without medical certificate."
+    },
+    {
+      "id": "frsr-38",
+      "number": 38,
+      "category": "management-finance",
+      "subtopic": "FR 26: Counting for Increment",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under FR 26, which of the following periods count toward earning an increment in a time-scale?\n1. All duty in a post on that time-scale.\n2. Joining time availed on transfer.\n3. Service on Foreign Service (subject to requisite contributions).\n4. Extraordinary Leave taken on a medical certificate.\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "FR 26 counts (1) all duty in a time-scale post (clause (a)), (2) joining time (treated as duty/FR 26(e)), (3) foreign service where contributions are paid, and (4) EOL taken on a medical certificate (proviso to clause (b)).",
+      "wrongOptionsNote": "Excluding any of these four items contradicts FR 26's explicit counting rules.",
+      "sourceCitation": "Fundamental Rule 26",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 26",
+        "foreign-service",
+        "joining-time",
+        "EOL-MC"
+      ],
+      "highYield": true,
+      "revisionTip": "Duty + JT + Foreign Service + Leave (incl. EOL with MC) ALL count for increment."
+    },
+    {
+      "id": "frsr-39",
+      "number": 39,
+      "category": "office-procedure",
+      "subtopic": "FR 28, 29, 29-A & 31-A",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under FR 28, when a Government servant is transferred as a measure of penalty from a higher grade or post to a lower grade or post, the competent authority may allow him to draw any pay:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Not exceeding the maximum of the lower grade or post (and not more than normal FR 22 rules would give)"
+        },
+        {
+          "id": "B",
+          "text": "Fixed solely at the first cell of the lower grade with no discretion"
+        },
+        {
+          "id": "C",
+          "text": "Equal to his last drawn pay protected as personal pay"
+        },
+        {
+          "id": "D",
+          "text": "Not exceeding the minimum of the higher post"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 28 empowers the penalising authority to allow pay up to the maximum of the lower grade or post to which the employee is reduced/transferred, provided it does not exceed what would be admissible under normal pay-fixation principles (FR 22/26).",
+      "wrongOptionsNote": "FR 28 neither mandates fixing rigidly at Cell 1 nor allows protection above the lower post's maximum.",
+      "sourceCitation": "Fundamental Rule 28",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 28",
+        "penal-transfer",
+        "lower-grade"
+      ],
+      "highYield": false,
+      "revisionTip": "FR 28: Penal transfer to lower post → authority may allow up to lower grade's max."
+    },
+    {
+      "id": "frsr-40",
+      "number": 40,
+      "category": "office-procedure",
+      "subtopic": "FR 28, 29, 29-A & 31-A",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Under FR 29(2), when an authority orders a penalty of reduction to a lower service, grade, or post, the order must state:\n1. The period for which the reduction is to be effective.\n2. Whether, on restoration, the period of reduction shall operate to postpone future increments.\n3. Whether the period of reduction shall affect seniority on restoration to the higher post.\nWhich of the items listed above are required to be stated in the order?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "FR 29 distinguishes reduction to a lower stage (must state period + whether future increments are postponed) from reduction to a lower service/grade/post (must state all three: period, postponement of increments, AND whether seniority is regained/affected on restoration).",
+      "wrongOptionsNote": "Omitting item 3 confuses reduction to a lower grade/post (FR 29(2)) with reduction to a lower stage within the same time-scale (FR 29(1)).",
+      "sourceCitation": "Fundamental Rule 29",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 29",
+        "reduction-in-rank",
+        "seniority"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 29 lower post order = 3 items: Period + Increments + Seniority."
+    },
+    {
+      "id": "frsr-41",
+      "number": 41,
+      "category": "office-procedure",
+      "subtopic": "FR 28, 29, 29-A & 31-A",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (Fundamental Rule) with List-II (Provision):\nList-I:\n1. FR 24\n2. FR 28\n3. FR 29-A\n4. FR 31-A\nList-II:\n(i) Pay regulation when a penalty is set aside or modified on appeal or review\n(ii) Erroneous promotion/appointment pay regulation as per President's orders\n(iii) Increment drawn as a matter of course unless withheld\n(iv) Penal transfer from higher to lower grade/post\nSelect the correct code:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(iii), 2-(iv), 3-(i), 4-(ii)"
+        },
+        {
+          "id": "B",
+          "text": "1-(iii), 2-(i), 3-(iv), 4-(ii)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iv), 2-(iii), 3-(ii), 4-(i)"
+        },
+        {
+          "id": "D",
+          "text": "1-(i), 2-(iv), 3-(iii), 4-(ii)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 24 governs ordinary grant/withholding of increments. FR 28 governs pay on penal transfer to a lower grade/post. FR 29-A governs regulating pay as if the penalty was never imposed (paying the difference) when a penalty is set aside/modified on appeal or review. FR 31-A deals with regulating pay on erroneous promotions/appointments in accordance with President's orders.",
+      "wrongOptionsNote": "Options (B), (C), and (D) swap FR 28, FR 29-A, and FR 31-A — keep 29-A linked to 'appeal/review' and 31-A to 'erroneous promotion'.",
+      "sourceCitation": "FR 24, 28, 29-A, and 31-A",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 29-A",
+        "FR 31-A",
+        "FR 28",
+        "match"
+      ],
+      "highYield": false,
+      "revisionTip": "29-A = penalty cancelled on appeal; 31-A = erroneous promotion."
+    },
+    {
+      "id": "frsr-42",
+      "number": 42,
+      "category": "management-finance",
+      "subtopic": "FR 49: Combination of Appointments",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Under FR 49 (Combination of Appointments), match the charge arrangement in List-I with the admissible pay in List-II:\nList-I:\n1. Full charge of a higher post in the same office and same cadre/line of promotion\n2. Dual full charge of two posts in identical scales in the same office and cadre\n3. Formal full charge of a post in a different office/cadre for 2 months\n4. Current charge (routine duties only) of another post for 8 months\nList-II:\n(i) No additional pay, irrespective of duration\n(ii) Pay of the higher post + 10% of presumptive pay of the additional post\n(iii) Pay of the higher post as if officiating (nothing extra for a lower post)\n(iv) No additional pay for any duration (special pay of added post, if any, admissible)\nSelect the correct code:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(iv), 2-(iii), 3-(i), 4-(ii)"
+        },
+        {
+          "id": "B",
+          "text": "1-(ii), 2-(iv), 3-(iii), 4-(i)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iii), 2-(i), 3-(ii), 4-(iv)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iii), 2-(iv), 3-(ii), 4-(i)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "FR 49(i): higher post same office/cadre = pay of higher post (as if officiating). FR 49(ii): identical scale same office/cadre = no extra pay (special pay of added post allowed). FR 49(iii): different office/cadre >45 days up to 3 months = pay of higher post + 10% of presumptive pay of additional post (beyond 3 months needs DoPT concurrence). FR 49(v): current/routine charge = nil, irrespective of duration.",
+      "wrongOptionsNote": "Options (B), (C), and (A) confuse same-cadre charge with different-cadre charge (10% formula) or wrongly allow extra pay for current duties.",
+      "sourceCitation": "Fundamental Rule 49(i)–(v)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 49",
+        "dual-charge",
+        "current-charge",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "10% applies ONLY to: formal full charge + different office/cadre + >45 days."
+    },
+    {
+      "id": "frsr-43",
+      "number": 43,
+      "category": "management-finance",
+      "subtopic": "FR 49: Combination of Appointments",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Principal drawing ₹83,600 (Level 12, Cell 3) is formally appointed to hold full additional charge of a post in a different office/cadre whose presumptive pay is ₹78,800 (Level 12, Cell 1) for 60 days. Under FR 49(iii) and (iv), what total monthly pay (excluding allowances) is admissible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹83,600 (no extra pay because duration is under 3 months)"
+        },
+        {
+          "id": "B",
+          "text": "₹91,480 (₹83,600 + 10% of ₹78,800)"
+        },
+        {
+          "id": "C",
+          "text": "₹91,960 (₹83,600 + 10% of ₹83,600)"
+        },
+        {
+          "id": "D",
+          "text": "₹87,540 (₹83,600 + 5% of ₹78,800)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Because 60 days exceeds 45 days and does not exceed 3 months, the officer qualifies under FR 49(iii) without needing DoPT concurrence. Additional pay = 10% of the presumptive pay of the ADDITIONAL post = 10% of ₹78,800 = ₹7,880. Total = ₹83,600 + ₹7,880 = ₹91,480 (well below the ₹2,25,000 cap under FR 49(iv)).",
+      "wrongOptionsNote": "Option (A) confuses the 45-day minimum threshold with 3 months. Option (C) takes 10% of the officer's own higher pay (₹83,600) instead of the additional post's presumptive pay. Option (D) wrongly uses 5%.",
+      "sourceCitation": "Fundamental Rule 49(iii)–(iv)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 49(iii)",
+        "calculation",
+        "additional-charge",
+        "10%"
+      ],
+      "highYield": true,
+      "revisionTip": "10% of presumptive pay of the ADDED post (>45 days to 3 months; >3 months → DoPT)."
+    },
+    {
+      "id": "frsr-44",
+      "number": 44,
+      "category": "management-finance",
+      "subtopic": "FR 49: Combination of Appointments",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements on FR 49(iii)–(v):\n1. No additional pay is admissible under FR 49(iii) if the full additional charge lasts for 45 days or less.\n2. Continuation of 10% additional pay beyond 3 months requires the concurrence of the DoPT.\n3. Under FR 49(iv), the aggregate of pay and additional pay cannot exceed ₹2,25,000 per month.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three parameters are core FR 49 ceilings: (1) minimum threshold exceeds 45 days; (2) administrative department can sanction up to 3 months, beyond which DoPT concurrence is mandatory; (3) total pay plus additional pay is capped at ₹2,25,000 per month (matching the 7th CPC Apex/Secretary ceiling).",
+      "wrongOptionsNote": "All three statements accurately reflect post-7th CPC FR 49(iii)–(iv) limits; none can be omitted.",
+      "sourceCitation": "Fundamental Rule 49(iii)–(iv); DoPT Guidelines",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 49(iv)",
+        "225000",
+        "45-days",
+        "3-months"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 49 numbers: >45 days | ≤3 months (beyond = DoPT) | 10% | cap ₹2,25,000."
+    },
+    {
+      "id": "frsr-45",
+      "number": 45,
+      "category": "management-finance",
+      "subtopic": "7th CPC Pay Matrix",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "With reference to the 7th Central Pay Commission (7th CPC), consider the following statements:\n1. It was constituted on 28 February 2014 under the Chairmanship of Justice A.K. Mathur.\n2. It submitted its report on 19 November 2015, which was accepted by the Cabinet on 29 June 2016.\n3. The CCS (Revised Pay) Rules, 2016 were notified on 25 July 2016 with retrospective effect from 1 January 2016.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three milestone dates of the 7th CPC are exact: constituted 28 Feb 2014 (Justice A.K. Mathur), report 19 Nov 2015, Cabinet acceptance 29 Jun 2016, notification of CCS (RP) Rules 2016 on 25 Jul 2016, effective date 1 Jan 2016.",
+      "wrongOptionsNote": "None of the statements is incorrect; confusing Justice A.K. Mathur (7th CPC) with Justice B.N. Srikrishna (6th CPC) or Justice Ranjana Prakash Desai (8th CPC) is a common trap.",
+      "sourceCitation": "7th CPC Report; CCS (Revised Pay) Rules, 2016",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "7th-CPC",
+        "AK-Mathur",
+        "timeline"
+      ],
+      "highYield": false,
+      "revisionTip": "7th CPC: 28 Feb 2014 → 19 Nov 2015 → 29 Jun 2016 → notified 25 Jul 2016 (w.e.f. 1 Jan 2016)."
+    },
+    {
+      "id": "frsr-46",
+      "number": 46,
+      "category": "management-finance",
+      "subtopic": "7th CPC Pay Matrix",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under the 7th CPC Pay Matrix (CCS (Revised Pay) Rules, 2016), which combination correctly states the fitment factor, minimum pay (Level 1), and fixed Cabinet Secretary pay (Level 18)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fitment 2.57; Min ₹18,000; Level 18 ₹2,50,000"
+        },
+        {
+          "id": "B",
+          "text": "Fitment 2.62; Min ₹18,000; Level 18 ₹2,25,000"
+        },
+        {
+          "id": "C",
+          "text": "Fitment 2.57; Min ₹21,000; Level 18 ₹2,50,000"
+        },
+        {
+          "id": "D",
+          "text": "Fitment 2.00; Min ₹15,000; Level 18 ₹2,25,000"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The 7th CPC replaced Grade Pay with a 18-level Pay Matrix (Levels 1–18), using a uniform fitment factor of 2.57. Minimum pay at Level 1 Cell 1 is ₹18,000, Level 17 (Apex/Secretary) is ₹2,25,000, and Level 18 (Cabinet Secretary) is fixed at ₹2,50,000, with roughly 3% vertical progression per cell.",
+      "wrongOptionsNote": "₹2,25,000 is Level 17 (and also the FR 49(iv) cap), not Level 18. Fitment 2.62 and minimum ₹21,000 were demand figures, not accepted 7th CPC rates.",
+      "sourceCitation": "CCS (Revised Pay) Rules, 2016 (7th CPC)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "7th-CPC",
+        "fitment-factor",
+        "2.57",
+        "pay-matrix"
+      ],
+      "highYield": true,
+      "revisionTip": "7th CPC core numbers: 2.57 fitment | ₹18,000 min (L1) | ₹2,50,000 max (L18) | 3% step."
+    },
+    {
+      "id": "frsr-47",
+      "number": 47,
+      "category": "management-finance",
+      "subtopic": "7th CPC Pay Matrix",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match the KVS/NVS posts in List-I with their standard 7th CPC Pay Level and entry pay in List-II:\nList-I:\n1. PRT\n2. TGT\n3. PGT\n4. Principal\nList-II:\n(i) Level 12 (₹78,800–₹2,09,200)\n(ii) Level 6 (₹35,400–₹1,12,400)\n(iii) Level 8 (₹47,600–₹1,51,100)\n(iv) Level 7 (₹44,900–₹1,42,400)\nSelect the correct code:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(ii), 2-(iv), 3-(iii), 4-(i)"
+        },
+        {
+          "id": "B",
+          "text": "1-(ii), 2-(iii), 3-(iv), 4-(i)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iv), 2-(ii), 3-(iii), 4-(i)"
+        },
+        {
+          "id": "D",
+          "text": "1-(ii), 2-(iv), 3-(i), 4-(iii)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "In KVS/NVS, PRT is in Level 6 (₹35,400–₹1,12,400; old GP ₹4,200), TGT in Level 7 (₹44,900–₹1,42,400; old GP ₹4,600), PGT in Level 8 (₹47,600–₹1,51,100; old GP ₹4,800), and Principal in Level 12 (₹78,800–₹2,09,200; old GP ₹7,600).",
+      "wrongOptionsNote": "Options (B), (C), and (D) swap Levels 6/7/8 or misplace Principal below Level 12.",
+      "sourceCitation": "7th CPC Pay Matrix (KVS/NVS Cadres)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "KVS",
+        "NVS",
+        "pay-level",
+        "Principal",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "PRT = L6 (35,400) | TGT = L7 (44,900) | PGT = L8 (47,600) | Principal = L12 (78,800)."
+    },
+    {
+      "id": "frsr-48",
+      "number": 48,
+      "category": "management-finance",
+      "subtopic": "Increment Dates: Rule 10",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 10 of the CCS (Revised Pay) Rules, 2016, replacing the single 1 July date of the 6th CPC, the two dates for grant of annual increment are:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 April and 1 October"
+        },
+        {
+          "id": "B",
+          "text": "1 July and 31 December"
+        },
+        {
+          "id": "C",
+          "text": "1 January and 1 April"
+        },
+        {
+          "id": "D",
+          "text": "1 January and 1 July"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 10 of the CCS (Revised Pay) Rules, 2016 introduced two uniform increment dates: 1 January and 1 July. However, an employee still receives only ONE annual increment per year, determined by the date of appointment, promotion, or financial upgradation.",
+      "wrongOptionsNote": "1 April/1 October aligns with the financial year rather than Rule 10; 31 December is a retirement date eligible for notional increment (due 1 Jan), not a regular increment date.",
+      "sourceCitation": "CCS (Revised Pay) Rules, 2016, Rule 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule-10",
+        "increment-dates",
+        "1-Jan",
+        "1-Jul"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 10: Two increment dates (1 Jan / 1 Jul) — still only ONE increment per year."
+    },
+    {
+      "id": "frsr-49",
+      "number": 49,
+      "category": "management-finance",
+      "subtopic": "Increment Dates: Rule 10",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A teacher is promoted to PGT (Level 8) on 15 March 2026 and opts for pay fixation from the date of promotion under Rule 13(i). Under Rule 10 of the CCS (Revised Pay) Rules, 2016 (read with DoE OM dated 28.11.2019), when will his FIRST annual increment in Level 8 accrue?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 July 2026"
+        },
+        {
+          "id": "B",
+          "text": "1 January 2027"
+        },
+        {
+          "id": "C",
+          "text": "15 March 2027"
+        },
+        {
+          "id": "D",
+          "text": "1 July 2027"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Rule 10, an employee appointed, promoted, or granted financial upgradation between 2 January and 1 July (inclusive) earns the next increment on 1 January of the following year (having completed at least 6 months of qualifying service). Promotion on 15 March 2026 falls in that window, so the first increment in Level 8 falls due on 1 January 2027.",
+      "wrongOptionsNote": "On 1 July 2026 the teacher has completed under 4 months (less than 6 months' qualifying service). 15 March 2027 wrongly treats promotion anniversary as DNI. 1 July 2027 delays the increment by an extra 6 months.",
+      "sourceCitation": "CCS (RP) Rules 2016, Rule 10; DoE OM dt. 28.11.2019",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule-10",
+        "6-months",
+        "DNI",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Window rule: 2 Jan–1 Jul → DNI 1 Jan next yr | 2 Jul–1 Jan → DNI 1 Jul next yr."
+    },
+    {
+      "id": "frsr-50",
+      "number": 50,
+      "category": "management-finance",
+      "subtopic": "MACP Scheme",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "With reference to the Modified Assured Career Progression (MACP) Scheme (DoPT OM dated 19.05.2009), consider the following statements:\n1. It provides three financial upgradations counted from direct entry grade on completion of 10, 20, and 30 years of regular service.\n2. Upgradation under MACP is to the immediate next higher Level in the 7th CPC Pay Matrix hierarchy.\n3. The benchmark required for MACP is the same as prescribed for regular promotion (under 7th CPC, 'Very Good' for all levels).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "DoPT OM dated 19.05.2009 introduced MACP replacing ACP (12/24 yrs), granting three financial upgradations after 10, 20, and 30 years of continuous regular service to the immediate next higher Level in the Pay Matrix (with no change in designation), subject to meeting the promotional benchmark ('Very Good' under 7th CPC).",
+      "wrongOptionsNote": "All three statements accurately state MACP rules; 12/24 years belonged to the superseded ACP Scheme of 1999.",
+      "sourceCitation": "DoPT OM No. 35034/3/2008-Estt.(D) dt. 19.05.2009",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "MACP",
+        "10-20-30",
+        "DoPT"
+      ],
+      "highYield": true,
+      "revisionTip": "ACP was 12/24 yrs; MACP (19.05.2009) = 10 / 20 / 30 yrs → next Pay Level."
+    },
+    {
+      "id": "frsr-51",
+      "number": 51,
+      "category": "management-finance",
+      "subtopic": "Dearness Allowance (DA)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Following the Union Cabinet decision of 28 October 2026, what is the revised rate of Dearness Allowance (DA) for Central Government employees with effect from 1 July 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "58%"
+        },
+        {
+          "id": "B",
+          "text": "60%"
+        },
+        {
+          "id": "C",
+          "text": "63%"
+        },
+        {
+          "id": "D",
+          "text": "65%"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "DA rose by 3 percentage points from 60% (effective 1 January 2026) to 63% with effect from 1 July 2026, as approved by the Union Cabinet on 28 October 2026. Previously, DA was 58% with effect from 1 July 2025.",
+      "wrongOptionsNote": "58% was the 1 July 2025 rate; 60% was the 1 January 2026 rate; 65% is an unannounced figure.",
+      "sourceCitation": "Union Cabinet Decision dt. 28 Oct 2026 (PIB)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DA",
+        "63%",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "DA ladder: 58% (Jul 2025) → 60% (Jan 2026) → 63% (Jul 2026)."
+    },
+    {
+      "id": "frsr-52",
+      "number": 52,
+      "category": "management-finance",
+      "subtopic": "Dearness Allowance (DA)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Principal in Level 12, Cell 3 draws Basic Pay of ₹83,600. With DA at 63% (effective 1 July 2026), what is his monthly Dearness Allowance and Basic Pay + DA combined (ignoring HRA/TA)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DA ₹50,160; Total ₹1,33,760"
+        },
+        {
+          "id": "B",
+          "text": "DA ₹52,668; Total ₹1,36,268"
+        },
+        {
+          "id": "C",
+          "text": "DA ₹53,668; Total ₹1,37,268"
+        },
+        {
+          "id": "D",
+          "text": "DA ₹48,488; Total ₹1,32,088"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "63% of ₹83,600 = 0.63 × 83,600 = ₹52,668. Combined Basic Pay + DA = ₹83,600 + ₹52,668 = ₹1,36,268.",
+      "wrongOptionsNote": "Option (A) uses the outdated 60% DA rate (₹50,160). Option (C) adds ₹1,000 erroneously. Option (D) uses the July 2025 rate of 58% (₹48,488).",
+      "sourceCitation": "7th CPC Pay Matrix; DA Order w.e.f. 01.07.2026",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DA",
+        "63%",
+        "calculation",
+        "Principal"
+      ],
+      "highYield": false,
+      "revisionTip": "DA is always revised twice a year (1 Jan & 1 Jul) as a % of Basic Pay."
+    },
+    {
+      "id": "frsr-53",
+      "number": 53,
+      "category": "management-finance",
+      "subtopic": "8th Central Pay Commission",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "The 8th Central Pay Commission was formally constituted vide gazette notification on 3 November 2025 (18 months to submit its report). Match List-I (Role) with List-II (Name):\nList-I:\n1. Chairperson, 8th CPC\n2. Part-Time Member, 8th CPC\n3. Member-Secretary, 8th CPC\n4. Chairperson, 7th CPC (for contrast)\nList-II:\n(i) Pankaj Jain\n(ii) Justice A.K. Mathur\n(iii) Justice (Retd.) Ranjana Prakash Desai\n(iv) Prof. Pulak Ghosh\nSelect the correct code:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(iii), 2-(iv), 3-(i), 4-(ii)"
+        },
+        {
+          "id": "B",
+          "text": "1-(ii), 2-(iv), 3-(i), 4-(iii)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iii), 2-(i), 3-(iv), 4-(ii)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iv), 2-(iii), 3-(i), 4-(ii)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "On 3 November 2025, the Government notified the 8th CPC with Justice (Retd.) Ranjana Prakash Desai as Chairperson, Prof. Pulak Ghosh (IIM Bangalore) as Part-Time Member, and Pankaj Jain as Member-Secretary. Justice A.K. Mathur chaired the 7th CPC.",
+      "wrongOptionsNote": "Options (B), (C), and (D) confuse the 7th and 8th CPC chairs or swap Part-Time Member with Member-Secretary.",
+      "sourceCitation": "8th CPC Gazette Notification dt. 3 Nov 2025",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "8th-CPC",
+        "Ranjana-Desai",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "8th CPC (3 Nov 2025): Desai (Chair), Ghosh (Part-time), Pankaj Jain (Member-Sec)."
+    },
+    {
+      "id": "frsr-54",
+      "number": 54,
+      "category": "management-finance",
+      "subtopic": "FR 53: Subsistence Allowance",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Principal drawing entry Basic Pay of ₹78,800 (Level 12, Cell 1) is placed under suspension while DA stands at 63%. Assuming he submits the mandatory non-employment certificate, what is his total monthly subsistence allowance (inclusive of DA, excluding HRA) during the FIRST three months under FR 53(1)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹39,400"
+        },
+        {
+          "id": "B",
+          "text": "₹96,333"
+        },
+        {
+          "id": "C",
+          "text": "₹89,044"
+        },
+        {
+          "id": "D",
+          "text": "₹64,222"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under FR 53(1)(ii)(a), for the first 3 months, subsistence allowance equals leave salary on half pay = 50% of ₹78,800 = ₹39,400, plus DA calculated on that subsistence allowance: 63% of ₹39,400 = ₹24,822. Total = ₹39,400 + ₹24,822 = ₹64,222.",
+      "wrongOptionsNote": "Option (A) omits DA. Option (C) wrongly computes DA on full pre-suspension pay (₹78,800 × 63% = ₹49,644). Option (B) gives the enhanced 75% rate applicable only after 3 months.",
+      "sourceCitation": "Fundamental Rule 53(1)(ii)(a); DA 63%",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 53",
+        "subsistence-allowance",
+        "calculation",
+        "Principal"
+      ],
+      "highYield": true,
+      "revisionTip": "First 3 months: 50% Basic + DA computed ON that 50% amount."
+    },
+    {
+      "id": "frsr-55",
+      "number": 55,
+      "category": "management-finance",
+      "subtopic": "FR 53: Subsistence Allowance",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "Continuing the case of the suspended Principal (Basic Pay ₹78,800; DA 63%), after 3 months the suspending authority determines that prolongation of the suspension is NOT due to reasons directly attributable to him, and grants the maximum permissible enhancement under FR 53. What is the maximum monthly subsistence allowance (including DA)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹78,800"
+        },
+        {
+          "id": "B",
+          "text": "₹96,333"
+        },
+        {
+          "id": "C",
+          "text": "₹88,650"
+        },
+        {
+          "id": "D",
+          "text": "₹1,28,444"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "After 3 months, under the proviso to FR 53(1)(ii)(a), the allowance may be increased by a suitable amount NOT exceeding 50% of the initial subsistence allowance (50% of ₹39,400 = ₹19,700). Revised base = ₹39,400 + ₹19,700 = ₹59,100 (75% of Basic Pay). DA is recalculated on the revised base: 63% of ₹59,100 = ₹37,233. Total = ₹59,100 + ₹37,233 = ₹96,333.",
+      "wrongOptionsNote": "Option (A) omits DA on the 75% figure. Option (C) is not 75% + 63% DA. Option (D) mistakenly awards 100% of pay plus DA, which exceeds FR 53's ceiling.",
+      "sourceCitation": "Fundamental Rule 53(1)(ii)(a) proviso",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 53",
+        "75%",
+        "calculation",
+        "enhancement"
+      ],
+      "highYield": true,
+      "revisionTip": "After 3 months (not employee's fault): +50% of 50% = 75% Basic + DA on 75%."
+    },
+    {
+      "id": "frsr-56",
+      "number": 56,
+      "category": "management-finance",
+      "subtopic": "FR 53: Subsistence Allowance",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "If instead the prolongation of suspension of the same Principal (Basic Pay ₹78,800; DA 63%) beyond 3 months is directly attributable to his own non-cooperation, what is the MINIMUM monthly subsistence allowance (including DA) to which the authority may reduce it under FR 53 (with reasons recorded in writing)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹32,111"
+        },
+        {
+          "id": "B",
+          "text": "₹19,700"
+        },
+        {
+          "id": "C",
+          "text": "₹44,522"
+        },
+        {
+          "id": "D",
+          "text": "₹0 (complete stoppage)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 53 permits reducing the subsistence allowance by up to 50% of the initial amount (50% of ₹39,400 = ₹19,700), lowering it to 25% of Basic Pay = ₹19,700. DA is recalculated on this reduced allowance: 63% of ₹19,700 = ₹12,411. Minimum total = ₹19,700 + ₹12,411 = ₹32,111.",
+      "wrongOptionsNote": "Option (B) omits DA. Option (C) wrongly computes DA on ₹39,400 rather than ₹19,700. Option (D) violates FR 53 (complete stoppage is allowed only for non-submission of the non-employment certificate, not as a reduction penalty).",
+      "sourceCitation": "Fundamental Rule 53(1)(ii)(a) proviso",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 53",
+        "25%",
+        "calculation",
+        "reduction"
+      ],
+      "highYield": true,
+      "revisionTip": "After 3 months (employee's fault): −50% of 50% = 25% Basic + DA on 25% (reasons in writing)."
+    },
+    {
+      "id": "frsr-57",
+      "number": 57,
+      "category": "management-finance",
+      "subtopic": "FR 53: Allowances During Suspension",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements about allowances admissible to a Central Government employee during suspension under FR 53(1)(ii)(b) and Department of Expenditure instructions:\n1. House Rent Allowance (HRA) is admissible on the basis of the full Basic Pay drawn on the date of suspension, subject to fulfilment of prescribed conditions (and periodic certification beyond 180 days).\n2. Transport Allowance is NOT admissible for any calendar month wholly covered by suspension.\n3. City Compensatory Allowance (CCA) continues to be drawn separately as a 7th CPC allowance during suspension.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under FR 53(1)(ii)(b), compensatory allowances like HRA are calculated on the pay drawn on the date of suspension (not the 50% subsistence base), with a rent/accommodation certificate required beyond 180 days. Transport Allowance is disallowed for full calendar months of suspension since the employee does not attend office. CCA was abolished w.e.f. 1 September 2008 under the 6th CPC and is no longer a Central Government allowance.",
+      "wrongOptionsNote": "Statement 3 is outdated/incorrect because CCA was abolished from 1 September 2008 (many older notes mistakenly still list 'HRA/CCA').",
+      "sourceCitation": "FR 53(1)(ii)(b); DoE Orders on HRA & Transport Allowance",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 53",
+        "HRA",
+        "transport-allowance",
+        "suspension"
+      ],
+      "highYield": true,
+      "revisionTip": "During suspension: HRA = on FULL pay; Transport Allowance = NIL for full month; CCA abolished in 2008."
+    },
+    {
+      "id": "frsr-58",
+      "number": 58,
+      "category": "office-procedure",
+      "subtopic": "FR 53(2): Non-Employment Certificate",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under FR 53(2), NO payment of subsistence allowance shall be made to a suspended Government servant unless he furnishes a certificate that he:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Has surrendered his official identity card and keys"
+        },
+        {
+          "id": "B",
+          "text": "Has waived his right to appeal against the suspension order"
+        },
+        {
+          "id": "C",
+          "text": "Has filed his APAR self-appraisal for the preceding year"
+        },
+        {
+          "id": "D",
+          "text": "Is not engaged in any other employment, business, profession, or vocation"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "FR 53(2) makes furnishing a certificate of non-engagement in any other employment, business, profession, or vocation a strict statutory pre-condition before any subsistence allowance can be disbursed.",
+      "wrongOptionsNote": "Surrendering keys/ID is administrative practice, not the FR 53(2) statutory condition; waiving appeal rights is unconstitutional; APAR is irrelevant to subsistence disbursement.",
+      "sourceCitation": "Fundamental Rule 53(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 53(2)",
+        "certificate",
+        "suspension"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 53(2): Certificate of NO other employment/business FIRST, money second."
+    },
+    {
+      "id": "frsr-59",
+      "number": 59,
+      "category": "office-procedure",
+      "subtopic": "FR 54, 54-A & 54-B: Reinstatement",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the reinstatement rule in List-I with the exact legal situation in List-II:\nList-I:\n1. FR 54\n2. FR 54-A\n3. FR 54-B\n4. FR 55\nList-II:\n(i) Reinstatement after suspension\n(ii) Prohibition on granting leave of any kind during suspension\n(iii) Reinstatement after dismissal, removal, or compulsory retirement on appeal or review\n(iv) Reinstatement after dismissal, removal, or compulsory retirement is set aside by a Court of Law\nSelect the correct code:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(i), 2-(iv), 3-(iii), 4-(ii)"
+        },
+        {
+          "id": "B",
+          "text": "1-(iv), 2-(iii), 3-(i), 4-(ii)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iii), 2-(i), 3-(iv), 4-(ii)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iii), 2-(iv), 3-(i), 4-(ii)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "FR 54 covers reinstatement following appeal/review of dismissal, removal, or compulsory retirement. FR 54-A covers reinstatement where a Court of Law sets aside dismissal, removal, or compulsory retirement. FR 54-B covers reinstatement following suspension. FR 55 prohibits granting leave during suspension.",
+      "wrongOptionsNote": "Options (B), (C), and (A) mix up the three reinstatement rules — always remember 54 = Appeal, 54-A = Court (A for Adjudication/Court), 54-B = Suspension.",
+      "sourceCitation": "Fundamental Rules 54, 54-A, 54-B, and 55",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 54",
+        "FR 54-A",
+        "FR 54-B",
+        "FR 55",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "54 = Appeal/Review | 54-A = Court | 54-B = Suspension | 55 = No leave."
+    },
+    {
+      "id": "frsr-60",
+      "number": 60,
+      "category": "office-procedure",
+      "subtopic": "FR 54-A: Court Reinstatement",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): When a Court sets aside a teacher's dismissal solely for non-compliance with Article 311(2) procedural safeguards without exonerating him on merits (and no further inquiry is proposed), the teacher does not automatically receive full back pay.\nReason (R): Full pay and allowances with the intervening period treated as duty for all purposes are guaranteed under FR 54-A(3) only when the dismissal is set aside on the merits of the case.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 54-A(2) applies where a Court sets aside dismissal/removal/compulsory retirement solely on Article 311(1)/(2) technical grounds without exoneration on merits — the employee receives only such amount (not the whole) as determined after notice, and the period is not duty unless directed. In contrast, FR 54-A(3) mandates full pay/allowances and 'duty for all purposes' when set aside on merits.",
+      "wrongOptionsNote": "Options (B), (C), and (D) fail because FR 54-A(3) precisely explains why procedural-only relief under FR 54-A(2) does not confer automatic full back wages.",
+      "sourceCitation": "Fundamental Rules 54-A(2) and 54-A(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 54-A",
+        "Article-311",
+        "assertion-reason"
+      ],
+      "highYield": true,
+      "revisionTip": "Court win on merits → FR 54-A(3) full pay; Art. 311 technical win → FR 54-A(2) partial."
+    },
+    {
+      "id": "frsr-61",
+      "number": 61,
+      "category": "office-procedure",
+      "subtopic": "FR 54-B: Reinstatement After Suspension",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under FR 54-B(2), if a Government servant who is under suspension dies before the disciplinary or court proceedings instituted against him are concluded, how is the period from suspension to death treated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treated as Extraordinary Leave without pay"
+        },
+        {
+          "id": "B",
+          "text": "Treated as dies-non with no arrears payable"
+        },
+        {
+          "id": "C",
+          "text": "Treated as duty for all purposes, and the family receives full pay and allowances (less subsistence allowance already paid)"
+        },
+        {
+          "id": "D",
+          "text": "Settled at 50% of pay until the inquiry is completed posthumously"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "FR 54-B(2) is a humane statutory safeguard: if a suspended Government servant dies before completion of disciplinary or court proceedings, the entire period from the date of suspension to the date of death MUST be treated as duty for all purposes, and his family is paid full pay and allowances (minus subsistence allowance already received).",
+      "wrongOptionsNote": "Disciplinary proceedings abate on death; they cannot be continued posthumously, nor can the period be treated as dies-non or EOL.",
+      "sourceCitation": "Fundamental Rule 54-B(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 54-B(2)",
+        "death-during-suspension",
+        "duty"
+      ],
+      "highYield": true,
+      "revisionTip": "Death during suspension = Proceedings abate, full pay to family, period = DUTY."
+    },
+    {
+      "id": "frsr-62",
+      "number": 62,
+      "category": "office-procedure",
+      "subtopic": "FR 54-B: Reinstatement After Suspension",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "When an employee under suspension is reinstated and the competent authority concludes that the suspension was NOT wholly unjustified (FR 54-B(5), (7), and (9)), which of the following statements are correct?\n1. Before deciding the reduced quantum of pay and allowances, the authority must serve notice giving the employee up to 60 days to submit a representation.\n2. The period of suspension is NOT treated as duty unless the competent authority directs otherwise for a specified purpose.\n3. On the employee's request, the period may be converted into leave due and admissible.\n4. The amount finally paid can never be less than the subsistence allowance already admissible under FR 53.\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All four rules come straight out of FR 54-B: sub-rule (5) requires notice with a representation period not exceeding 60 days; sub-rule (7) treats the period as non-duty unless directed otherwise and permits conversion into leave due and admissible; sub-rule (9) guarantees the floor cannot drop below FR 53 subsistence and other admissible allowances.",
+      "wrongOptionsNote": "Omitting any one of the four drops a mandatory statutory safeguard protecting natural justice and the minimum floor under FR 54-B.",
+      "sourceCitation": "Fundamental Rules 54-B(5), (7), and (9)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 54-B",
+        "60-days",
+        "leave-conversion",
+        "floor"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 54-B non-exonerated: 60-day notice | Not duty | Leave option | Never < FR 53 SA."
+    },
+    {
+      "id": "frsr-63",
+      "number": 63,
+      "category": "office-procedure",
+      "subtopic": "FR 55: Leave During Suspension",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "A Lab Assistant placed under suspension applies to the Principal for 15 days of Earned Leave to attend a family wedding in another city. Which order must the Principal pass regarding the leave application?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grant Earned Leave because EL is an accrued right"
+        },
+        {
+          "id": "B",
+          "text": "Grant Half Pay Leave only, matching the subsistence allowance rate"
+        },
+        {
+          "id": "C",
+          "text": "Refuse leave altogether, because FR 55 bars granting leave of any kind to a Government servant under suspension"
+        },
+        {
+          "id": "D",
+          "text": "Adjust 15 days against future Casual Leave"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "FR 55 strictly stipulates that leave shall NOT be granted to a Government servant under suspension. Note that the Principal may separately consider granting permission to leave headquarters, if justified, but cannot sanction any kind of leave (EL, HPL, EOL, or CL).",
+      "wrongOptionsNote": "Neither Earned Leave, Half Pay Leave, nor Casual Leave can be sanctioned while a suspension order operates.",
+      "sourceCitation": "Fundamental Rule 55",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 55",
+        "no-leave",
+        "suspension",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 55 = ZERO leave of any kind while under suspension."
+    },
+    {
+      "id": "frsr-64",
+      "number": 64,
+      "category": "office-procedure",
+      "subtopic": "CCS (CCA) Rule 10 Link: Suspension Timings",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under CCS (CCA) Rule 10 read alongside FR 53–54-B, what is the correct trio of statutory timings for (i) custody triggering deemed suspension, (ii) mandatory initial review of suspension, and (iii) maximum single extension of suspension?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) 24 hours; (ii) 60 days; (iii) 90 days"
+        },
+        {
+          "id": "B",
+          "text": "(i) 72 hours; (ii) 90 days; (iii) 120 days"
+        },
+        {
+          "id": "C",
+          "text": "(i) 48 hours; (ii) 90 days; (iii) 180 days"
+        },
+        {
+          "id": "D",
+          "text": "(i) 48 hours; (ii) 180 days; (iii) 365 days"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under CCS (CCA) Rule 10(2), detention in custody for a period exceeding 48 hours triggers deemed suspension. Under Rule 10(6)–(7), suspension must be reviewed before the expiry of 90 days (otherwise it becomes invalid/lapses), and any single extension approved by the Review Committee cannot exceed 180 days at a time.",
+      "wrongOptionsNote": "24 hours confuses criminal arrest production limits (Art. 22(2)); 60 days confuses the FR 54-B(5) representation notice; 120/365 days are fabricated.",
+      "sourceCitation": "CCS (CCA) Rules 1965, Rules 10(2), 10(6), 10(7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "CCA-Rule-10",
+        "48h-90d-180d",
+        "suspension"
+      ],
+      "highYield": true,
+      "revisionTip": "Suspension clock: 48 hrs (deemed) → 90 days (review) → 180 days (max extension)."
+    },
+    {
+      "id": "frsr-65",
+      "number": 65,
+      "category": "office-procedure",
+      "subtopic": "FR 56(a): Superannuation",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "A PGT whose date of birth recorded in the Service Book is 1 July 1967 retires on superannuation at age 60 under FR 56(a). What is the exact date and time of his retirement?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Forenoon of 1 July 2027"
+        },
+        {
+          "id": "B",
+          "text": "Afternoon of 30 June 2027"
+        },
+        {
+          "id": "C",
+          "text": "Afternoon of 31 July 2027"
+        },
+        {
+          "id": "D",
+          "text": "Afternoon of 30 September 2027"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under the proviso to FR 56(a), a Government servant whose date of birth is the 1st day of a month retires from service on the afternoon of the last day of the PRECEDING month upon attaining the age of 60. Born 1 July 1967 → retires on the afternoon of 30 June 2027 (and consequently qualifies for the notional increment due 1 July 2027 for pension only).",
+      "wrongOptionsNote": "Afternoon of 31 July 2027 applies to employees born on 2 July to 31 July 1967, not 1 July. Option (A) ignores the afternoon retirement rule. Option (D) has no statutory basis.",
+      "sourceCitation": "Fundamental Rule 56(a) proviso",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 56(a)",
+        "born-on-1st",
+        "superannuation",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Born on 1st of month → retire afternoon of last day of PREVIOUS month."
+    },
+    {
+      "id": "frsr-66",
+      "number": 66,
+      "category": "office-procedure",
+      "subtopic": "FR 56(a): Superannuation",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "A teacher in a Central Government school was born on 15 August 1966. Under FR 56(a), when does the teacher retire on superannuation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Afternoon of 31 July 2026"
+        },
+        {
+          "id": "B",
+          "text": "Afternoon of 15 August 2026"
+        },
+        {
+          "id": "C",
+          "text": "Afternoon of 31 August 2026"
+        },
+        {
+          "id": "D",
+          "text": "Forenoon of 1 September 2026"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under FR 56(a), because the teacher's birthday is NOT the 1st of the month, retirement takes place on the afternoon of the last day of the month in which age 60 is attained — i.e., the afternoon of 31 August 2026. Retirement age for all KVS/NVS staff, including teaching staff, is 60 years.",
+      "wrongOptionsNote": "31 July 2026 applies only if born on 1 August 1966. Mid-month retirement on the exact birthday (15 August) is contrary to FR 56(a). Forenoon of 1 September improperly adds a day.",
+      "sourceCitation": "Fundamental Rule 56(a)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 56(a)",
+        "superannuation",
+        "scenario"
+      ],
+      "highYield": false,
+      "revisionTip": "Born 2nd–31st → retire afternoon of last day of the SAME month."
+    },
+    {
+      "id": "frsr-67",
+      "number": 67,
+      "category": "office-procedure",
+      "subtopic": "FR 56(d): Extension Exceptions",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "FR 56(d) bars extension in service beyond age 60, subject to narrow public-interest exceptions. Match List-I (Category) with List-II (Maximum Extension / Age Limit):\nList-I:\n1. Staff engaged in budget work or full-time member of a committee to be wound up shortly\n2. Specialist in medical or scientific fields\n3. Eminent scientist of international stature\n4. General Central Government staff (including KVS/NVS teachers)\nList-II:\n(i) Up to 64 years of age\n(ii) Up to 60 years (no routine extension)\n(iii) Not exceeding 3 months beyond 60\n(iv) Up to 62 years of age\nSelect the correct code:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(iii), 2-(iv), 3-(i), 4-(ii)"
+        },
+        {
+          "id": "B",
+          "text": "1-(iv), 2-(iii), 3-(i), 4-(ii)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iii), 2-(i), 3-(iv), 4-(ii)"
+        },
+        {
+          "id": "D",
+          "text": "1-(ii), 2-(iv), 3-(iii), 4-(i)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under FR 56(d): no extension beyond 60 ordinarily, except (a) budget work / winding-up committee: up to 3 months; (b) medical/scientific specialists: up to age 62; and (c) eminent scientists of international stature: up to age 64 (retention of KVS/NVS teachers till session-end depends on specific KVS/NVS Education Code/notification provisions).",
+      "wrongOptionsNote": "Options (B), (C), and (D) swap the 3-month, 62-year, and 64-year ceilings.",
+      "sourceCitation": "Fundamental Rule 56(d)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 56(d)",
+        "extension",
+        "62",
+        "64",
+        "match"
+      ],
+      "highYield": false,
+      "revisionTip": "FR 56(d) exceptions: Budget/winding-up ≤3 mo | Medical/Sci 62 | Eminent scientist 64."
+    },
+    {
+      "id": "frsr-68",
+      "number": 68,
+      "category": "office-procedure",
+      "subtopic": "FR 56(j): Public-Interest Retirement",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under FR 56(j), the appropriate authority may retire a Group 'C' employee in the public interest (by giving 3 months' notice in writing or 3 months' pay and allowances in lieu) after the employee has attained the age of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "45 years"
+        },
+        {
+          "id": "B",
+          "text": "50 years"
+        },
+        {
+          "id": "C",
+          "text": "55 years"
+        },
+        {
+          "id": "D",
+          "text": "58 years"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under FR 56(j): the 50-year threshold applies ONLY to Group 'A' and Group 'B' employees who entered Government service BEFORE attaining the age of 35. In ALL other cases — including Group 'C' staff, and Group 'A'/'B' staff who entered service at age 35 or above — the threshold is 55 years.",
+      "wrongOptionsNote": "50 years is a classic trap because it applies only to Group A/B entrants before age 35. 45 and 58 years are not FR 56(j) thresholds.",
+      "sourceCitation": "Fundamental Rule 56(j)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 56(j)",
+        "55-years",
+        "Group-C",
+        "compulsory-retirement"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 56(j): Gp A/B joined <35 → age 50 | All others (incl. Gp C) → age 55."
+    },
+    {
+      "id": "frsr-69",
+      "number": 69,
+      "category": "office-procedure",
+      "subtopic": "FR 56(j) vs FR 56(k)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements comparing FR 56(j) and FR 56(k):\n1. FR 56(j) confers a right on the Government (appropriate authority) to retire an employee in public interest, whereas FR 56(k) grants a right to the employee to retire voluntarily.\n2. Both clauses involve 3 months' written notice (under FR 56(j), 3 months' pay and allowances may be paid in lieu of notice).\n3. Under FR 56(k), the appropriate authority may withhold permission to retire voluntarily if the employee is under suspension, charge-sheeted, or facing grave judicial proceedings.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "FR 56(j) is the Government's absolute (but bona fide) right in public interest, whereas FR 56(k) is the employee's voluntary exit option using the same 50/55 age triggers and 3 months' notice. The authority can withhold FR 56(k) permission when suspension, a charge-sheet, or grave judicial proceedings are pending.",
+      "wrongOptionsNote": "Every option omitting one of the three misses an essential distinction or proviso between FR 56(j) and 56(k).",
+      "sourceCitation": "Fundamental Rules 56(j) and 56(k)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 56(j)",
+        "FR 56(k)",
+        "VRS",
+        "notice"
+      ],
+      "highYield": true,
+      "revisionTip": "j = Govt's right (notice or pay in lieu); k = Employee's choice (blocked by suspension/charge-sheet)."
+    },
+    {
+      "id": "frsr-70",
+      "number": 70,
+      "category": "office-procedure",
+      "subtopic": "FR 56(l) & (m)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "FR 56(l) and FR 56(m) — covering retirement by the Government and voluntary retirement by the employee respectively after completing 30 years of service — apply specifically to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "All IAS and Group 'A' officers covered by the Old Pension Scheme"
+        },
+        {
+          "id": "B",
+          "text": "All teaching staff in Central Universities"
+        },
+        {
+          "id": "C",
+          "text": "Probationers who fail departmental confirmation tests"
+        },
+        {
+          "id": "D",
+          "text": "Group 'C' (Class III) Government servants who are NOT governed by any pension rules"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "FR 56(l) empowers the authority (and FR 56(m) empowers the employee) on 3 months' notice (or pay in lieu under (l)) to retire a Group 'C' / Class III employee who is NOT governed by any pension rules after completing 30 years of service.",
+      "wrongOptionsNote": "Pensionable Government servants fall instead under Rules 42 and 43 of the CCS (Pension) Rules, 2021 (formerly Rules 48 and 48-A of the 1972 Rules).",
+      "sourceCitation": "Fundamental Rules 56(l) and 56(m)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 56(l)",
+        "FR 56(m)",
+        "non-pensionable",
+        "30-years"
+      ],
+      "highYield": true,
+      "revisionTip": "l/m = 30 yrs for NON-pensionable Group C; Rules 42/43 = pensionable staff."
+    },
+    {
+      "id": "frsr-71",
+      "number": 71,
+      "category": "office-procedure",
+      "subtopic": "CCS (Pension) Rules, 2021",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under the CCS (Pension) Rules, 2021 (notified 20 December 2021), which rule corresponds to voluntary retirement on completion of 20 years' qualifying service (replacing old Rule 48-A of the 1972 Rules)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 33"
+        },
+        {
+          "id": "B",
+          "text": "Rule 42"
+        },
+        {
+          "id": "C",
+          "text": "Rule 43"
+        },
+        {
+          "id": "D",
+          "text": "Rule 48"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "In Chapter VI of the CCS (Pension) Rules, 2021 (G.S.R. 868(E) dated 20 Dec 2021), Rule 42 governs retirement by the Government on completion of 30 years' qualifying service (old Rule 48), and Rule 43 governs voluntary retirement by the employee on completion of 20 years' qualifying service with 3 months' notice (old Rule 48-A).",
+      "wrongOptionsNote": "Rule 42 is 30-year public-interest retirement (not 20-year VRS). Rule 48 is the superseded 1972 numbering. Rule 33 deals with unrelated pension computation provisions.",
+      "sourceCitation": "CCS (Pension) Rules, 2021, Rules 42 and 43",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Pension-Rules-2021",
+        "Rule-43",
+        "VRS",
+        "20-years"
+      ],
+      "highYield": true,
+      "revisionTip": "Pension Rules 2021: Rule 42 = 30 yrs (Govt); Rule 43 = 20 yrs (Voluntary)."
+    },
+    {
+      "id": "frsr-72",
+      "number": 72,
+      "category": "office-procedure",
+      "subtopic": "FR 56(j): Periodic Review",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "As per the DoPT Standard Operating Procedure (2024) for periodic review of service records under FR 56(j)/(l) and Rule 42 of CCS (Pension) Rules, 2021, how far in advance of an employee attaining age 50/55 or completing 30 years of service should the case be reviewed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 month before"
+        },
+        {
+          "id": "B",
+          "text": "3 months before"
+        },
+        {
+          "id": "C",
+          "text": "6 months before"
+        },
+        {
+          "id": "D",
+          "text": "18 months before"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under DoPT SOP (2024), cases for premature retirement review are examined 6 months prior to the employee reaching the age of 50/55 years or completing 30 years of qualifying service. (The Representation Committee composition for reviewing such representations was also revised on 22.05.2025.)",
+      "wrongOptionsNote": "1 and 3 months are too short for committee scrutiny; 3 months is the post-decision notice period. 18 months exceeds the SOP review window.",
+      "sourceCitation": "DoPT SOP (2024) on FR 56(j)/Rule 42 Review",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 56(j)",
+        "review",
+        "6-months",
+        "DoPT-SOP"
+      ],
+      "highYield": false,
+      "revisionTip": "Review 6 months BEFORE 50/55 yrs or 30 yrs service; notice = 3 months."
+    },
+    {
+      "id": "frsr-73",
+      "number": 73,
+      "category": "office-procedure",
+      "subtopic": "FR 56 Note 6: Date of Birth",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under Note 6 below FR 56, an alteration in a Government servant's recorded Date of Birth may be approved ONLY if:\n1. A request is made within 5 years of entry into Government service.\n2. It is clearly established that a genuine bona fide mistake occurred.\n3. The altered date would not have rendered the employee ineligible to appear at any recruitment/entry examination or enter service.\n4. The request is filed at least 3 months prior to superannuation.\nWhich of the statements given above are the mandatory conditions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Note 6 below FR 56 lays down exactly three conjunctive conditions: (a) request within 5 years of entry into Government service, (b) genuine bona fide mistake established, and (c) the corrected date must not have made him ineligible for the entry exam/appointment. Eve-of-retirement requests (e.g. 3 months before superannuation) are strictly rejected.",
+      "wrongOptionsNote": "Condition 4 falsely substitutes '3 months before retirement' for the strict '5 years from entry' cutoff.",
+      "sourceCitation": "Fundamental Rule 56, Note 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 56",
+        "Note-6",
+        "DOB",
+        "5-years"
+      ],
+      "highYield": true,
+      "revisionTip": "DOB change = within 5 yrs of entry + bona fide mistake + exam eligibility intact."
+    },
+    {
+      "id": "frsr-74",
+      "number": 74,
+      "category": "management-finance",
+      "subtopic": "Notional Increment (Latest)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "As per DoPT OM No. 19/116/2024-Pers.Pol.(Pay)(Pt) dated 20.05.2025 (issued following the Supreme Court's final order dated 20.02.2025), the notional increment granted to a Central Government employee retiring on 30 June or 31 December is reckoned for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pension, gratuity, and commutation of pension"
+        },
+        {
+          "id": "B",
+          "text": "Pension, gratuity, commutation, and leave encashment"
+        },
+        {
+          "id": "C",
+          "text": "Calculating the retired employee's pension only"
+        },
+        {
+          "id": "D",
+          "text": "Pension and family pension for all pre-2006 retirees"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "DoPT OM dated 20.05.2025 expressly restricts the notional increment to calculating the retired employee's PENSION ONLY — NOT gratuity, commutation, or leave encashment. Further, per DoPT ID note dated 29.05.2026 (and Dept. of Posts order dated 08.06.2026), it has not been extended to family pension.",
+      "wrongOptionsNote": "Options (A) and (B) wrongly include gratuity, commutation, or leave encashment. Option (D) wrongly includes both family pension and pre-2006 retirees.",
+      "sourceCitation": "DoPT OM No. 19/116/2024-Pers.Pol.(Pay)(Pt) dt. 20.05.2025",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "notional-increment",
+        "pension-only",
+        "2025-OM"
+      ],
+      "highYield": true,
+      "revisionTip": "Notional increment = PENSION ONLY (NOT gratuity, commutation, leave encashment, or family pension)."
+    },
+    {
+      "id": "frsr-75",
+      "number": 75,
+      "category": "management-finance",
+      "subtopic": "Notional Increment (Latest)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding the notional-increment orders for 30 June / 31 December retirees:\n1. Eligibility covers qualifying retirees who retired on or after 1 January 2006.\n2. For non-litigant retirees, the actual monetary benefit of enhanced pension is payable with effect from 1 May 2023 (no arrears before that date).\n3. The notional increment has been automatically extended to revise family pension under the DoPT ID note dated 29 May 2026.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 match the Supreme Court timeline (11.04.2023 judgment → 06.09.2024 interim order → 14.10.2024 DoPT OM → 18.12.2024 review dismissed → 20.02.2025 final order → 20.05.2025 DoPT OM): eligible retirees from 01.01.2006 onward get monetary benefit w.e.f. 01.05.2023. Statement 3 is FALSE because DoPT clarified on 29.05.2026 that it is NOT extended to family pension.",
+      "wrongOptionsNote": "Any option including Statement 3 reverses the May 2026 DoPT clarification.",
+      "sourceCitation": "SC Order dt. 20.02.2025; DoPT OM dt. 20.05.2025 & ID Note dt. 29.05.2026",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "notional-increment",
+        "01-05-2023",
+        "family-pension"
+      ],
+      "highYield": true,
+      "revisionTip": "Notional incr. dates: Eligible ≥01.01.2006 | Money ≥01.05.2023 | Family pension = NO."
+    },
+    {
+      "id": "frsr-76",
+      "number": 76,
+      "category": "management-finance",
+      "subtopic": "Notional Increment (Latest)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Principal born on 1 January 1967 is drawing Basic Pay of ₹1,09,100 (Level 12, Cell 12; next cell = ₹1,12,400) with regular annual increment due on 1 January 2027. Assuming clean service and retirement on superannuation under FR 56(a), what is his superannuation date and notional pay reckoned ONLY for pension calculation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Retires 31 January 2027 AN; pension reckoned on ₹1,09,100"
+        },
+        {
+          "id": "B",
+          "text": "Retires 31 December 2026 AN; pension reckoned on ₹1,12,400 (gratuity & leave encashment on ₹1,09,100)"
+        },
+        {
+          "id": "C",
+          "text": "Retires 31 December 2026 AN; pension, gratuity, and leave encashment all reckoned on ₹1,12,400"
+        },
+        {
+          "id": "D",
+          "text": "Retires 1 January 2027 FN; pension reckoned on ₹1,12,400"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Born on 1 January 1967, the Principal retires on the afternoon of 31 December 2026 (preceding month's last day under FR 56(a)). Retiring on 31 December (one day before his 1 January increment), he receives the notional increment (to ₹1,12,400) for PENSION calculation only, while gratuity, commutation, and leave encashment remain calculated on actual last-drawn pay ₹1,09,100.",
+      "wrongOptionsNote": "Option (A) misses the 'born on 1st' rule. Option (C) improperly applies the notional increment to gratuity and leave encashment. Option (D) misses the preceding-month afternoon rule.",
+      "sourceCitation": "FR 56(a); DoPT OM dt. 20.05.2025",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "notional-increment",
+        "FR 56(a)",
+        "scenario",
+        "Principal"
+      ],
+      "highYield": true,
+      "revisionTip": "DOB 1 Jan → retires 31 Dec AN → gets 1 Jan notional increment for PENSION ONLY."
+    },
+    {
+      "id": "frsr-77",
+      "number": 77,
+      "category": "management-finance",
+      "subtopic": "Recovery: Rafiq Masih (2014)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "In State of Punjab v. Rafiq Masih (White Washer) (2014; reported (2015) 4 SCC 334), which of the following situations were held to be IMPERMISSIBLE for recovery of excess payment mistakenly made by the employer?\n1. Recovery from Group 'C' and Group 'D' (Class III and IV) employees.\n2. Recovery from retired employees, or employees due to retire within one year of the order.\n3. Recovery where excess payment has been made for a period in excess of five years before the recovery order.\n4. Recovery where an employee was wrongfully required to discharge duties of a higher post and paid accordingly, though rightfully belonging to a lower post.\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All four accurately state the Supreme Court's guidelines in Rafiq Masih (the fifth category bars recovery in any case where a Court concludes it would be iniquitous, harsh, or arbitrary). Note carefully item 4: the employee actually worked on a HIGHER post and was paid the higher post's pay — recovering that excess is barred (do not invert higher/lower!).",
+      "wrongOptionsNote": "None of the four is excluded; note that some study summaries mistakenly invert item 4 to say 'paid a lower post's pay' — always verify against the actual Supreme Court wording.",
+      "sourceCitation": "State of Punjab v. Rafiq Masih, (2015) 4 SCC 334",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rafiq-Masih",
+        "recovery",
+        "excess-payment"
+      ],
+      "highYield": true,
+      "revisionTip": "Rafiq Masih 5 bars: Gp C/D | Retired/≤1 yr | >5 yrs | Worked & paid higher post | Harsh/iniquitous."
+    },
+    {
+      "id": "frsr-78",
+      "number": 78,
+      "category": "management-finance",
+      "subtopic": "Recovery: Rafiq Masih vs CCA Penalty",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Group 'C' clerk deliberately submits a forged increment certificate and draws excess salary for 6 years. Separately, a Storekeeper negligently leaves a laboratory storeroom unlocked, causing ₹40,000 equipment loss to the school. How do Rafiq Masih and CCS (CCA) Rules apply to these two recoveries?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both recoveries are completely barred because both employees are Group 'C'"
+        },
+        {
+          "id": "B",
+          "text": "Both are permissible: Rafiq Masih does NOT bar recovery where excess pay arose from the employee's own fraud/misrepresentation, and recovery of pecuniary loss by negligence is a valid minor penalty under CCS (CCA) Rule 11(iii)"
+        },
+        {
+          "id": "C",
+          "text": "Only the Storekeeper can be recovered from; forged-certificate pay cannot be recovered after 5 years"
+        },
+        {
+          "id": "D",
+          "text": "Neither can be recovered without a Supreme Court order under Article 142"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rafiq Masih protects innocent employees where excess payment occurred due to the employer's mistake — it does NOT shield an employee who obtained overpayment by fraud or misrepresentation. Further, recovering pecuniary loss caused to Government by negligence or breach of orders is a distinct statutory minor penalty under CCS (CCA) Rule 11(iii).",
+      "wrongOptionsNote": "Options (A) and (C) wrongly extend Rafiq Masih's shield to employee fraud or negligence loss penalties. Option (D) invents an Article 142 requirement.",
+      "sourceCitation": "Rafiq Masih (2014); CCS (CCA) Rule 11(iii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rafiq-Masih",
+        "CCA-11(iii)",
+        "fraud",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Employer mistake ≠ Employee fraud; Loss by negligence = CCA Rule 11(iii) minor penalty."
+    },
+    {
+      "id": "frsr-79",
+      "number": 79,
+      "category": "office-procedure",
+      "subtopic": "Landmark Judgments",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "The Supreme Court judgment in Union of India v. Col. J.N. Sinha (1970) established which landmark principle in service law?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non-payment of subsistence allowance vitiates a departmental inquiry"
+        },
+        {
+          "id": "B",
+          "text": "Compulsory retirement under FR 56(j) is NOT a punishment, though the power must be exercised bona fide"
+        },
+        {
+          "id": "C",
+          "text": "Suspension cannot normally continue beyond 3 months without a charge memo"
+        },
+        {
+          "id": "D",
+          "text": "Excess payment cannot be recovered from retired Group C employees"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "In Union of India v. Col. J.N. Sinha (1970), the Supreme Court upheld FR 56(j), ruling that compulsory retirement in public interest does not involve civil consequences or stigma and is NOT a punishment under Article 311, provided the opinion is formed bona fide and not arbitrarily.",
+      "wrongOptionsNote": "Option (A) is Ghanshyam Das Srivastava (1973); Option (C) is Ajay Kumar Choudhary (2015); Option (D) is Rafiq Masih (2014).",
+      "sourceCitation": "Union of India v. Col. J.N. Sinha (1970)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Col-JN-Sinha",
+        "FR 56(j)",
+        "judgment"
+      ],
+      "highYield": true,
+      "revisionTip": "J.N. Sinha (1970) = FR 56(j) is NOT punishment (but must be bona fide)."
+    },
+    {
+      "id": "frsr-80",
+      "number": 80,
+      "category": "office-procedure",
+      "subtopic": "Landmark Judgments",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In Baikuntha Nath Das v. Chief District Medical Officer (1992), the Supreme Court laid down guidelines for compulsory retirement holding that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compulsory retirement can be ordered only after a full Article 311(2) inquiry"
+        },
+        {
+          "id": "B",
+          "text": "Only adverse remarks communicated in the last 12 months may be considered"
+        },
+        {
+          "id": "C",
+          "text": "The Government must form a subjective satisfaction based on the entire service record (and may consider even uncommunicated adverse remarks), as compulsory retirement is not punitive or stigma-driven"
+        },
+        {
+          "id": "D",
+          "text": "Compulsory retirement automatically forfeits full pension"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Baikuntha Nath Das v. CDMO (1992) 2 SCC 299 laid down the famous five principles: compulsory retirement is not a punishment, does not attach stigma, requires no prior hearing on principles of natural justice, rests on bona fide subjective satisfaction over the entire service record (giving greater weight to recent years), and permits considering uncommunicated adverse entries.",
+      "wrongOptionsNote": "Options (A), (B), and (D) directly contradict the Supreme Court's five principles in Baikuntha Nath Das.",
+      "sourceCitation": "Baikuntha Nath Das v. CDMO, (1992) 2 SCC 299",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Baikuntha-Nath-Das",
+        "FR 56(j)",
+        "judgment"
+      ],
+      "highYield": false,
+      "revisionTip": "Baikuntha Nath Das (1992): Entire record, no stigma, even uncommunicated remarks usable."
+    },
+    {
+      "id": "frsr-81",
+      "number": 81,
+      "category": "office-procedure",
+      "subtopic": "Landmark Judgments",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In Ghanshyam Das Srivastava v. State of Madhya Pradesh (1973), the Supreme Court ruled that failure to pay subsistence allowance to a suspended employee during an inquiry:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Is a curable minor irregularity with no effect on the penalty"
+        },
+        {
+          "id": "B",
+          "text": "Vitiates the departmental inquiry if it prevents the employee from effectively defending himself"
+        },
+        {
+          "id": "C",
+          "text": "Allows the employee to claim automatic promotion"
+        },
+        {
+          "id": "D",
+          "text": "Converts suspension into voluntary retirement"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "In Ghanshyam Das Srivastava (1973), the employee could not afford to attend the inquiry at a distant station because subsistence allowance was not paid. The Supreme Court held that non-payment starved him of the means to defend himself, denying reasonable opportunity and vitiating the entire inquiry.",
+      "wrongOptionsNote": "Options (A), (C), and (D) fail to recognise denial of natural justice caused by non-payment of subsistence allowance.",
+      "sourceCitation": "Ghanshyam Das Srivastava v. State of M.P. (1973)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Ghanshyam-Das",
+        "subsistence-allowance",
+        "judgment"
+      ],
+      "highYield": true,
+      "revisionTip": "Ghanshyam Das (1973): No subsistence allowance → vitiated inquiry."
+    },
+    {
+      "id": "frsr-82",
+      "number": 82,
+      "category": "office-procedure",
+      "subtopic": "Landmark Judgments",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which principle regarding simultaneous criminal trial and departmental proceedings was laid down in Capt. M. Paul Anthony v. Bharat Gold Mines Ltd. (1999)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Departmental proceedings MUST always be stayed automatically whenever an FIR is registered"
+        },
+        {
+          "id": "B",
+          "text": "Departmental proceedings and a criminal trial can generally proceed simultaneously, and departmental proceedings may be stayed only in limited cases (e.g., identical facts plus complicated questions of law and fact)"
+        },
+        {
+          "id": "C",
+          "text": "Acquittal in a criminal court permanently prohibits dismissal even if standards of proof differ"
+        },
+        {
+          "id": "D",
+          "text": "A Principal may conduct a criminal trial inside the school premises"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Capt. M. Paul Anthony (1999) held that criminal and departmental proceedings operate in different spheres with different standards of proof and can normally run simultaneously; staying departmental proceedings is warranted only in limited situations where the charge is grave, facts/evidence are identical, and complicated questions of law and fact exist.",
+      "wrongOptionsNote": "Option (A) overstates an automatic stay. Option (C) ignores differing standards of proof. Option (D) is absurd.",
+      "sourceCitation": "Capt. M. Paul Anthony v. Bharat Gold Mines Ltd. (1999)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Paul-Anthony",
+        "criminal-trial",
+        "judgment"
+      ],
+      "highYield": false,
+      "revisionTip": "Paul Anthony (1999): Stay departmental inquiry ONLY in limited grave/complex identical cases."
+    },
+    {
+      "id": "frsr-83",
+      "number": 83,
+      "category": "office-procedure",
+      "subtopic": "Landmark Judgments",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In Ajay Kumar Choudhary v. Union of India (2015), (2015) 7 SCC 291, the Supreme Court held that the currency of a suspension order should NOT extend beyond:",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 days without Cabinet approval"
+        },
+        {
+          "id": "B",
+          "text": "One year, regardless of inquiry progress"
+        },
+        {
+          "id": "C",
+          "text": "Six months, even if a charge-sheet has already been served"
+        },
+        {
+          "id": "D",
+          "text": "Three months (90 days), if within that period the memorandum of charges/charge-sheet is not served on the delinquent officer"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Drawing an analogy to Section 167(2) CrPC, Ajay Kumar Choudhary (2015) held that a suspension order should not continue beyond 3 months without serving a formal memorandum of charges/charge-sheet; even if served within 3 months, a reasoned order is required to extend suspension.",
+      "wrongOptionsNote": "30 days, 6 months, and 1 year misstate the Supreme Court's 3-month charge-memo benchmark.",
+      "sourceCitation": "Ajay Kumar Choudhary v. UoI, (2015) 7 SCC 291",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Ajay-Kumar-Choudhary",
+        "suspension",
+        "3-months"
+      ],
+      "highYield": true,
+      "revisionTip": "Ajay Kumar Choudhary (2015): No charge memo in 3 months → suspension shouldn't continue."
+    },
+    {
+      "id": "frsr-84",
+      "number": 84,
+      "category": "office-procedure",
+      "subtopic": "FR & CCS (CCA) Penalties",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which of the following is classified as a MINOR penalty under CCS (CCA) Rule 11(i)–(iv)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduction to a lower stage in the time-scale of pay (beyond minor clause (iii)(a))"
+        },
+        {
+          "id": "B",
+          "text": "Reduction to a lower time-scale of pay, grade, post, or service"
+        },
+        {
+          "id": "C",
+          "text": "Withholding of increments of pay (linked to FR 24)"
+        },
+        {
+          "id": "D",
+          "text": "Compulsory retirement"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The four core minor penalties under CCS (CCA) Rule 11(i)–(iv) are: (i) censure, (ii) withholding of promotion, (iii) recovery from pay of pecuniary loss caused by negligence/breach of orders, and (iv) withholding of increments of pay (paired with FR 24). (Note: clause (iii)(a) allows narrow non-cumulative reduction by one stage up to 3 years as a minor penalty, whereas reduction in grade/post and compulsory retirement are major penalties.)",
+      "wrongOptionsNote": "Reduction to a lower grade/post (v–vi) and compulsory retirement (vii) are major penalties under Rule 11.",
+      "sourceCitation": "CCS (CCA) Rules 1965, Rule 11; FR 24",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "CCA-Rule-11",
+        "minor-penalty",
+        "FR 24"
+      ],
+      "highYield": true,
+      "revisionTip": "Minor (i–iv): Censure | No promo | Recovery of loss | Withhold increment (FR 24)."
+    },
+    {
+      "id": "frsr-85",
+      "number": 85,
+      "category": "office-procedure",
+      "subtopic": "FR & CCS (CCA) Penalties",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the major penalty under CCS (CCA) Rule 11(v)–(ix) in List-I with the corresponding Fundamental Rule in List-II:\nList-I:\n1. Reduction to a lower stage in the time-scale\n2. Penal transfer to a lower grade or post\n3. Dismissal from service\n4. Penalty cancelled on appeal or review\nList-II:\n(i) FR 52\n(ii) FR 29\n(iii) FR 29-A\n(iv) FR 28\nSelect the correct code:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(ii), 2-(iv), 3-(i), 4-(iii)"
+        },
+        {
+          "id": "B",
+          "text": "1-(iv), 2-(ii), 3-(i), 4-(iii)"
+        },
+        {
+          "id": "C",
+          "text": "1-(ii), 2-(i), 3-(iv), 4-(iii)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iii), 2-(iv), 3-(i), 4-(ii)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 29 regulates reduction to a lower stage/grade/post; FR 28 governs pay cap on penal transfer to a lower post/grade; FR 52 terminates pay and allowances from the date of dismissal/removal; and FR 29-A regulates pay when a penalty is set aside or modified on appeal or review.",
+      "wrongOptionsNote": "Options (B), (C), and (D) scramble FR 28, FR 29, FR 29-A, and FR 52.",
+      "sourceCitation": "FR 28, 29, 29-A, 52; CCS (CCA) Rule 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "CCA-Rule-11",
+        "major-penalty",
+        "FR 52",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 28 = lower post pay | FR 29 = reduction | FR 29-A = appeal cancel | FR 52 = dismissal stops pay."
+    },
+    {
+      "id": "frsr-86",
+      "number": 86,
+      "category": "office-procedure",
+      "subtopic": "FR 52: Dismissal/Removal",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Fundamental Rule 52 (FR 52), the pay and allowances of a Government servant who is dismissed or removed from service cease from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The end of the calendar month in which the order is issued"
+        },
+        {
+          "id": "B",
+          "text": "The date of such dismissal or removal"
+        },
+        {
+          "id": "C",
+          "text": "30 days after the expiry of the appeal period"
+        },
+        {
+          "id": "D",
+          "text": "The date the employee signs the relieving register"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "FR 52 states unambiguously that the pay and allowances of a Government servant who is dismissed or removed from service cease from the date of such dismissal or removal. (If later overturned on appeal/review or by court, FR 54 or FR 54-A governs back-wages.)",
+      "wrongOptionsNote": "Options (A), (C), and (D) delay cessation of pay beyond the statutory date of dismissal/removal.",
+      "sourceCitation": "Fundamental Rule 52",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 52",
+        "dismissal",
+        "removal"
+      ],
+      "highYield": false,
+      "revisionTip": "FR 52: Pay & allowances cease immediately on the date of dismissal/removal."
+    },
+    {
+      "id": "frsr-87",
+      "number": 87,
+      "category": "office-procedure",
+      "subtopic": "Dies-non",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A UDC remains absent for 4 working days without prior sanction or acceptable justification. The Principal marks those 4 days as 'dies-non' (linking FR 17(1) proviso and FR 17-A). Which consequence follows?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No pay or allowances are admissible ('no work, no pay'), and the period does not count as service for increment or other benefits (recorded in the Service Book)"
+        },
+        {
+          "id": "B",
+          "text": "He gets half pay for those 4 days, and they count for annual increment"
+        },
+        {
+          "id": "C",
+          "text": "The 4 days are automatically converted into Earned Leave without checking leave balance"
+        },
+        {
+          "id": "D",
+          "text": "Dies-non amounts to compulsory retirement after 3 days"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Dies-non treats an unauthorised absence as a non-duty day: no work, no pay (FR 17(1) proviso), the period does not count for increment or qualifying benefits, and it must be properly entered and attested in the Service Book (with break-in-service implications under FR 17-A unless condoned).",
+      "wrongOptionsNote": "Dies-non never grants half pay, never automatically deducts EL, and does not itself impose compulsory retirement.",
+      "sourceCitation": "FR 17(1) proviso; FR 17-A; SR 199",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "dies-non",
+        "FR 17(1)",
+        "FR 17-A",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Dies-non = 'a day that does not count' (no pay, no increment, Service Book entry)."
+    },
+    {
+      "id": "frsr-88",
+      "number": 88,
+      "category": "office-procedure",
+      "subtopic": "FR 110: Transfer to Foreign Service",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under FR 110(a), no Government servant may be transferred to foreign service against his will. However, this consent requirement does NOT apply when the transfer is to the service of a body (incorporated or not) that is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Registered as a private limited company abroad"
+        },
+        {
+          "id": "B",
+          "text": "Wholly or substantially owned or controlled by the Government"
+        },
+        {
+          "id": "C",
+          "text": "Any autonomous university receiving a single research grant"
+        },
+        {
+          "id": "D",
+          "text": "Any non-governmental charitable trust"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "FR 110(a) protects employees from compulsory transfer to foreign service against their will — EXCEPT where the receiving body is wholly or substantially owned or controlled by the Government (such as wholly/substantially owned PSUs or Government-controlled corporations).",
+      "wrongOptionsNote": "Private companies, autonomous bodies with mere token grants, and NGOs do not qualify for the FR 110(a) exception.",
+      "sourceCitation": "Fundamental Rule 110(a)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 110",
+        "foreign-service",
+        "consent"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 110: No forced Foreign Service — EXCEPT body wholly/substantially owned/controlled by Govt."
+    },
+    {
+      "id": "frsr-89",
+      "number": 89,
+      "category": "office-procedure",
+      "subtopic": "FR 111: Conditions of Foreign Service",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under FR 111, a transfer to foreign service is NOT admissible unless which of the following conditions are satisfied?\n1. The duties to be performed after the transfer are such as should, for public reasons, be rendered by a Government servant.\n2. At the time of transfer, the Government servant holds a post paid from General Revenues, or holds a lien on a permanent post (or would hold one if not suspended).\n3. The employee has completed at least 20 years of qualifying service.\nWhich of the conditions listed above are required under FR 111?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "FR 111 prescribes two cumulative preconditions: (1) public reasons require the duties to be performed by a Government servant, and (2) the officer holds a post paid from General Revenues or a lien (actual or formerly suspended) on a permanent post. There is no 20-year minimum qualifying service rule in FR 111.",
+      "wrongOptionsNote": "Item 3 confuses foreign service eligibility with voluntary retirement qualifying service (Rule 43 of Pension Rules 2021).",
+      "sourceCitation": "Fundamental Rule 111",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 111",
+        "foreign-service",
+        "conditions"
+      ],
+      "highYield": false,
+      "revisionTip": "FR 111 = (1) Public reasons + (2) Post paid from General Revenues / Lien."
+    },
+    {
+      "id": "frsr-90",
+      "number": 90,
+      "category": "office-procedure",
+      "subtopic": "FR 112: Foreign Service During Leave",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under FR 112, if a Government servant is transferred to foreign service while he is already on leave, he:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ceases from the date of such transfer to be on leave and to draw leave salary"
+        },
+        {
+          "id": "B",
+          "text": "Forfeits all remaining leave salary permanently"
+        },
+        {
+          "id": "C",
+          "text": "Draws both leave salary and foreign service pay concurrently"
+        },
+        {
+          "id": "D",
+          "text": "Must repay all leave salary drawn during the previous 12 months"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 112 prevents double payment and status overlap: when transferred to foreign service while on leave, the officer ceases, from the date of such transfer, to be on leave and ceases to draw leave salary, transitioning cleanly onto foreign service terms.",
+      "wrongOptionsNote": "Double-drawing leave salary and foreign pay violates FR 112; there is no retrospective clawback or permanent forfeiture of future leave.",
+      "sourceCitation": "Fundamental Rule 112",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 112",
+        "foreign-service",
+        "leave"
+      ],
+      "highYield": false,
+      "revisionTip": "FR 112: Transfer to Foreign Service during leave → leave & leave salary STOP from transfer date."
+    },
+    {
+      "id": "frsr-91",
+      "number": 91,
+      "category": "office-procedure",
+      "subtopic": "FR 113 & 114: Cadre & Pay in Foreign Service",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): A Government servant transferred to foreign service continues to be considered for promotion in his parent cadre and retains his cadre position.\nReason (R): Under FR 113, he remains in the cadre(s) in which he held a substantive or officiating post immediately before transfer, and under FR 114 he draws pay from the foreign employer from the date he relinquishes charge of his Government post.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 113 keeps an employee on foreign service inside his parent cadre(s) so he may receive proforma/Next-Below-Rule promotion without losing seniority. FR 114 shifts his pay disbursement to the foreign employer from the date he relinquishes charge of his Government post (with terms including joining time pay and contributions settled beforehand).",
+      "wrongOptionsNote": "Both statements are accurate and FR 113 directly underpins why cadre promotion rights persist during foreign service.",
+      "sourceCitation": "Fundamental Rules 113 and 114",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 113",
+        "FR 114",
+        "foreign-service",
+        "Next-Below-Rule"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 113 = stays in parent cadre (promotion safe); FR 114 = foreign employer pays from relinquishing charge."
+    },
+    {
+      "id": "frsr-92",
+      "number": 92,
+      "category": "office-procedure",
+      "subtopic": "CCS (Joining Time) Rules, 1979",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Under Rule 5 of the CCS (Joining Time) Rules, 1979, match the distance between old and new headquarters (ordinary mode, transfer involving change of residence) with the admissible joining time:\nList-I:\n1. 1,000 km or less\n2. 1,001 km to 2,000 km\n3. More than 2,000 km (rail/ordinary mode)\n4. More than 2,000 km (performed by air)\nList-II:\n(i) 12 days (air travel cap)\n(ii) 10 days\n(iii) 15 days\n(iv) 12 days\nSelect the correct code:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(ii), 2-(iii), 3-(iv), 4-(i)"
+        },
+        {
+          "id": "B",
+          "text": "1-(ii), 2-(iv), 3-(iii), 4-(i)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iv), 2-(ii), 3-(iii), 4-(i)"
+        },
+        {
+          "id": "D",
+          "text": "1-(ii), 2-(iv), 3-(i), 4-(iii)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 5 of the CCS (Joining Time) Rules, 1979 sets three slabs for ordinary mode: ≤1,000 km = 10 days; >1,000 to 2,000 km = 12 days; >2,000 km = 15 days. Crucially, if the journey >2,000 km is performed by air, joining time is capped at 12 days.",
+      "wrongOptionsNote": "Options (A), (C), and (D) scramble the 10/12/15-day distance slabs or fail to apply the 12-day cap on >2,000 km air journeys.",
+      "sourceCitation": "CCS (Joining Time) Rules, 1979, Rule 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "joining-time",
+        "10-12-15",
+        "air-travel",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Joining Time: ≤1,000 km = 10 d | 1,001–2,000 km = 12 d | >2,000 km = 15 d (by air = max 12 d)."
+    },
+    {
+      "id": "frsr-93",
+      "number": 93,
+      "category": "office-procedure",
+      "subtopic": "CCS (Joining Time) Rules, 1979",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A teacher is transferred in public interest from Delhi to a remote KVS station in Ladakh involving a total distance of 1,100 km, including continuous road travel of 350 km (not connected by rail), performed by ordinary mode. Applying Rule 5 slabs (+2 days for >200 km road travel) — without counting any separate extra remote-area bonus — how many days of joining time are admissible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 days"
+        },
+        {
+          "id": "B",
+          "text": "12 days"
+        },
+        {
+          "id": "C",
+          "text": "15 days"
+        },
+        {
+          "id": "D",
+          "text": "18 days"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "For a distance of more than 1,000 km (1,100 km), the normal slab is 12 days. Under Rule 5 of the CCS (Joining Time) Rules, 1979, when transfer necessarily involves continuous travel by road for more than 200 km (places not connected by rail), the joining time is enhanced from 12 days to 15 days (and for ≤1,000 km, from 10 to 12 days). (Note: specified remote areas like North-East/Sikkim/A&N/Lakshadweep/Ladakh also qualify for 2 extra days under separate provisions.)",
+      "wrongOptionsNote": "10 days applies to ≤1,000 km without road excess. 12 days misses the >200 km road enhancement. 18 days exceeds the stated enhancement.",
+      "sourceCitation": "CCS (Joining Time) Rules, 1979, Rule 5(4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "joining-time",
+        "road-travel",
+        "200km",
+        "scenario"
+      ],
+      "highYield": false,
+      "revisionTip": ">200 km continuous road travel: 10→12 days (≤1,000 km) | 12→15 days (>1,000 km)."
+    },
+    {
+      "id": "frsr-94",
+      "number": 94,
+      "category": "office-procedure",
+      "subtopic": "CCS (Joining Time) Rules, 1979",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A PGT transferred in public interest is entitled to 12 days of joining time (Rule 5(4)), but due to urgent school duties joins after availing only 2 days. Before joining, his Earned Leave (EL) balance stands at 291 days. Under Rule 6 of the CCS (Joining Time) Rules, 1979 (read with Rule 26 of CCS (Leave) Rules, 1972), how many days of unavailed joining time are credited to his EL account?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 days (new balance 301 days)"
+        },
+        {
+          "id": "B",
+          "text": "9 days (new balance 300 days)"
+        },
+        {
+          "id": "C",
+          "text": "12 days (full joining time credited)"
+        },
+        {
+          "id": "D",
+          "text": "0 days (unavailed joining time always lapses)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Unavailed joining time = 12 − 2 = 10 days (within the 15-day maximum credit per transfer under Rule 6). However, Earned Leave accumulation is subject to the overall statutory ceiling of 300 days. Because his balance is already 291 days, only 300 − 291 = 9 days can actually be credited!",
+      "wrongOptionsNote": "Option (A) breaks the 300-day EL ceiling. Option (C) forgets to subtract the 2 days availed AND breaks the cap. Option (D) wrongly says unavailed joining time lapses.",
+      "sourceCitation": "CCS (Joining Time) Rules, 1979, Rule 6; CCS (Leave) Rules, 1972, Rule 26",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "joining-time",
+        "unavailed-JT",
+        "EL-300",
+        "calculation"
+      ],
+      "highYield": true,
+      "revisionTip": "Unavailed JT → EL credit (max 15 days/transfer, overall EL cap = 300 days)."
+    },
+    {
+      "id": "frsr-95",
+      "number": 95,
+      "category": "office-procedure",
+      "subtopic": "CCS (Joining Time) Rules, 1979",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under the CCS (Joining Time) Rules, 1979, if a Government servant is transferred from Delhi to Chennai (approx. 2,200 km) and performs the journey by AIR, how many days of joining time are admissible under Rule 5?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 days"
+        },
+        {
+          "id": "B",
+          "text": "12 days"
+        },
+        {
+          "id": "C",
+          "text": "15 days"
+        },
+        {
+          "id": "D",
+          "text": "7 days"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Although >2,000 km ordinarily attracts 15 days of joining time by rail/surface mode, Rule 5 specifically restricts joining time to a maximum of 12 days when the journey (or major part of it) is performed by air.",
+      "wrongOptionsNote": "15 days ignores the air-travel cap; 10 days is for ≤1,000 km; 7 days is not a Rule 5 slab.",
+      "sourceCitation": "CCS (Joining Time) Rules, 1979, Rule 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "joining-time",
+        "air-travel",
+        "12-days",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Distance >2,000 km: Rail = 15 days, Air = max 12 days!"
+    },
+    {
+      "id": "frsr-96",
+      "number": 96,
+      "category": "office-procedure",
+      "subtopic": "FR 108: Overstayal of Joining Time",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Fundamental Rule 108 (FR 108), what happens to a Government servant who fails to join his new post within the admissible joining time?",
+      "options": [
+        {
+          "id": "A",
+          "text": "He is entitled to no pay or leave salary after the end of joining time, and wilful absence may be treated as misbehaviour"
+        },
+        {
+          "id": "B",
+          "text": "He draws half pay for the first 10 days of overstayal"
+        },
+        {
+          "id": "C",
+          "text": "He is automatically placed under deemed suspension under CCA Rule 10(2)"
+        },
+        {
+          "id": "D",
+          "text": "His unavailed previous EL is forfeited permanently"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "FR 108 strictly states that a Government servant who does not join his post within his joining time is entitled to NO pay or leave salary after the end of the joining time, and wilful absence from duty after expiry of joining time may be treated as misbehaviour (for the purpose of Rule 15 / disciplinary action).",
+      "wrongOptionsNote": "Half pay is not allowed after joining time expires; deemed suspension applies to >48-hour custody or dismissal set aside with further inquiry; EL is not automatically forfeited.",
+      "sourceCitation": "Fundamental Rule 108",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 108",
+        "joining-time",
+        "misbehaviour"
+      ],
+      "highYield": true,
+      "revisionTip": "FR 108: Overstay JT = NO pay/leave salary; wilful absence = misbehaviour."
+    },
+    {
+      "id": "frsr-97",
+      "number": 97,
+      "category": "office-procedure",
+      "subtopic": "Service Book: FR 74 & SR 196–199",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "FR 74 empowers the President to make rules regulating maintenance of records of service, operationalised through Supplementary Rules 196–199. Match List-I with List-II:\nList-I:\n1. SR 196\n2. SR 197\n3. SR 198\n4. SR 199\nList-II:\n(i) Recording every step of official life with attestation, free of erasures/overwriting\n(ii) Maintenance of Service Book for Non-Gazetted Government servants\n(iii) Service record/history of services for Gazetted Officers\n(iv) Commencement from first appointment and custody by Head of Office (transferred with employee)\nSelect the correct code:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(iii), 2-(ii), 3-(iv), 4-(i)"
+        },
+        {
+          "id": "B",
+          "text": "1-(ii), 2-(iii), 3-(iv), 4-(i)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iii), 2-(iv), 3-(ii), 4-(i)"
+        },
+        {
+          "id": "D",
+          "text": "1-(i), 2-(ii), 3-(iv), 4-(iii)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "SR 196 deals with Gazetted Officers' service records maintained by the Audit Officer/specified authority. SR 197 mandates a Service Book (in C&AG-prescribed form) for Non-Gazetted employees. SR 198 vests commencement and custody in the Head of Office and requires transfer with the employee. SR 199 mandates recording every official-life step with proper attestation and no erasures or overwriting.",
+      "wrongOptionsNote": "Options (B), (C), and (D) swap the Gazetted/Non-Gazetted distinction or custody vs. attestation rules.",
+      "sourceCitation": "FR 74; Supplementary Rules 196–199",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR 74",
+        "SR 197",
+        "service-book",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Service Book: FR 74 (enabling) → SR 196 (Gaz) | 197 (Non-Gaz) | 198 (Custody) | 199 (Attest)."
+    },
+    {
+      "id": "frsr-98",
+      "number": 98,
+      "category": "office-procedure",
+      "subtopic": "Principal as DDO: Relieving & LPC",
+      "type": "statement",
+      "difficulty": "easy",
+      "stem": "When relieving a transferred teacher, which actions must the Principal (as Head of Office and DDO) perform to comply with FR 17(1) and service-book/pay rules?\n1. Issue a relieving order expressly stating the date and whether relieved in the forenoon (FN) or afternoon (AN).\n2. Stop drawing pay and allowances from the time duties cease.\n3. Issue the Last Pay Certificate (LPC) promptly to the new office.\n4. Transmit the updated, attested Service Book to the new office under SR 198.\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All four are mandatory DDO duties on transfer: FN/AN establishes the exact hand-over moment under FR 17(1), pay ceases from that point, LPC prevents double drawal/breaks at the new station, and SR 198 mandates transferring the attested Service Book with the employee.",
+      "wrongOptionsNote": "Omitting any one step risks audit objection, double payment, or missing service verification at retirement.",
+      "sourceCitation": "FR 17(1); SR 198–199; DDO Checklist",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DDO",
+        "LPC",
+        "relieving",
+        "FR 17(1)"
+      ],
+      "highYield": true,
+      "revisionTip": "Transfer DDO trio: FN/AN relieving order + LPC + attested Service Book."
+    },
+    {
+      "id": "frsr-99",
+      "number": 99,
+      "category": "office-procedure",
+      "subtopic": "Principal as DDO: Retirement Papers",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In the practical DDO checklist for processing an employee's retirement papers smoothly, how many months ahead of superannuation should the Principal initiate verification of qualifying service, No-Demand Certificate, '1st of month' DOB check, and notional-increment tagging?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2–3 months ahead"
+        },
+        {
+          "id": "B",
+          "text": "4–5 months ahead"
+        },
+        {
+          "id": "C",
+          "text": "12–15 months ahead"
+        },
+        {
+          "id": "D",
+          "text": "36 months ahead"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Initiating retirement paperwork 12–15 months ahead gives the DDO enough buffer to audit the Service Book, verify qualifying service, obtain No-Demand Certificates, confirm the '1st of the month' superannuation rule (FR 56(a)), and flag 30 June / 31 December retirees for notional increment under DoPT OM dated 20.05.2025.",
+      "wrongOptionsNote": "2–3 or 4–5 months leaves insufficient time for discrepancy rectification or Pay & Accounts verification; 36 months is unnecessarily premature.",
+      "sourceCitation": "DDO Practical Checklist; CCS (Pension) Rules, 2021",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DDO",
+        "retirement-papers",
+        "12-15-months"
+      ],
+      "highYield": false,
+      "revisionTip": "Start retirement papers 12–15 months early; check 1st-of-month DOB & 30 Jun/31 Dec tag."
+    },
+    {
+      "id": "frsr-100",
+      "number": 100,
+      "category": "office-procedure",
+      "subtopic": "Principal as DDO: Suspension Synthesis",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): Before disbursing the first subsistence allowance to a suspended school clerk, a Principal must obtain a non-employment certificate, deny any Earned Leave application, and schedule a suspension review within 90 days.\nReason (R): These three safeguards flow respectively from FR 53(2), FR 55, and CCS (CCA) Rule 10(6)–(7), after which any reinstatement order must be accompanied by a specific speaking order under FR 54-B.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "This end-to-end suspension workflow ties together the entire suspension chapter: FR 53(2) bars disbursing subsistence allowance without the non-employment certificate; FR 55 bars sanctioning any leave during suspension; CCS (CCA) Rule 10(6)–(7) mandates review within 90 days (max 180-day extension); and FR 54-B mandates a specific reinstatement order on pay/allowances and duty status.",
+      "wrongOptionsNote": "Options (B), (C), and (D) fail because (R) cites the exact statutory provisions corresponding point-for-point to every obligation stated in (A).",
+      "sourceCitation": "FR 53(2), FR 54-B, FR 55; CCS (CCA) Rule 10(6)–(7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DDO",
+        "suspension",
+        "FR 53(2)",
+        "FR 55",
+        "FR 54-B",
+        "assertion-reason"
+      ],
+      "highYield": true,
+      "revisionTip": "Suspension DDO sequence: Order → Cert (53(2)) → 50%+DA → No leave (55) → 90-d review → FR 54-B order."
+    }
+  ]
+}

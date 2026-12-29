@@ -1,0 +1,3991 @@
+{
+  "title": "Contract Labour (R&A) Act, 1970",
+  "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+  "sourceMaterialName": "Contract-Labour-Regulation-and-Abolition-Act-1970.pdf",
+  "coverStyle": "ruled-navy",
+  "examConfig": {
+    "durationMinutes": 100,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "clra-1",
+      "number": 1,
+      "category": "office-procedure",
+      "subtopic": "Enactment & Legislative Identity",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "The Contract Labour (Regulation and Abolition) Act, 1970 (Act No. 37 of 1970) received Presidential assent (enactment) on which date?",
+      "options": [
+        {
+          "id": "A",
+          "text": "February 10, 1971"
+        },
+        {
+          "id": "B",
+          "text": "April 1, 1971"
+        },
+        {
+          "id": "C",
+          "text": "October 2, 1970"
+        },
+        {
+          "id": "D",
+          "text": "September 5, 1970"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Parliament enacted the Contract Labour (Regulation and Abolition) Act as Act No. 37 of 1970, and it received Presidential assent on September 5, 1970. It was brought into force later on February 10, 1971 via Central Government notification.",
+      "wrongOptionsNote": "A is the commencement date, not enactment date. B (start of financial year 1971-72) and C (Gandhi Jayanti 1970) are common exam distractors with no connection to this Act.",
+      "sourceCitation": "CLRA Act, 1970 (Act No. 37 of 1970), Preamble; Ref #01 Ch. 1",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "enactment",
+        "dates",
+        "act-number",
+        "framework"
+      ],
+      "highYield": true,
+      "revisionTip": "Enacted 5 Sep 1970 (Act 37/1970); enforced 10 Feb 1971."
+    },
+    {
+      "id": "clra-2",
+      "number": 2,
+      "category": "office-procedure",
+      "subtopic": "Commencement Date",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "On which date did the Contract Labour (Regulation and Abolition) Act, 1970 formally come into force?",
+      "options": [
+        {
+          "id": "A",
+          "text": "September 5, 1970"
+        },
+        {
+          "id": "B",
+          "text": "January 26, 1971"
+        },
+        {
+          "id": "C",
+          "text": "February 10, 1971"
+        },
+        {
+          "id": "D",
+          "text": "July 1, 1971"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under Section 1(3), the Act came into force on such date as the Central Government appointed by notification in the Official Gazette—namely February 10, 1971. Note that the Act was later subsumed into the Occupational Safety, Health and Working Conditions (OSHWC) Code, 2020, which came into force on November 21, 2025.",
+      "wrongOptionsNote": "A is the date of enactment/assent. B (Republic Day 1971) and D (mid-year distractor) are incorrect commencement dates.",
+      "sourceCitation": "CLRA Act, 1970, Section 1(3); Ref #01 Ch. 1 & Practice Q1",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "commencement",
+        "section-1",
+        "dates",
+        "oshwc-note"
+      ],
+      "highYield": true,
+      "revisionTip": "Assent = 5 Sep 1970; Enforcement = 10 Feb 1971 (5 months later)."
+    },
+    {
+      "id": "clra-3",
+      "number": 3,
+      "category": "office-procedure",
+      "subtopic": "Statutory Structure",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "How many sections and chapters comprise the bare text of the Contract Labour (Regulation and Abolition) Act, 1970?",
+      "options": [
+        {
+          "id": "A",
+          "text": "35 sections in 7 chapters"
+        },
+        {
+          "id": "B",
+          "text": "32 sections in 6 chapters"
+        },
+        {
+          "id": "C",
+          "text": "36 sections in 7 chapters"
+        },
+        {
+          "id": "D",
+          "text": "40 sections in 8 chapters"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The bare Act contains 35 sections organized across 7 chapters: Ch. I Preliminary (Ss. 1-2), Ch. II Advisory Boards (Ss. 3-5), Ch. III Registration (Ss. 6-10), Ch. IV Licensing (Ss. 11-15), Ch. V Welfare & Health (Ss. 16-21), Ch. VI Penalties & Procedure (Ss. 22-27), and Ch. VII Miscellaneous (Ss. 28-35). Note: Some study guides—including the supplied summary PDF—erroneously state 36 sections.",
+      "wrongOptionsNote": "C reflects the common misprint in coaching summaries (36 instead of 35). B and D misstate both section and chapter counts.",
+      "sourceCitation": "CLRA Act, 1970 (Bare Act Arrangement of Sections); Ref #01 Ch. 1 (error corrected)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "structure",
+        "chapters",
+        "sections",
+        "bare-act"
+      ],
+      "highYield": true,
+      "revisionTip": "7 chapters, 35 sections (ends at S. 35 rule-making power)."
+    },
+    {
+      "id": "clra-4",
+      "number": 4,
+      "category": "office-procedure",
+      "subtopic": "Extent & Objectives",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the extent and objectives of the Contract Labour (Regulation and Abolition) Act, 1970:\n1. It extends to the whole of India.\n2. Its sole objective is the immediate and total abolition of all contract labour across every industry.\n3. It seeks to regulate the employment of contract labour in certain establishments and abolish it in specified circumstances.\n4. It aims to prevent exploitation and safeguard welfare and working conditions of contract workers.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 1(2) extends the Act to the whole of India. Its long title and preamble express a dual object: to regulate the employment of contract labour in certain establishments and to provide for its abolition in certain circumstances, while securing welfare and preventing exploitation. It never mandates blanket abolition.",
+      "wrongOptionsNote": "Statement 2 is false because the Act combines regulation with selective abolition under Section 10; hence A, B, and D are eliminated.",
+      "sourceCitation": "CLRA Act, 1970, Preamble & Section 1(2); Ref #01 Ch. 1",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "extent",
+        "objectives",
+        "regulation",
+        "abolition"
+      ],
+      "highYield": true,
+      "revisionTip": "CLRA = Regulate generally + Abolish selectively (not blanket ban)."
+    },
+    {
+      "id": "clra-5",
+      "number": 5,
+      "category": "office-procedure",
+      "subtopic": "Applicability Threshold",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 1(4) of the Contract Labour (Regulation and Abolition) Act, 1970, the Act normally applies to every establishment and every contractor employing at least how many workmen on any day of the preceding 12 months?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 or more"
+        },
+        {
+          "id": "B",
+          "text": "15 or more"
+        },
+        {
+          "id": "C",
+          "text": "20 or more"
+        },
+        {
+          "id": "D",
+          "text": "50 or more"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 1(4)(a) applies the Act to every establishment in which 20 or more workmen are employed or were employed on any day of the preceding 12 months as contract labour, and Section 1(4)(b) applies it to every contractor who employs or employed 20 or more workmen on any day of the preceding 12 months. Note: Under the OSHWC Code, 2020 (effective Nov 21, 2025), this threshold was raised to 50 or more contract workers.",
+      "wrongOptionsNote": "A (10) is the Factories Act threshold with power. B (15) is a lowered threshold sometimes set by state notifications. D (50) is the new OSHWC Code, 2020 threshold (and certain state amendments), not the original 1970 Act default.",
+      "sourceCitation": "CLRA Act, 1970, Section 1(4); Ref #01 Critical Numbers & Practice Q2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "threshold",
+        "section-1-4",
+        "applicability",
+        "20-workers"
+      ],
+      "highYield": true,
+      "revisionTip": "1970 Act = 20+ (any 1 day in past 12 months); OSHWC Code 2020 = 50+."
+    },
+    {
+      "id": "clra-6",
+      "number": 6,
+      "category": "office-procedure",
+      "subtopic": "Lowering Applicability Threshold",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "With reference to the proviso to Section 1(4) of the CLRA Act, 1970, consider the following statements:\n1. The appropriate Government may extend the Act to an establishment or contractor employing fewer than 20 workmen.\n2. Such extension requires a notification in the Official Gazette.\n3. Prior notice of not less than two months of the Government's intention must be given before issuing the notification.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The proviso to Section 1(4) empowers the appropriate Government, after giving not less than two months' notice of its intention to do so, by notification in the Official Gazette, to apply the Act's provisions to any establishment or contractor employing such number of workmen less than 20 as may be specified in the notification.",
+      "wrongOptionsNote": "All three conditions are explicitly stated in the proviso to Section 1(4): sub-20 coverage, Official Gazette notification, and at least two months' prior notice.",
+      "sourceCitation": "CLRA Act, 1970, Proviso to Section 1(4); Ref #01 Practice Q27",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "proviso",
+        "section-1-4",
+        "notification",
+        "two-months-notice"
+      ],
+      "highYield": true,
+      "revisionTip": "Extend below 20: Appropriate Govt + 2 months' notice + Gazette notification."
+    },
+    {
+      "id": "clra-7",
+      "number": 7,
+      "category": "office-procedure",
+      "subtopic": "Intermittent or Casual Work Dispute",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 1(5)(b) of the CLRA Act, 1970, if a question arises as to whether work performed in an establishment is of an intermittent or casual nature, who decides the question and after consulting whom?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Appropriate Government, after consultation with the Central Board or State Board, as the case may be"
+        },
+        {
+          "id": "B",
+          "text": "Registering Officer, after hearing the contractor"
+        },
+        {
+          "id": "C",
+          "text": "Labour Court, upon reference by the Inspector"
+        },
+        {
+          "id": "D",
+          "text": "Chief Labour Commissioner (Central), unilaterally"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 1(5)(a) excludes establishments where work only of an intermittent or casual nature is performed. Under Section 1(5)(b), any dispute on this issue is decided by the appropriate Government after consultation with the Central Advisory Board or, as the case may be, a State Board, and its decision is final.",
+      "wrongOptionsNote": "B, C, and D name authorities not vested with Section 1(5)(b) determination power; finality rests solely with the appropriate Government post-Board consultation.",
+      "sourceCitation": "CLRA Act, 1970, Section 1(5)(a)-(b)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "intermittent",
+        "casual-work",
+        "section-1-5",
+        "final-decision"
+      ],
+      "highYield": true,
+      "revisionTip": "Intermittent dispute → Appropriate Govt + Board consult → Final."
+    },
+    {
+      "id": "clra-8",
+      "number": 8,
+      "category": "office-procedure",
+      "subtopic": "120-Day & 60-Day Rules",
+      "type": "statement",
+      "difficulty": "easy",
+      "stem": "Under the Explanation to Section 1(5) of the CLRA Act, 1970, work performed in an establishment shall NOT be deemed to be of an intermittent nature if:\n1. It was performed for more than 120 days in the preceding twelve months.\n2. It is of a seasonal character and is performed for more than 60 days in a year.\n3. It is performed for exactly 90 days in the preceding twelve months for a non-seasonal establishment.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The Explanation to Section 1(5) lays down two bright-line tests: non-seasonal work is NOT intermittent if performed for more than 120 days in the preceding 12 months, and seasonal work is NOT intermittent if performed for more than 60 days in a year. Ninety days for non-seasonal work does not cross 120 days.",
+      "wrongOptionsNote": "Statement 3 is incorrect because non-seasonal work must exceed 120 days (not 90 days) to lose intermittent status; therefore B, C, and D are wrong.",
+      "sourceCitation": "CLRA Act, 1970, Explanation to Section 1(5); Ref #01 Critical Numbers & Practice Q11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "120-days",
+        "60-days",
+        "seasonal",
+        "intermittent"
+      ],
+      "highYield": true,
+      "revisionTip": "Not intermittent if >120 days (regular) or >60 days (seasonal)."
+    },
+    {
+      "id": "clra-9",
+      "number": 9,
+      "category": "office-procedure",
+      "subtopic": "OSHWC Code 2020 Transition",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "The Occupational Safety, Health and Working Conditions (OSHWC) Code, 2020—which subsumed the CLRA Act, 1970 and came into force on November 21, 2025—raised the default threshold for contract labour applicability and licensing to how many contract workers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 or more"
+        },
+        {
+          "id": "B",
+          "text": "40 or more"
+        },
+        {
+          "id": "C",
+          "text": "50 or more"
+        },
+        {
+          "id": "D",
+          "text": "100 or more"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The OSHWC Code, 2020 received assent in September 2020 and came into force on November 21, 2025 (with Central Rules notified in May 2026). It subsumes the CLRA Act, 1970 and raises the contract labour applicability/licensing threshold from 20 to 50 or more contract workers on any day of the preceding 12 months, while retaining principal employer accountability for wages and welfare.",
+      "wrongOptionsNote": "A (30) and B (40) are incorrect statutory numbers. D (100) is the canteen threshold under Section 16 of the 1970 Act (and matches retrenchment/standing-order thresholds under older laws, though not the OSHWC contract labour threshold).",
+      "sourceCitation": "OSHWC Code, 2020 (effective Nov 21, 2025); comparative update to Ref #01",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "oshwc-code-2020",
+        "50-workers",
+        "threshold",
+        "reform"
+      ],
+      "highYield": true,
+      "revisionTip": "CLRA 1970 = 20 workers; OSHWC Code 2020 (w.e.f. 21 Nov 2025) = 50 workers."
+    },
+    {
+      "id": "clra-10",
+      "number": 10,
+      "category": "office-procedure",
+      "subtopic": "Exclusion of Casual Work",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): The CLRA Act, 1970 does not apply to an establishment in which work only of an intermittent or casual nature is performed.\nReason (R): The statutory threshold of 20 workmen under Section 1(4) is counted only when work exceeds 180 continuous days in a financial year.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Assertion (A) is true directly under Section 1(5)(a). Reason (R) is false because Section 1(4) counts 20 or more workmen employed 'on any day of the preceding twelve months'—not 180 continuous days—and the non-intermittent threshold in Section 1(5) is more than 120 days (or 60 days for seasonal work).",
+      "wrongOptionsNote": "A and B wrongly accept (R) as true. D wrongly rejects (A), even though Section 1(5)(a) explicitly exempts purely intermittent/casual establishments.",
+      "sourceCitation": "CLRA Act, 1970, Sections 1(4) & 1(5)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "intermittent",
+        "section-1-4",
+        "section-1-5"
+      ],
+      "highYield": false,
+      "revisionTip": "S. 1(4) = 'any day' in 12 months; S. 1(5) = >120 regular / >60 seasonal."
+    },
+    {
+      "id": "clra-11",
+      "number": 11,
+      "category": "office-procedure",
+      "subtopic": "Appropriate Government Definition",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 2(1)(a) of the CLRA Act, 1970, the determination of whether the Central Government is the 'appropriate Government' for an establishment directly borrows the classification from which enactment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Factories Act, 1948"
+        },
+        {
+          "id": "B",
+          "text": "Payment of Wages Act, 1936"
+        },
+        {
+          "id": "C",
+          "text": "Employees' Provident Funds Act, 1952"
+        },
+        {
+          "id": "D",
+          "text": "Industrial Disputes Act, 1947"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 2(1)(a)(i) defines 'appropriate Government' in relation to an establishment as the Central Government wherever the Central Government is the appropriate Government under the Industrial Disputes Act, 1947 (e.g., railways, major ports, mines, oilfields, banking, and insurance companies). For all other establishments, it is the State Government.",
+      "wrongOptionsNote": "A is referenced for factory manager/occupier under Section 2(1)(g)(ii). B is referenced for 'wages' under Section 2(1)(h). C is not referenced in Section 2(1)(a).",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(a); Ref #01 Ch. 2 & Practice Q15",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "appropriate-government",
+        "section-2-1-a",
+        "id-act-1947"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 2(1)(a) links to ID Act 1947; S. 2(1)(h) links to Payment of Wages Act 1936."
+    },
+    {
+      "id": "clra-12",
+      "number": 12,
+      "category": "office-procedure",
+      "subtopic": "Definition of Contract Labour",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under Section 2(1)(b) of the CLRA Act, 1970, consider the following statements about 'contract labour':\n1. A workman is deemed contract labour when hired in or in connection with the work of an establishment by or through a contractor.\n2. Such hiring qualifies as contract labour even if it takes place without the knowledge of the principal employer.\n3. Workers hired directly onto the permanent payroll of the establishment are treated as contract labour if assigned to cleaning or security duties.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 2(1)(b) expressly states that a workman is deemed employed as contract labour when hired in or in connection with the work of an establishment by or through a contractor, 'with or without the knowledge of the principal employer.' Direct hiring by the establishment never creates contract labour, irrespective of the nature of duty.",
+      "wrongOptionsNote": "Statement 3 is false because the defining test is the mode of hiring (through a contractor), not the type of work performed.",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(b); Ref #01 Ch. 2 & Practice Q4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "contract-labour",
+        "section-2-1-b",
+        "definition",
+        "mode-of-hiring"
+      ],
+      "highYield": true,
+      "revisionTip": "Contract labour = hired BY/THROUGH contractor, with OR without PE's knowledge."
+    },
+    {
+      "id": "clra-13",
+      "number": 13,
+      "category": "office-procedure",
+      "subtopic": "Definition of Contractor",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Under Section 2(1)(c) of the CLRA Act, 1970, which of the following statements accurately describe a 'contractor'?\n1. A person who undertakes to produce a given result for the establishment through contract labour.\n2. A person who merely supplies goods or articles of manufacture to the establishment.\n3. A person who supplies contract labour for any work of the establishment.\n4. The definition explicitly includes a sub-contractor.\nSelect the correct answer using the code below:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 3 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 2(1)(c) covers both a person producing a given result through contract labour and one supplying contract labour, and expressly includes a sub-contractor. Crucially, it excludes 'a mere supply of goods or articles of manufacture' to the establishment.",
+      "wrongOptionsNote": "Statement 2 describes what is specifically carved OUT of the definition of contractor; hence A, C, and D are incorrect.",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(c); Ref #01 Ch. 2 & Practice Q12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "contractor",
+        "sub-contractor",
+        "section-2-1-c",
+        "goods-exclusion"
+      ],
+      "highYield": true,
+      "revisionTip": "Contractor = result OR labour supply + sub-contractor; EXCLUDES mere supply of goods."
+    },
+    {
+      "id": "clra-14",
+      "number": 14,
+      "category": "office-procedure",
+      "subtopic": "Controlled Industry",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "How is a 'controlled industry' defined under Section 2(1)(d) of the CLRA Act, 1970?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Any industry placed in the Ninth Schedule to the Constitution"
+        },
+        {
+          "id": "B",
+          "text": "Any industry employing more than 500 contract workers continuously"
+        },
+        {
+          "id": "C",
+          "text": "Any industry exclusively owned and operated by a State Government"
+        },
+        {
+          "id": "D",
+          "text": "Any industry the control of which by the Union has been declared by any Central Act to be expedient in the public interest"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 2(1)(d) defines 'controlled industry' as any industry whose control by the Union has been declared by any Central Act to be expedient in the public interest (mirroring Entry 52 of the Union List in the Seventh Schedule of the Constitution).",
+      "wrongOptionsNote": "A confuses statutory industrial control with Ninth Schedule land/law immunity. B confuses it with the 500-worker urinal scaling rule. C misplaces Union control with State ownership.",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(d)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "controlled-industry",
+        "section-2-1-d",
+        "union-control"
+      ],
+      "highYield": false,
+      "revisionTip": "Controlled industry = Union control declared expedient by Central Act."
+    },
+    {
+      "id": "clra-15",
+      "number": 15,
+      "category": "office-procedure",
+      "subtopic": "Definition of Establishment",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 2(1)(e) of the CLRA Act, 1970, which of the following falls within the meaning of 'establishment'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only profit-making private factories registered under the Companies Act"
+        },
+        {
+          "id": "B",
+          "text": "Only establishments with a permanent workforce exceeding 100 regular employees"
+        },
+        {
+          "id": "C",
+          "text": "Only manufacturing premises using electric power"
+        },
+        {
+          "id": "D",
+          "text": "Any office or department of the Government or a local authority, or any place where any industry, trade, business, manufacture or occupation is carried on"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 2(1)(e) gives 'establishment' a broad two-limb definition: (i) any office or department of the Government or a local authority, and (ii) any place where any industry, trade, business, manufacture, or occupation is carried on. Public institutions, offices, and schools carrying on an occupation are therefore squarely covered.",
+      "wrongOptionsNote": "A wrongly excludes government offices and non-profit/educational bodies. B invents a 100-regular-worker threshold absent from S. 2(1)(e). C imports the Factories Act power test.",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(e); Ref #01 Ch. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "establishment",
+        "section-2-1-e",
+        "definition"
+      ],
+      "highYield": true,
+      "revisionTip": "Establishment = Govt/local authority office OR any place of industry/trade/business/manufacture/occupation."
+    },
+    {
+      "id": "clra-16",
+      "number": 16,
+      "category": "office-procedure",
+      "subtopic": "Principal Employer Categories",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the type of establishment in List I with the corresponding 'Principal Employer' under Section 2(1)(g) of the CLRA Act, 1970 in List II:\nList I:\n1. Office/department of Government or local authority\n2. Factory\n3. Mine\n4. Any other establishment\nList II:\na. Owner or agent of the mine, and manager\nb. Head of that office/department or specified officer\nc. Person responsible for supervision and control\nd. Owner or occupier, and named manager under Factories Act, 1948",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-b, 2-d, 3-a, 4-c"
+        },
+        {
+          "id": "B",
+          "text": "1-b, 2-a, 3-d, 4-c"
+        },
+        {
+          "id": "C",
+          "text": "1-c, 2-d, 3-a, 4-b"
+        },
+        {
+          "id": "D",
+          "text": "1-d, 2-b, 3-c, 4-a"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 2(1)(g) maps principal employer across four sub-clauses: (i) Govt/local authority office → head of office/department or other specified officer (1-b); (ii) factory → owner/occupier and named manager (2-d); (iii) mine → owner/agent and named manager (3-a); (iv) any other establishment → person responsible for supervision and control (4-c).",
+      "wrongOptionsNote": "B swaps mine and factory definitions. C swaps Govt office with 'any other establishment'. D scrambles all four pairs.",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(g)(i)-(iv); Ref #01 Ch. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "principal-employer",
+        "section-2-1-g",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Govt = Head; Factory = Owner/Occupier+Manager; Mine = Owner/Agent+Manager; Other = Supervisor-in-charge."
+    },
+    {
+      "id": "clra-17",
+      "number": 17,
+      "category": "office-procedure",
+      "subtopic": "Principal Employer in Factory",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Who is deemed the 'principal employer' in a factory under Section 2(1)(g)(ii) of the CLRA Act, 1970?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Human Resources Manager only"
+        },
+        {
+          "id": "B",
+          "text": "Production Floor Supervisor"
+        },
+        {
+          "id": "C",
+          "text": "Owner or occupier of the factory, including any person named as manager under the Factories Act, 1948"
+        },
+        {
+          "id": "D",
+          "text": "Licensed labour contractor supplying workers to the factory"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 2(1)(g)(ii) specifies that in a factory, the principal employer is the owner or occupier of the factory, and where a person has been named as the manager of the factory under the Factories Act, 1948 (Section 7(1)(f)), the person so named.",
+      "wrongOptionsNote": "A and B are internal executives not designated by S. 2(1)(g)(ii) unless formally named as occupier/manager. D is the contractor, distinct from the principal employer.",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(g)(ii); Ref #01 Practice Q3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "principal-employer",
+        "factory",
+        "factories-act"
+      ],
+      "highYield": true,
+      "revisionTip": "Factory PE = Owner/Occupier (or named Manager under Factories Act, 1948)."
+    },
+    {
+      "id": "clra-18",
+      "number": 18,
+      "category": "management-finance",
+      "subtopic": "Definition of Wages",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Section 2(1)(h) of the CLRA Act, 1970, the term 'wages' carries the meaning assigned to it in which statute?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minimum Wages Act, 1948"
+        },
+        {
+          "id": "B",
+          "text": "Payment of Bonus Act, 1965"
+        },
+        {
+          "id": "C",
+          "text": "Industrial Disputes Act, 1947"
+        },
+        {
+          "id": "D",
+          "text": "Payment of Wages Act, 1936 (Section 2(vi))"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 2(1)(h) directly adopts the definition of 'wages' from clause (vi) of Section 2 of the Payment of Wages Act, 1936—covering remuneration capable of being expressed in monetary terms while excluding specified items like statutory bonus, house accommodation, provident fund contributions, and gratuity.",
+      "wrongOptionsNote": "A, B, and C are distinct labour enactments; notably, ID Act 1947 is borrowed for 'appropriate Government' under S. 2(1)(a), whereas Payment of Wages Act 1936 is borrowed for 'wages' under S. 2(1)(h).",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(h)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "wages",
+        "section-2-1-h",
+        "payment-of-wages-act-1936"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 2(1)(h) wages → Payment of Wages Act, 1936, S. 2(vi)."
+    },
+    {
+      "id": "clra-19",
+      "number": 19,
+      "category": "office-procedure",
+      "subtopic": "Definition of Workman",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which of the following categories of work is NOT listed in the inclusive opening clause of 'workman' under Section 2(1)(i) of the CLRA Act, 1970?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Skilled, semi-skilled, or unskilled manual work"
+        },
+        {
+          "id": "B",
+          "text": "Purely managerial or administrative functions"
+        },
+        {
+          "id": "C",
+          "text": "Technical or clerical work"
+        },
+        {
+          "id": "D",
+          "text": "Supervisory work (subject to the wage ceiling)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 2(1)(i) defines a workman as any person employed in or in connection with an establishment's work to do skilled, semi-skilled, or unskilled manual, supervisory, technical, or clerical work for hire or reward. Persons employed mainly in a managerial or administrative capacity are expressly EXCLUDED under sub-clause (A).",
+      "wrongOptionsNote": "A, C, and D are all expressly covered within the inclusive part of Section 2(1)(i) (supervisory being subject to the ₹500/month cap).",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(i); Ref #01 Ch. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "workman",
+        "section-2-1-i",
+        "managerial-exclusion"
+      ],
+      "highYield": true,
+      "revisionTip": "Workman covers manual, supervisory (≤₹500), technical, clerical; excludes managerial/admin."
+    },
+    {
+      "id": "clra-20",
+      "number": 20,
+      "category": "management-finance",
+      "subtopic": "Supervisor Wage Ceiling",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under Section 2(1)(i)(B) of the CLRA Act, 1970, consider the following three supervisors employed by a contractor:\n1. Supervisor X drawing ₹450 per month.\n2. Supervisor Y drawing ₹500 per month.\n3. Supervisor Z drawing ₹600 per month.\nWhich of them qualify as a 'workman' under the Act?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 2(1)(i)(B) excludes a person employed in a supervisory capacity only if he draws wages 'exceeding five hundred rupees per mensem' (or exercises functions mainly of a managerial nature). Thus ₹450 (below ₹500) and ₹500 (not exceeding ₹500) remain included as workmen, while ₹600 exceeds ₹500 and is excluded.",
+      "wrongOptionsNote": "A erroneously excludes Supervisor Y whose wages equal ₹500 without exceeding it. B and D wrongly include Supervisor Z earning ₹600/month.",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(i)(B); Ref #01 Practice Q10 & Q17",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "supervisor",
+        "500-rupees",
+        "workman",
+        "boundary-rule"
+      ],
+      "highYield": true,
+      "revisionTip": "Supervisory exclusion triggers at >₹500/month (strictly more than 500)."
+    },
+    {
+      "id": "clra-21",
+      "number": 21,
+      "category": "office-procedure",
+      "subtopic": "Out-worker Exclusion",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Section 2(1)(i)(C) of the CLRA Act, 1970, who is an 'out-worker' excluded from the definition of 'workman'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A night-shift security guard posted outside the main gate of the factory"
+        },
+        {
+          "id": "B",
+          "text": "A migrant labourer hired from another state to work at the project site"
+        },
+        {
+          "id": "C",
+          "text": "A person given articles/materials to be made up, cleaned, altered, finished, or processed for sale at home or premises not under the principal employer's control"
+        },
+        {
+          "id": "D",
+          "text": "A temporary driver assigned to transport goods between two branches of the establishment"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 2(1)(i)(C) excludes an 'out-worker'—a person to whom articles or materials are given out by or on behalf of the principal employer to be made up, cleaned, washed, altered, ornamented, finished, repaired, adapted, or otherwise processed for sale, carried out at the out-worker's home or premises not under the control and management of the principal employer.",
+      "wrongOptionsNote": "A and D work under the principal employer's operational control and are not out-workers. B is specifically protected contract labour (cf. Salal Hydro Project).",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(i)(C); Ref #01 Ch. 2",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "out-worker",
+        "section-2-1-i-c",
+        "exclusions"
+      ],
+      "highYield": true,
+      "revisionTip": "Out-worker = home/external premises NOT controlled by PE → excluded from 'workman'."
+    },
+    {
+      "id": "clra-22",
+      "number": 22,
+      "category": "office-procedure",
+      "subtopic": "Sub-contracting Chains",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Sub-contractors are expressly included within the definition of 'contractor' under Section 2(1)(c) of the CLRA Act, 1970.\nReason (R): Including sub-contractors prevents principal employers and main contractors from evading statutory licensing and welfare obligations through multi-layered sub-contracting chains.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both statements are true, and (R) accurately explains the legislative purpose behind expressly including sub-contractors in Section 2(1)(c)—a protective rationale repeatedly underscored by the Supreme Court in Labourers Working on Salal Hydro Project v. State of J&K (1983).",
+      "wrongOptionsNote": "B wrongly denies the causal link between (R) and (A). C and D are false because both statements accurately reflect statutory text and judicial purpose.",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(c); Salal Hydro Project (1983); Ref #01 Landmark Cases",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "sub-contractor",
+        "salal-hydro"
+      ],
+      "highYield": true,
+      "revisionTip": "Sub-contractor ∈ contractor specifically to close evasion loopholes."
+    },
+    {
+      "id": "clra-23",
+      "number": 23,
+      "category": "office-procedure",
+      "subtopic": "Central Advisory Board Ex-officio Member",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Who serves as the ex-officio member of the Central Advisory Contract Labour Board constituted under Section 3 of the CLRA Act, 1970?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chief Labour Commissioner (Central)"
+        },
+        {
+          "id": "B",
+          "text": "Union Labour Secretary"
+        },
+        {
+          "id": "C",
+          "text": "Director General of Factory Advice Service"
+        },
+        {
+          "id": "D",
+          "text": "Solicitor General of India"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under Section 3(2), the Central Advisory Contract Labour Board consists of: (a) a Chairman appointed by the Central Government, (b) the Chief Labour Commissioner (Central), ex-officio, and (c) nominated members representing specified stakeholder interests.",
+      "wrongOptionsNote": "B, C, and D are senior Union functionaries who are not designated as the statutory ex-officio member under Section 3(2)(b).",
+      "sourceCitation": "CLRA Act, 1970, Section 3(2)(b); Ref #01 Ch. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "central-advisory-board",
+        "section-3",
+        "clc-central"
+      ],
+      "highYield": true,
+      "revisionTip": "Central Board ex-officio = CLC (Central); State Board ex-officio = State Labour Commissioner."
+    },
+    {
+      "id": "clra-24",
+      "number": 24,
+      "category": "office-procedure",
+      "subtopic": "Central Board Member Strength",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Apart from the Chairman and the Chief Labour Commissioner (Central), how many nominated members must sit on the Central Advisory Contract Labour Board under Section 3(2)(c) of the CLRA Act, 1970?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Not less than 5 and not exceeding 9"
+        },
+        {
+          "id": "B",
+          "text": "Not less than 9 and not exceeding 11"
+        },
+        {
+          "id": "C",
+          "text": "Not less than 11 and not exceeding 17"
+        },
+        {
+          "id": "D",
+          "text": "Not less than 15 and not exceeding 25"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 3(2)(c) specifies that the Central Government shall nominate 'not exceeding seventeen but not less than eleven' members to represent the Government, the Railways, the coal industry, the mining industry, the contractors, the workmen, and other interests deemed appropriate.",
+      "wrongOptionsNote": "B (9 to 11) is the strength of the STATE Advisory Board under Section 4(2)(c)—a favorite exam trap! A and D are fabricated ranges.",
+      "sourceCitation": "CLRA Act, 1970, Section 3(2)(c)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "central-advisory-board",
+        "composition",
+        "11-to-17"
+      ],
+      "highYield": true,
+      "revisionTip": "Central Board nominated = 11–17; State Board nominated = 9–11."
+    },
+    {
+      "id": "clra-25",
+      "number": 25,
+      "category": "office-procedure",
+      "subtopic": "Workmen Representation Proviso",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under the proviso to Section 3(3) of the CLRA Act, 1970, the number of members representing workmen on the Central Advisory Board shall NOT be less than:",
+      "options": [
+        {
+          "id": "A",
+          "text": "One-fourth of the total strength of the Board"
+        },
+        {
+          "id": "B",
+          "text": "The number of members representing the principal employers and the contractors combined"
+        },
+        {
+          "id": "C",
+          "text": "Twice the number of Government nominees"
+        },
+        {
+          "id": "D",
+          "text": "The number determined at the sole discretion of the Chairman"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The proviso to Section 3(3) safeguards worker voice by mandating that the number of members nominated to represent workmen shall not be less than the number of members nominated to represent the principal employers and the contractors combined.",
+      "wrongOptionsNote": "A and C impose arbitrary fractions/multiples not in the statute. D contradicts the mandatory statutory formula binding the Central Government.",
+      "sourceCitation": "CLRA Act, 1970, Proviso to Section 3(3); Ref #01 Ch. 3 & Practice Q5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "central-advisory-board",
+        "section-3-3",
+        "workmen-representation"
+      ],
+      "highYield": true,
+      "revisionTip": "Workmen reps ≥ Principal Employers + Contractors (combined)."
+    },
+    {
+      "id": "clra-26",
+      "number": 26,
+      "category": "office-procedure",
+      "subtopic": "State Advisory Board",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "With reference to the State Advisory Contract Labour Board under Section 4 of the CLRA Act, 1970, consider the following statements:\n1. The State Government 'may' constitute a State Advisory Board (unlike 'shall' for the Central Board).\n2. The Labour Commissioner of the State (or in his absence, another officer nominated by the State Government) is an ex-officio member.\n3. Nominated members representing government, industry, contractors, workmen, and other interests must be not less than 9 and not exceeding 11.\n4. The Railway Board must mandatorily be represented on every State Advisory Board.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 4(1) uses the enabling word 'may' (contrasting with 'shall' in Section 3(1)). Under Section 4(2), the Board comprises a Chairman, the State Labour Commissioner (or nominee) ex-officio, and 9 to 11 nominated members representing State Govt, industry, contractors, workmen, and other interests. Railways, coal, and mining specifically appear in Section 3 (Central Board), not Section 4.",
+      "wrongOptionsNote": "Statement 4 confuses Central Board sectors (Railways, coal, mining) with State Board composition; hence B, C, and D are eliminated.",
+      "sourceCitation": "CLRA Act, 1970, Section 4(1)-(3); Ref #01 Ch. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "state-advisory-board",
+        "section-4",
+        "9-to-11",
+        "may-vs-shall"
+      ],
+      "highYield": true,
+      "revisionTip": "Central = 'shall', CLC, 11–17 (+Railways/coal/mining). State = 'may', State LC, 9–11."
+    },
+    {
+      "id": "clra-27",
+      "number": 27,
+      "category": "office-procedure",
+      "subtopic": "Power to Constitute Committees",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which section of the CLRA Act, 1970 empowers the Central Board and State Boards to constitute committees to inquire into specific matters and advise them?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 3"
+        },
+        {
+          "id": "B",
+          "text": "Section 4"
+        },
+        {
+          "id": "C",
+          "text": "Section 5"
+        },
+        {
+          "id": "D",
+          "text": "Section 6"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 5 empowers both the Central Board and a State Board to constitute committees for such purposes as they think fit. Each committee consists of such number of persons as the Board determines, and meets at specified times and places to assist the Board.",
+      "wrongOptionsNote": "A deals with constituting the Central Board. B deals with State Boards. D begins Chapter III (appointment of Registering Officers).",
+      "sourceCitation": "CLRA Act, 1970, Section 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "committees",
+        "section-5",
+        "advisory-boards"
+      ],
+      "highYield": false,
+      "revisionTip": "Ss. 3–5 = Central Board (3), State Board (4), Committees (5)."
+    },
+    {
+      "id": "clra-28",
+      "number": 28,
+      "category": "office-procedure",
+      "subtopic": "Advisory Boards Comparison",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match the statutory feature in List I with the correct provision/number under Chapter II of the CLRA Act, 1970 in List II:\nList I:\n1. Mandatory constitution ('shall constitute')\n2. Discretionary constitution ('may constitute')\n3. Nominated member cap of 11 (min 9)\n4. Power to constitute subject-specific committees\nList II:\na. Section 5\nb. Section 4(2)(c)\nc. Section 3(1)\nd. Section 4(1)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-b, 3-d, 4-a"
+        },
+        {
+          "id": "B",
+          "text": "1-d, 2-c, 3-b, 4-a"
+        },
+        {
+          "id": "C",
+          "text": "1-c, 2-d, 3-a, 4-b"
+        },
+        {
+          "id": "D",
+          "text": "1-c, 2-d, 3-b, 4-a"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 3(1) mandates the Central Government ('shall constitute') to set up the Central Board (1-c); Section 4(1) permits State Governments ('may constitute') to set up State Boards (2-d); Section 4(2)(c) sets the State Board nominated range at 9–11 (3-b); and Section 5 authorizes committees (4-a).",
+      "wrongOptionsNote": "A swaps 4(1) and 4(2)(c). B swaps mandatory Central Board with discretionary State Board. C swaps 4(2)(c) and Section 5.",
+      "sourceCitation": "CLRA Act, 1970, Sections 3, 4 & 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "advisory-boards",
+        "match",
+        "chapter-2"
+      ],
+      "highYield": false,
+      "revisionTip": "3(1)=shall Central; 4(1)=may State; 4(2)(c)=9–11; 5=committees."
+    },
+    {
+      "id": "clra-29",
+      "number": 29,
+      "category": "office-procedure",
+      "subtopic": "Tripartite Advisory Representation",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): On the Central Advisory Contract Labour Board, workmen representatives cannot be fewer than principal employer and contractor representatives combined.\nReason (R): The Central Advisory Board is vested with final judicial authority to abolish contract labour in any establishment by majority vote.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Assertion (A) is true under the proviso to Section 3(3). Reason (R) is false because the Board is purely an ADVISORY body—the power to issue a prohibition notification under Section 10(1) rests exclusively with the appropriate Government (after consulting the Board), not with the Board by vote.",
+      "wrongOptionsNote": "A and B wrongly accept that the Board holds judicial/abolition power. D wrongly denies the mandatory representation safeguard in Section 3(3).",
+      "sourceCitation": "CLRA Act, 1970, Sections 3(3) & 10(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "advisory-board",
+        "section-10"
+      ],
+      "highYield": true,
+      "revisionTip": "Board advises; Appropriate Govt decides & notifies abolition."
+    },
+    {
+      "id": "clra-30",
+      "number": 30,
+      "category": "office-procedure",
+      "subtopic": "Appointment of Registering Officers",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 6 of the CLRA Act, 1970, what category of persons may the appropriate Government appoint as Registering Officers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Any private chartered accountant empanelled by the Advisory Board"
+        },
+        {
+          "id": "B",
+          "text": "Only sitting Civil Judges of the Senior Division"
+        },
+        {
+          "id": "C",
+          "text": "Such persons, being Gazetted Officers of Government, as it thinks fit"
+        },
+        {
+          "id": "D",
+          "text": "Any nominee of the principal employer's association"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 6(a) empowers the appropriate Government, by order notified in the Official Gazette, to appoint such persons—being Gazetted Officers of Government—as it thinks fit to be Registering Officers, and Section 6(b) empowers it to define their local limits of jurisdiction.",
+      "wrongOptionsNote": "A and D wrongly allow private/interested persons. B wrongly restricts appointments to the judiciary.",
+      "sourceCitation": "CLRA Act, 1970, Section 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "registering-officer",
+        "section-6",
+        "gazetted-officer"
+      ],
+      "highYield": true,
+      "revisionTip": "Both Registering Officers (S. 6) and Licensing Officers (S. 11) must be Gazetted Officers."
+    },
+    {
+      "id": "clra-31",
+      "number": 31,
+      "category": "office-procedure",
+      "subtopic": "Registration of Establishments",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "With reference to registration of establishments under Section 7 of the CLRA Act, 1970 and the Central Rules, 1971, consider the following statements:\n1. Every principal employer of an establishment to which the Act applies must apply for registration within the prescribed period.\n2. Under the Central Rules, Form I is the application for registration and Form II is the Certificate of Registration.\n3. Registration is obtained by the contractor on behalf of the establishment, not by the principal employer.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 7 casts the duty of registration squarely on the principal employer (not the contractor, who separately obtains a licence under Section 12). Under the Central Rules, 1971, Form I is used to apply for registration and Form II is the Certificate of Registration issued by the Registering Officer. (Note: Some coaching summaries mislabel S. 7 as S. 6.)",
+      "wrongOptionsNote": "Statement 3 confuses establishment registration (PE's duty, S. 7) with contractor licensing (contractor's duty, S. 12).",
+      "sourceCitation": "CLRA Act, 1970, Section 7; Central Rules, 1971, Forms I & II",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "registration",
+        "section-7",
+        "form-i",
+        "form-ii"
+      ],
+      "highYield": true,
+      "revisionTip": "PE registers establishment (S. 7, Form I→II); Contractor takes licence (S. 12, Form VI)."
+    },
+    {
+      "id": "clra-32",
+      "number": 32,
+      "category": "office-procedure",
+      "subtopic": "Belated Registration Application",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under the proviso to Section 7(1) of the CLRA Act, 1970, may a Registering Officer entertain an application for registration submitted after the expiry of the prescribed period?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, the prescribed deadline is strictly non-extendable"
+        },
+        {
+          "id": "B",
+          "text": "Yes, only if the Central Advisory Board grants prior exemption"
+        },
+        {
+          "id": "C",
+          "text": "Yes, automatically upon payment of a mandatory penalty of ₹10,000"
+        },
+        {
+          "id": "D",
+          "text": "Yes, if satisfied that the applicant was prevented by sufficient cause from making the application in time"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The proviso to Section 7(1) empowers the Registering Officer to entertain a belated registration application after the expiry of the fixed period if satisfied that the applicant was prevented by sufficient cause from making the application in time.",
+      "wrongOptionsNote": "A ignores the explicit proviso. B introduces a nonexistent Board approval requirement. C invents a fixed ₹10,000 automatic condonation fee.",
+      "sourceCitation": "CLRA Act, 1970, Proviso to Section 7(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "registration",
+        "sufficient-cause",
+        "section-7-proviso"
+      ],
+      "highYield": false,
+      "revisionTip": "Both belated registration (S. 7) and late appeal (S. 15) allow condonation for 'sufficient cause'."
+    },
+    {
+      "id": "clra-33",
+      "number": 33,
+      "category": "office-procedure",
+      "subtopic": "Revocation of Registration",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Under Section 8 of the CLRA Act, 1970, a Registering Officer may revoke the registration of an establishment if:\n1. The registration was obtained by misrepresentation or suppression of any material fact.\n2. For any other reason, the registration has become useless or ineffective and requires revocation.\n3. Before revoking, the Registering Officer must give the principal employer an opportunity of being heard AND obtain the previous approval of the appropriate Government.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 8 expressly covers both grounds (misrepresentation/suppression of material fact; or registration becoming useless/ineffective) and requires two procedural safeguards before revocation: (i) giving the principal employer an opportunity of being heard, and (ii) obtaining the previous approval of the appropriate Government. (Note: Ref #01 Ch. 3 mislabels revocation as S. 9.)",
+      "wrongOptionsNote": "All three statements directly mirror the statutory text of Section 8; omitting any one makes the option incomplete.",
+      "sourceCitation": "CLRA Act, 1970, Section 8; Ref #01 Ch. 3 (section number corrected)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "revocation",
+        "section-8",
+        "natural-justice",
+        "prior-approval"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 8 revocation = fraud/useless + hearing PE + prior approval of appropriate Govt."
+    },
+    {
+      "id": "clra-34",
+      "number": 34,
+      "category": "office-procedure",
+      "subtopic": "Effect of Non-Registration",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "What is the legal consequence under Section 9 of the CLRA Act, 1970 if a principal employer fails to register an establishment (or if its registration has been revoked under Section 8)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Contract labour may still be employed if workers sign a consent waiver"
+        },
+        {
+          "id": "B",
+          "text": "The principal employer shall not employ contract labour in the establishment"
+        },
+        {
+          "id": "C",
+          "text": "Only half the usual wages are payable to contract workers"
+        },
+        {
+          "id": "D",
+          "text": "The contractor automatically becomes the owner of the establishment"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 9 imposes a strict bar: no principal employer of an establishment to which the Act applies shall employ contract labour (a) if registration under Section 7 is not obtained within the prescribed period, or (b) if registration has been revoked under Section 8 (unless an appeal order stays or reverses it).",
+      "wrongOptionsNote": "A is barred by Section 30 (no contracting out). C and D are legally unfounded consequences.",
+      "sourceCitation": "CLRA Act, 1970, Section 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "non-registration",
+        "section-9",
+        "prohibition"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 9 = No valid registration (or revoked) → absolute bar on employing contract labour."
+    },
+    {
+      "id": "clra-35",
+      "number": 35,
+      "category": "office-procedure",
+      "subtopic": "Power to Prohibit Contract Labour",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 10(1) of the CLRA Act, 1970, the authority competent to prohibit the employment of contract labour in any process, operation, or work in an establishment is the:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supreme Court of India only"
+        },
+        {
+          "id": "B",
+          "text": "Appropriate Government, after consultation with the Central Board or State Board, as the case may be"
+        },
+        {
+          "id": "C",
+          "text": "Central Advisory Contract Labour Board acting independently"
+        },
+        {
+          "id": "D",
+          "text": "Registering Officer of the district"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 10(1) vests the abolition/prohibition power exclusively in the appropriate Government (via notification in the Official Gazette), after mandatory consultation with the Central Board or a State Board. This power overrides contrary provisions elsewhere in the Act.",
+      "wrongOptionsNote": "A, C, and D do not possess statutory power to issue a Section 10 prohibition notification.",
+      "sourceCitation": "CLRA Act, 1970, Section 10(1); Ref #01 Practice Q9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "prohibition",
+        "section-10",
+        "appropriate-government"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 10(1) abolition = Appropriate Govt + Gazette notification + Board consultation."
+    },
+    {
+      "id": "clra-36",
+      "number": 36,
+      "category": "office-procedure",
+      "subtopic": "Section 10(2) Factors",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Before issuing a prohibition notification under Section 10(1), Section 10(2) requires the appropriate Government to have regard to the conditions of work and benefits provided, AND which of the following four factors?\n1. Whether the work is incidental to or necessary for the industry, trade, business, manufacture, or occupation.\n2. Whether it is of a perennial nature (sufficient duration).\n3. Whether it is done ordinarily through regular workmen in that establishment or a similar establishment.\n4. Whether it is sufficient to employ a considerable number of whole-time workmen.\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Clauses (a), (b), (c), and (d) of Section 10(2) list precisely these four cumulative considerations alongside the existing conditions of work and benefits provided for contract labour in that establishment.",
+      "wrongOptionsNote": "Each of the four clauses is an explicit statutory requirement under Section 10(2)(a)–(d); excluding any one makes the choice inaccurate.",
+      "sourceCitation": "CLRA Act, 1970, Section 10(2)(a)-(d); Ref #01 Ch. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-10-2",
+        "perennial-work",
+        "abolition-criteria"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 10(2) PIN-S: Perennial, Incidental/Necessary, Normally regular, Sufficient whole-time."
+    },
+    {
+      "id": "clra-37",
+      "number": 37,
+      "category": "office-procedure",
+      "subtopic": "Perennial Work Dispute",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under the Explanation to Section 10(2) of the CLRA Act, 1970, if a question arises whether any process or operation or other work is of a perennial nature, whose decision thereon shall be final?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Industrial Tribunal"
+        },
+        {
+          "id": "B",
+          "text": "The Appropriate Government"
+        },
+        {
+          "id": "C",
+          "text": "The Licensing Officer"
+        },
+        {
+          "id": "D",
+          "text": "The High Court exercising appellate jurisdiction"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Just like Section 1(5)(b) for intermittent work, the Explanation to Section 10(2) expressly states that if a question arises whether any process, operation, or work is of a perennial nature, the decision of the appropriate Government thereon shall be final.",
+      "wrongOptionsNote": "A, C, and D are not designated by the Explanation to Section 10(2) (though constitutional writ review under Articles 226/32 remains available against arbitrary or mala fide decisions).",
+      "sourceCitation": "CLRA Act, 1970, Explanation to Section 10(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "perennial",
+        "section-10-2",
+        "final-decision"
+      ],
+      "highYield": false,
+      "revisionTip": "Both 'intermittent' (S. 1(5)) and 'perennial' (S. 10(2)) → Appropriate Govt decision final."
+    },
+    {
+      "id": "clra-38",
+      "number": 38,
+      "category": "office-procedure",
+      "subtopic": "Unregistered Establishment Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Central Government autonomous school engaged 28 housekeeping and security workers through an external agency for 10 months without applying for registration under Section 7. What is the immediate statutory consequence under the CLRA Act, 1970?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No issue arises because the workers are employed for less than 12 months"
+        },
+        {
+          "id": "B",
+          "text": "Only the outsourcing agency is barred from working; the school faces no restriction"
+        },
+        {
+          "id": "C",
+          "text": "Under Section 9, the school is barred from employing contract labour without registration, and continuing to do so invites penal consequences"
+        },
+        {
+          "id": "D",
+          "text": "The 28 workers automatically become permanent Central Government teachers/staff"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Because 28 ≥ 20 workmen were employed in the preceding 12 months, the school must register as principal employer under Section 7 (note: under the OSHWC Code, 2020 w.e.f. Nov 21, 2025, the central threshold is raised to 50). Under Section 9 of the 1970 Act, an unregistered establishment cannot employ contract labour, and contravention attracts Section 23 penalties.",
+      "wrongOptionsNote": "A misreads 'preceding 12 months' (even 1 day suffices under S. 1(4)). B ignores the principal employer's own obligation under Ss. 7 and 9. D overstates the law—mere non-registration does not trigger automatic absorption.",
+      "sourceCitation": "CLRA Act, 1970, Sections 1(4), 7, 9 & 23; Ref #01 KVS Scenarios",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "school",
+        "non-registration",
+        "section-9"
+      ],
+      "highYield": true,
+      "revisionTip": "20+ workers without Form II registration → S. 9 bar + S. 23 penalty on PE."
+    },
+    {
+      "id": "clra-39",
+      "number": 39,
+      "category": "office-procedure",
+      "subtopic": "Consultation Before Prohibition",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): Before issuing a notification prohibiting contract labour under Section 10(1), consultation with the Central or State Advisory Board is mandatory.\nReason (R): The advice tendered by the Advisory Board under Section 10(1) is strictly binding on the appropriate Government in every case.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Assertion (A) is true—prior consultation with the appropriate Board is a mandatory statutory condition precedent under Section 10(1). Reason (R) is false because 'consultation' requires meaningful consideration of relevant material, not rubber-stamping; the Board's recommendation is advisory and not strictly binding on the Government.",
+      "wrongOptionsNote": "A and B mistakenly treat Board advice as legally binding. D wrongly claims consultation is optional.",
+      "sourceCitation": "CLRA Act, 1970, Section 10(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "section-10",
+        "board-consultation"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 10 Board consultation = MANDATORY process, ADVISORY (non-binding) recommendation."
+    },
+    {
+      "id": "clra-40",
+      "number": 40,
+      "category": "office-procedure",
+      "subtopic": "OSHWC Code Core Activity Restriction",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): Under the OSHWC Code, 2020 (effective November 21, 2025), employment of contract labour in 'core activities' of an establishment is generally prohibited, subject to specified statutory exceptions.\nReason (R): Core activity exceptions under the Code include situations where the normal functioning of the establishment is such that the activity is ordinarily done through a contractor, or where there is a sudden increase of work requiring completion within a specified time.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both (A) and (R) are true, and (R) accurately illustrates the built-in statutory exceptions to the core-activity ban under Section 57 of the OSHWC Code, 2020. Unlike the 1970 Act—which relied entirely on case-by-case Section 10 notifications—the OSHWC Code codifies a direct core-vs-non-core framework while preserving flexibility for ordinarily outsourced tasks and sudden surges.",
+      "wrongOptionsNote": "B wrongly separates the exceptions from the rule. C and D inaccurately deny the statutory text of the OSHWC Code, 2020.",
+      "sourceCitation": "OSHWC Code, 2020 (effective Nov 21, 2025); comparative update to Ref #01 Ch. 3",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "oshwc-code-2020",
+        "core-activities",
+        "comparative"
+      ],
+      "highYield": true,
+      "revisionTip": "1970 Act = notification-based S. 10 ban; OSHWC Code 2020 = general ban in core activities (with exceptions)."
+    },
+    {
+      "id": "clra-41",
+      "number": 41,
+      "category": "office-procedure",
+      "subtopic": "Appointment of Licensing Officers",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 11 of the CLRA Act, 1970, who appoints Licensing Officers and defines the limits within which they exercise their powers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Appropriate Government, by order notified in the Official Gazette"
+        },
+        {
+          "id": "B",
+          "text": "The Central Advisory Contract Labour Board"
+        },
+        {
+          "id": "C",
+          "text": "The District Magistrate independently"
+        },
+        {
+          "id": "D",
+          "text": "The Chief Justice of the concerned High Court"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 11 empowers the appropriate Government, by an order notified in the Official Gazette, to appoint such persons—being Gazetted Officers of Government—as it thinks fit to be Licensing Officers and to define the territorial limits of their powers.",
+      "wrongOptionsNote": "B, C, and D have no statutory power to appoint Licensing Officers under Chapter IV.",
+      "sourceCitation": "CLRA Act, 1970, Section 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "licensing-officer",
+        "section-11",
+        "gazetted-officer"
+      ],
+      "highYield": false,
+      "revisionTip": "S. 6 = Registering Officers; S. 11 = Licensing Officers (both Gazetted Officers notified by Appropriate Govt)."
+    },
+    {
+      "id": "clra-42",
+      "number": 42,
+      "category": "office-procedure",
+      "subtopic": "Contractor Licence Requirement",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 12(1) of the CLRA Act, 1970, no contractor to whom the Act applies shall undertake or execute any work through contract labour except:",
+      "options": [
+        {
+          "id": "A",
+          "text": "With verbal clearance from the local police station"
+        },
+        {
+          "id": "B",
+          "text": "Under and in accordance with a licence issued in that behalf by the Licensing Officer"
+        },
+        {
+          "id": "C",
+          "text": "By filing a self-declaration with the Municipal Corporation"
+        },
+        {
+          "id": "D",
+          "text": "After obtaining direct approval from the Labour Court"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 12(1) bars any covered contractor from undertaking or executing any work through contract labour except under and in accordance with a licence issued by the Licensing Officer appointed under Section 11. Note that under the OSHWC Code, 2020 (effective Nov 21, 2025), the licensing threshold moved from 20 to 50 contract workers.",
+      "wrongOptionsNote": "A, C, and D name authorities wholly outside the Chapter IV licensing architecture.",
+      "sourceCitation": "CLRA Act, 1970, Section 12(1); Ref #01 Ch. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "licence",
+        "section-12",
+        "contractor"
+      ],
+      "highYield": true,
+      "revisionTip": "No covered contractor can execute work without a valid S. 12 licence."
+    },
+    {
+      "id": "clra-43",
+      "number": 43,
+      "category": "office-procedure",
+      "subtopic": "Licence Conditions",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under Section 12(2) of the CLRA Act, 1970, a contractor's licence may contain conditions relating to:\n1. Hours of work.\n2. Fixation of wages.\n3. Other essential amenities in respect of contract labour as the appropriate Government may deem fit to impose.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 12(2) explicitly empowers the Licensing Officer, subject to rules made by the appropriate Government, to include conditions as to hours of work, fixation of wages, and other essential amenities in respect of contract labour. Rule 25 of the Central Rules, 1971 elaborates these conditions (including wage parity).",
+      "wrongOptionsNote": "All three items are explicitly enumerated in Section 12(2); omitting any renders the answer incomplete.",
+      "sourceCitation": "CLRA Act, 1970, Section 12(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "licence-conditions",
+        "section-12-2",
+        "hours-wages-amenities"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 12(2) licence conditions: hours, wages, essential amenities."
+    },
+    {
+      "id": "clra-44",
+      "number": 44,
+      "category": "management-finance",
+      "subtopic": "Grant & Validity of Licence",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 13 of the CLRA Act, 1970 and the Central Rules, 1971, a contractor's licence (issued in Form VI) is granted upon payment of prescribed fees and security deposit, and ordinarily remains valid for a maximum period of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 months"
+        },
+        {
+          "id": "B",
+          "text": "12 months (1 year)"
+        },
+        {
+          "id": "C",
+          "text": "3 years"
+        },
+        {
+          "id": "D",
+          "text": "5 years (permanent unless revoked)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 13(3) provides that a licence granted under Chapter IV shall be valid for the period specified therein and may be renewed from time to time. Under the Central Rules, 1971 (Rule 27), a licence ordinarily remains in force for 12 months from the date of grant or renewal.",
+      "wrongOptionsNote": "A is too short (6 months is the canteen-duration trigger, not licence validity). C and D exceed the standard 12-month validity under the 1971 Central Rules (note: longer multi-year/5-year single licences are a feature of newer reforms like the OSHWC Code, 2020).",
+      "sourceCitation": "CLRA Act, 1970, Section 13(3); Central Rules, 1971, Form VI & Rule 27; Ref #01 Ch. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "licence-validity",
+        "section-13",
+        "form-vi",
+        "12-months"
+      ],
+      "highYield": true,
+      "revisionTip": "CLRA Central licence (Form VI) = valid 12 months, fee + security deposit."
+    },
+    {
+      "id": "clra-45",
+      "number": 45,
+      "category": "office-procedure",
+      "subtopic": "Revocation/Suspension of Licence",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding revocation, suspension, and amendment of licences under Section 14 of the CLRA Act, 1970:\n1. A licence may be revoked or suspended if obtained by misrepresentation or suppression of any material fact.\n2. It may also be revoked or suspended if the holder fails, without reasonable cause, to comply with licence conditions or contravenes the Act or Rules.\n3. The Licensing Officer must give the licence holder an opportunity to show cause before revoking, suspending, or forfeiting the security deposit.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 14(1) authorizes revocation, suspension, or forfeiture of the whole/part of the security deposit on both misrepresentation/suppression and breach-of-condition/Act grounds, strictly subject to giving the holder an opportunity to show cause (principles of natural justice). Section 14(2) separately empowers amendment of the licence.",
+      "wrongOptionsNote": "All three statements faithfully capture Section 14(1); omitting any one produces an incomplete choice.",
+      "sourceCitation": "CLRA Act, 1970, Section 14; Ref #01 Ch. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "licence-revocation",
+        "section-14",
+        "security-deposit",
+        "natural-justice"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 14 = revoke / suspend / forfeit security / amend, AFTER show-cause opportunity."
+    },
+    {
+      "id": "clra-46",
+      "number": 46,
+      "category": "office-procedure",
+      "subtopic": "Appealable Orders",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Section 15(1) of the CLRA Act, 1970, an appeal to the Appellate Officer lies against orders made under Sections 7, 8, 12, or 14. Which of the following is NOT appealable under Section 15?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Refusal to grant registration under Section 7"
+        },
+        {
+          "id": "B",
+          "text": "Revocation of registration under Section 8"
+        },
+        {
+          "id": "C",
+          "text": "A prohibition notification issued by the appropriate Government under Section 10"
+        },
+        {
+          "id": "D",
+          "text": "Suspension or revocation of a contractor's licence under Section 14"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 15(1) strictly enumerates four appealable sections: Section 7 (registration), Section 8 (revocation of registration), Section 12 (licensing), and Section 14 (revocation/suspension/amendment of licence). A legislative/executive prohibition notification under Section 10 is NOT appealable under Section 15 (it can only be challenged via constitutional writ jurisdiction).",
+      "wrongOptionsNote": "A (S. 7), B (S. 8), and D (S. 14) are all explicitly listed as appealable orders in Section 15(1).",
+      "sourceCitation": "CLRA Act, 1970, Section 15(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "appeal",
+        "section-15",
+        "section-10",
+        "non-appealable"
+      ],
+      "highYield": true,
+      "revisionTip": "Appeal (S. 15) covers Ss. 7, 8, 12, 14 — NEVER S. 10 prohibition!"
+    },
+    {
+      "id": "clra-47",
+      "number": 47,
+      "category": "office-procedure",
+      "subtopic": "Appeal Limitation Period",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What is the normal time limit prescribed under Section 15(1) of the CLRA Act, 1970 for filing an appeal before the Appellate Officer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 days from the date of the order"
+        },
+        {
+          "id": "B",
+          "text": "30 days from the date on which the order is communicated to the aggrieved person"
+        },
+        {
+          "id": "C",
+          "text": "60 days from the date of publication in the Gazette"
+        },
+        {
+          "id": "D",
+          "text": "90 days from the date of the inspection"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Section 15(1), an aggrieved person may prefer an appeal within 30 days from the date on which the order is communicated to him. The proviso permits the Appellate Officer to entertain an appeal after 30 days if satisfied that the appellant was prevented by sufficient cause from filing in time.",
+      "wrongOptionsNote": "A (15 days), C (60 days), and D (90 days) are incorrect statutory periods; crucially, the clock runs from communication of the order, not merely its signing date.",
+      "sourceCitation": "CLRA Act, 1970, Section 15(1); Ref #01 Ch. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "appeal",
+        "30-days",
+        "section-15",
+        "sufficient-cause"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 15 appeal: 30 days from communication (+ sufficient cause extension)."
+    },
+    {
+      "id": "clra-48",
+      "number": 48,
+      "category": "office-procedure",
+      "subtopic": "Disposal of Appeal",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the Appellate Officer under Section 15 of the CLRA Act, 1970:\n1. The Appellate Officer is nominated by the appropriate Government.\n2. Before disposing of the appeal, the Appellate Officer must give the appellant an opportunity of being heard.\n3. The appeal must be disposed of as expeditiously as possible.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 15(1) specifies that the Appellate Officer shall be a person nominated in that behalf by the appropriate Government, and Section 15(2) mandates that after giving the appellant an opportunity of being heard, the Appellate Officer shall dispose of the appeal as expeditiously as possible.",
+      "wrongOptionsNote": "All three statements directly reproduce requirements of Section 15(1) and (2); dropping any one leaves an incomplete option.",
+      "sourceCitation": "CLRA Act, 1970, Section 15(1)-(2); Ref #01 Ch. 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "appeal",
+        "appellate-officer",
+        "section-15-2",
+        "hearing"
+      ],
+      "highYield": false,
+      "revisionTip": "Appellate Officer = Govt nominee + hearing mandatory + expeditious disposal."
+    },
+    {
+      "id": "clra-49",
+      "number": 49,
+      "category": "management-finance",
+      "subtopic": "Equal Pay for Similar Work",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 25(2)(v)(a) of the CLRA (Central) Rules, 1971, when contract workmen perform the 'same or similar kind of work' as workmen directly employed by the principal employer, any dispute over whether the work is of the same or similar kind is decided by the:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deputy Chief Labour Commissioner (Central)"
+        },
+        {
+          "id": "B",
+          "text": "Principal Employer of the establishment"
+        },
+        {
+          "id": "C",
+          "text": "Registrar of Trade Unions"
+        },
+        {
+          "id": "D",
+          "text": "District Collector"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 25(2)(v)(a) enforces wage and service-condition parity where contract workers perform the same or similar kind of work as direct employees of the principal employer. Its proviso explicitly refers any disagreement regarding whether the work is of the same or similar kind to the Deputy Chief Labour Commissioner (Central) for decision.",
+      "wrongOptionsNote": "B has a direct conflict of interest as employer. C and D have no jurisdiction over Central Rules Rule 25(2)(v)(a) parity disputes.",
+      "sourceCitation": "CLRA (Central) Rules, 1971, Rule 25(2)(v)(a)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rule-25",
+        "equal-pay",
+        "dy-clc",
+        "wage-parity"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 25(2)(v)(a) equal pay dispute → Deputy CLC (Central)."
+    },
+    {
+      "id": "clra-50",
+      "number": 50,
+      "category": "office-procedure",
+      "subtopic": "Form V Certificate Linkage",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Under the CLRA (Central) Rules, 1971, a contractor applying for a licence must submit a certificate in Form V issued by the principal employer.\nReason (R): Form V formally confirms that the principal employer has engaged the applicant as a contractor for the establishment, linking establishment registration with contractor licensing.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both (A) and (R) are true, and (R) correctly explains (A). Rule 21(2) requires every licence application to be accompanied by a certificate in Form V from the principal employer confirming engagement of the contractor, thereby preventing bogus or unauthorized licence applications disconnected from a registered establishment.",
+      "wrongOptionsNote": "B wrongly denies the clear administrative purpose of Form V. C and D wrongly reject established Central Rules compliance procedure.",
+      "sourceCitation": "CLRA (Central) Rules, 1971, Rule 21(2) & Form V",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "form-v",
+        "licensing",
+        "central-rules"
+      ],
+      "highYield": true,
+      "revisionTip": "Form V = PE's certificate of contractor engagement (required for contractor licence)."
+    },
+    {
+      "id": "clra-51",
+      "number": 51,
+      "category": "office-procedure",
+      "subtopic": "Canteen Threshold",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 16 of the CLRA Act, 1970, the appropriate Government may make rules requiring a canteen or canteens to be provided by the contractor where contract labour numbering at least how many is ordinarily employed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 or more"
+        },
+        {
+          "id": "B",
+          "text": "75 or more"
+        },
+        {
+          "id": "C",
+          "text": "100 or more"
+        },
+        {
+          "id": "D",
+          "text": "250 or more"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 16(1) empowers the appropriate Government to require one or more canteens in establishments where contract labour numbering 100 or more is ordinarily employed. The contractor must provide and maintain the canteen (with principal employer fallback under Section 20).",
+      "wrongOptionsNote": "A (50) is the OSHWC Code applicability threshold, not the CLRA canteen threshold. B (75) has no statutory role here. D (250) is the canteen threshold under the Factories Act, 1948—a classic cross-statute exam trap!",
+      "sourceCitation": "CLRA Act, 1970, Section 16(1); Ref #01 Critical Numbers & Practice Q6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "canteen",
+        "section-16",
+        "100-workers",
+        "welfare"
+      ],
+      "highYield": true,
+      "revisionTip": "Canteen: CLRA Act = 100 workers (contrast Factories Act = 250 workers)."
+    },
+    {
+      "id": "clra-52",
+      "number": 52,
+      "category": "office-procedure",
+      "subtopic": "Canteen Duration & Deadline",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 42 of the CLRA (Central) Rules, 1971, where 100 or more contract workers are ordinarily employed and the work is likely to continue for ______ or more, the contractor must provide an adequate canteen within ______ of commencement.",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 months; 15 days"
+        },
+        {
+          "id": "B",
+          "text": "9 months; 90 days"
+        },
+        {
+          "id": "C",
+          "text": "12 months; 30 days"
+        },
+        {
+          "id": "D",
+          "text": "6 months; 60 days"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under Rule 42 of the Central Rules, 1971, in every establishment where work requiring contract labour is likely to continue for 6 months or more and 100 or more contract workers are ordinarily employed, an adequate canteen must be provided within 60 days of the date of coming into force of the Rules or commencement of the work.",
+      "wrongOptionsNote": "A (3 months; 15 days) is the exact statutory trigger and deadline for REST-ROOMS under Rule 41—one of the highest-yield exam traps! B and C are fabricated pairs.",
+      "sourceCitation": "CLRA (Central) Rules, 1971, Rule 42",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "canteen",
+        "rule-42",
+        "6-months",
+        "60-days"
+      ],
+      "highYield": true,
+      "revisionTip": "Rest-rooms = 3 months / 15 days; Canteen = 6 months / 60 days."
+    },
+    {
+      "id": "clra-53",
+      "number": 53,
+      "category": "office-procedure",
+      "subtopic": "Rest-Rooms Provision",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "With reference to rest-rooms under Section 17 of the CLRA Act, 1970, consider the following statements:\n1. Rest-rooms (or suitable alternative accommodation) are required where contract labour is required to halt at night in connection with the work of an establishment.\n2. Separate rooms must be provided for women.\n3. Rest-rooms must be sufficiently lighted, ventilated, and maintained in a clean and comfortable condition.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 17(1) triggers rest-rooms whenever contract labour is required to halt at night and work is likely to continue for the prescribed period. Section 17(2) and Rule 41 require separate rooms for women and mandate sufficient lighting, ventilation, and clean, comfortable sanitary conditions.",
+      "wrongOptionsNote": "All three statements accurately reflect Section 17 read with Rule 41; dropping any one makes the choice incomplete.",
+      "sourceCitation": "CLRA Act, 1970, Section 17; Ref #01 Ch. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rest-rooms",
+        "section-17",
+        "night-halt",
+        "women-workers"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 17 rest-rooms: ONLY when halting at night; separate for women."
+    },
+    {
+      "id": "clra-54",
+      "number": 54,
+      "category": "office-procedure",
+      "subtopic": "Rest-Room Duration & Deadline",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 41 of the CLRA (Central) Rules, 1971, if contract labour is required to halt at night and employment is likely to continue for at least 3 months, within how many days must rest-rooms or suitable alternative accommodation be provided?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 days"
+        },
+        {
+          "id": "B",
+          "text": "30 days"
+        },
+        {
+          "id": "C",
+          "text": "45 days"
+        },
+        {
+          "id": "D",
+          "text": "60 days"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 41 specifies that where work requiring night halt is likely to continue for 3 months or more, the contractor must provide and maintain rest-rooms (or suitable alternative accommodation) within 15 days of commencement of the employment of contract labour.",
+      "wrongOptionsNote": "D (60 days) applies to canteens under Rule 42. B (30 days) and C (45 days) are incorrect Rule 41 deadlines.",
+      "sourceCitation": "CLRA (Central) Rules, 1971, Rule 41",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rest-rooms",
+        "rule-41",
+        "3-months",
+        "15-days"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 41 rest-rooms: 3 months duration → 15 days deadline."
+    },
+    {
+      "id": "clra-55",
+      "number": 55,
+      "category": "office-procedure",
+      "subtopic": "Basic Health Facilities",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which trio of basic facilities is mandated by Section 18 of the CLRA Act, 1970 for every contractor employing contract labour?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Housing quarters, creche, and gymnasium"
+        },
+        {
+          "id": "B",
+          "text": "Wholesome drinking water, sufficient latrines and urinals (conveniently situated and accessible), and washing facilities"
+        },
+        {
+          "id": "C",
+          "text": "Free transport, subsidized canteen, and medical insurance"
+        },
+        {
+          "id": "D",
+          "text": "Ambulance room, library, and night shelter"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 18 enumerates exactly three items: (a) a sufficient supply of wholesome drinking water at convenient places, (b) a sufficient number of latrines and urinals of prescribed types conveniently situated and accessible, and (c) washing facilities. Unlike Section 16 (100 workers), Section 18 applies regardless of whether worker count reaches 100.",
+      "wrongOptionsNote": "A, C, and D include facilities not listed in Section 18 (e.g., canteen is covered under Section 16).",
+      "sourceCitation": "CLRA Act, 1970, Section 18; Ref #01 Ch. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-18",
+        "drinking-water",
+        "latrines",
+        "washing-facilities"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 18 = Water + Latrines/Urinals + Washing facilities."
+    },
+    {
+      "id": "clra-56",
+      "number": 56,
+      "category": "office-procedure",
+      "subtopic": "Latrines Scale",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 52 of the CLRA (Central) Rules, 1971, what is the minimum scale for providing separate latrines for male and female contract workers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "One latrine for every 10 workers"
+        },
+        {
+          "id": "B",
+          "text": "One latrine for every 100 females and one for every 150 males"
+        },
+        {
+          "id": "C",
+          "text": "One latrine for every 50 workers combined"
+        },
+        {
+          "id": "D",
+          "text": "One latrine for every 25 females and one latrine for every 25 males"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 52 prescribes separate latrines for men and women on the scale of at least one latrine for every 25 females and at least one latrine for every 25 males employed (with at least one latrine where females/males are employed up to 25).",
+      "wrongOptionsNote": "A, B, and C misstate the Central Rules ratio. Note that 1 per 50 up to 500 applies to URINALS (not latrines) when count exceeds 500.",
+      "sourceCitation": "CLRA (Central) Rules, 1971, Rule 52",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "latrines",
+        "rule-52",
+        "1-per-25",
+        "sanitation"
+      ],
+      "highYield": false,
+      "revisionTip": "Latrines (Rule 52) = 1 per 25 males / 1 per 25 females."
+    },
+    {
+      "id": "clra-57",
+      "number": 57,
+      "category": "office-procedure",
+      "subtopic": "Urinals Scaling Above 500",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "With reference to the proviso on urinals in the CLRA (Central) Rules, 1971 (where male or female workmen exceed 500), consider the following statements:\n1. One urinal must be provided for every 50 males or females up to the first 500.\n2. One additional urinal must be provided for every 100 males or females (or part thereof) beyond 500.\n3. Common unisex urinals are permitted once total workforce exceeds 500.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The Central Rules expressly require separate sanitation for male and female contract workers. Under the urinal scaling proviso, where male or female workmen exceed 500, it suffices to provide 1 urinal per 50 up to the first 500, and 1 per 100 (or part thereof) thereafter.",
+      "wrongOptionsNote": "Statement 3 is false—separate privacy-compliant facilities for men and women remain mandatory regardless of workforce size.",
+      "sourceCitation": "CLRA (Central) Rules, 1971, Rules 54–55",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "urinals",
+        "500-threshold",
+        "sanitation",
+        "central-rules"
+      ],
+      "highYield": false,
+      "revisionTip": "Urinals >500: 1 per 50 (first 500) + 1 per 100 thereafter; separate M/F always."
+    },
+    {
+      "id": "clra-58",
+      "number": 58,
+      "category": "office-procedure",
+      "subtopic": "First-Aid Provision",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 19 of the CLRA Act, 1970, a contractor is obligated to provide and maintain a readily accessible first-aid box equipped with prescribed contents:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only on establishments employing 100 or more workers"
+        },
+        {
+          "id": "B",
+          "text": "Only during daytime shifts on weekdays"
+        },
+        {
+          "id": "C",
+          "text": "Only if an accident has previously occurred at the site"
+        },
+        {
+          "id": "D",
+          "text": "During all working hours at every place where contract labour is employed"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 19 mandates a readily accessible first-aid box equipped with prescribed contents during ALL working hours at every place where contract labour is employed—it is not contingent on reaching 100 workers, daytime hours, or prior accidents.",
+      "wrongOptionsNote": "A confuses Section 19 with the Section 16 canteen threshold. B excludes night shifts, and C defeats preventive safety compliance.",
+      "sourceCitation": "CLRA Act, 1970, Section 19; Ref #01 Ch. 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "first-aid",
+        "section-19",
+        "safety",
+        "working-hours"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 19 first-aid box = accessible during ALL working hours (no 100-worker cap)."
+    },
+    {
+      "id": "clra-59",
+      "number": 59,
+      "category": "office-procedure",
+      "subtopic": "First-Aid Box Ratio & Trained Person",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Under Rules 58 and 61 of the CLRA (Central) Rules, 1971, consider the following statements:\n1. Not less than one first-aid box must be provided for every 150 contract workers or part thereof.\n2. Where 150 or more contract workers are employed, the person in charge of the first-aid box must be formally trained in first-aid treatment.\n3. First-aid boxes must be kept locked in the principal employer's residence after 5 PM.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rules 58 and 61 of the Central Rules require at least one equipped first-aid box per 150 contract workers (or part thereof), and require that where 150 or more workers are employed, the box be placed under the charge of a responsible person trained in first-aid treatment who is readily available during working hours.",
+      "wrongOptionsNote": "Statement 3 directly contradicts Section 19's mandate of ready accessibility during all working hours.",
+      "sourceCitation": "CLRA (Central) Rules, 1971, Rules 58 & 61",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "first-aid",
+        "150-workers",
+        "rule-58",
+        "rule-61"
+      ],
+      "highYield": true,
+      "revisionTip": "First-aid: 1 box per 150 workers; trained in-charge mandatory if ≥150."
+    },
+    {
+      "id": "clra-60",
+      "number": 60,
+      "category": "management-finance",
+      "subtopic": "Vicarious Liability for Amenities",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 20(1) of the CLRA Act, 1970, if a contractor fails to provide any welfare or health amenity required under Sections 16, 17, 18, or 19 within the prescribed time, who becomes legally liable to provide it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The appropriate State Welfare Board"
+        },
+        {
+          "id": "B",
+          "text": "The principal employer"
+        },
+        {
+          "id": "C",
+          "text": "The Central Advisory Contract Labour Board"
+        },
+        {
+          "id": "D",
+          "text": "The contract workers jointly"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 20(1) creates a vital fail-safe vicarious obligation: if any amenity under Sections 16–19 (canteen, rest-rooms, water/latrines/washing, first-aid) is not provided by the contractor within the prescribed time, it must be provided by the principal employer within such further time as may be prescribed.",
+      "wrongOptionsNote": "A, C, and D have no statutory obligation to step in and provide amenities upon contractor default.",
+      "sourceCitation": "CLRA Act, 1970, Section 20(1); Ref #01 Ch. 5 & Practice Q7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-20",
+        "vicarious-liability",
+        "amenities",
+        "principal-employer"
+      ],
+      "highYield": true,
+      "revisionTip": "Ss. 16–19 amenities fail by contractor → PE MUST provide (S. 20(1))."
+    },
+    {
+      "id": "clra-61",
+      "number": 61,
+      "category": "management-finance",
+      "subtopic": "Right of Cost Recovery (S. 20(2))",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "When a principal employer incurs expenses in providing welfare amenities due to the contractor's default under Section 20, Section 20(2) permits the principal employer to recover those expenses:\n1. By deduction from any amount payable to the contractor under any contract.\n2. As a debt payable by the contractor.\n3. By deducting an equal share from the monthly wages of the contract workmen.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 20(2) explicitly provides two lawful recovery channels—(i) deduction from any amount payable to the contractor under any contract, OR (ii) recovery as a debt payable by the contractor. Passing the cost onto contract workers' wages is completely illegal.",
+      "wrongOptionsNote": "Statement 3 unlawfully shifts statutory welfare costs onto workmen, eliminating B, C, and D.",
+      "sourceCitation": "CLRA Act, 1970, Section 20(2); Ref #01 Ch. 5 & Practice Q18",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-20-2",
+        "recovery",
+        "deduction",
+        "debt"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 20(2) PE recovers from contractor: (1) contract bill deduction, or (2) debt."
+    },
+    {
+      "id": "clra-62",
+      "number": 62,
+      "category": "management-finance",
+      "subtopic": "Wage Disbursement Supervision",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "With reference to wage disbursement under Section 21(1)–(3) of the CLRA Act, 1970 read with Rules 72 and 73 of the Central Rules, 1971, consider the following statements:\n1. The contractor is primarily responsible for paying wages to each worker before expiry of the prescribed period.\n2. The principal employer must nominate an authorised representative to be present at the time of wage disbursement by the contractor.\n3. Under Rule 73, the authorised representative must record and sign a certificate at the end of the entries in the Register of Wages verifying payment in their presence.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 21(1)–(3) makes the contractor primarily responsible for timely payment while requiring every principal employer to nominate a representative present at disbursement and requiring the contractor to ensure disbursement in that presence. Rules 72 and 73 formalize this oversight via a signed certification in the Register of Wages (or Register of Wages-cum-Muster Roll).",
+      "wrongOptionsNote": "All three statements accurately state the Section 21 and Rules 72–73 compliance chain.",
+      "sourceCitation": "CLRA Act, 1970, Section 21(1)-(3); Central Rules, 1971, Rules 72 & 73",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-21",
+        "rule-72",
+        "rule-73",
+        "wage-disbursement"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 21 + R. 72/73: Contractor pays → PE rep witnesses → PE rep certifies register."
+    },
+    {
+      "id": "clra-63",
+      "number": 63,
+      "category": "management-finance",
+      "subtopic": "Short/Default Wage Payment (S. 21(4))",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 21(4) of the CLRA Act, 1970, if a contractor fails to make payment of wages within the prescribed period or makes short payment, what must the principal employer do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait until a criminal conviction is recorded against the contractor before acting"
+        },
+        {
+          "id": "B",
+          "text": "Pay the wages in full or the unpaid balance due, as the case may be, and recover the amount from the contractor"
+        },
+        {
+          "id": "C",
+          "text": "Forfeit the wages into the Consolidated Fund of India"
+        },
+        {
+          "id": "D",
+          "text": "Direct workers to recover directly from the Advisory Board"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 21(4) creates a statutory guarantor mechanism: on contractor default or short payment, the principal employer is liable to make payment of wages in full or the unpaid balance due and may recover the amount so paid from the contractor either by deduction from any amount payable under any contract or as a debt payable by the contractor.",
+      "wrongOptionsNote": "A defeats the urgent subsistence purpose of wages. C and D are legally erroneous.",
+      "sourceCitation": "CLRA Act, 1970, Section 21(4); Ref #01 Ch. 5 & Practice Q8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-21-4",
+        "unpaid-wages",
+        "guarantor",
+        "recovery"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 21(4) = Contractor defaults/short-pays → PE pays full/balance → recovers from contractor."
+    },
+    {
+      "id": "clra-64",
+      "number": 64,
+      "category": "management-finance",
+      "subtopic": "Wage Period & Payment Deadlines",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match the compliance item in List I with the corresponding statutory rule under Rule 65 (and related wage rules) of the CLRA (Central) Rules, 1971 in List II:\nList I:\n1. Maximum permissible wage period\n2. Payment deadline when fewer than 1,000 workers are employed\n3. Payment deadline when 1,000 or more workers are employed\n4. Register of Wages maintained by contractor\nList II:\na. Before expiry of 10th day after last day of wage period\nb. Form XVII\nc. Shall not exceed one month\nd. Before expiry of 7th day after last day of wage period",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-a, 3-d, 4-b"
+        },
+        {
+          "id": "B",
+          "text": "1-b, 2-d, 3-a, 4-c"
+        },
+        {
+          "id": "C",
+          "text": "1-c, 2-d, 3-a, 4-b"
+        },
+        {
+          "id": "D",
+          "text": "1-c, 2-d, 3-b, 4-a"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Mirroring the Payment of Wages Act, 1936, Rule 65 sets the maximum wage period at 1 month (1-c), mandates payment before expiry of the 7th day for <1,000 workers (2-d), and before expiry of the 10th day for ≥1,000 workers (3-a). Form XVII is the Register of Wages (4-b).",
+      "wrongOptionsNote": "A swaps the 7th-day (<1,000) and 10th-day (≥1,000) deadlines. B and D mismatch Form XVII.",
+      "sourceCitation": "CLRA (Central) Rules, 1971, Rule 65 & Form XVII",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "rule-65",
+        "wage-period",
+        "7th-day",
+        "10th-day",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Wage period ≤1 month; pay by 7th (<1,000) or 10th (≥1,000); Form XVII."
+    },
+    {
+      "id": "clra-65",
+      "number": 65,
+      "category": "management-finance",
+      "subtopic": "Fail-Safe Liability Mechanism",
+      "type": "assertion-reason",
+      "difficulty": "easy",
+      "stem": "Assertion (A): Sections 20 and 21 of the CLRA Act, 1970 place the principal employer in the position of a statutory guarantor for welfare amenities and wages.\nReason (R): These provisions ensure that contract workers receive basic facilities and earned wages even if the contractor defaults, while letting the principal employer recover the cost from the contractor.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both (A) and (R) are true, and (R) explains the exact protective architecture of Sections 20 and 21. Primary liability remains with the contractor, while secondary/vicarious liability ensures workers never suffer due to contractor insolvency or non-compliance.",
+      "wrongOptionsNote": "B wrongly denies the causal link. C and D wrongly reject the well-established guarantor framework of Ss. 20–21.",
+      "sourceCitation": "CLRA Act, 1970, Sections 20 & 21; Ref #01 Ch. 5 Exam Focus",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "guarantor",
+        "section-20",
+        "section-21"
+      ],
+      "highYield": true,
+      "revisionTip": "Dual fail-safe: Contractor = primary; PE = guarantor with right of recovery."
+    },
+    {
+      "id": "clra-66",
+      "number": 66,
+      "category": "management-finance",
+      "subtopic": "Bar on Recovering from Workers",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): A principal employer who sets up a mandatory canteen after a contractor's failure under Section 20 may deduct the construction cost directly from the contract workers' wages.\nReason (R): Under Section 20(2), expenses incurred by the principal employer may be recovered from the contractor by deduction from any amount payable under any contract or as a debt payable by the contractor.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Assertion (A) is false—under no provision may welfare amenity costs be deducted from contract workers' wages. Reason (R) is true—Section 20(2) restricts recovery strictly to the contractor (either via bill deduction or as a debt).",
+      "wrongOptionsNote": "A, B, and C wrongly treat (A) as true; statutory recovery is strictly from the contractor, never from workmen.",
+      "sourceCitation": "CLRA Act, 1970, Section 20(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "section-20-2",
+        "workers-wages",
+        "recovery"
+      ],
+      "highYield": true,
+      "revisionTip": "PE recovers ONLY from contractor—NEVER from workers' wages."
+    },
+    {
+      "id": "clra-67",
+      "number": 67,
+      "category": "management-finance",
+      "subtopic": "Penalty for Obstructing Inspector",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "What is the maximum penalty prescribed under Section 22(1) of the CLRA Act, 1970 for obstructing an Inspector in the discharge of duties?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Imprisonment up to 1 month, or fine up to ₹200, or both"
+        },
+        {
+          "id": "B",
+          "text": "Imprisonment up to 6 months, or fine up to ₹5,000, or both"
+        },
+        {
+          "id": "C",
+          "text": "Imprisonment up to 3 months, or fine up to ₹500, or both"
+        },
+        {
+          "id": "D",
+          "text": "Cancellation of registration only, with no imprisonment or fine"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 22(1) penalizes obstructing an Inspector (or failing to afford reasonable facilities for inspection) with imprisonment for a term extending up to 3 months, OR with fine extending up to ₹500, OR with both. Compare Section 23/24, where the maximum fine is ₹1,000 (double!).",
+      "wrongOptionsNote": "A understates the penalty. B exaggerates it (no ₹5,000 fine or 6-month term exists under S. 22). D omits the express penal sanction.",
+      "sourceCitation": "CLRA Act, 1970, Section 22(1); Ref #01 Ch. 6 & Practice Q13",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-22",
+        "obstruction",
+        "penalty",
+        "500-fine"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 22 obstruction = 3 mo / ₹500; Ss. 23 & 24 = 3 mo / ₹1,000."
+    },
+    {
+      "id": "clra-68",
+      "number": 68,
+      "category": "management-finance",
+      "subtopic": "Refusal to Produce Register (S. 22(2))",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Section 22(2) of the CLRA Act, 1970:\n1. It applies to any person who wilfully refuses to produce, on the demand of an Inspector, any register or other document kept in pursuance of the Act.\n2. It also covers preventing or attempting to prevent any person from appearing before or being examined by an Inspector.\n3. It carries the same maximum punishment as Section 22(1): imprisonment up to 3 months, or fine up to ₹500, or both.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 22(2) specifically penalizes both wilful refusal to produce statutory registers/documents on an Inspector's demand AND preventing (or attempting to prevent) any person from appearing before or being examined by an Inspector, punishable with up to 3 months' imprisonment, fine up to ₹500, or both.",
+      "wrongOptionsNote": "All three statements directly mirror the statutory text of Section 22(2).",
+      "sourceCitation": "CLRA Act, 1970, Section 22(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-22-2",
+        "register-refusal",
+        "obstruction",
+        "penalty"
+      ],
+      "highYield": false,
+      "revisionTip": "S. 22(1) = obstruct Inspector; S. 22(2) = refuse register / block witness (3 mo / ₹500)."
+    },
+    {
+      "id": "clra-69",
+      "number": 69,
+      "category": "management-finance",
+      "subtopic": "Section 23 Penalty & Continuing Offence",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 23 of the CLRA Act, 1970 (contravention of provisions regarding employment of contract labour), what additional fine applies in the case of a continuing contravention after conviction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Up to ₹50 per day"
+        },
+        {
+          "id": "B",
+          "text": "Up to ₹100 per day"
+        },
+        {
+          "id": "C",
+          "text": "Up to ₹500 per day"
+        },
+        {
+          "id": "D",
+          "text": "Up to ₹1,000 per day"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 23 prescribes up to 3 months' imprisonment, or a fine up to ₹1,000, or both, for contravening any provision/rule prohibiting, restricting, or regulating contract labour (or licence conditions). In the case of a continuing contravention, an additional fine of up to ₹100 may be imposed for every day the contravention continues after conviction for the first such contravention.",
+      "wrongOptionsNote": "A, C, and D misstate the statutory daily continuing-offence fine under Section 23.",
+      "sourceCitation": "CLRA Act, 1970, Section 23; Ref #01 Practice Q19",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-23",
+        "continuing-offence",
+        "100-per-day",
+        "penalty"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 23 = 3 mo / ₹1,000 (+ ₹100/day after first conviction)."
+    },
+    {
+      "id": "clra-70",
+      "number": 70,
+      "category": "management-finance",
+      "subtopic": "Section 24 Residual Penalty",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "In the bare text of the CLRA Act, 1970, what is the exact subject matter of Section 24?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Offences by companies"
+        },
+        {
+          "id": "B",
+          "text": "Appointment of Registering Officers"
+        },
+        {
+          "id": "C",
+          "text": "Limitation of prosecutions"
+        },
+        {
+          "id": "D",
+          "text": "Other offences (general penalty of up to 3 months' imprisonment, or fine up to ₹1,000, or both, where no other penalty is elsewhere provided)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 24 is titled 'Other offences' and provides a residual penalty (imprisonment up to 3 months, or fine up to ₹1,000, or both) for contravening any provision of the Act or Rules for which no penalty is elsewhere provided. Note: Some coaching notes—including Ref #01 Ch. 6—mislabel Section 24 as 'Offences by Companies'; in the bare Act, Offences by Companies is Section 25.",
+      "wrongOptionsNote": "A is Section 25 (not Section 24). B is Section 6. C is Section 27.",
+      "sourceCitation": "CLRA Act, 1970, Section 24 (Bare Act); Ref #01 Ch. 6 (section number corrected)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-24",
+        "other-offences",
+        "bare-act-correction",
+        "penalty"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 22 Obstruction; S. 23 Employment contravention; S. 24 Other offences; S. 25 Companies."
+    },
+    {
+      "id": "clra-71",
+      "number": 71,
+      "category": "management-finance",
+      "subtopic": "Offences by Companies (S. 25(1))",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under Section 25(1) of the CLRA Act, 1970 ('Offences by companies'), consider the following statements:\n1. Every person who, at the time of the offence, was in charge of and responsible to the company for the conduct of its business is deemed guilty alongside the company.\n2. Such a person escapes liability if he proves that the offence was committed without his knowledge.\n3. Alternatively, he escapes liability if he proves that he exercised all due diligence to prevent the commission of the offence.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "2 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 25(1) establishes vicarious corporate criminal liability for both the company and every person in charge of and responsible for conducting its business at the time of the offence. The proviso creates a twin statutory defence: proving either lack of knowledge OR exercise of all due diligence to prevent the offence.",
+      "wrongOptionsNote": "All three statements accurately reflect Section 25(1) and its proviso (misnumbered as S. 24 in the summary PDF).",
+      "sourceCitation": "CLRA Act, 1970, Section 25(1); Ref #01 Ch. 6 (section number corrected)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-25",
+        "company-offences",
+        "due-diligence",
+        "vicarious-liability"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 25(1) defence = (no knowledge) OR (all due diligence)."
+    },
+    {
+      "id": "clra-72",
+      "number": 72,
+      "category": "management-finance",
+      "subtopic": "Consent/Connivance of Officers (S. 25(2))",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Section 25(2) of the CLRA Act, 1970, even a director, manager, secretary, or other officer NOT directly in charge of day-to-day business becomes liable if the offence is proved to have been committed with his:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consent or connivance, or attributable to any neglect on his part"
+        },
+        {
+          "id": "B",
+          "text": "Mere shareholding above 5% in the company"
+        },
+        {
+          "id": "C",
+          "text": "Passive presence at an annual general meeting"
+        },
+        {
+          "id": "D",
+          "text": "Nomination as an independent non-executive member alone"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 25(2) extends liability to any director, manager, secretary, or other officer of the company if it is proved that the offence was committed with their consent or connivance, or is attributable to any neglect on their part—over and above Section 25(1) persons-in-charge.",
+      "wrongOptionsNote": "B, C, and D do not establish personal fault (consent, connivance, or neglect) required under Section 25(2).",
+      "sourceCitation": "CLRA Act, 1970, Section 25(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-25-2",
+        "connivance",
+        "neglect",
+        "company-officers"
+      ],
+      "highYield": false,
+      "revisionTip": "S. 25(2) catchphrase: 'consent, connivance, or neglect'."
+    },
+    {
+      "id": "clra-73",
+      "number": 73,
+      "category": "office-procedure",
+      "subtopic": "Cognizance of Offences",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 26 of the CLRA Act, 1970, no court shall take cognizance of any offence under the Act except on a complaint made by, or with the previous sanction in writing of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Any affected contract worker"
+        },
+        {
+          "id": "B",
+          "text": "A Station House Officer (police)"
+        },
+        {
+          "id": "C",
+          "text": "The Inspector"
+        },
+        {
+          "id": "D",
+          "text": "The Chairman of the Advisory Board"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 26 strictly bars courts from taking cognizance of offences under the Act except upon a complaint made by, or with the previous sanction in writing of, the Inspector appointed under Section 28. Police FIRs or private complaints without Inspector sanction are barred.",
+      "wrongOptionsNote": "A, B, and D cannot independently launch a prosecution under Section 26 without the Inspector's prior written sanction.",
+      "sourceCitation": "CLRA Act, 1970, Section 26; Ref #01 Ch. 6 & Practice Q14",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-26",
+        "cognizance",
+        "inspector-sanction"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 26: Cognizance ONLY on Inspector's complaint or prior written sanction."
+    },
+    {
+      "id": "clra-74",
+      "number": 74,
+      "category": "office-procedure",
+      "subtopic": "Court Competent to Try Offences",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Section 26 of the CLRA Act, 1970, no court inferior to which of the following may try any offence punishable under the Act?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Executive Magistrate of the Third Class"
+        },
+        {
+          "id": "B",
+          "text": "Presidency Magistrate or a Magistrate of the First Class"
+        },
+        {
+          "id": "C",
+          "text": "Court of Session only"
+        },
+        {
+          "id": "D",
+          "text": "Industrial Tribunal exclusively"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The second part of Section 26 mandates that no court inferior to that of a Presidency Magistrate or a Magistrate of the First Class (now Metropolitan Magistrate / Judicial Magistrate of the First Class) shall try any offence punishable under the Act.",
+      "wrongOptionsNote": "A is too junior/non-judicial. C and D unnecessarily exclude First Class / Presidency Magistrates, who are the statutory floor court.",
+      "sourceCitation": "CLRA Act, 1970, Section 26",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-26",
+        "jurisdiction",
+        "first-class-magistrate"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 26 trial court floor = Presidency Magistrate / Magistrate First Class."
+    },
+    {
+      "id": "clra-75",
+      "number": 75,
+      "category": "office-procedure",
+      "subtopic": "Limitation of Prosecutions (S. 27)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Under Section 27 of the bare CLRA Act, 1970 ('Limitation of prosecutions'), consider the following statements:\n1. As a general rule, no court shall take cognizance of an offence unless complaint is made within 3 months of the date on which the alleged commission of the offence came to the knowledge of an Inspector.\n2. Where the offence consists of disobeying a written order made by an Inspector, the complaint may be made within 6 months of the date on which the offence is alleged to have been committed.\n3. The bare Act sets a uniform 1-year limitation period for all offences from the date of commission.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "3 only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 27 of the bare Act sets TWO periods: (i) generally, 3 months from when the alleged offence came to the Inspector's knowledge; and (ii) for disobeying a written order of an Inspector, 6 months from the date the offence is alleged to have been committed. Note: Important correction—Ref #01 (Critical Numbers & Practice Q20) erroneously cites '1 year'!",
+      "wrongOptionsNote": "Statement 3 repeats the factual error in coaching summaries (1 year does not appear in Section 27 of the CLRA Act, 1970; 3 months/6 months are the exact statutory limits).",
+      "sourceCitation": "CLRA Act, 1970, Section 27 (Bare Act); Ref #01 (error explicitly corrected)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-27",
+        "limitation",
+        "3-months",
+        "6-months",
+        "bare-act-correction"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 27 bare Act = 3 months (from Inspector's knowledge) | 6 months (disobeying written order)."
+    },
+    {
+      "id": "clra-76",
+      "number": 76,
+      "category": "management-finance",
+      "subtopic": "Chapter VI Penalties & Procedure Match",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the section of Chapter VI of the CLRA Act, 1970 in List I with its correct heading in List II:\nList I:\n1. Section 22\n2. Section 23\n3. Section 25\n4. Section 27\nList II:\na. Limitation of prosecutions\nb. Offences by companies\nc. Obstructions\nd. Contravention of provisions regarding employment of contract labour",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-b, 3-d, 4-a"
+        },
+        {
+          "id": "B",
+          "text": "1-d, 2-c, 3-b, 4-a"
+        },
+        {
+          "id": "C",
+          "text": "1-c, 2-d, 3-b, 4-a"
+        },
+        {
+          "id": "D",
+          "text": "1-c, 2-d, 3-a, 4-b"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Chapter VI runs strictly in order: S. 22 Obstructions (1-c), S. 23 Contravention regarding employment of contract labour (2-d), S. 24 Other offences, S. 25 Offences by companies (3-b), S. 26 Cognizance of offences, and S. 27 Limitation of prosecutions (4-a).",
+      "wrongOptionsNote": "A swaps S. 23 and S. 25. B swaps S. 22 and S. 23. D swaps S. 25 and S. 27.",
+      "sourceCitation": "CLRA Act, 1970, Chapter VI (Sections 22–27)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "chapter-6",
+        "match",
+        "penalties",
+        "procedure"
+      ],
+      "highYield": true,
+      "revisionTip": "22 Obstruct | 23 Employ | 24 Other | 25 Companies | 26 Cognizance | 27 Limitation."
+    },
+    {
+      "id": "clra-77",
+      "number": 77,
+      "category": "office-procedure",
+      "subtopic": "Rationale for Inspector Sanction",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Section 26 of the CLRA Act, 1970 bars courts from taking cognizance of an offence unless filed or sanctioned in writing by an Inspector.\nReason (R): This procedural safeguard filters out frivolous or vexatious litigation and ensures prosecutions are informed by technical enforcement verification.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both (A) and (R) are true, and (R) correctly explains why the legislature gated prosecution behind Inspector complaint/written sanction under Section 26—preventing harassment through vexatious private suits while ensuring informed compliance checks precede criminal trials.",
+      "wrongOptionsNote": "B misses the clear causal rationale. C and D wrongly negate either the statutory rule or its accepted purpose.",
+      "sourceCitation": "CLRA Act, 1970, Section 26; Ref #01 Practice Q14 Explanation",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "section-26",
+        "cognizance",
+        "safeguard"
+      ],
+      "highYield": false,
+      "revisionTip": "S. 26 gatekeeping = prevent frivolous suits + ensure technical scrutiny."
+    },
+    {
+      "id": "clra-78",
+      "number": 78,
+      "category": "office-procedure",
+      "subtopic": "Appointment of Inspectors",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Section 28(1) of the CLRA Act, 1970, Inspectors are appointed by notification in the Official Gazette by the:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Appropriate Government, which also defines their local limits"
+        },
+        {
+          "id": "B",
+          "text": "Principal employer of each registered establishment"
+        },
+        {
+          "id": "C",
+          "text": "Central Vigilance Commission exclusively"
+        },
+        {
+          "id": "D",
+          "text": "High Court Registrar General"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 28(1) empowers the appropriate Government, by notification in the Official Gazette, to appoint such persons as it thinks fit to be Inspectors for the purposes of the Act and define the local limits within which they exercise their powers.",
+      "wrongOptionsNote": "B, C, and D have no role in appointing labour Inspectors under Section 28.",
+      "sourceCitation": "CLRA Act, 1970, Section 28(1); Ref #01 Ch. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "inspector",
+        "section-28",
+        "appointment"
+      ],
+      "highYield": true,
+      "revisionTip": "Inspectors (S. 28) are appointed by Appropriate Govt via Official Gazette."
+    },
+    {
+      "id": "clra-79",
+      "number": 79,
+      "category": "office-procedure",
+      "subtopic": "Powers of Inspectors",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under Section 28(2) of the CLRA Act, 1970, an Inspector within his local limits may exercise which of the following powers?\n1. Enter at all reasonable hours, with assistance, any premises/place where contract labour is employed.\n2. Examine any person found in such premises whom he has reasonable cause to believe is a workman employed therein.\n3. Require production of registers/records and seize or take copies of relevant documents where an offence is believed committed.\n4. Summarily cancel the establishment's certificate of registration on the spot without notice.\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 28(2)(a)–(e) authorizes entry at all reasonable hours, examining registers/records/notices, examining persons, requiring information regarding wages/work, and seizing or taking copies of relevant records. Revocation of registration is strictly a Section 8 power of the Registering Officer after hearing and prior Government approval—never a summary Inspector power.",
+      "wrongOptionsNote": "Statement 4 is false; only Registering Officers (S. 8) revoke registration, subject to natural justice and prior Govt approval.",
+      "sourceCitation": "CLRA Act, 1970, Section 28(2); Ref #01 Ch. 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "inspector-powers",
+        "section-28-2",
+        "seizure",
+        "inspection"
+      ],
+      "highYield": true,
+      "revisionTip": "Inspector can enter, examine, copy, seize — CANNOT revoke registration or licence."
+    },
+    {
+      "id": "clra-80",
+      "number": 80,
+      "category": "office-procedure",
+      "subtopic": "Registers, Notices & Records",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Under Section 29 of the CLRA Act, 1970 read with Rules 81–82 of the Central Rules, 1971, consider the following statements:\n1. Both principal employers and contractors must maintain prescribed registers and records giving particulars of contract labour, nature of work, and wage rates.\n2. Notices showing rates of wages, hours of work, wage period, dates of payment, and names/addresses of Inspectors must be exhibited conspicuously at the establishment/work-site.\n3. Rule 81(3) requires the principal employer to notify the Inspector of actual dates of commencement and completion of each contract work within 15 days.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 29 mandates register maintenance and conspicuous display of statutory notices in English, Hindi, and the local language (Rule 81). Additionally, Rule 81(3) requires the principal employer to submit a return to the Inspector within 15 days of actual commencement or completion of each contract work.",
+      "wrongOptionsNote": "All three statements accurately state statutory obligations under Section 29 and Rule 81 of the Central Rules, 1971.",
+      "sourceCitation": "CLRA Act, 1970, Section 29; Central Rules, 1971, Rule 81",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-29",
+        "rule-81",
+        "registers",
+        "notices"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 29 + R. 81: Registers + conspicuous notices (Eng/Hin/local) + 15-day start/end notice."
+    },
+    {
+      "id": "clra-81",
+      "number": 81,
+      "category": "office-procedure",
+      "subtopic": "Central Rules Statutory Forms",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match the statutory Form under the CLRA (Central) Rules, 1971 in List I with its correct purpose in List II:\nList I:\n1. Form XII\n2. Form XVI\n3. Form XXIV\n4. Form XXV\nList II:\na. Contractor's half-yearly return (within 30 days of June 30 / Dec 31)\nb. Principal Employer's annual return (by February 15)\nc. Register of Contractors maintained by Principal Employer\nd. Muster Roll maintained by Contractor",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-d, 2-c, 3-a, 4-b"
+        },
+        {
+          "id": "B",
+          "text": "1-c, 2-d, 3-b, 4-a"
+        },
+        {
+          "id": "C",
+          "text": "1-c, 2-a, 3-d, 4-b"
+        },
+        {
+          "id": "D",
+          "text": "1-c, 2-d, 3-a, 4-b"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Key Central Rules forms: Form XII = Register of Contractors kept by PE (1-c); Form XVI = Muster Roll kept by contractor (2-d); Form XXIV = half-yearly return filed by contractor under Rule 82(1) within 30 days of half-year close (3-a); Form XXV = annual return filed by PE under Rule 82(2) by 15 February (4-b). (Also remember Form XVII = Wages Register, Form XXIII = Overtime Register.)",
+      "wrongOptionsNote": "A swaps Form XII and XVI. B swaps XXIV (half-yearly) and XXV (annual). C swaps XVI and XXIV.",
+      "sourceCitation": "CLRA (Central) Rules, 1971, Rules 74–78 & 82; Forms XII, XVI, XXIV, XXV",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "forms",
+        "form-xii",
+        "form-xvi",
+        "form-xxiv",
+        "form-xxv",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "XII Contractors | XVI Muster Roll | XVII Wages | XXIII OT | XXIV Half-yr | XXV Annual (15 Feb)."
+    },
+    {
+      "id": "clra-82",
+      "number": 82,
+      "category": "office-procedure",
+      "subtopic": "Overriding Effect (S. 30)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 30 of the CLRA Act, 1970, what happens when a contract or agreement provides terms inconsistent with the Act?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The contract always prevails under freedom of contract"
+        },
+        {
+          "id": "B",
+          "text": "The Act prevails over inconsistent terms, EXCEPT that more favourable benefits under any award, agreement, or contract remain preserved for contract labour"
+        },
+        {
+          "id": "C",
+          "text": "The entire contract becomes void, depriving workers of all accrued wages"
+        },
+        {
+          "id": "D",
+          "text": "The dispute is deferred until the contract expires"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 30(1) grants overriding effect to the Act notwithstanding anything inconsistent in any other law, agreement, or standing orders. However, its proviso preserves more favourable benefits to which contract labour are entitled under any other award, agreement, or contract of service—preventing any downward levelling.",
+      "wrongOptionsNote": "A defeats protective labour law (no contracting out of statutory minimums). C harms workers unnecessarily. D ignores immediate statutory override.",
+      "sourceCitation": "CLRA Act, 1970, Section 30(1) & Proviso",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-30",
+        "overriding-effect",
+        "more-favourable-terms"
+      ],
+      "highYield": true,
+      "revisionTip": "S. 30: Act overrides LESS favourable deals; PRESERVES MORE favourable worker rights."
+    },
+    {
+      "id": "clra-83",
+      "number": 83,
+      "category": "office-procedure",
+      "subtopic": "Power to Exempt (S. 31)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 31 of the CLRA Act, 1970, on what grounds may the appropriate Government exempt an establishment or class of contractors from provisions of the Act or Rules by Gazette notification?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Whenever a private company reports declining annual profits"
+        },
+        {
+          "id": "B",
+          "text": "In the case of an emergency"
+        },
+        {
+          "id": "C",
+          "text": "Upon written request from any registered trade union alone"
+        },
+        {
+          "id": "D",
+          "text": "Whenever the contract duration is under 24 months"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 31 empowers the appropriate Government, in the case of an emergency, by notification in the Official Gazette, to direct that all or any provisions of the Act or Rules shall not apply to any establishment, class of establishments, or class of contractors, subject to specified conditions and restrictions for the notified period.",
+      "wrongOptionsNote": "A (profitability), C (union request alone), and D (under 24 months) are not statutory exemption grounds under Section 31.",
+      "sourceCitation": "CLRA Act, 1970, Section 31",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-31",
+        "exemption",
+        "emergency"
+      ],
+      "highYield": false,
+      "revisionTip": "S. 31 exemption = Emergency + Appropriate Govt + Official Gazette + conditions."
+    },
+    {
+      "id": "clra-84",
+      "number": 84,
+      "category": "office-procedure",
+      "subtopic": "Good-Faith Protection (S. 32)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Section 32 of the CLRA Act, 1970 protects officers and the Government from suits, prosecutions, or other legal proceedings in respect of anything:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Done negligently while collecting registration fees"
+        },
+        {
+          "id": "B",
+          "text": "Done or intended to be done in good faith in pursuance of the Act or any rule or order made thereunder"
+        },
+        {
+          "id": "C",
+          "text": "Done outside territorial jurisdiction for administrative convenience"
+        },
+        {
+          "id": "D",
+          "text": "Done by a contractor to reduce operational costs"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Section 32 grants standard public-servant indemnity: no suit, prosecution, or other legal proceeding lies against any Registering Officer, Licensing Officer, or other public servant (or the Government) for anything done or intended to be done in good faith under the Act, Rules, or orders.",
+      "wrongOptionsNote": "A (negligence), C (ultra vires acts), and D (private contractor actions) fall outside good-faith statutory immunity.",
+      "sourceCitation": "CLRA Act, 1970, Section 32",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-32",
+        "good-faith",
+        "immunity"
+      ],
+      "highYield": false,
+      "revisionTip": "S. 32 = good-faith protection for officers & Govt (not contractors)."
+    },
+    {
+      "id": "clra-85",
+      "number": 85,
+      "category": "office-procedure",
+      "subtopic": "Directions, Difficulties & Rules (Ss. 33–35)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding the closing sections of Chapter VII of the CLRA Act, 1970:\n1. Section 33 empowers the Central Government to give directions to any State Government regarding execution of the Act in that State.\n2. Section 34 empowers the Central Government to issue orders (not inconsistent with the Act) to remove difficulties in giving effect to the Act.\n3. Section 35 empowers the appropriate Government to make rules carrying out the Act, subject to laying before Parliament or the State Legislature.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Sections 33, 34, and 35 conclude the 35-section bare Act: S. 33 (Central Govt directions to States), S. 34 (Central Govt power to remove difficulties), and S. 35 (appropriate Govt rule-making power—under which the Central Rules, 1971 were framed—with mandatory legislative laying).",
+      "wrongOptionsNote": "All three statements accurately state the closing provisions of the CLRA Act, 1970.",
+      "sourceCitation": "CLRA Act, 1970, Sections 33, 34 & 35",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "section-33",
+        "section-34",
+        "section-35",
+        "rule-making"
+      ],
+      "highYield": false,
+      "revisionTip": "Closing trio: 33 Directions | 34 Remove difficulties | 35 Rules (laid before Legislature)."
+    },
+    {
+      "id": "clra-86",
+      "number": 86,
+      "category": "office-procedure",
+      "subtopic": "Gammon India Case (1974)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which landmark Supreme Court judgment upheld the constitutional validity of the Contract Labour (Regulation and Abolition) Act, 1970 and its Rules?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Excel Wear v. Union of India (1978)"
+        },
+        {
+          "id": "B",
+          "text": "Gammon India Ltd. v. Union of India (1974)"
+        },
+        {
+          "id": "C",
+          "text": "Bandhua Mukti Morcha v. Union of India (1984)"
+        },
+        {
+          "id": "D",
+          "text": "Bangalore Water Supply v. A. Rajappa (1978)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "In Gammon India Ltd. v. Union of India (1974), the Supreme Court upheld the constitutional validity of the CLRA Act, 1970 and its Central/State Rules against challenges including Articles 14 and 19(1)(g) and alleged excessive delegation, and affirmed that work done at an off-site construction location can still qualify as work of the establishment.",
+      "wrongOptionsNote": "A dealt with closure under ID Act S. 25-O. C dealt with bonded labour. D defined 'industry' under ID Act, 1947.",
+      "sourceCitation": "Gammon India Ltd. v. Union of India (1974) SC; Ref #01 Landmark Cases & Q16",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gammon-india",
+        "1974",
+        "constitutional-validity",
+        "case-law"
+      ],
+      "highYield": true,
+      "revisionTip": "Gammon India (1974) = constitutional validity of CLRA Act upheld."
+    },
+    {
+      "id": "clra-87",
+      "number": 87,
+      "category": "office-procedure",
+      "subtopic": "Lionel Edwards Case (1977)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What key principle regarding 'establishment' was laid down in Lionel Edwards Ltd. v. Labour Enforcement Officer (1977)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only permanent brick-and-mortar buildings owned by the employer count as an establishment"
+        },
+        {
+          "id": "B",
+          "text": "Educational institutions are excluded from the term 'establishment'"
+        },
+        {
+          "id": "C",
+          "text": "Even a ship under repair qualifies as a 'place' and hence an 'establishment' under the Act, regardless of ownership of the work site"
+        },
+        {
+          "id": "D",
+          "text": "Foreign-owned vessels are immune from labour legislation even inside Indian ports"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "In Lionel Edwards Ltd. v. Labour Enforcement Officer (1977)—a landmark Calcutta High Court decision (note: Ref #01 lists it alongside Supreme Court judgments)—it was held that a ship where repair work is carried out is a 'place' and therefore an 'establishment' under Section 2(1)(e), emphasizing that ownership of the physical site is immaterial.",
+      "wrongOptionsNote": "A and B narrow Section 2(1)(e) contrary to the ruling. D contradicts territorial applicability to work carried out inside India.",
+      "sourceCitation": "Lionel Edwards Ltd. v. Labour Enforcement Officer (1977) Cal HC; Ref #01 Landmark Cases",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "lionel-edwards",
+        "1977",
+        "establishment",
+        "case-law"
+      ],
+      "highYield": true,
+      "revisionTip": "Lionel Edwards (1977, Cal HC) = Ship under repair IS an establishment."
+    },
+    {
+      "id": "clra-88",
+      "number": 88,
+      "category": "office-procedure",
+      "subtopic": "Salal Hydro Project Case (1983)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In Labourers Working on Salal Hydro Project v. State of J&K (1983), authored by Justice P.N. Bhagwati, the Supreme Court clarified which critical issue under the CLRA Act, 1970?",
+      "options": [
+        {
+          "id": "A",
+          "text": "That sub-contractors (including piece-rate intermediaries) are covered as 'contractors', requiring strict enforcement against exploitation of migrant workers"
+        },
+        {
+          "id": "B",
+          "text": "That construction work is wholly exempt from the Act"
+        },
+        {
+          "id": "C",
+          "text": "That minimum wages do not apply to inter-state migrant workers"
+        },
+        {
+          "id": "D",
+          "text": "That Inspectors need High Court permission before visiting hydro-project sites"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "In Salal Hydro Project (1983), a Public Interest Litigation, the Supreme Court confirmed that sub-contractors (even when disguised as 'piece-wagers') fall squarely within the definition of 'contractor' under Section 2(1)(c), and directed strict enforcement of CLRA, minimum wage, and child-labour protections for migrant workers.",
+      "wrongOptionsNote": "B, C, and D assert the exact opposite of Justice Bhagwati's PIL directions.",
+      "sourceCitation": "Labourers Working on Salal Hydro Project v. State of J&K (1983) SC; Ref #01 Landmark Cases",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "salal-hydro",
+        "1983",
+        "sub-contractor",
+        "case-law"
+      ],
+      "highYield": true,
+      "revisionTip": "Salal Hydro (1983) = Sub-contractors covered; stop piece-wager evasion."
+    },
+    {
+      "id": "clra-89",
+      "number": 89,
+      "category": "office-procedure",
+      "subtopic": "Air India (1997) vs SAIL (2001)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding Supreme Court jurisprudence on Section 10 prohibition notifications:\n1. In Air India Statutory Corporation v. United Labour Union (1997), a 3-judge bench held that Section 10 prohibition triggered automatic absorption of contract labour as direct employees.\n2. In Steel Authority of India Ltd. v. National Union Waterfront Workers (2001), a Constitution Bench expressly overruled Air India Statutory Corporation.\n3. Both judgments dealt primarily with contractor wage delays under Section 21 rather than abolition consequences under Section 10.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Air India Statutory Corporation (decided Dec 1996, reported 1997) held that Section 10 abolition entailed 'automatic absorption' by necessary implication. In 2001, the Constitution Bench in SAIL v. NUWW expressly overruled Air India, holding that Section 10 mandates no automatic absorption. (Correction note: Ref #01 mistakenly summarizes Air India as a Section 21 wage-liability ruling.)",
+      "wrongOptionsNote": "Statement 3 repeats the misstatement in Ref #01—both landmark judgments centred on Section 10 abolition and absorption, not Section 21.",
+      "sourceCitation": "Air India (1997) overruled by SAIL v. NUWW (2001) CB; Ref #01 (corrected)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "air-india-1997",
+        "sail-2001",
+        "overruled",
+        "section-10",
+        "case-law"
+      ],
+      "highYield": true,
+      "revisionTip": "Air India (1997) = automatic absorption → OVERRULED by SAIL (2001) = NO automatic absorption."
+    },
+    {
+      "id": "clra-90",
+      "number": 90,
+      "category": "office-procedure",
+      "subtopic": "SAIL v. NUWW (2001) Sham Contracts",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Steel Authority of India Ltd. v. National Union Waterfront Workers (2001), even though a Section 10 prohibition does NOT trigger automatic absorption, when can an Industrial Adjudicator treat contract workers as direct employees of the principal employer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Whenever contract workers complete 120 days of service"
+        },
+        {
+          "id": "B",
+          "text": "If the contract is found to be a sham, camouflage, or merely a ruse to deny regular benefits"
+        },
+        {
+          "id": "C",
+          "text": "Whenever the contractor's licence expires for 24 hours"
+        },
+        {
+          "id": "D",
+          "text": "Automatically upon filing a writ petition in the High Court"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The Constitution Bench in SAIL (2001) distinguished genuine contracts from bogus ones: while valid Section 10 abolition only ends the contract system (with preference in future direct recruitment if conducted), if an Industrial Adjudicator finds on evidence that the contract is a sham or camouflage to disguise direct employment, the workers are declared employees of the principal employer.",
+      "wrongOptionsNote": "A confuses S. 1(5) intermittent test with regularisation. C and D do not create direct employment relationships.",
+      "sourceCitation": "SAIL v. National Union Waterfront Workers (2001) Constitution Bench; Ref #01 Landmark Cases",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "sail-2001",
+        "sham-contract",
+        "camouflage",
+        "case-law"
+      ],
+      "highYield": true,
+      "revisionTip": "SAIL (2001): No auto-absorption on S. 10 ban, EXCEPT if contract is sham/camouflage."
+    },
+    {
+      "id": "clra-91",
+      "number": 91,
+      "category": "office-procedure",
+      "subtopic": "No Automatic Absorption Principle",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): Upon issuance of a prohibition notification under Section 10(1) of the CLRA Act, 1970, erstwhile contract workers automatically become permanent employees of the principal employer.\nReason (R): In Steel Authority of India Ltd. v. National Union Waterfront Workers (2001), a Constitution Bench held that neither Section 10 nor any other provision of the Act envisages automatic absorption.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Assertion (A) is false—it states the overruled Air India (1997) view. Reason (R) is true—it states the binding Constitution Bench law laid down in SAIL v. NUWW (2001).",
+      "wrongOptionsNote": "A, B, and C wrongly treat automatic absorption as current law despite the 2001 Constitution Bench ruling.",
+      "sourceCitation": "SAIL v. National Union Waterfront Workers (2001) SC",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "sail-2001",
+        "section-10",
+        "absorption"
+      ],
+      "highYield": true,
+      "revisionTip": "Assertion false (auto-absorption overruled); Reason true (SAIL 2001 holds no auto-absorption)."
+    },
+    {
+      "id": "clra-92",
+      "number": 92,
+      "category": "office-procedure",
+      "subtopic": "KVS Scenario: Security Guards",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "Sunrise School (KVS) contracts 'SecureGuard Services' for 18 months to deploy 30 security guards paid monthly by the agency. Under the CLRA Act, 1970, which statement correctly identifies the Principal Employer and SecureGuard's licensing duty?",
+      "options": [
+        {
+          "id": "A",
+          "text": "SecureGuard is Principal Employer; no licence is needed as security is exempt"
+        },
+        {
+          "id": "B",
+          "text": "Sunrise School (KVS) is Principal Employer; SecureGuard requires a Section 12 licence (employing 30 ≥ 20 workers)"
+        },
+        {
+          "id": "C",
+          "text": "The Head Guard is Principal Employer; licence applies only after 24 months"
+        },
+        {
+          "id": "D",
+          "text": "Neither entity is covered because guards work 8-hour shifts"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Section 2(1)(g), Sunrise School (KVS)—represented by the Principal/Head of office—is the principal employer for whose establishment the guards work. Since SecureGuard employs 30 guards (≥20 threshold under the 1970 Act), it must hold a valid contractor's licence under Section 12. Security work enjoys no exemption.",
+      "wrongOptionsNote": "A reverses the statutory roles and fabricates a security exemption. C and D invent nonexistent 24-month and 8-hour exemptions.",
+      "sourceCitation": "CLRA Act, 1970, Sections 1(4), 2(1)(g) & 12; Ref #01 Case 1 (Q21–Q22)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "kvs-school",
+        "security-guards",
+        "licensing"
+      ],
+      "highYield": true,
+      "revisionTip": "School outsourcing 20+ guards: School = PE (S. 7); Agency = Contractor (S. 12 licence)."
+    },
+    {
+      "id": "clra-93",
+      "number": 93,
+      "category": "management-finance",
+      "subtopic": "KVS Scenario: Canteen Default",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "Kendriya Vidyalaya contracts 'CleanPro Agency' for housekeeping with 120 cleaners on campus for 1 year. CleanPro provides drinking water and toilets but fails to set up a canteen. What is the school's legal position under Sections 16 and 20 of the CLRA Act, 1970?",
+      "options": [
+        {
+          "id": "A",
+          "text": "CleanPro alone is liable; the school can neither set up the canteen nor recover any cost"
+        },
+        {
+          "id": "B",
+          "text": "The cleaners must pool their wages to build the canteen"
+        },
+        {
+          "id": "C",
+          "text": "Because 120 ≥ 100 workers, the school as principal employer must provide the canteen on CleanPro's default and recover the expenses from CleanPro's contract bills or as a debt"
+        },
+        {
+          "id": "D",
+          "text": "No canteen is required because housekeeping is non-industrial work"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Because 120 contract cleaners ordinarily work for ≥6 months, a canteen is mandatory under Section 16 (read with Rule 42). When CleanPro defaults, Section 20(1) shifts the duty to the school as principal employer, and Section 20(2) lets the school recover expenses from CleanPro by bill deduction or as a debt.",
+      "wrongOptionsNote": "A ignores Section 20 vicarious liability. B illegally burdens workers. D invents a non-industrial exemption absent from the Act.",
+      "sourceCitation": "CLRA Act, 1970, Sections 16 & 20; Ref #01 Case 2 (Q23–Q24)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "kvs-school",
+        "canteen",
+        "section-20",
+        "recovery"
+      ],
+      "highYield": true,
+      "revisionTip": "100+ outsourced cleaners, no canteen → School provides & recovers from agency bills."
+    },
+    {
+      "id": "clra-94",
+      "number": 94,
+      "category": "management-finance",
+      "subtopic": "KVS Scenario: Delayed IT Wages",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "'TechMaint Ltd.' supplies 25 IT technicians to a KVS Regional Office under contract and delays paying September wages by two months. What is the Regional Office's statutory duty under Section 21 of the CLRA Act, 1970?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nominate a representative to witness wage disbursement, pay the unpaid September wages upon default, and recover the amount from TechMaint"
+        },
+        {
+          "id": "B",
+          "text": "Refuse intervention since wages are purely a private dispute between TechMaint and its staff"
+        },
+        {
+          "id": "C",
+          "text": "File a police FIR immediately and withhold all wages until trial ends"
+        },
+        {
+          "id": "D",
+          "text": "Wait for a Labour Court decree before paying any overdue wages"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Section 21(2)–(4) (and Rules 72–73) require the Regional Office, as principal employer, to ensure wage disbursement happens before its authorised representative (who certifies the register), pay the unpaid September wages directly when TechMaint defaults, and recover the sum by deducting from TechMaint's dues or as a debt.",
+      "wrongOptionsNote": "B violates Section 21. C and D wrongly block urgent wage protection through criminal/judicial delays.",
+      "sourceCitation": "CLRA Act, 1970, Section 21; Ref #01 Case 3 (Q25–Q26)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "regional-office",
+        "delayed-wages",
+        "section-21"
+      ],
+      "highYield": true,
+      "revisionTip": "Contractor defaults on wages → PE pays full balance immediately & recovers from contractor."
+    },
+    {
+      "id": "clra-95",
+      "number": 95,
+      "category": "office-procedure",
+      "subtopic": "KVS Scenario: Lowered State Threshold",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "Following two months' prior notice, a State Government issues a Gazette notification under the proviso to Section 1(4) extending the CLRA Act to educational institutions employing 15 or more contract workers. A school employs 18 workers through 'EduSupport Services'. What follows?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nothing changes because the parent Act's 20-worker threshold cannot be reduced"
+        },
+        {
+          "id": "B",
+          "text": "Both compliance prongs trigger: the school must register as principal employer (S. 7) and EduSupport must obtain a licence (S. 12)"
+        },
+        {
+          "id": "C",
+          "text": "Only EduSupport needs a licence; the school remains exempt"
+        },
+        {
+          "id": "D",
+          "text": "The contract automatically stands abolished under Section 10"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Once a valid Gazette notification under the proviso to Section 1(4) (preceded by ≥2 months' notice) lowers the threshold to 15, the school with 18 workers falls inside the Act's ambit. Consequently, the school must register under Section 7 and EduSupport Services must obtain a licence under Section 12.",
+      "wrongOptionsNote": "A ignores the explicit proviso to S. 1(4). C omits the principal employer's registration obligation. D confuses S. 1(4) extension with S. 10 abolition.",
+      "sourceCitation": "CLRA Act, 1970, Proviso to Section 1(4), Sections 7 & 12; Ref #01 Case 4 (Q27)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "state-notification",
+        "sub-20",
+        "section-1-4"
+      ],
+      "highYield": true,
+      "revisionTip": "Valid S. 1(4) proviso notification (2 mo notice) brings 15–19 worker schools under Ss. 7 & 12."
+    },
+    {
+      "id": "clra-96",
+      "number": 96,
+      "category": "office-procedure",
+      "subtopic": "KVS Scenario: Construction Sub-contractor",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A school hires 'BuildFast Constructions' to build an academic block; BuildFast deploys 75 workers and subcontracts plumbing to 'PipePro Services', employing 15 plumbers. Under Section 2(1)(c) of the CLRA Act, 1970, who is/are considered 'contractor(s)'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "BuildFast only, since PipePro employs fewer than 20 plumbers"
+        },
+        {
+          "id": "B",
+          "text": "PipePro only, as it supplies skilled specialists"
+        },
+        {
+          "id": "C",
+          "text": "Neither, because building construction is temporary work"
+        },
+        {
+          "id": "D",
+          "text": "Both BuildFast and PipePro, as Section 2(1)(c) explicitly includes sub-contractors"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under Section 2(1)(c) (affirmed in Salal Hydro Project, 1983), 'contractor' expressly includes a sub-contractor—so both BuildFast (main contractor) and PipePro (sub-contractor) are contractors in law. Note that whether PipePro separately needs a Section 12 licence depends on the 20-worker threshold under S. 1(4)(b) (unless lowered by notification).",
+      "wrongOptionsNote": "A confuses the statutory definition of 'contractor' (S. 2(1)(c)) with the licensing threshold (S. 1(4)(b)). B excludes the main contractor. C wrongly exempts construction (refuted in Gammon India, 1974).",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(c); Salal Hydro Project (1983); Ref #01 Case 5 (Q28)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "sub-contractor",
+        "construction",
+        "salal-hydro"
+      ],
+      "highYield": true,
+      "revisionTip": "Definition of 'contractor' includes sub-contractors regardless of headcount; licensing tracks S. 1(4)."
+    },
+    {
+      "id": "clra-97",
+      "number": 97,
+      "category": "office-procedure",
+      "subtopic": "KVS Scenario: Refusing Inspector Entry",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "A notified Inspector visits a registered school during working hours to inspect contract labour registers. The Vice-Principal refuses entry, saying 'The Principal is out of station; come back next week.' Which offence is attracted?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No offence, because prior written appointment is mandatory"
+        },
+        {
+          "id": "B",
+          "text": "Section 22(1) — Obstruction of Inspector (up to 3 months' imprisonment, fine up to ₹500, or both)"
+        },
+        {
+          "id": "C",
+          "text": "Section 25 — Offences by companies exclusively"
+        },
+        {
+          "id": "D",
+          "text": "Section 15 — Appealable contempt before the Appellate Officer"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Section 28(2), an Inspector has statutory power to enter premises at all reasonable hours and examine registers without prior appointment or the Principal's personal presence. Refusing entry constitutes obstruction under Section 22(1), punishable with up to 3 months' imprisonment, fine up to ₹500, or both.",
+      "wrongOptionsNote": "A falsely requires prior appointment. C applies to corporate bodies under S. 25. D misuses the Section 15 appeal provision.",
+      "sourceCitation": "CLRA Act, 1970, Sections 22(1) & 28(2); Ref #01 Case 6 (Q29)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "vice-principal",
+        "obstruction",
+        "section-22"
+      ],
+      "highYield": true,
+      "revisionTip": "Never refuse an Inspector entry during working hours → S. 22(1) (3 mo / ₹500)."
+    },
+    {
+      "id": "clra-98",
+      "number": 98,
+      "category": "office-procedure",
+      "subtopic": "KVS Scenario: Skilled Lab Technicians (<20)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "'SkillStaff Agency' supplies 18 specialized lab technicians to a school for 10 months; they work on campus but remain on the agency's payroll. Under Section 2(1)(b) of the CLRA Act, 1970, are they 'contract labour'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, because they are specialized/technical personnel"
+        },
+        {
+          "id": "B",
+          "text": "No, because 18 is below the 20-worker applicability threshold"
+        },
+        {
+          "id": "C",
+          "text": "No, because educational laboratories are automatically exempt"
+        },
+        {
+          "id": "D",
+          "text": "Yes, because they are hired in connection with the school's work through a contractor"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Status as 'contract labour' under Section 2(1)(b) turns solely on the mode of hiring ('by or through a contractor'), not on skill level, pay scale, or worker count. Thus the 18 technicians ARE contract labour (even though registration/licensing under Ss. 7/12 may not trigger unless total count crosses 20 or a lower threshold is notified).",
+      "wrongOptionsNote": "A wrongly excludes technical/skilled workers (covered under S. 2(1)(i)). B confuses status with threshold applicability. C invents an educational exemption.",
+      "sourceCitation": "CLRA Act, 1970, Section 2(1)(b) & (i); Ref #01 Case 7 (Q30)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "lab-technicians",
+        "mode-of-hiring",
+        "section-2-1-b"
+      ],
+      "highYield": true,
+      "revisionTip": "Mode of hiring decides 'contract labour' status; headcount (20/50) decides Act applicability."
+    },
+    {
+      "id": "clra-99",
+      "number": 99,
+      "category": "management-finance",
+      "subtopic": "KVS Scenario: Wage Parity & First-Aid (160 Staff)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A residential school complex engages 160 outsourced midday-meal and housekeeping staff through a licensed contractor. The contractor keeps only one untrained watchman holding a single first-aid box and pays cleaners half the wage of regular MTS staff performing identical duties. Which Central Rules violations are occurring?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Breach of Rules 58 & 61 (at least 2 first-aid boxes needed for 160 workers, under a trained person) AND Rule 25(2)(v)(a) (equal wages/conditions for same or similar kind of work)"
+        },
+        {
+          "id": "B",
+          "text": "No violation, because a licensed contractor can set any wage rate it chooses"
+        },
+        {
+          "id": "C",
+          "text": "Only Rule 52 (latrines ratio) is violated"
+        },
+        {
+          "id": "D",
+          "text": "Only Rule 41 (rest-rooms for night halt) is violated"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "For 160 contract workers: (1) Rules 58 & 61 require 1 first-aid box per 150 workers or part thereof (so 160 requires at least 2 boxes!) AND a person formally trained in first-aid treatment in charge since count ≥150; (2) Rule 25(2)(v)(a) mandates equal wages, holidays, hours, and conditions for the same or similar kind of work performed by direct employees.",
+      "wrongOptionsNote": "B violates Rule 25(2)(v)(a) licence conditions. C and D cite sanitation/night-halt rules unrelated to the facts given.",
+      "sourceCitation": "CLRA (Central) Rules, 1971, Rules 25(2)(v)(a), 58 & 61",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "first-aid",
+        "150-workers",
+        "equal-pay",
+        "rule-25"
+      ],
+      "highYield": true,
+      "revisionTip": "160 workers = 2 first-aid boxes + trained in-charge; identical work = Rule 25(2)(v)(a) parity."
+    },
+    {
+      "id": "clra-100",
+      "number": 100,
+      "category": "office-procedure",
+      "subtopic": "Scenario: Forged Licence & Compliance Audit",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "During an internal audit, a Principal discovers that an outsourcing agency supplying 55 sanitation workers submitted a forged licence while operating on campus for 8 months. Taking into account both the CLRA Act, 1970 and the OSHWC Code, 2020 (effective Nov 21, 2025), which immediate compliance action is MOST accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignore the defect because 55 workers is below the OSHWC Code threshold"
+        },
+        {
+          "id": "B",
+          "text": "Treat the defect as harmless so long as workers receive monthly cash wages"
+        },
+        {
+          "id": "C",
+          "text": "Verify contractor licensing (since 55 exceeds BOTH the 20-worker 1970 Act threshold AND the 50-worker OSHWC Code threshold), cease engaging the unlicensed contractor, ensure wage/welfare compliance, and note exposure to Section 23 contravention penalties"
+        },
+        {
+          "id": "D",
+          "text": "Immediately lock out the Inspector and conceal Form XII registers until renewal"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "At 55 workers, the establishment crosses BOTH the legacy CLRA Act, 1970 threshold (20 workers) AND the OSHWC Code, 2020 threshold (50 workers, effective Nov 21, 2025). Engaging an unlicensed contractor violates statutory mandate, risks Section 23 penalties (up to 3 months / ₹1,000 + ₹100/day continuing), and still leaves the principal employer responsible as guarantor for unpaid wages and welfare amenities.",
+      "wrongOptionsNote": "A is factually wrong (55 > 50). B ignores mandatory licensing. D adds a grave Section 22 obstruction/document-suppression offence on top of the licensing violation.",
+      "sourceCitation": "CLRA Act, 1970, Ss. 12 & 23; OSHWC Code, 2020 (50-worker threshold); Ref #01 Principal's Checklist",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "principal-audit",
+        "forged-licence",
+        "oshwc-code-2020",
+        "section-23"
+      ],
+      "highYield": true,
+      "revisionTip": "Verify contractor licence BEFORE onboarding; 55 triggers both 1970 Act (20) & OSHWC Code (50)."
+    }
+  ]
+}

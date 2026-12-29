@@ -11,6 +11,7 @@ import {
 } from '../types/schema';
 import { OFFICIAL_EXAM_INFO } from '../data/syllabus';
 import type { QuestionRef } from '../services/scoring';
+import { mongoSync } from './mongoSync';
 
 const SAMPLE_NOTEBOOK_IDS = [
   'nb-sample-high-yield',
@@ -189,7 +190,7 @@ export async function recordMistakesFromAnswers(
 
     const existing = await db.mistakes.get(key);
     if (selected !== q.correctOptionId) {
-      await db.mistakes.put({
+      const rec: MistakeRecord = {
         key,
         notebookId: ref.notebookId,
         questionId: q.id,
@@ -201,14 +202,18 @@ export async function recordMistakesFromAnswers(
         correctOptionId: q.correctOptionId,
         lastAttemptAt: timestamp,
         mastered: false,
-      });
+      };
+      await db.mistakes.put(rec);
+      mongoSync.putMistake(rec);
     } else if (existing) {
-      await db.mistakes.put({
+      const rec: MistakeRecord = {
         ...existing,
         rightAfterWrongCount: existing.rightAfterWrongCount + 1,
         lastAttemptAt: timestamp,
         mastered: true,
-      });
+      };
+      await db.mistakes.put(rec);
+      mongoSync.putMistake(rec);
     }
   }
 }
@@ -221,7 +226,7 @@ export async function recordSingleMistakeOrCorrect(
   const existing = await db.mistakes.get(key);
   const now = Date.now();
   if (selectedOptionId !== ref.question.correctOptionId) {
-    await db.mistakes.put({
+    const rec: MistakeRecord = {
       key,
       notebookId: ref.notebookId,
       questionId: ref.question.id,
@@ -233,14 +238,18 @@ export async function recordSingleMistakeOrCorrect(
       correctOptionId: ref.question.correctOptionId,
       lastAttemptAt: now,
       mastered: false,
-    });
+    };
+    await db.mistakes.put(rec);
+    mongoSync.putMistake(rec);
   } else if (existing) {
-    await db.mistakes.put({
+    const rec: MistakeRecord = {
       ...existing,
       rightAfterWrongCount: existing.rightAfterWrongCount + 1,
       lastAttemptAt: now,
       mastered: true,
-    });
+    };
+    await db.mistakes.put(rec);
+    mongoSync.putMistake(rec);
   }
 }
 

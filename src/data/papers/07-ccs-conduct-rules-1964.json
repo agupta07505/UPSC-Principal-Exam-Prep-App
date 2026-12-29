@@ -1,0 +1,3949 @@
+{
+  "title": "Ch 2: CCS (Conduct) Rules, 1964",
+  "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+  "sourceMaterialName": "UNIT 5 CHAPTER 2 CCS_Conduct_Rules_1964_Teaching_Notes_UPSC_CRT_2026.pdf",
+  "coverStyle": "minimal-blue",
+  "examConfig": {
+    "durationMinutes": 100,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "cond-1",
+      "number": 1,
+      "category": "office-procedure",
+      "subtopic": "Constitutional Basis & Framework",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "The Central Civil Services (Conduct) Rules, 1964 were framed by the President of India in exercise of powers conferred by which constitutional provision?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 311(2) read with Article 312"
+        },
+        {
+          "id": "B",
+          "text": "Article 320(3) on consultation with UPSC"
+        },
+        {
+          "id": "C",
+          "text": "Proviso to Article 309 of the Constitution"
+        },
+        {
+          "id": "D",
+          "text": "Article 310 on the doctrine of pleasure"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The CCS (Conduct) Rules, 1964 are statutory rules framed by the President under the proviso to Article 309 (and Article 148(5) for the Indian Audit and Accounts Department in consultation with the C&AG). They lay down the standards of conduct for civilian employees of the Union.",
+      "wrongOptionsNote": "Article 311 provides procedural safeguards against dismissal/removal/reduction in rank; Article 320 covers functions of Public Service Commissions; Article 310 embodies the doctrine of pleasure rather than rule-making power.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 1 (p. 1); Preamble, CCS (Conduct) Rules, 1964",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Article 309",
+        "Constitutional Basis",
+        "Framework"
+      ],
+      "highYield": true,
+      "revisionTip": "Art. 309 proviso = rule-making; Art. 310 = pleasure; Art. 311 = safeguards."
+    },
+    {
+      "id": "cond-2",
+      "number": 2,
+      "category": "office-procedure",
+      "subtopic": "Rule 1: Title & Application",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Rule 1 (Short Title, Commencement and Application) of the CCS (Conduct) Rules, 1964:\n1. They apply to every person appointed to a civil service or post under the Union, including a civilian in Defence Services.\n2. They apply to Government servants while on deputation to a foreign or State Government, unless exempted.\n3. They apply uniformly to Railway servants and members of the All India Services.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Rule 1, the CCS (Conduct) Rules, 1964 apply to persons appointed to civil services and posts (including civilians in Defence Services) in connection with the affairs of the Union, and cover deputationists. Railway servants and members of the All India Services are excluded because they are governed by separate conduct rules.",
+      "wrongOptionsNote": "Statement 3 is incorrect: Railway servants have the Railway Services (Conduct) Rules, 1966, and IAS/IPS/IFoS officers are governed by the All India Services (Conduct) Rules, 1968.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 1 (p. 1); Rule 1, CCS (Conduct) Rules, 1964",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 1",
+        "Applicability",
+        "Exclusions"
+      ],
+      "highYield": true,
+      "revisionTip": "CCS Conduct Rules cover Union civilian posts + deputationists; NOT Railways or AIS."
+    },
+    {
+      "id": "cond-3",
+      "number": 3,
+      "category": "office-procedure",
+      "subtopic": "Conduct Rules vs CCS (CCA) Rules",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which of the following accurately distinguishes the CCS (Conduct) Rules, 1964 from the CCS (CCA) Rules, 1965?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Conduct Rules prescribe major and minor penalties, whereas CCA Rules define ethical duties"
+        },
+        {
+          "id": "B",
+          "text": "Conduct Rules govern financial matters under GFR, whereas CCA Rules govern leave and pension"
+        },
+        {
+          "id": "C",
+          "text": "Conduct Rules apply only to Group A officers, whereas CCA Rules apply to Group B and C staff"
+        },
+        {
+          "id": "D",
+          "text": "Conduct Rules define prohibited acts and duties constituting misconduct, whereas CCA Rules prescribe inquiry procedure and penalties"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Breach of a Conduct Rule constitutes misconduct, which is then proceeded against under the CCS (CCA) Rules, 1965 through Rule 14 (major penalty inquiry) or Rule 16 (minor penalty procedure), culminating in penalties listed under Rule 11 of the CCA Rules.",
+      "wrongOptionsNote": "Reversing their roles is incorrect; both rules apply across Groups A, B, and C; financial procurement rules sit in GFR 2017, while leave and pension have separate CCS rules.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 1 (p. 1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "CCA Rules 1965",
+        "Misconduct",
+        "Rule 11"
+      ],
+      "highYield": true,
+      "revisionTip": "Conduct Rules = WHAT is misconduct; CCA Rules = HOW it is inquired (R.14/16) and punished (R.11)."
+    },
+    {
+      "id": "cond-4",
+      "number": 4,
+      "category": "office-procedure",
+      "subtopic": "Rule 2(c): Definition of Family",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding the definition of 'members of family' under Rule 2(c) of the CCS (Conduct) Rules, 1964 (also summarised in the notes under Rule 4):\n1. A spouse is included whether residing with the Government servant or not, unless separated by a decree or order of a competent court.\n2. A step-son or step-daughter is included if wholly dependent on the Government servant.\n3. A child whose custody the Government servant has been deprived of by or under any law is still included.\n4. Any other person related by blood or marriage to the employee or spouse is included if wholly dependent on the employee.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 3 and 4 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 2(c) defines 'members of family' to cover: (i) wife/husband, residing with the employee or not, except if separated by law; (ii) son/daughter or step-son/step-daughter wholly dependent, excluding a child no longer in any way dependent or whose custody is legally lost; and (iii) any other relative by blood or marriage to the employee or spouse who is wholly dependent.",
+      "wrongOptionsNote": "Statement 3 is wrong because a child whose custody the Government servant has lost by law (or who is no longer dependent in any way) is explicitly excluded from the definition.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 1 (p. 2); Rule 2(c), CCS (Conduct) Rules, 1964",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 2(c)",
+        "Rule 4",
+        "Family Definition"
+      ],
+      "highYield": true,
+      "revisionTip": "Legally separated spouse & child with lost custody = OUT; wholly dependent blood/marriage relative = IN."
+    },
+    {
+      "id": "cond-5",
+      "number": 5,
+      "category": "office-procedure",
+      "subtopic": "Rule 2 & Prescribed Authority",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the employee category in List-I with the corresponding 'Prescribed Authority' for Rule 18 property matters in List-II:\nList-I\n1. Group A officers\n2. Group B officers\n3. Group C employees\nList-II\na. Head of Office\nb. Government\nc. Head of Department",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-b, 3-a"
+        },
+        {
+          "id": "B",
+          "text": "1-a, 2-c, 3-b"
+        },
+        {
+          "id": "C",
+          "text": "1-b, 2-a, 3-c"
+        },
+        {
+          "id": "D",
+          "text": "1-b, 2-c, 3-a"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "For Rule 18 property intimations and permissions, the prescribed authority is graded hierarchically: the Government for Group A officers, the Head of Department (HoD) for Group B officers, and the Head of Office (HoO) for Group C employees.",
+      "wrongOptionsNote": "Each wrong pairing swaps the hierarchy: Group A reports to Government (not HoD or HoO), Group B reports to HoD (not Government or HoO), and Group C reports to HoO.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 1 (p. 2); Rule 18 Explanation II, CCS (Conduct) Rules, 1964",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 2",
+        "Prescribed Authority",
+        "Rule 18"
+      ],
+      "highYield": true,
+      "revisionTip": "Property authority ladder: A -> Government, B -> HoD, C -> HoO."
+    },
+    {
+      "id": "cond-6",
+      "number": 6,
+      "category": "office-procedure",
+      "subtopic": "Sanction, Knowledge & Report Test",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match the action in List-I with the correct level of prior compliance required under the CCS (Conduct) Rules, 1964 in List-II:\nList-I\n1. Buying immovable property outside India (Rule 18-A)\n2. Buying a residential flat in India from a private seller (Rule 18(2))\n3. Receiving a customary wedding gift above limit from a relative (Rule 13(2))\n4. Purchasing a car worth three months' basic pay from a dealer (Rule 18(3))\nList-II\na. Previous knowledge only\nb. Previous sanction\nc. Post-event report within prescribed time",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-b, 2-b, 3-a, 4-c"
+        },
+        {
+          "id": "B",
+          "text": "1-b, 2-a, 3-c, 4-c"
+        },
+        {
+          "id": "C",
+          "text": "1-a, 2-a, 3-c, 4-b"
+        },
+        {
+          "id": "D",
+          "text": "1-c, 2-a, 3-b, 4-c"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Applying the three-level test: property abroad (Rule 18-A) demands previous sanction; immovable property in India with no official dealings (Rule 18(2)) demands previous knowledge; customary gifts exceeding limits from non-official-dealing relatives/friends (Rule 13(2)) and movable property exceeding two months' basic pay (Rule 18(3)) require a report after the event.",
+      "wrongOptionsNote": "Pairing immovable property in India with previous sanction applies only when the counterparty has official dealings; putting movable property under sanction misstates Rule 18(3); putting property abroad under knowledge or report ignores Rule 18-A.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 1 (p. 2) & Lesson 5 (p. 6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Sanction Knowledge Report",
+        "Rule 13",
+        "Rule 18",
+        "Rule 18-A"
+      ],
+      "highYield": true,
+      "revisionTip": "I-K, M-R, A-S: Immovable = Knowledge, Movable = Report, Abroad = Sanction."
+    },
+    {
+      "id": "cond-7",
+      "number": 7,
+      "category": "office-procedure",
+      "subtopic": "Principal's Role & Conduct Rules",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): A Kendriya Vidyalaya or Jawahar Navodaya Vidyalaya Principal must actively monitor staff conduct regarding private tuition, gifts, and political activity.\nReason (R): Under Rule 3(2) of the CCS (Conduct) Rules, 1964, every Government servant holding a supervisory post must take all possible steps to ensure the integrity and devotion to duty of all Government servants under their control and authority.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A."
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A."
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false."
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both A and R are true, and R directly explains A. Rule 3(2) casts an affirmative supervisory obligation on heads of institutions like Principals—making them responsible for preventing misconduct, acting as role models, and receiving/forwarding first-line complaints.",
+      "wrongOptionsNote": "Calling either statement false ignores the explicit statutory wording of Rule 3(2); denying the causal link misses that supervisory accountability directly mandates active monitoring.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 1 (pp. 1–2) & Lesson 2 (p. 2); Rule 3(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Principal Role",
+        "Rule 3(2)",
+        "Supervision"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 3(2) turns a Principal into a proactive integrity custodian, not a passive observer."
+    },
+    {
+      "id": "cond-8",
+      "number": 8,
+      "category": "office-procedure",
+      "subtopic": "Rule 2(c) Family Scope Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Principal is legally separated from her husband by a court decree, and her younger brother-in-law works independently as a private software engineer earning ₹12 lakh per year. For the purposes of the CCS (Conduct) Rules, 1964, who among these qualifies as a 'member of family'?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both the husband and the brother-in-law"
+        },
+        {
+          "id": "B",
+          "text": "Only the husband, because marriage legally subsists until divorce"
+        },
+        {
+          "id": "C",
+          "text": "Neither the husband nor the brother-in-law"
+        },
+        {
+          "id": "D",
+          "text": "Only the brother-in-law, because he is related by marriage"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under Rule 2(c), a spouse separated by a decree or order of a court is excluded even before formal divorce. Similarly, a relative by blood or marriage (such as a brother-in-law) qualifies as a family member only if 'wholly dependent' on the Government servant; an independently earning relative is excluded.",
+      "wrongOptionsNote": "Including the husband ignores the judicial separation exception; including the brother-in-law overlooks the 'wholly dependent' condition; including both fails both statutory tests.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 1 (p. 2) & Lesson 3 (p. 3); Rule 2(c)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 2(c)",
+        "Family Member",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Two exclusions: legally separated spouse, and non-dependent relatives."
+    },
+    {
+      "id": "cond-9",
+      "number": 9,
+      "category": "office-procedure",
+      "subtopic": "Rule 25: Repeal and Saving",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What is the legal effect of Rule 25 (Repeal and Saving) of the CCS (Conduct) Rules, 1964?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It repeals corresponding earlier rules while saving prior orders, permissions, and proceedings for past contraventions"
+        },
+        {
+          "id": "B",
+          "text": "It wipes out all pending disciplinary inquiries initiated under the earlier 1955 Conduct Rules"
+        },
+        {
+          "id": "C",
+          "text": "It bars the Government from amending the 1964 Rules without a Constitutional amendment"
+        },
+        {
+          "id": "D",
+          "text": "It allows State Governments to adopt the 1964 Rules automatically without issuing notifications"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 25 formally repeals corresponding rules in force immediately before the 1964 Rules (such as the CCS (Conduct) Rules, 1955), while the saving clause preserves the validity of orders issued, actions done, and inquiries/penalties for violations committed under those repealed rules.",
+      "wrongOptionsNote": "Wiping out pending inquiries contradicts continuity under a saving clause; the 1964 Rules are amended by Presidential notification under Art. 309, not Constitutional amendment; State Governments frame their own service rules.",
+      "sourceCitation": "Rule 25, CCS (Conduct) Rules, 1964 (verified)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 25",
+        "Repeal and Saving",
+        "1955 Rules"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 25 = Repeal old 1955 Rules + Save old orders & pending cases."
+    },
+    {
+      "id": "cond-10",
+      "number": 10,
+      "category": "office-procedure",
+      "subtopic": "Rule 3(1): Three Core Pillars",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which of the following are the three foundational duties laid down in the opening clauses (i)–(iii) of Rule 3(1) of the CCS (Conduct) Rules, 1964?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Efficiency, secrecy, and loyalty to superiors"
+        },
+        {
+          "id": "B",
+          "text": "Absolute integrity, devotion to duty, and doing nothing unbecoming of a Government servant"
+        },
+        {
+          "id": "C",
+          "text": "Punctuality, political membership, and financial transparency"
+        },
+        {
+          "id": "D",
+          "text": "Obedience, neutrality, and annual asset disclosure"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 3(1) requires every Government servant at all times to (i) maintain absolute integrity, (ii) maintain devotion to duty, and (iii) do nothing which is unbecoming of a Government servant. These are the three classic pillars of civil service conduct.",
+      "wrongOptionsNote": "Loyalty to superiors or obedience alone is incomplete; political membership is expressly prohibited under Rule 5; punctuality and asset disclosure are specific operational duties rather than the opening trio.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 2 (p. 2); Rule 3(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 3(1)",
+        "Integrity",
+        "Devotion to Duty"
+      ],
+      "highYield": true,
+      "revisionTip": "Classic trio of Rule 3(1): Integrity + Devotion + Nothing Unbecoming."
+    },
+    {
+      "id": "cond-11",
+      "number": 11,
+      "category": "office-procedure",
+      "subtopic": "Rule 3(1): 2014 Code of Ethics",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "With reference to the Code of Ethics and Values inserted into Rule 3(1) by the CCS (Conduct) Third Amendment Rules, 2014 (G.S.R. 845(E), dated 27 November 2014; DoPT OM 10 December 2014), consider the following duties:\n1. Maintain political neutrality and promote principles of merit, fairness, and impartiality.\n2. Maintain accountability and transparency in discharge of duties.\n3. Display responsiveness to the public, particularly to the weaker sections.\n4. Avoid misuse of official position and take decisions solely in the public interest.\nHow many of the above are part of the 2014 Code of Ethics amendment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only one"
+        },
+        {
+          "id": "B",
+          "text": "Only two"
+        },
+        {
+          "id": "C",
+          "text": "Only three"
+        },
+        {
+          "id": "D",
+          "text": "All four"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All four duties reflect the comprehensive ethical sub-clauses (iv)–(xxi) added to Rule 3(1) on 27 November 2014 (G.S.R. 845(E)), covering high ethical standards, political neutrality, merit/impartiality, accountability/transparency, responsiveness to weaker sections, courtesy, non-misuse of position, and decisions strictly in the public interest.",
+      "wrongOptionsNote": "Selecting only one, two, or three omits explicit values notified by DoPT on 27.11.2014 and circulated on 10.12.2014.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 2 (p. 2) & Lesson 9 (p. 9); G.S.R. 845(E)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 3(1)",
+        "Code of Ethics",
+        "2014 Amendment"
+      ],
+      "highYield": true,
+      "revisionTip": "Nov 27, 2014 (G.S.R. 845(E)) expanded Rule 3(1) into a full ethical code."
+    },
+    {
+      "id": "cond-12",
+      "number": 12,
+      "category": "office-procedure",
+      "subtopic": "Rule 3(2): Supervisory Duty",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which sub-rule of the CCS (Conduct) Rules, 1964 holds a supervisory officer accountable for taking all possible steps to ensure the integrity and devotion to duty of subordinates under their control?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 3(1)"
+        },
+        {
+          "id": "B",
+          "text": "Rule 3(2)"
+        },
+        {
+          "id": "C",
+          "text": "Rule 3(3)"
+        },
+        {
+          "id": "D",
+          "text": "Rule 3-A"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 3(2)(i) expressly requires every Government servant holding a supervisory post to take all possible steps to ensure the integrity and devotion to duty of all Government servants for the time being under their control and authority.",
+      "wrongOptionsNote": "Rule 3(1) covers individual conduct and ethics; Rule 3(3) covers acting on best judgment and written confirmation of oral directions; Rule 3-A deals with promptness and courtesy.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 2 (p. 2) & Practice Q3 (p. 10); Rule 3(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 3(2)",
+        "Supervisory Duty",
+        "Integrity"
+      ],
+      "highYield": true,
+      "revisionTip": "3(1) = Self; 3(2) = Subordinates; 3(3) = Superior's orders."
+    },
+    {
+      "id": "cond-13",
+      "number": 13,
+      "category": "office-procedure",
+      "subtopic": "Rule 3(3): Oral Directions Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Vice-Principal receives an urgent telephone call from an official superior directing her to relax tender specifications immediately for a particular vendor without putting anything on file. Under Rule 3(3) of the CCS (Conduct) Rules, 1964, what is the correct course of action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Politely request written confirmation of the oral direction, and the superior is bound to confirm it in writing"
+        },
+        {
+          "id": "B",
+          "text": "Ignore the superior altogether and leak the phone call to the local press"
+        },
+        {
+          "id": "C",
+          "text": "Execute the oral order immediately and never seek written confirmation lest it seem insubordinate"
+        },
+        {
+          "id": "D",
+          "text": "Delegate the relaxation decision to a junior clerk so neither officer is implicated"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under Rule 3(3), directions of an official superior should ordinarily be given in writing. Where an oral direction is unavoidable, the subordinate must seek confirmation in writing as soon as practicable, and the superior must confirm it in writing.",
+      "wrongOptionsNote": "Blindly executing an unrecorded oral order exposes the officer to liability; leaking to the press breaches Rule 11/9; delegating improper relaxation to a junior breaches Rule 3(1) and 3(2).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 2 (p. 3); Rule 3(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 3(3)",
+        "Oral Orders",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 3(3): Oral order -> Ask for written confirmation -> Superior must confirm."
+    },
+    {
+      "id": "cond-14",
+      "number": 14,
+      "category": "office-procedure",
+      "subtopic": "Rule 3-A: Promptness & Courtesy",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which rule of the CCS (Conduct) Rules, 1964 specifically prohibits discourteous behaviour and dilatory (unreasonably delayed) disposal of official work?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 3-C"
+        },
+        {
+          "id": "B",
+          "text": "Rule 3-B"
+        },
+        {
+          "id": "C",
+          "text": "Rule 3-A"
+        },
+        {
+          "id": "D",
+          "text": "Rule 4(1)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 3-A (Promptness and Courtesy) mandates that no Government servant shall, in the performance of official duties, act in a discourteous manner or adopt dilatory tactics or wilfully cause delays in the disposal of work assigned to them.",
+      "wrongOptionsNote": "Rule 3-B covers observance of Government policies; Rule 3-C covers prohibition of sexual harassment; Rule 4(1) prohibits using influence to secure private employment for relatives.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 2 (p. 3) & Practice Q2 (p. 10); Rule 3-A",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 3-A",
+        "Promptness",
+        "Courtesy"
+      ],
+      "highYield": true,
+      "revisionTip": "3-A = Act promptly & courteously; 3-B = Bharat's policies; 3-C = Zero sexual harassment."
+    },
+    {
+      "id": "cond-15",
+      "number": 15,
+      "category": "office-procedure",
+      "subtopic": "General Conduct Rules Matching",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the rules in List-I with their core subject-matter in List-II:\nList-I\n1. Rule 3(2)\n2. Rule 3(3)\n3. Rule 3-A\n4. Rule 3-B\nList-II\na. Observance of Government policies on environment, wildlife, and age of marriage\nb. Promptness and courtesy in official dealings\nc. Supervisory responsibility for integrity of subordinates\nd. Written confirmation of oral directions from superiors",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-b, 3-d, 4-a"
+        },
+        {
+          "id": "B",
+          "text": "1-a, 2-d, 3-b, 4-c"
+        },
+        {
+          "id": "C",
+          "text": "1-d, 2-c, 3-b, 4-a"
+        },
+        {
+          "id": "D",
+          "text": "1-c, 2-d, 3-b, 4-a"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 3(2) addresses supervisory control over subordinates' integrity; Rule 3(3) requires written orders / written confirmation of oral directions; Rule 3-A covers promptness and courtesy; Rule 3-B mandates observance of notified Government policies.",
+      "wrongOptionsNote": "All incorrect combinations swap at least two sub-rules, particularly mixing up Rule 3(3) (oral orders) with Rule 3-A (courtesy) or Rule 3-B (policies).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 2 (pp. 2–3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 3",
+        "Rule 3-A",
+        "Rule 3-B"
+      ],
+      "highYield": false,
+      "revisionTip": "3(2) Supervisor -> 3(3) Written order -> 3-A Courtesy -> 3-B Policies."
+    },
+    {
+      "id": "cond-16",
+      "number": 16,
+      "category": "office-procedure",
+      "subtopic": "Rule 3-B: Government Policies",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under Rule 3-B of the CCS (Conduct) Rules, 1964, every Government servant shall observe Government policies regarding:\n1. Age of marriage\n2. Preservation of environment\n3. Protection of wildlife and cultural heritage\n4. Prevention of crime against women\nWhich of the above are expressly listed under Rule 3-B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 4 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2, 3 and 4"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 3-B explicitly requires every Government servant to act in accordance with Government policies regarding age of marriage, preservation of environment, protection of wildlife and cultural heritage, and prevention of crime against women.",
+      "wrongOptionsNote": "Omitting any of the four understates the scope of Rule 3-B, which integrates both social-welfare policies (age of marriage, crime against women) and ecological/heritage duties.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 2 (p. 3); Rule 3-B",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 3-B",
+        "Government Policies",
+        "Environment"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 3-B = 4 pillars: Marriage age, Environment, Wildlife/Heritage, Crime vs women."
+    },
+    {
+      "id": "cond-17",
+      "number": 17,
+      "category": "office-procedure",
+      "subtopic": "Rule 3-C & CCA Rule 14(2)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 3-C of the CCS (Conduct) Rules, 1964 (as amended on 19 November 2014 via G.S.R. 823(E)) read with the proviso to Rule 14(2) of the CCS (CCA) Rules, 1965, the Complaints Committee (Internal Committee) is deemed to be the:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Disciplinary Authority"
+        },
+        {
+          "id": "B",
+          "text": "Appellate Authority"
+        },
+        {
+          "id": "C",
+          "text": "Reviewing Authority"
+        },
+        {
+          "id": "D",
+          "text": "Inquiring Authority"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under the proviso to CCS (CCA) Rule 14(2), the Complaints Committee constituted for inquiring into a sexual harassment complaint under Rule 3-C is deemed to be the Inquiring Authority. After its report, the Disciplinary Authority—not the Committee—decides and imposes the appropriate penalty.",
+      "wrongOptionsNote": "The Internal Committee cannot itself impose statutory penalties (that belongs to the Disciplinary Authority); Appellate and Reviewing Authorities hear subsequent appeals/revisions.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 2 (p. 3) & Practice Q19 (p. 10); G.S.R. 823(E)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 3-C",
+        "POSH",
+        "Inquiring Authority"
+      ],
+      "highYield": true,
+      "revisionTip": "IC = Inquiring Authority; DA = Imposes penalty (never confuse the two!)."
+    },
+    {
+      "id": "cond-18",
+      "number": 18,
+      "category": "office-procedure",
+      "subtopic": "POSH Act Timelines",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match the stage under the POSH Act, 2013 (linked to Rule 3-C) in List-I with the statutory time-limit in List-II:\nList-I\n1. Filing of complaint from the date of incident\n2. Completion of inquiry by the Internal Committee\n3. Submission of IC inquiry report to the employer\n4. Action by the employer on IC recommendations\nList-II\na. 10 days\nb. 3 months (extendable by 3 months)\nc. 60 days\nd. 90 days",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-b, 2-c, 3-a, 4-d"
+        },
+        {
+          "id": "B",
+          "text": "1-b, 2-d, 3-a, 4-c"
+        },
+        {
+          "id": "C",
+          "text": "1-b, 2-d, 3-c, 4-a"
+        },
+        {
+          "id": "D",
+          "text": "1-d, 2-b, 3-a, 4-c"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The POSH Act, 2013 statutory sequence is: complaint within 3 months (extendable by another 3 months for sufficient cause), IC inquiry within 90 days, IC report within 10 days of inquiry completion, employer action within 60 days of receiving the report (and appeal within 90 days).",
+      "wrongOptionsNote": "The other options swap 90 days (inquiry/appeal) with 60 days (employer action) or 10 days (report submission).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 8 (p. 8) & Revision Sheet (p. 12); POSH Act, 2013",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "POSH Act 2013",
+        "Rule 3-C",
+        "Timelines"
+      ],
+      "highYield": true,
+      "revisionTip": "POSH sequence: 3 months -> 90 days -> 10 days -> 60 days -> 90 days appeal."
+    },
+    {
+      "id": "cond-19",
+      "number": 19,
+      "category": "office-procedure",
+      "subtopic": "POSH Workplace Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A female TGT submits a written complaint to the Principal alleging that a male PGT has been sending her unwelcome, sexually coloured WhatsApp messages late at night. There was no physical contact. As Principal, which course of action is legally correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Refer the complaint promptly to the Internal Committee, offer interim relief if needed, and ensure protection against retaliation"
+        },
+        {
+          "id": "B",
+          "text": "Mediate informally in the Principal's office and destroy the written complaint once the male teacher tenders an oral apology"
+        },
+        {
+          "id": "C",
+          "text": "Dismiss the complaint promptly because physical contact did not occur inside the classroom or school premises during official hours"
+        },
+        {
+          "id": "D",
+          "text": "Suspend the complainant pending preliminary inquiry so as to avoid media attention or reputational embarrassment to the Vidyalaya"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under Rule 3-C (amended 19.11.2014) and the Supreme Court ruling in Apparel Export Promotion Council v. A.K. Chopra (1999), unwelcome verbal/non-verbal/digital conduct constitutes sexual harassment even without physical contact. The Principal must refer the complaint to the IC, consider interim relief (e.g., leave/transfer of respondent or relief sought by complainant), and prevent retaliation.",
+      "wrongOptionsNote": "Requiring physical contact violates A.K. Chopra and Rule 3-C Explanation; destroying complaints defeats statutory recordkeeping and POSH conciliation rules; penalising the complainant amounts to unlawful retaliation.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 7 (p. 7), Lesson 8 (p. 8) & Scenario S5 (p. 11)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 3-C",
+        "POSH",
+        "A.K. Chopra",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "No physical contact needed (A.K. Chopra, 1999); Refer to IC + interim relief + no retaliation."
+    },
+    {
+      "id": "cond-20",
+      "number": 20,
+      "category": "office-procedure",
+      "subtopic": "Rule 3-C Scope & Virtual Workplace",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): Rule 3-C of the CCS (Conduct) Rules, 1964 applies only when unwelcome conduct involves physical contact inside the office building during official working hours.\nReason (R): Following the 2014 amendment (G.S.R. 823(E)) and A.K. Chopra (1999), sexual harassment covers unwelcome verbal, non-verbal, or digital conduct without requiring physical contact, across an extended workplace.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A."
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A."
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false."
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "A is false, but R is true. The Explanation to Rule 3-C (aligned with the POSH Act, 2013 on 19.11.2014) defines 'workplace' broadly—including official transport and places visited arising out of employment—and covers verbal, written, visual, and digital unwelcome sexual conduct even without physical contact (Apparel Export Promotion Council v. A.K. Chopra, 1999).",
+      "wrongOptionsNote": "Treating A as true wrongly restricts Rule 3-C to physical contact inside bell hours, contradicting both the 2014 amendment and Supreme Court precedent.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 2 (p. 3) & Lesson 8 (p. 8); Rule 3-C",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 3-C",
+        "Workplace Definition",
+        "2014 Amendment"
+      ],
+      "highYield": false,
+      "revisionTip": "Workplace is extended (trips, transport, work-linked digital messaging); physical contact unnecessary."
+    },
+    {
+      "id": "cond-21",
+      "number": 21,
+      "category": "office-procedure",
+      "subtopic": "Transfer Orders & MP Courtesy Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A PGT refuses to join a new Vidyalaya after receiving a valid transfer order without stay from any court, and separately behaves rudely when a Member of Parliament visits the school on an official inquiry. Which recent DoPT instructions highlight that both acts violate conduct norms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DoPT OM 12.05.2021 (doctor teleconsultation) and OM 07.02.2019 (mutual fund disclosures)"
+        },
+        {
+          "id": "B",
+          "text": "DoPT OM 03.12.2021 (transfer compliance) and OMs 12.01.2026 & 04.05.2026 (MP/MLA protocol)"
+        },
+        {
+          "id": "C",
+          "text": "DoPT OM 09.07.2024 (RSS circular update) and OM 23.06.2023 (AEBAS punctuality orders)"
+        },
+        {
+          "id": "D",
+          "text": "DoPT OM 29.09.2026 (elective office rules) and OM 05.10.2026 (iGOT course reimbursement)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "DoPT OM dated 03.12.2021 specifically clarifies that failure to comply with posting/transfer orders attracts Conduct Rules violations. Consolidated DoPT guidelines dated 12.01.2026 and the OM dated 04.05.2026 reiterate courtesy, prompt replies, and proper protocol in official dealings with MPs and State Legislators (under the Rule 3-A courtesy principle).",
+      "wrongOptionsNote": "The other OMs address medical teleconsultation, mutual fund disclosures, political association instructions, biometric attendance, elective offices, and iGOT course reimbursements.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 2 (p. 3) & Lesson 9 (p. 9)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DoPT 2021",
+        "DoPT 2026",
+        "Transfer Order",
+        "MP Protocol"
+      ],
+      "highYield": true,
+      "revisionTip": "03.12.2021 = Obey transfers; 12.01.2026 & 04.05.2026 = MP/MLA courtesy protocol."
+    },
+    {
+      "id": "cond-22",
+      "number": 22,
+      "category": "office-procedure",
+      "subtopic": "Rule 4(1): Securing Jobs for Family",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 4(1) of the CCS (Conduct) Rules, 1964, a Government servant is prohibited from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Allowing a spouse to seek any private-sector employment even without using official position or influence"
+        },
+        {
+          "id": "B",
+          "text": "Standing as a personal reference for a retired former colleague applying to an autonomous public body"
+        },
+        {
+          "id": "C",
+          "text": "Issuing factual character certificates or academic references for meritorious students seeking scholarships"
+        },
+        {
+          "id": "D",
+          "text": "Using official position or influence to secure employment for any family member in a company or firm"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 4(1) strictly forbids using one's position or influence—directly or indirectly—to secure employment for any member of the family in any company or firm.",
+      "wrongOptionsNote": "Private employment by a spouse without misuse of influence is regulated by intimation/sanction under Rule 4(2) rather than a blanket ban; academic recommendations for students or peer references for retired colleagues are outside Rule 4(1).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 3 (p. 3); Rule 4(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 4(1)",
+        "Nepotism",
+        "Private Firm"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 4(1) = Do NOT leverage your chair to get family members jobs."
+    },
+    {
+      "id": "cond-23",
+      "number": 23,
+      "category": "office-procedure",
+      "subtopic": "Rule 4(2): Dependent's Employment",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "With reference to Rule 4(2) of the CCS (Conduct) Rules, 1964, consider the following statements:\n1. A Class I (Group A) officer's son or daughter may not accept employment in a company with which the officer has official dealings without previous sanction of the Government.\n2. If acceptance cannot await prior sanction due to urgency, the employment may be accepted provisionally, followed by immediately reporting and seeking sanction.\n3. Rule 4(2)(ii) also requires intimation to the prescribed authority whenever any family member accepts employment in any private undertaking, even without official dealings.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All three statements accurately state Rule 4(2): (i) previous sanction is needed for a dependent's job in a firm having official dealings (with the proviso allowing provisional acceptance where urgency prevents prior sanction, subject to immediate reporting and seeking sanction), and (ii) intimation is required when any member of the family takes employment in a private undertaking.",
+      "wrongOptionsNote": "Omitting any of the three statements misses either the provisional-acceptance proviso or the general intimation requirement for private undertakings.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 3 (p. 3); Rule 4(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 4(2)",
+        "Provisional Acceptance",
+        "Intimation"
+      ],
+      "highYield": true,
+      "revisionTip": "4(2): Firm with official dealings -> Prior sanction (provisional allowed if urgent); Other private job -> Intimate."
+    },
+    {
+      "id": "cond-24",
+      "number": 24,
+      "category": "office-procedure",
+      "subtopic": "Rule 4(3): Conflict of Interest Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A school's Principal discovers that a private vendor bidding for the Vidyalaya's smart-classroom contract employs her wholly dependent son as its regional sales executive. What does Rule 4(3) of the CCS (Conduct) Rules, 1964 require the Principal to do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Refuse to deal officially with the tender/contract matter, disclose the interest, and refer it to her official superior"
+        },
+        {
+          "id": "B",
+          "text": "Delegate the evaluation orally to a TGT subordinate while continuing to sign the sanction order"
+        },
+        {
+          "id": "C",
+          "text": "Evaluate the bid fairly herself as long as the vendor quotes the lowest price"
+        },
+        {
+          "id": "D",
+          "text": "Cancel the tender outright and blacklist the vendor permanently without recording reasons"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 4(3) prohibits a Government servant from dealing with any matter or giving/sanctioning any contract to any company or firm in which a member of their family is employed or interested. The officer must step aside and refer the matter to the official superior (e.g., Assistant Commissioner in KVS).",
+      "wrongOptionsNote": "Self-evaluation or signing after subordinate review violates Rule 4(3); arbitrary blacklisting without due process is legally unsustainable.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 3 (p. 3) & Practice Q16 (p. 10); Rule 4(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 4(3)",
+        "Conflict of Interest",
+        "Tender",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 4(3): Family employed/interested in firm -> Step aside + Refer UP to superior."
+    },
+    {
+      "id": "cond-25",
+      "number": 25,
+      "category": "office-procedure",
+      "subtopic": "Rule 4(3) & Impartiality Nuance",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "The financially independent brother of a Principal's spouse submits a bid for the Vidyalaya furniture tender. Considering Rule 2(c)/Rule 4(3) together with Rule 3(1) ethics, which statement is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "He is automatically disqualified from bidding in every Central Government school tender under Rule 4(1) regardless of dependency"
+        },
+        {
+          "id": "B",
+          "text": "He is outside strict Rule 2(c) dependency, yet the Principal should disclose the tie and refer the bid to the Assistant Commissioner"
+        },
+        {
+          "id": "C",
+          "text": "The Principal must reject competing bids and award the contract to him because close relatives receive informal administrative preference"
+        },
+        {
+          "id": "D",
+          "text": "Rule 4(3) compels the Principal to evaluate and approve the bid privately so that urgent school procurement is never delayed"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "As highlighted in the teaching notes' class activity, a brother-in-law counts as a 'member of family' only if wholly dependent. Even when strictly outside Rule 2(c), good administrative ethics under Rule 3(1) (impartiality, transparency, avoiding appearance of bias) dictate disclosing the relationship and referring the tender to the official superior (Assistant Commissioner).",
+      "wrongOptionsNote": "Automatic blacklisting of independent relatives is unsupported by Rule 4(1); giving preference breaches public interest and GFR; secret self-evaluation breaches transparency and fairness.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 3 Class Activity (p. 3); Rule 3(1) & Rule 4(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 4(3)",
+        "Recusal",
+        "Rule 3(1)",
+        "Scenario"
+      ],
+      "highYield": false,
+      "revisionTip": "Close non-dependent relative bidding = Even if outside strict Rule 2(c), disclose & refer UP for clean governance."
+    },
+    {
+      "id": "cond-26",
+      "number": 26,
+      "category": "office-procedure",
+      "subtopic": "Rule 5: Politics and Elections",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which of the following activities is expressly permitted to a Central Government servant under Rule 5 of the CCS (Conduct) Rules, 1964?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Joining a recognised political party strictly as a silent, non-office-bearing ordinary member"
+        },
+        {
+          "id": "B",
+          "text": "Distributing election pamphlets for a close relative exclusively outside office hours and campus"
+        },
+        {
+          "id": "C",
+          "text": "Contesting municipal council or panchayat elections while availing duly sanctioned earned leave"
+        },
+        {
+          "id": "D",
+          "text": "Voting at elections without disclosing how one proposes to vote or has actually voted"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under Rule 5(4), a Government servant may exercise the right to vote at elections to a legislature or local authority, provided they give no indication of how they propose to vote or have voted. Joining political parties, canvassing, or contesting elections without resigning are strictly forbidden.",
+      "wrongOptionsNote": "Silent membership of a political party is barred under Rule 5(1); contesting even local body elections requires resigning first; canvassing/pamphlet distribution outside office hours still breaches Rule 5(4).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4); Rule 5",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 5",
+        "Voting Right",
+        "Political Neutrality"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 5: Vote silently = YES; Disclose vote / Canvas / Join party / Contest = NO."
+    },
+    {
+      "id": "cond-27",
+      "number": 27,
+      "category": "office-procedure",
+      "subtopic": "Rule 5: Family & Election Rules",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Rule 5 of the CCS (Conduct) Rules, 1964:\n1. A Government servant must endeavour to prevent any member of their family from taking part in or assisting any political movement or activity subversive of the Government; if unable to prevent it, they must report to the Government.\n2. To contest an election to Parliament, a State Legislature, or a local body, a Government servant must resign from service before filing nomination.\n3. Assisting a political party solely through anonymous financial donations is exempt from Rule 5.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under Rule 5(2)–(3), an employee must endeavour to prevent family members from taking part in or assisting movements subversive of Government, and report to the Government if unable to do so. Rule 5(4) prohibits taking part in or canvassing for elections—meaning resignation is mandatory before contesting. Rule 5(1) bars subscribing in aid of any political party or movement, even anonymously.",
+      "wrongOptionsNote": "Statement 3 is false because Rule 5(1) expressly bars subscribing in aid of, or assisting in any other manner, any political movement or activity.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4); Rule 5(1)–(4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 5",
+        "Elections",
+        "Family Duty"
+      ],
+      "highYield": true,
+      "revisionTip": "Subversive family activity -> Try to stop, else report; Subscriptions to politics = BANNED."
+    },
+    {
+      "id": "cond-28",
+      "number": 28,
+      "category": "office-procedure",
+      "subtopic": "Rule 5 & DoPT OM 09.07.2024",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "Following DoPT Office Memorandum dated 09 July 2024, which removed the mention of the Rashtriya Swayamsevak Sangh (RSS) from older OMs (30.11.1966, 25.07.1970, and 28.10.1980), a teacher assumes he is now free to campaign for political candidates and join political rallies. Is his interpretation correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, because the 09.07.2024 OM repealed Rule 5 and permitted political party membership for employees"
+        },
+        {
+          "id": "B",
+          "text": "Yes, because teaching staff are fully exempt from political neutrality obligations outside school hours"
+        },
+        {
+          "id": "C",
+          "text": "No; although the RSS mention was removed from those OMs, Rule 5 barring political activity remains in force"
+        },
+        {
+          "id": "D",
+          "text": "No, because the 09.07.2024 clarification applies exclusively to Group C non-teaching clerical personnel"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "DoPT OM dated 09.07.2024 removed the mention of the RSS from three historical OMs issued in 1966, 1970, and 1980. However, Rule 5 (prohibiting membership of political parties and participation in or assistance to political movements/activities) and Rule 6 remain fully in force across all Central Government employees.",
+      "wrongOptionsNote": "The 2024 OM did not repeal Rule 5, did not create an exemption for teachers after hours, and did not restrict Rule 5 to Group C staff.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 5) & Lesson 9 (p. 9); DoPT OM 09.07.2024",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DoPT 2024",
+        "Rule 5",
+        "Current Affairs"
+      ],
+      "highYield": true,
+      "revisionTip": "09.07.2024 OM updated 1966/1970/1980 OMs; Rule 5 ban on politics stands intact."
+    },
+    {
+      "id": "cond-29",
+      "number": 29,
+      "category": "office-procedure",
+      "subtopic": "Rule 6: Joining of Associations",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 6 of the CCS (Conduct) Rules, 1964, a Government servant shall not join or continue to be a member of an association:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Whose objects or activities are prejudicial to sovereignty, integrity of India, public order, or morality"
+        },
+        {
+          "id": "B",
+          "text": "Formed by fellow teachers to organise annual literary or cultural festivals peacefully outside duty hours"
+        },
+        {
+          "id": "C",
+          "text": "Duly recognised by Government under the CCS (Recognition of Service Associations) Rules, 1993"
+        },
+        {
+          "id": "D",
+          "text": "Registered as a charitable alumni association of a recognised central or state university in India"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 6 bars joining or continuing membership of any association whose objects or activities are prejudicial to the interests of the sovereignty and integrity of India, public order, or morality. Service associations recognised under the CCS (Recognition of Service Associations) Rules, 1993 are permissible.",
+      "wrongOptionsNote": "Peaceful cultural bodies, recognised service associations (1993 Rules), and university alumni associations do not attract Rule 6 unless they pursue prejudicial objects.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4); Rule 6",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 6",
+        "Associations",
+        "RSA Rules 1993"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 6 bars associations hostile to Sovereignty, Integrity, Public Order, or Morality."
+    },
+    {
+      "id": "cond-30",
+      "number": 30,
+      "category": "office-procedure",
+      "subtopic": "Rules 5–9 Memory Hook",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Using the P-A-S-M-C framework, match the rules in List-I with their subject headings in List-II:\nList-I\n1. Rule 5\n2. Rule 6\n3. Rule 7\n4. Rule 8\n5. Rule 9\nList-II\na. Connection with press or radio\nb. Criticism of Government\nc. Taking part in politics and elections\nd. Demonstrations and strikes\ne. Joining of associations",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-d, 3-e, 4-b, 5-a"
+        },
+        {
+          "id": "B",
+          "text": "1-c, 2-e, 3-d, 4-a, 5-b"
+        },
+        {
+          "id": "C",
+          "text": "1-e, 2-c, 3-d, 4-a, 5-b"
+        },
+        {
+          "id": "D",
+          "text": "1-c, 2-e, 3-a, 4-d, 5-b"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The exact sequence of Rules 5 to 9 is P-A-S-M-C: Rule 5 = Politics & elections; Rule 6 = Associations; Rule 7 = Strikes & demonstrations; Rule 8 = Media (press/radio); Rule 9 = Criticism of Government.",
+      "wrongOptionsNote": "All other mappings scramble the sequential numbering of Rules 5–9.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 Memory Hook (p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rules 5-9",
+        "Mnemonic",
+        "Revision"
+      ],
+      "highYield": true,
+      "revisionTip": "P-A-S-M-C = 5 Politics, 6 Associations, 7 Strikes, 8 Media, 9 Criticism."
+    },
+    {
+      "id": "cond-31",
+      "number": 31,
+      "category": "office-procedure",
+      "subtopic": "Rule 7: Demonstrations & Strikes",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Rule 7(ii) of the CCS (Conduct) Rules, 1964 specifically prohibits Government servants from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Submitting polite written representations on pay anomalies or grievances strictly through proper channel"
+        },
+        {
+          "id": "B",
+          "text": "Attending an annual general meeting convened by a duly recognised service association outside duty hours"
+        },
+        {
+          "id": "C",
+          "text": "Participating in a spontaneous, modest, and peaceful farewell gathering for a retiring senior colleague"
+        },
+        {
+          "id": "D",
+          "text": "Resorting to or abetting any form of strike, coercion, or physical duress in connection with service matters"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 7(i) prohibits demonstrations prejudicial to sovereignty, security, public order, decency, morality, or involving contempt of court, defamation, or incitement to an offence. Rule 7(ii) explicitly bans resorting to or abetting any form of strike, coercion, or physical duress regarding service matters.",
+      "wrongOptionsNote": "Written representations through proper channel are permitted; recognised service association meetings are lawful; peaceful retirement farewells fall under Rule 14's exception.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4); Rule 7",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 7",
+        "Strikes",
+        "Demonstrations"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 7(i) = Harmful demonstrations; Rule 7(ii) = No strike or abetment of strike."
+    },
+    {
+      "id": "cond-32",
+      "number": 32,
+      "category": "office-procedure",
+      "subtopic": "Kameshwar Prasad vs T.K. Rangarajan",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): In India, Central Government employees have no fundamental right to go on strike.\nReason (R): In Kameshwar Prasad v. State of Bihar (1962), the Supreme Court upheld a blanket prohibition on all peaceful and orderly demonstrations as well as strikes.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A."
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A."
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false."
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A is true, but R is false. The Supreme Court held in T.K. Rangarajan v. Government of Tamil Nadu (2003) that Government employees have no fundamental, legal, or moral right to strike. Conversely, in Kameshwar Prasad v. State of Bihar (1962), the Court struck down a blanket ban on all peaceful demonstrations as unconstitutional, though prejudicial/disorderly demonstrations remain validly restricted.",
+      "wrongOptionsNote": "R misattributes T.K. Rangarajan's anti-strike holding to Kameshwar Prasad and reverses what Kameshwar Prasad actually held on peaceful demonstrations.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4), Lesson 8 (p. 8) & Practice Q14 (p. 10)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "T.K. Rangarajan",
+        "Kameshwar Prasad",
+        "Rule 7",
+        "Case Law"
+      ],
+      "highYield": true,
+      "revisionTip": "1962 Kameshwar Prasad = Blanket protest ban void; 2003 Rangarajan = NO right to strike."
+    },
+    {
+      "id": "cond-33",
+      "number": 33,
+      "category": "office-procedure",
+      "subtopic": "Rule 8: Press, Radio & Electronic Media",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Rule 8 (Connection with Press or other Media) of the CCS (Conduct) Rules, 1964:\n1. Owning, conducting, or participating in editing or managing any newspaper or periodical requires previous sanction of the Government, except in the discharge of bona fide official duties.\n2. Purely literary, artistic, or scientific broadcasts or publications generally do not require prior sanction.\n3. A Government servant may freely write anonymous or pseudonymous letters to newspapers commenting on official policy matters.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under Rule 8, prior sanction is required to own, edit, or manage a newspaper/periodical or publish/broadcast in an official capacity, while bona fide literary, artistic, or scientific work is exempted. Anonymous or pseudonymous writings on official matters (or violating Rule 9) are strictly barred.",
+      "wrongOptionsNote": "Statement 3 is false: hiding behind a pseudonym or anonymity does not exempt a civil servant from Rules 8 and 9 restrictions.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4); Rule 8",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 8",
+        "Press and Media",
+        "Literary Work"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 8: Literary/artistic/scientific = OK; Editing periodical/official media = Prior sanction; Anonymous official piece = NO."
+    },
+    {
+      "id": "cond-34",
+      "number": 34,
+      "category": "office-procedure",
+      "subtopic": "Rule 8: School Principal Publishing Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Kendriya Vidyalaya Principal proposes two separate writings: (i) publishing a purely literary collection of English poems in a national journal, and (ii) writing an anonymous column in a daily newspaper attacking the Regional Office's transfer process. Under Rule 8 (and Rule 9), which assessment is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The literary poems need no prior sanction; the anonymous column on transfer policy breaches Rules 8 and 9"
+        },
+        {
+          "id": "B",
+          "text": "Both are completely exempt from Conduct Rules as protected free speech under Article 19(1)(a)"
+        },
+        {
+          "id": "C",
+          "text": "Both require prior Cabinet-level sanction before sending any manuscript to an external publisher"
+        },
+        {
+          "id": "D",
+          "text": "The anonymous column is permissible because her name is withheld, whereas poems require prior sanction"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 8 expressly permits purely literary, artistic, or scientific work without prior sanction (provided it does not cross into criticism of Government or compromise official secrecy). Writing an anonymous newspaper piece commenting adversely on official transfer policy violates both Rule 8 (anonymous official-matter writing) and Rule 9 (criticism of Government).",
+      "wrongOptionsNote": "Cabinet sanction is not required for poetry; Article 19(1)(a) is subject to reasonable restrictions under Art. 19(2); anonymity never shields a Conduct Rules breach.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4) & Lesson 8 (p. 8); Rules 8 & 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 8",
+        "Rule 9",
+        "Scenario"
+      ],
+      "highYield": false,
+      "revisionTip": "Literature = Free; Official controversy under pseudonym = Violation!"
+    },
+    {
+      "id": "cond-35",
+      "number": 35,
+      "category": "office-procedure",
+      "subtopic": "Rule 9: Criticism of Government",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which of the following acts squarely attracts Rule 9 (Criticism of Government) of the CCS (Conduct) Rules, 1964?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Submitting confidential, candid feedback on a policy draft strictly within the official Secretariat file"
+        },
+        {
+          "id": "B",
+          "text": "Publicly criticising a current Central/State policy or making remarks embarrassing foreign relations"
+        },
+        {
+          "id": "C",
+          "text": "Publishing a purely academic botanical monograph describing Himalayan flora without political commentary"
+        },
+        {
+          "id": "D",
+          "text": "Politely refusing to extend a personal cash loan requested by a subordinate clerical employee"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 9 prohibits any statement of fact or opinion in a radio broadcast, electronic media, press communication, or public utterance (including public social media posts) that has the effect of adverse criticism of any current or recent policy/action of the Central or a State Government, or that is capable of embarrassing relations between Central and State Governments or between India and any foreign State.",
+      "wrongOptionsNote": "Candid official-file feedback in discharge of duty is exempted by Rule 9's proviso; botanical publications are bona fide scientific work; refusing loans to subordinates actually complies with Rule 16(4).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4); Rule 9",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 9",
+        "Criticism of Govt",
+        "Centre-State"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 9 bars public criticism of Central/State policy AND embarrassing Centre-State or foreign relations."
+    },
+    {
+      "id": "cond-36",
+      "number": 36,
+      "category": "office-procedure",
+      "subtopic": "Rule 9 vs Rule 11 Social Media Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "Teacher X posts a critical rant on her public Facebook profile mocking a newly launched Central Government education scheme. Teacher Y uploads photos of a confidential school inspection report onto a WhatsApp group of journalists. Respectively, which rules have X and Y breached?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 8 (X) and Rule 10 (Y)"
+        },
+        {
+          "id": "B",
+          "text": "Rule 11 (X) and Rule 9 (Y)"
+        },
+        {
+          "id": "C",
+          "text": "Rule 9 (X) and Rule 11 (Y)"
+        },
+        {
+          "id": "D",
+          "text": "Rule 12 (X) and Rule 14 (Y)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Publicly attacking a current Government scheme on social media constitutes criticism of Government under Rule 9 (public utterance includes social media). Sharing a confidential inspection report with unauthorised outsiders violates Rule 11 (unauthorised communication of official information).",
+      "wrongOptionsNote": "Rule 8 governs press/media connections, Rule 10 governs evidence before committees, Rule 12 governs subscriptions/collections, and Rule 14 governs farewell/honour functions.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 Exam Alert (p. 4) & Practice Q13 (p. 10)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 9",
+        "Rule 11",
+        "Social Media",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Facebook rant on Govt scheme = Rule 9; Leaking inspection report = Rule 11."
+    },
+    {
+      "id": "cond-37",
+      "number": 37,
+      "category": "office-procedure",
+      "subtopic": "Fundamental Rights vs Rules 6–9",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Rules 6, 7, 8, and 9 of the CCS (Conduct) Rules, 1964 curtail civil servants' freedom of speech and association but remain constitutionally valid.\nReason (R): Articles 19(2) and 19(4) permit the State to impose reasonable restrictions on Articles 19(1)(a) and 19(1)(c) in the interest of sovereignty, integrity, security, public order, decency, morality, and friendly relations with foreign States.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A."
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A."
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false."
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both A and R are true, and R is the correct explanation of A. Fundamental freedoms of expression (Art. 19(1)(a)) and association (Art. 19(1)(c)) are not absolute; Rules 6–9 are upheld as reasonable restrictions under Articles 19(2) and 19(4) tailored to maintain discipline, neutrality, and integrity in public service.",
+      "wrongOptionsNote": "The other options deny either the validity of the rules or the exact constitutional basis under Articles 19(2) and 19(4).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 8 (p. 8); Constitution Arts. 19(1)–(4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Article 19",
+        "Rules 6-9",
+        "Reasonable Restrictions"
+      ],
+      "highYield": false,
+      "revisionTip": "Arts. 19(1)(a)/(c) rights are balanced by Arts. 19(2)/(4) reasonable restrictions in Rules 6–9."
+    },
+    {
+      "id": "cond-38",
+      "number": 38,
+      "category": "office-procedure",
+      "subtopic": "Campus Political Campaign Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "During a Parent-Teacher Meeting (PTM) inside a Kendriya Vidyalaya, a senior teacher invites a local election candidate onto the stage and urges parents to vote for that candidate. What is the exact rule breached and the Principal's immediate duty?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 14 breach; advise parents to pool voluntary contributions to offset the stage expenses"
+        },
+        {
+          "id": "B",
+          "text": "No breach occurred, because the Parent-Teacher Meeting is a community event held after lunch"
+        },
+        {
+          "id": "C",
+          "text": "Rule 12 breach; issue a circular inviting rival political candidates next week for equal balance"
+        },
+        {
+          "id": "D",
+          "text": "Rule 5 breach; immediately halt the programme, document the facts, and report to higher authority"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Allowing election campaigning and canvassing on campus directly violates Rule 5 (politics and elections). The Principal, acting under Rule 3(2) supervisory duty, must immediately halt the political activity, document the incident thoroughly, and escalate the report to the Assistant Commissioner/competent authority. Equal time to rival candidates does not legalise political campaigning on school premises.",
+      "wrongOptionsNote": "Rule 14 covers honour/farewell functions; Rule 12 covers raising funds; inviting rival candidates worsens the Rule 5 violation; timing after lunch offers no immunity.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 7 (p. 7); Rule 5 & Rule 3(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 5",
+        "Campaigning",
+        "PTM",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Political campaigning on campus = Zero tolerance (Rule 5): Stop, Record, Report."
+    },
+    {
+      "id": "cond-39",
+      "number": 39,
+      "category": "office-procedure",
+      "subtopic": "Rule 10: Evidence Before Committees",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Rule 10 (Evidence before Committee or any other Authority) of the CCS (Conduct) Rules, 1964:\n1. Giving evidence before a public inquiry committee generally requires previous sanction of the Government.\n2. Evidence given before a Parliamentary Committee such as the Public Accounts Committee (PAC) is exempted from prior sanction.\n3. Even when prior sanction is granted to depose before a public committee, the employee must not criticise Government policy or action.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 10(1) bars giving evidence in connection with an inquiry conducted by any person, committee, or authority without previous sanction. Rule 10(3) exempts evidence given at an inquiry before an authority appointed by Government, Parliament, or a State Legislature (such as PAC) or judicial inquiries. Even with sanction, Rule 10(2) prohibits criticising the policy or action of Central or State Government.",
+      "wrongOptionsNote": "Excluding any statement omits a core limb of Rule 10 (prior sanction, Parliamentary/statutory exception, and bar on policy criticism even when sanctioned).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4); Rule 10",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 10",
+        "Evidence",
+        "PAC"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 10: Public committee = Sanction; Parliament/PAC = Exempt; Criticise policy = NEVER."
+    },
+    {
+      "id": "cond-40",
+      "number": 40,
+      "category": "office-procedure",
+      "subtopic": "Rule 11: Communication of Information",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Rule 11 of the CCS (Conduct) Rules, 1964 prohibits unauthorised communication of official documents or information, and is explicitly read alongside which transparency statute?",
+      "options": [
+        {
+          "id": "A",
+          "text": "POSH Act, 2013"
+        },
+        {
+          "id": "B",
+          "text": "Right of Children to Free and Compulsory Education Act, 2009"
+        },
+        {
+          "id": "C",
+          "text": "Dowry Prohibition Act, 1961"
+        },
+        {
+          "id": "D",
+          "text": "Right to Information Act, 2005"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 11 forbids communicating any official document or classified/official information directly or indirectly to any person to whom the employee is not authorised to disclose it—subject to provisions of the Right to Information Act, 2005 (and read alongside secrecy obligations under the Official Secrets Act, 1923).",
+      "wrongOptionsNote": "RTE Act relates to tuition/schooling (Rule 15); Dowry Prohibition Act links to Rule 13-A; POSH Act links to Rule 3-C.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4) & Lesson 8 (p. 8); Rule 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 11",
+        "RTI Act 2005",
+        "Official Secrets"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 11 = Keep official files confidential; disclose only via authorisation or RTI Act, 2005."
+    },
+    {
+      "id": "cond-41",
+      "number": 41,
+      "category": "office-procedure",
+      "subtopic": "Rule 11: Unauthorised File Sharing Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A local journalist walks into a Vidyalaya office and asks an Upper Division Clerk for a copy of an ongoing vigilance inspection report and student disciplinary records. The clerk hands over photocopies directly, claiming 'the RTI Act guarantees public transparency'. Which evaluation is legally sound?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Valid action, because any clerical employee may informally bypass RTI procedures to assist the press"
+        },
+        {
+          "id": "B",
+          "text": "Violation of Rule 11; requests must go through the designated PIO under the RTI Act, 2005"
+        },
+        {
+          "id": "C",
+          "text": "Violation of Rule 12, because photocopying official records incurs unapproved stationery expenses"
+        },
+        {
+          "id": "D",
+          "text": "Violation of Rule 10, because investigative journalists qualify as a statutory public inquiry committee"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The RTI Act, 2005 operates strictly through the designated Public Information Officer (PIO) following formal application, fee/procedure, and statutory exemptions (e.g., personal privacy, ongoing investigation). Unauthorised direct handover of confidential records violates Rule 11.",
+      "wrongOptionsNote": "Informal leakage bypasses Section 8 RTI exemptions; Rule 12 covers raising subscriptions/funds; Rule 10 governs formal evidence before committees.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4) & Lesson 7 (p. 7); Rule 11",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 11",
+        "RTI",
+        "Scenario"
+      ],
+      "highYield": false,
+      "revisionTip": "Transparency != informal leak. Always route requests to the PIO under RTI Act, 2005."
+    },
+    {
+      "id": "cond-42",
+      "number": 42,
+      "category": "office-procedure",
+      "subtopic": "Rule 12: Subscriptions & Collections",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Asking for or accepting contributions to, or otherwise associating oneself with the raising of, any funds or other collections in cash or kind requires previous sanction of the Government under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 12"
+        },
+        {
+          "id": "B",
+          "text": "Rule 11"
+        },
+        {
+          "id": "C",
+          "text": "Rule 13"
+        },
+        {
+          "id": "D",
+          "text": "Rule 14"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 12 (Subscriptions) strictly bars a Government servant—except with previous sanction of the Government or prescribed authority—from asking for or accepting contributions, or associating with raising funds/collections for any purpose.",
+      "wrongOptionsNote": "Rule 11 deals with official information; Rule 13 deals with gifts; Rule 14 deals with public demonstrations/farewell functions in honour of an officer.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4) & Practice Q11 (p. 10); Rule 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 12",
+        "Subscriptions",
+        "Fundraising"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 12 = Collect money/charity drive -> Get previous sanction first!"
+    },
+    {
+      "id": "cond-43",
+      "number": 43,
+      "category": "office-procedure",
+      "subtopic": "Rule 12: School Charity Drive Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A group of Vidyalaya teachers announces a campus charity drive collecting ₹500 cash from each parent for flood relief without obtaining prior permission from the competent authority. As Principal, how should you respond?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Encourage the drive openly because flood relief is a noble humanitarian cause exempt from Rule 12"
+        },
+        {
+          "id": "B",
+          "text": "Allow cash collections from parents but avoid issuing receipts so the Vidyalaya remains uninvolved"
+        },
+        {
+          "id": "C",
+          "text": "Halt the unauthorised drive because Rule 12 requires previous sanction before raising funds or charity"
+        },
+        {
+          "id": "D",
+          "text": "Regularise the drive retroactively by recording collected cash solely inside the sports stock register"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 12 applies to raising funds or collections in cash or kind 'in pursuance of any object whatsoever'—charity drives are NOT automatically exempt. Previous sanction of the Government or prescribed authority is mandatory, and any authorised collection must follow transparent accounting.",
+      "wrongOptionsNote": "Good intentions do not bypass Rule 12; unreceipted cash worsens financial misconduct; sports registers cannot authorise or regularise charity collections.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4) & Lesson 7 (p. 7); Rule 12",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 12",
+        "Charity Drive",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Noble cause != exemption from Rule 12 sanction. Always obtain prior sanction + issue receipts."
+    },
+    {
+      "id": "cond-44",
+      "number": 44,
+      "category": "office-procedure",
+      "subtopic": "Rule 14: Honour Functions",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 14 of the CCS (Conduct) Rules, 1964, a Government servant shall not receive any complimentary or valedictory address, testimonial, or attend a meeting/entertainment held in their honour without:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Approval of the Parent-Teacher Association"
+        },
+        {
+          "id": "B",
+          "text": "Consent of the local Municipal Councillor"
+        },
+        {
+          "id": "C",
+          "text": "Publication of a notice in a local daily"
+        },
+        {
+          "id": "D",
+          "text": "Previous sanction of the Government"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 14 prohibits receiving any complimentary/valedictory address, accepting any testimonial, or attending any meeting/entertainment held in one's honour (or in honour of another Government servant) without previous sanction of the Government.",
+      "wrongOptionsNote": "PTAs, newspaper notices, and municipal councillors hold no authority under CCS (Conduct) Rules to waive Rule 14.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4); Rule 14",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 14",
+        "Farewell",
+        "Honour Function"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 14 = Honour/testimonial/address needs prior Govt sanction (except retirement/transfer farewell)."
+    },
+    {
+      "id": "cond-45",
+      "number": 45,
+      "category": "office-procedure",
+      "subtopic": "Rule 14: Retirement/Transfer Exception",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under the exception to Rule 14 of the CCS (Conduct) Rules, 1964, a farewell entertainment in honour of a Government servant is permissible without prior sanction provided that:\n1. It is held on the occasion of the employee's retirement or transfer.\n2. It is substantially private, informal, and spontaneous.\n3. No undue pressure is exerted on staff or students to contribute.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 14 carves out a narrow exception permitting a farewell entertainment of a substantially private and informal character held in honour of a Government servant on the occasion of retirement or transfer (or on quitting service), provided it is spontaneous and free from coerced collections.",
+      "wrongOptionsNote": "Selecting only 1, 2, or 3 misses one of the cumulative safeguards keeping a farewell modest, voluntary, and strictly tied to retirement/transfer.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4) & Practice Q12 (p. 10); Rule 14",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 14",
+        "Farewell Exception",
+        "Retirement"
+      ],
+      "highYield": true,
+      "revisionTip": "Permitted farewell = Retirement/Transfer + Private/Informal + Spontaneous (no pressure)."
+    },
+    {
+      "id": "cond-46",
+      "number": 46,
+      "category": "office-procedure",
+      "subtopic": "Rules 10, 11, 12 & 14 Matching",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the rules in List-I with their exact prohibitions in List-II:\nList-I\n1. Rule 10\n2. Rule 11\n3. Rule 12\n4. Rule 14\nList-II\na. Unauthorised communication of official information\nb. Public demonstrations/meetings in honour of Government servants\nc. Evidence before committees or inquiries\nd. Raising subscriptions or collections",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-a, 2-c, 3-d, 4-b"
+        },
+        {
+          "id": "B",
+          "text": "1-c, 2-a, 3-d, 4-b"
+        },
+        {
+          "id": "C",
+          "text": "1-c, 2-d, 3-a, 4-b"
+        },
+        {
+          "id": "D",
+          "text": "1-b, 2-a, 3-d, 4-c"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 10 governs evidence before committees; Rule 11 bars unauthorised communication of official information; Rule 12 bars subscriptions/fundraising without sanction; Rule 14 regulates farewell/honour functions.",
+      "wrongOptionsNote": "The other three choices interchange Rules 10, 11, 12, and 14.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 4 (p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rules 10-14",
+        "Matching",
+        "Revision"
+      ],
+      "highYield": false,
+      "revisionTip": "10 = Evidence, 11 = Info leak, 12 = Subscriptions, 14 = Honour functions (13 = Gifts)."
+    },
+    {
+      "id": "cond-47",
+      "number": 47,
+      "category": "office-procedure",
+      "subtopic": "Combined Rule 12, 13 & 14 Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "Upon hearing that a Vice-Principal is being transferred, a teacher pressures every student in Class XII to pay ₹1,000 each so the school can throw a lavish banquet and gift the Vice-Principal a gold ring worth ₹40,000. Which set of rules is implicated if this proceeds unchecked?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only Rule 14, because all farewell tokens and celebrations are completely exempt from gift rules"
+        },
+        {
+          "id": "B",
+          "text": "Only Rule 20, because Class XII students qualify as prohibited non-official outside influencers"
+        },
+        {
+          "id": "C",
+          "text": "Only Rule 16, because purchasing a gold ornament constitutes speculative market investment"
+        },
+        {
+          "id": "D",
+          "text": "Rules 12 (unauthorised collection), 14 (coerced honour event), and 13 (accepting costly gift)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "This single event violates three separate rules: Rule 12 (unauthorised raising of contributions/collections), Rule 14 (the farewell exception fails because it is lavish and involves pressured collections), and Rule 13 (accepting a ₹40,000 gold ring from students/parents with whom the VP has official dealings is barred regardless of value).",
+      "wrongOptionsNote": "Gifts are never exempt merely because labelled 'farewell'; buying a gifted gold ring is not speculation under Rule 16; Rule 20 covers using outside political influence for service benefits.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lessons 4–5 (pp. 4–5) & Lesson 7 (p. 7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 12",
+        "Rule 13",
+        "Rule 14",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Coerced farewell fund + lavish gala + costly ring = Triple breach (Rules 12 + 14 + 13)."
+    },
+    {
+      "id": "cond-48",
+      "number": 48,
+      "category": "office-procedure",
+      "subtopic": "Rule 13(1): Definition of Gift",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements under Rule 13(1) Explanation of the CCS (Conduct) Rules, 1964:\n1. The expression 'gift' includes free transport, boarding, lodging, or any other service or pecuniary advantage provided by a person other than a near relative or personal friend having no official dealings.\n2. A casual meal, lift, or other social hospitality is deemed not to be a gift.\n3. Government servants should nevertheless avoid accepting lavish or frequent hospitality from individuals or firms with whom they have official dealings.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All three statements reflect Rule 13(1) Explanation I and II: 'gift' sweeps in free transport/boarding/lodging/pecuniary advantages from non-relatives/non-friends or anyone with official dealings; a casual meal/lift/social hospitality is excluded, yet lavish or frequent hospitality from firms/persons with official dealings must strictly be avoided.",
+      "wrongOptionsNote": "Dropping any statement misses either the broad pecuniary definition of gift, the casual-hospitality carve-out, or the anti-patronage caution against frequent hospitality.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 5); Rule 13(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 13(1)",
+        "Gift Definition",
+        "Hospitality"
+      ],
+      "highYield": false,
+      "revisionTip": "Free ride/stay = Gift; Casual tea/lift = OK; Lavish/frequent hospitality from vendor = AVOID."
+    },
+    {
+      "id": "cond-49",
+      "number": 49,
+      "category": "office-procedure",
+      "subtopic": "Rule 13(2): Customary Occasion Limits",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match the employee group in List-I with the Rule 13(2) reporting threshold for customary-occasion gifts (weddings, anniversaries, funerals, religious functions) from near relatives or personal friends having NO official dealings in List-II:\nList-I\n1. Group A\n2. Group B\n3. Group C (including erstwhile Group D)\nList-II\na. ₹7,500\nb. ₹25,000\nc. ₹15,000",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-b, 3-a"
+        },
+        {
+          "id": "B",
+          "text": "1-b, 2-c, 3-a"
+        },
+        {
+          "id": "C",
+          "text": "1-b, 2-a, 3-c"
+        },
+        {
+          "id": "D",
+          "text": "1-a, 2-c, 3-b"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Since the 04 March 2014 amendment to Rule 13(2), gifts on customary occasions from near relatives or personal friends with no official dealings may be accepted without prior sanction, but MUST be reported to the Government if their value exceeds ₹25,000 (Group A), ₹15,000 (Group B), or ₹7,500 (Group C).",
+      "wrongOptionsNote": "All other pairings transpose the descending 25k–15k–7.5k hierarchy.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 5) & Practice Q4 (p. 10); Rule 13(2) (amended 04.03.2014)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 13(2)",
+        "Gifts",
+        "Thresholds",
+        "2014 Amendment"
+      ],
+      "highYield": true,
+      "revisionTip": "Customary REPORT (A-B-C): 25 - 15 - 7.5 (thousand)."
+    },
+    {
+      "id": "cond-50",
+      "number": 50,
+      "category": "office-procedure",
+      "subtopic": "Rule 13(2): Amended vs Earlier Limits",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "By the DoPT amendment dated 04 March 2014, the Rule 13(2) reporting limits for customary-occasion gifts for Group A, Group B, and Group C employees were revised upward from their earlier limits of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹7,000 / ₹4,000 / ₹2,000 to ₹25,000 / ₹15,000 / ₹7,500"
+        },
+        {
+          "id": "B",
+          "text": "₹10,000 / ₹5,000 / ₹2,500 to ₹25,000 / ₹15,000 / ₹7,500"
+        },
+        {
+          "id": "C",
+          "text": "₹5,000 / ₹2,500 / ₹1,000 to ₹20,000 / ₹10,000 / ₹5,000"
+        },
+        {
+          "id": "D",
+          "text": "₹1,500 / ₹1,500 / ₹500 to ₹5,000 / ₹5,000 / ₹2,000"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under Rule 13(2) as revised on 04.03.2014, the customary-occasion reporting ceilings were raised from ₹7,000 (Group A), ₹4,000 (Group B), and ₹2,000 (Group C) to ₹25,000, ₹15,000, and ₹7,500 respectively.",
+      "wrongOptionsNote": "The ₹1,500 / ₹500 raised to ₹5,000 / ₹2,000 figures belong to Rule 13(3) (ordinary gifts requiring prior sanction, amended 29.07.2019), not Rule 13(2).",
+      "sourceCitation": "Verified DoPT Notification 04.03.2014 & Rule 13(2), CCS (Conduct) Rules, 1964",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 13(2)",
+        "Earlier Limits",
+        "2014 Amendment"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 13(2): 7k/4k/2k -> 25k/15k/7.5k (04.03.2014)."
+    },
+    {
+      "id": "cond-51",
+      "number": 51,
+      "category": "office-procedure",
+      "subtopic": "Rule 13(3): Ordinary Gifts Sanction Limits",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Following the 2019 amendment (G.S.R. 531(E), dated 29 July 2019; DoPT OM 06 August 2019), under Rule 13(3) a Government servant must obtain previous sanction of the Government before accepting an ordinary gift (in cases other than Rule 13(2)) if its value exceeds:",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹25,000 (Group A), ₹15,000 (Group B), ₹7,500 (Group C)"
+        },
+        {
+          "id": "B",
+          "text": "₹5,000 (Group A & B) and ₹2,000 (Group C)"
+        },
+        {
+          "id": "C",
+          "text": "₹10,000 (Group A), ₹5,000 (Group B), ₹2,500 (Group C)"
+        },
+        {
+          "id": "D",
+          "text": "₹1,500 (Group A & B) and ₹500 (Group C)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Vide G.S.R. 531(E) dated 29.07.2019 (circulated 06.08.2019), Rule 13(3) raised the prior-sanction thresholds for ordinary gifts (from persons having no official dealings) from ₹1,500 to ₹5,000 for Group A & B officers, and from ₹500 to ₹2,000 for Group C employees (including erstwhile Group D).",
+      "wrongOptionsNote": "₹25k/₹15k/₹7.5k are Rule 13(2) customary reporting limits; ₹1,500/₹500 are the superseded pre-2019 limits; ₹10k/₹5k/₹2.5k is not a prescribed Rule 13 slab.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 5), Lesson 9 (p. 9) & Practice Q5 (p. 10); G.S.R. 531(E)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 13(3)",
+        "2019 Amendment",
+        "Gifts"
+      ],
+      "highYield": true,
+      "revisionTip": "Ordinary SANCTION (A-B-C): 5 - 5 - 2 (thousand) [raised from 1.5 - 1.5 - 0.5 in 2019]."
+    },
+    {
+      "id": "cond-52",
+      "number": 52,
+      "category": "office-procedure",
+      "subtopic": "Rule 13(2) & 13(3) Calculation Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Group A Principal receives (i) a wedding gift worth ₹22,000 from her brother (no official dealings), and (ii) a festive gift hamper worth ₹3,500 from a retired college classmate (no official dealings). Which compliance action is required under Rule 13?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neither requires reporting or sanction: both fall below Group A limits (₹25,000 and ₹5,000)"
+        },
+        {
+          "id": "B",
+          "text": "Both gifts require previous written sanction from the Ministry before being accepted or retained"
+        },
+        {
+          "id": "C",
+          "text": "Gift (i) requires prior written sanction, whereas Gift (ii) requires only a post-event report"
+        },
+        {
+          "id": "D",
+          "text": "Gift (i) must be reported as it exceeds ₹15,000, and Gift (ii) must be returned immediately"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "For a Group A officer, a customary-occasion gift from a near relative with no official dealings requires reporting only if it exceeds ₹25,000 (₹22,000 is within limit). An ordinary gift from a personal friend/acquaintance with no official dealings needs prior sanction only if it exceeds ₹5,000 (₹3,500 is within limit).",
+      "wrongOptionsNote": "₹15,000 applies to Group B (not Group A); treating non-official-dealing gifts below limits as prohibited misreads Rule 13(2) and 13(3).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 5); Rules 13(2) & 13(3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 13(2)",
+        "Rule 13(3)",
+        "Group A",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Always check (a) Official dealings? (b) Customary or Ordinary? (c) Group A/B/C cap!"
+    },
+    {
+      "id": "cond-53",
+      "number": 53,
+      "category": "office-procedure",
+      "subtopic": "Rule 13(1): Vendor Gift Trap Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "During Diwali, the Vidyalaya's empanelled book vendor delivers a box of dry fruits and a shopping voucher worth ₹4,000 (below the ₹5,000 Group A threshold) to the Principal's office. What is the legally correct rule and action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accept it freely because ₹4,000 lies below the Group A ordinary-gift limit of ₹5,000 under Rule 13(3)"
+        },
+        {
+          "id": "B",
+          "text": "Accept only the dry fruits as social hospitality and store the shopping voucher in the library drawer"
+        },
+        {
+          "id": "C",
+          "text": "Refuse or return it with a letter, inform the AC, and record it—official-dealing gifts are barred at any value"
+        },
+        {
+          "id": "D",
+          "text": "Distribute the ₹4,000 voucher equally among Group C staff so that each share falls below ₹2,000"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The ₹5,000 / ₹2,000 limits apply to ordinary gifts from persons with NO official dealings. Under Rule 13(1), accepting a gift of ANY value from a vendor, supplier, contractor, or person having official dealings with the employee/office is strictly prohibited. The Principal must refuse/return it with a letter, inform the AC, and document the episode.",
+      "wrongOptionsNote": "Invoking ₹5,000 misses the official-dealing prohibition; accepting sweets or splitting the voucher among staff perpetuates the Rule 13(1) violation.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 Teaching Tip (p. 5) & Scenario S2 (p. 11)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 13(1)",
+        "Vendor Gift",
+        "Official Dealings",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Official dealings = ZERO tolerance (even ₹1!). ₹5k/₹2k applies only WITHOUT official dealings."
+    },
+    {
+      "id": "cond-54",
+      "number": 54,
+      "category": "office-procedure",
+      "subtopic": "Rule 13(4): Foreign Dignitaries",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "With reference to Rule 13(4) of the CCS (Conduct) Rules, 1964 (as substituted by the 2019 Amendment, G.S.R. 531(E)), consider the following statements:\n1. It governs gifts received from foreign dignitaries by a Government servant, whether as a member of an Indian delegation or otherwise.\n2. It ties retention and valuation directly to the Foreign Contribution (Acceptance or Retention of Gifts or Presentations) Rules, 2012, as amended from time to time.\n3. It retains the outdated rule permitting unconditional retention of foreign dignitary gifts up to ₹1,000 only.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 2 only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The 2019 amendment substituted Rule 13(4) to align it directly with the Foreign Contribution (Acceptance or Retention of Gifts or Presentations) Rules, 2012 (including Toshakhana deposit/valuation procedures), replacing the outdated fixed ₹1,000 cap.",
+      "wrongOptionsNote": "Statement 3 is false because the old ₹1,000 ceiling in Rule 13(4) was specifically replaced by cross-reference to the 2012 Rules.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 5) & Lesson 9 (p. 9); G.S.R. 531(E) (verified)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 13(4)",
+        "Foreign Dignitaries",
+        "2019 Amendment"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 13(4) (2019) -> Foreign Contribution Gift Rules, 2012 (Toshakhana), NOT ₹1,000."
+    },
+    {
+      "id": "cond-55",
+      "number": 55,
+      "category": "office-procedure",
+      "subtopic": "Rule 13(5): Foreign Firms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What does Rule 13(5) of the CCS (Conduct) Rules, 1964 lay down regarding gifts from foreign firms?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Foreign firms may give festival gifts worth up to ₹25,000 annually to Group A officers"
+        },
+        {
+          "id": "B",
+          "text": "Accepting any gift from a foreign firm with Govt contracts or official dealings is banned"
+        },
+        {
+          "id": "C",
+          "text": "Gifts from foreign firms are regulated exclusively by the school's Parent-Teacher Association"
+        },
+        {
+          "id": "D",
+          "text": "Foreign-firm gifts fall outside Rule 13 whenever dispatched by international courier or post"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 13(5) imposes an absolute prohibition on accepting any gift from any foreign firm that is either contracting with the Government of India or with which the Government servant has, has had, or is likely to have official dealings. For other foreign firms, Rule 13(3) limits apply.",
+      "wrongOptionsNote": "Monetary Diwali exemptions, PTA permissions, and postal delivery loopholes do not exist under Rule 13(5).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 5); Rule 13(5)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 13(5)",
+        "Foreign Firms",
+        "Gifts"
+      ],
+      "highYield": false,
+      "revisionTip": "Foreign dignitary = FC Rules 2012 (13(4)); Contracting foreign firm = Absolute BAN (13(5))."
+    },
+    {
+      "id": "cond-56",
+      "number": 56,
+      "category": "office-procedure",
+      "subtopic": "Rule 13-A: Prohibition of Dowry",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Inserted into the CCS (Conduct) Rules, 1964 in 1976, Rule 13-A prohibits giving, taking, abetting, or demanding dowry directly or indirectly, adopting the definition of 'dowry' from which statute?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hindu Marriage Act, 1955"
+        },
+        {
+          "id": "B",
+          "text": "Special Marriage Act, 1954"
+        },
+        {
+          "id": "C",
+          "text": "Protection of Women from Domestic Violence Act, 2005"
+        },
+        {
+          "id": "D",
+          "text": "Dowry Prohibition Act, 1961"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 13-A (inserted on 13 February 1976) bars any Government servant from giving, taking, or abetting the giving or taking of dowry, or demanding it directly or indirectly from the parent or guardian of a bride or bridegroom. The Explanation explicitly gives 'dowry' the same meaning as in the Dowry Prohibition Act, 1961.",
+      "wrongOptionsNote": "The Marriage Acts and Domestic Violence Act address marital rights and protection orders, not the statutory definition borrowed by Rule 13-A.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 5) & Lesson 8 (p. 8); Rule 13-A (inserted 1976)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 13-A",
+        "Dowry",
+        "1976 Insertion"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 13-A (1976) = Zero Dowry (give/take/abet/demand) -> Dowry Prohibition Act, 1961."
+    },
+    {
+      "id": "cond-57",
+      "number": 57,
+      "category": "office-procedure",
+      "subtopic": "Rule 13-A vs Rule 13(2) Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Group B teacher accepts ₹2 lakh cash demanded from the bride's father during marriage negotiations, claiming he will merely 'report it as a customary wedding gift exceeding ₹15,000 under Rule 13(2)'. Why does this defence fail?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because only Group A officers are permitted to receive customary wedding gifts under Rule 13(2)"
+        },
+        {
+          "id": "B",
+          "text": "Because the cash amount must be deposited with the Principal instead of being kept personally"
+        },
+        {
+          "id": "C",
+          "text": "Because demanded marriage consideration is dowry, barred by Rule 13-A and not cured by reporting"
+        },
+        {
+          "id": "D",
+          "text": "Because Rule 13(2) recognises customary wedding gifts strictly in kind and never in cash form"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Reporting under Rule 13(2) covers voluntary, customary gifts from near relatives/friends with no official dealings. Demanding or accepting ₹2 lakh as consideration for marriage constitutes dowry under the Dowry Prohibition Act, 1961 and squarely violates Rule 13-A—attracting severe disciplinary action independent of criminal prosecution.",
+      "wrongOptionsNote": "Group B officers may receive bona fide customary gifts (reporting above ₹15,000); handing dowry to the Principal does not cure it; Rule 13(2) does not hinge purely on kind vs cash.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 5); Rule 13(2) & Rule 13-A",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 13-A",
+        "Rule 13(2)",
+        "Dowry",
+        "Scenario"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 13(2) report NEVER legalises dowry barred by Rule 13-A!"
+    },
+    {
+      "id": "cond-58",
+      "number": 58,
+      "category": "office-procedure",
+      "subtopic": "Rule 15(1): Private Trade & Elective Office",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Under Rule 15(1) of the CCS (Conduct) Rules, 1964, which of the following activities require previous sanction of the Government?\n1. Engaging directly or indirectly in any trade or business.\n2. Negotiating for or undertaking any other employment.\n3. Holding an elective office, or canvassing for a candidate for an elective office, in any body (incorporated or not).\n4. Canvassing in support of any business of insurance agency or commission agency owned or managed by any member of his family.\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2, 3 and 4"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 2 only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "All four activities correspond directly to Rule 15(1)(a)–(d) and require previous sanction of the Government: (a) trade/business, (b) negotiating/undertaking other employment, (c) holding or canvassing for elective office in any body, and (d) canvassing in support of an insurance/commission agency owned or managed by any family member.",
+      "wrongOptionsNote": "Omitting elective office (15(1)(c)) or insurance canvassing (15(1)(d)) leaves out explicitly enumerated limbs of Rule 15(1).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 5); Rule 15(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 15(1)",
+        "Private Trade",
+        "Elective Office"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 15(1): No Trade, Other Job, Elective Office (15(1)(c)), or Insurance Canvassing without sanction."
+    },
+    {
+      "id": "cond-59",
+      "number": 59,
+      "category": "office-procedure",
+      "subtopic": "Rule 15(2): Permitted Exceptions",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which of the following is permitted WITHOUT previous sanction under Rule 15(2) and recent DoPT clarifications?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Operating a paid evening coaching centre exclusively for Senior Secondary CBSE board students"
+        },
+        {
+          "id": "B",
+          "text": "Honorary charity, occasional literary/science work, or charitable doctor teleconsultation"
+        },
+        {
+          "id": "C",
+          "text": "Working part-time as a paid software consultant for a private online ed-tech corporation"
+        },
+        {
+          "id": "D",
+          "text": "Selling life insurance policies for a relative's commission agency strictly on weekends"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Rule 15(2), previous sanction is not needed for honorary social/charitable work, occasional literary/artistic/scientific work, participation in amateur sports (relaxed for national/international sporting events by DoPT OM October 2025), and charitable teleconsultation by qualified doctors (DoPT OM 12.05.2021)—subject to discontinuance if directed by Government.",
+      "wrongOptionsNote": "Paid coaching centres, private ed-tech employment, and insurance canvassing all squarely violate Rule 15(1) (and private tuition breaches Section 28 of the RTE Act, 2009).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (pp. 5–6) & Lesson 9 (p. 9); Rule 15(2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 15(2)",
+        "Exceptions",
+        "Teleconsultation",
+        "Sports OM"
+      ],
+      "highYield": true,
+      "revisionTip": "Allowed without sanction: Honorary charity, occasional art/science, sports (Oct 2025 OM), doc teleconsultation (12.05.2021)."
+    },
+    {
+      "id": "cond-60",
+      "number": 60,
+      "category": "office-procedure",
+      "subtopic": "Rule 15(4) & SR-12: Fee / Honorarium Limit",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 15(4) read with Supplementary Rule 12 (SR-12), as enhanced by Gazette Notification S.O. 4829(E) (15 November 2021) and circulated vide DoPT OM dated 08 September 2022, what is the financial-year threshold for fees received for occasional work outside office hours (other than by medical officers), above which one-third of the excess must be credited to the Consolidated Fund of India?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹5,000 per financial year"
+        },
+        {
+          "id": "B",
+          "text": "₹2,500 per financial year"
+        },
+        {
+          "id": "C",
+          "text": "₹1,500 per financial year"
+        },
+        {
+          "id": "D",
+          "text": "₹10,000 per financial year"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 15(4) requires sanction before accepting a fee for work done for any private or public body (unless permitted by general/special order). Under SR-12, updated w.e.f. 15.11.2021 (DoPT OM 08.09.2022), the threshold was raised from ₹1,500 to ₹5,000 in a financial year: one-third of any fees exceeding ₹5,000 must be credited to the Consolidated Fund of India.",
+      "wrongOptionsNote": "₹1,500 was the pre-2021 superseded limit; ₹2,500 and ₹10,000 are incorrect thresholds.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 9 (p. 9); DoPT OM 08.09.2022 & SR-12 (verified)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 15(4)",
+        "SR-12",
+        "Fee Limit",
+        "₹5,000"
+      ],
+      "highYield": true,
+      "revisionTip": "SR-12 (OM 08.09.2022): ₹1,500 -> ₹5,000/FY; 1/3rd of excess above ₹5,000 goes to CFI."
+    },
+    {
+      "id": "cond-61",
+      "number": 61,
+      "category": "office-procedure",
+      "subtopic": "Private Tuition School Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A PGT earns ₹30,000 per month teaching 15 students at home in the evening. When questioned, he argues that 'parents voluntarily requested home tuition and it happens after school hours'. Which legal framework and Principal's action plan are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accept his plea because after-hours home teaching counts as permitted charitable work under Rule 15(2)"
+        },
+        {
+          "id": "B",
+          "text": "Dismiss him verbally on the spot from school service without issuing any charge-sheet or notice"
+        },
+        {
+          "id": "C",
+          "text": "Direct the teacher to deposit ₹5,000 monthly into the Vidyalaya fund and let tuition continue"
+        },
+        {
+          "id": "D",
+          "text": "Cite Rule 15 & RTE S.28; do fact-finding, issue show-cause, record reply, and report to the AC"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Paid private tuition violates Rule 15, Section 28 of the RTE Act, 2009, and the KVS Education Code; 'parents requested' is no defence. As supervisory head (Rule 3(2)), the Principal should gather facts, issue a show-cause notice, record the reply, and report to the AC so the competent Disciplinary Authority may initiate Rule 14 (major) or Rule 16 (minor) proceedings.",
+      "wrongOptionsNote": "Paid tuition is not charitable work; sharing revenue does not legalise misconduct; a Principal cannot verbally dismiss a regular employee without due process under CCS (CCA) Rules and Art. 311.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 6), Lesson 7 (p. 7), Practice Q15 & Scenario S1 (pp. 10–11)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Private Tuition",
+        "Rule 15",
+        "RTE Section 28",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Tuition = Rule 15 + RTE S.28 + KVS Code; Fact-finding -> Show-cause -> Report to AC."
+    },
+    {
+      "id": "cond-62",
+      "number": 62,
+      "category": "office-procedure",
+      "subtopic": "DoPT OM 29.09.2026: Elective Office",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which recent DoPT order issued in September 2026 directly relates to Rule 15(1)(c) (holding elective office) of the CCS (Conduct) Rules, 1964?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DoPT OM 23.06.2023 prescribing mandatory biometric attendance for association office bearers"
+        },
+        {
+          "id": "B",
+          "text": "DoPT OM 09.07.2024 updating older circulars regarding political association subscriptions"
+        },
+        {
+          "id": "C",
+          "text": "DoPT OM 29.09.2026 withdrawing guidelines on elective office for association office bearers"
+        },
+        {
+          "id": "D",
+          "text": "DoPT OM 07.02.2019 revising reporting caps for equity shares held by service associations"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "As listed in the latest orders table updated to December 2026, DoPT OM dated 29.09.2026 withdrew earlier guidelines regarding holding elective office for service-association office bearers, relating directly to Rule 15(1)(c).",
+      "wrongOptionsNote": "The other OMs address RSS mention (09.07.2024), AEBAS punctuality (23.06.2023), and shares/mutual funds threshold (07.02.2019).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 9 (p. 9); DoPT OM 29.09.2026",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DoPT 2026",
+        "Rule 15(1)(c)",
+        "Elective Office"
+      ],
+      "highYield": false,
+      "revisionTip": "29.09.2026 OM = Service-association office bearers / Rule 15(1)(c) elective office."
+    },
+    {
+      "id": "cond-63",
+      "number": 63,
+      "category": "office-procedure",
+      "subtopic": "Rule 15(3): Family Business Reporting",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "If a Government servant's spouse independently starts a boutique business or manages an insurance agency using solely her own funds, what does Rule 15(3) of the CCS (Conduct) Rules, 1964 require the employee to do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nothing, because no Government funds or employee funds are invested"
+        },
+        {
+          "id": "B",
+          "text": "Report the fact to the Government compulsorily, even if financed solely by the family member"
+        },
+        {
+          "id": "C",
+          "text": "Immediately resign from Government service"
+        },
+        {
+          "id": "D",
+          "text": "File an anonymous note in the office suggestion box"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 15(3) requires every Government servant to report to the Government if any member of their family is engaged in a trade or business or owns or manages an insurance agency or commission agency. Preventive vigilance instructions confirm that independent funding by the spouse does not exempt the employee from reporting.",
+      "wrongOptionsNote": "Independent financing is a common misconception—reporting is still mandatory; resignation is not required unless barred; anonymous notes are not valid compliance.",
+      "sourceCitation": "Rule 15(3), CCS (Conduct) Rules, 1964 (verified)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 15(3)",
+        "Family Business",
+        "Preventive Vigilance"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 15(3): Family runs trade/insurance/commission agency -> ALWAYS report (even with own funds!)."
+    },
+    {
+      "id": "cond-64",
+      "number": 64,
+      "category": "office-procedure",
+      "subtopic": "Rule 15-A: Government Accommodation",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Rule 15-A of the CCS (Conduct) Rules, 1964 governs which of the following obligations?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prescribing seniority and grade-pay eligibility for allotment of Type-IV quarters"
+        },
+        {
+          "id": "B",
+          "text": "Mandating comprehensive house-building insurance policies for all privately owned flats"
+        },
+        {
+          "id": "C",
+          "text": "Determining city-wise slabs and admissibility criteria for House Rent Allowance (HRA)"
+        },
+        {
+          "id": "D",
+          "text": "Prohibiting sub-letting of allotted quarters and mandating vacation after cancellation"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 15-A(1) prohibits sub-letting, leasing, or otherwise allowing occupation by any other person of allotted Government accommodation (save as provided in law). Rule 15-A(2) requires vacating the accommodation within the prescribed time-limit after cancellation of allotment.",
+      "wrongOptionsNote": "Insurance, HRA rates, and allotment seniority/eligibility are governed by estate/financial rules, not Rule 15-A.",
+      "sourceCitation": "Rule 15-A, CCS (Conduct) Rules, 1964 (verified)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 15-A",
+        "Sub-letting",
+        "Quarters"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 15-A = No sub-letting + Vacate promptly on cancellation."
+    },
+    {
+      "id": "cond-65",
+      "number": 65,
+      "category": "office-procedure",
+      "subtopic": "Rule 15-A: Staff Quarter Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A transferred Vice-Principal lets out her allotted campus staff quarter on monthly rent to a private coaching teacher and refuses to hand over keys even after cancellation of allotment. Which rule of the CCS (Conduct) Rules, 1964 is squarely violated, and what consequences follow?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 18-A; attracts only foreign immovable property penalty under FEMA regulations"
+        },
+        {
+          "id": "B",
+          "text": "Rule 17; attracts solely a civil insolvency disclosure notice before the HoO"
+        },
+        {
+          "id": "C",
+          "text": "Rule 15-A; invites eviction, penal damages, and CCA (1965) disciplinary proceedings"
+        },
+        {
+          "id": "D",
+          "text": "Rule 13-A; invites criminal prosecution under the Dowry Prohibition Act, 1961"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Both limbs of Rule 15-A are breached: sub-letting for rent (15-A(1)) and failing to vacate after cancellation (15-A(2)). Besides eviction and penal licence fee under estate rules, this constitutes misconduct inviting disciplinary action under CCS (CCA) Rules, 1965.",
+      "wrongOptionsNote": "Rule 18-A deals with property outside India; Rule 17 covers insolvency/indebtedness; Rule 13-A covers dowry.",
+      "sourceCitation": "Rule 15-A, CCS (Conduct) Rules, 1964 (verified)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 15-A",
+        "Staff Quarters",
+        "Scenario"
+      ],
+      "highYield": false,
+      "revisionTip": "Sub-letting quarters = Rule 15-A breach -> Eviction + Penal rent + CCA inquiry."
+    },
+    {
+      "id": "cond-66",
+      "number": 66,
+      "category": "office-procedure",
+      "subtopic": "Rule 16(1): Speculation Prohibition",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Rule 16(1) of the CCS (Conduct) Rules, 1964:\n1. A Government servant shall not speculate in any stock, share, or other investment.\n2. Frequent purchase or sale, or both, of shares, securities, or other investments is deemed to be speculation.\n3. Occasional investments made through stock brokers or other duly authorised/licensed persons are permitted.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 2 only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 16(1) forbids speculation in any stock, share, or other investment, explicitly deeming frequent purchase/sale as speculation, while permitting occasional bona fide investments made through licensed stock brokers or authorised intermediaries (also subject to Rule 18(3) and 2019 intimation limits).",
+      "wrongOptionsNote": "Every one of the three statements matches the statutory text and proviso of Rule 16(1).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 6); Rule 16(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 16(1)",
+        "Speculation",
+        "Shares"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 16(1): Intraday/frequent trading = Speculation (NO); Occasional via broker = YES."
+    },
+    {
+      "id": "cond-67",
+      "number": 67,
+      "category": "office-procedure",
+      "subtopic": "Rule 16(2) & 16(3): Embarrassing Investments",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 16(3) of the CCS (Conduct) Rules, 1964, if any question arises whether a transaction is of a speculative nature (Rule 16(1)) or likely to embarrass/influence official duties (Rule 16(2)), whose decision is final?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Securities and Exchange Board of India (SEBI)"
+        },
+        {
+          "id": "B",
+          "text": "The concerned stock broker"
+        },
+        {
+          "id": "C",
+          "text": "The Government"
+        },
+        {
+          "id": "D",
+          "text": "The Head of Office alone"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 16(3) expressly declares that if any question arises whether any transaction is of a nature referred to in sub-rule (1) or sub-rule (2), the decision of the Government thereon shall be final.",
+      "wrongOptionsNote": "SEBI regulates markets, not service-conduct classification; stock brokers have no adjudicatory role; Rule 16(3) reserves finality to the Government, not the Head of Office.",
+      "sourceCitation": "Rule 16(2)–(3), CCS (Conduct) Rules, 1964 (verified)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 16(2)",
+        "Rule 16(3)",
+        "Finality"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 16(3): Dispute on speculation or embarrassment -> Government's decision is FINAL."
+    },
+    {
+      "id": "cond-68",
+      "number": 68,
+      "category": "office-procedure",
+      "subtopic": "Rule 16(4): Borrowing from Subordinates Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Principal takes a personal loan of ₹50,000, free of interest, from an Upper Division Clerk working under her direct control in the same Vidyalaya, and separately takes a car loan from a public sector bank. Which evaluation under Rule 16(4) is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both loans violate Rule 16(4) because Government servants cannot borrow from any source"
+        },
+        {
+          "id": "B",
+          "text": "The bank car loan is allowed; borrowing ₹50,000 from a subordinate breaches Rule 16(4)"
+        },
+        {
+          "id": "C",
+          "text": "Both loans are fully permitted because neither charges an excessive rate of interest"
+        },
+        {
+          "id": "D",
+          "text": "Borrowing from a subordinate is allowed if interest-free and repaid within one year"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 16(4) prohibits lending, borrowing, or depositing money with any person within the local limits of one's authority or with whom one has official dealings—including subordinates—while exempting ordinary-course transactions with banks/public limited companies. Only a purely temporary small interest-free loan with a relative or personal friend (outside official subordination/dealings) is excepted.",
+      "wrongOptionsNote": "Bank loans in the ordinary course of business are expressly allowed; ₹50,000 from a subordinate creates a prohibited pecuniary obligation regardless of being interest-free.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 6); Rule 16(4) (verified proviso)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 16(4)",
+        "Borrowing",
+        "Subordinates",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Bank/PLC loan = OK; Small temp interest-free loan from friend/relative = OK; From subordinate/vendor = NEVER."
+    },
+    {
+      "id": "cond-69",
+      "number": 69,
+      "category": "office-procedure",
+      "subtopic": "Rule 17: Insolvency & Habitual Indebtedness",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "If legal proceedings are instituted against a Government servant for the recovery of any debt or for adjudging them insolvent, Rule 17 of the CCS (Conduct) Rules, 1964 requires the employee to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait until the final court decree before mentioning it to anyone"
+        },
+        {
+          "id": "B",
+          "text": "Resign immediately before the summons is served"
+        },
+        {
+          "id": "C",
+          "text": "Keep the matter strictly confidential as a private domestic affair"
+        },
+        {
+          "id": "D",
+          "text": "Forthwith report the full facts of the legal proceedings to the Government"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 17 requires every Government servant to manage private affairs so as to avoid habitual indebtedness or insolvency. Whenever any legal proceeding is instituted for recovery of a debt or for adjudging the employee insolvent, they must forthwith report the full facts to the Government.",
+      "wrongOptionsNote": "Waiting for the verdict, concealing the proceedings, or resigning automatically contravenes the prompt-reporting obligation under Rule 17.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 6) & Practice Q17 (p. 10); Rule 17",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 17",
+        "Insolvency",
+        "Debt Reporting"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 17: Debt/insolvency suit filed -> Report full facts FORTHWITH."
+    },
+    {
+      "id": "cond-70",
+      "number": 70,
+      "category": "office-procedure",
+      "subtopic": "Rule 18(1): Initial Return & Annual IPR",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 18(1)(ii) of the CCS (Conduct) Rules, 1964 (and DoPT D.O. letter dated 30 December 2024), the Annual Immovable Property Return (IPR) for the calendar year ending 31 December must be submitted latest by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "31 January of the following year"
+        },
+        {
+          "id": "B",
+          "text": "31 March of the following financial year"
+        },
+        {
+          "id": "C",
+          "text": "30 June of the following year"
+        },
+        {
+          "id": "D",
+          "text": "31 December of the same year"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 18(1)(ii) mandates filing the Annual Immovable Property Return for the year ending 31 December by 31 January of the following year (online via portals such as SPARROW where applicable). While the rule text names Group A and B, DoPT instructions require all Government servants to file; late/non-filing risks denial of vigilance clearance.",
+      "wrongOptionsNote": "31 March marks the financial year-end (not IPR deadline); 30 June is not the IPR due date; 31 December is the 'as-on' reference date, not the submission deadline.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 6), Lesson 9 (p. 9) & Practice Q8 (p. 10); D.O. 30.12.2024",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 18(1)",
+        "IPR",
+        "31 January",
+        "SPARROW"
+      ],
+      "highYield": true,
+      "revisionTip": "IPR cut-off = 31 Dec; Filing deadline = 31 Jan (late filing blocks vigilance clearance!)."
+    },
+    {
+      "id": "cond-71",
+      "number": 71,
+      "category": "office-procedure",
+      "subtopic": "Rule 18(2): Immovable Property Transactions",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 18(2) of the CCS (Conduct) Rules, 1964, entering into any transaction of immovable property (lease, mortgage, purchase, sale, or gift) in India in one's own name or a family member's name requires:",
+      "options": [
+        {
+          "id": "A",
+          "text": "No intimation whatsoever is required unless the transaction value exceeds ₹50 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Previous knowledge of prescribed authority; previous sanction if counterparty has official dealings"
+        },
+        {
+          "id": "C",
+          "text": "Only a consolidated retrospective entry made inside the post-retirement pension booklet"
+        },
+        {
+          "id": "D",
+          "text": "Mandatory Cabinet-level approval in every transaction regardless of seller or buyer"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 18(2) mandates 'previous knowledge' of the prescribed authority before acquiring or disposing of any immovable property in India (conventionally given via 1 month prior notice/intimation proforma). Where the transaction is with a person having official dealings with the employee, 'previous sanction' is strictly required.",
+      "wrongOptionsNote": "There is no ₹50 lakh threshold exemption for immovable property; deferral to retirement breaches Rule 18(2); Cabinet approval is not needed.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 6) & Practice Q7 (p. 10); Rule 18(2) (verified)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 18(2)",
+        "Immovable Property",
+        "Previous Knowledge"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 18(2): Immovable in India = Previous Knowledge (1-month prior notice convention); official dealings = Previous Sanction."
+    },
+    {
+      "id": "cond-72",
+      "number": 72,
+      "category": "office-procedure",
+      "subtopic": "Rule 18(3): Movable Property Limit",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "As amended on 09 May 2011 (G.S.R. 370(E)), Rule 18(3) of the CCS (Conduct) Rules, 1964 requires a Government servant to report any transaction in movable property to the prescribed authority within one month if its value exceeds:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two months' basic pay"
+        },
+        {
+          "id": "B",
+          "text": "One month's basic pay"
+        },
+        {
+          "id": "C",
+          "text": "Six months' basic pay"
+        },
+        {
+          "id": "D",
+          "text": "₹50,000 flat limit across all pay levels"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The 09 May 2011 amendment replaced outdated fixed rupee ceilings with a dynamic benchmark: every movable property transaction exceeding two months' basic pay must be reported within one month (and requires previous sanction if transacted with someone having official dealings).",
+      "wrongOptionsNote": "One month's basic pay is too low; six months' basic pay applies to annual cumulative share/securities/mutual fund intimation (DoPT OM 07.02.2019); ₹50,000 is not the statutory formula.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 6), Lesson 9 (p. 9) & Practice Q6 (p. 10); G.S.R. 370(E)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 18(3)",
+        "Movable Property",
+        "2 Months Basic Pay",
+        "2011 Amendment"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 18(3) (09.05.2011): Movable > 2 months' basic pay -> Report in 1 month."
+    },
+    {
+      "id": "cond-73",
+      "number": 73,
+      "category": "office-procedure",
+      "subtopic": "Rule 18(3): Items Included as Movable Property",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Which of the following are expressly counted as 'movable property' for the purposes of Rule 18(3) Explanation I of the CCS (Conduct) Rules, 1964?\n1. Jewellery and insurance policies whose annual premium exceeds two months' basic pay\n2. Shares, securities, and debentures\n3. Loans and advances taken or given by the employee\n4. Motor cars, scooters, refrigerators, radios, and television sets\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2, 3 and 4"
+        },
+        {
+          "id": "D",
+          "text": "2, 3 and 4 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 18(3) Explanation I sweeps in all four categories: (a) jewellery, insurance policies with annual premium exceeding two months' basic pay, shares, securities, and debentures; (b) loans and advances (except certain provident fund/govt advances); (c) motor cars, motor cycles, horses or other means of conveyance; and (d) refrigerators, radios, radiograms, and television sets.",
+      "wrongOptionsNote": "Excluding any category understates the statutory definition of movable property under Rule 18.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 6); Rule 18 Explanation I",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 18(3)",
+        "Movable Property",
+        "Jewellery",
+        "Insurance"
+      ],
+      "highYield": false,
+      "revisionTip": "Movable list: Jewellery, Insurance (annual prem > 2 mo pay), Shares, Loans, Vehicles, Fridge/TV."
+    },
+    {
+      "id": "cond-74",
+      "number": 74,
+      "category": "office-procedure",
+      "subtopic": "Shares & Mutual Funds: 2019 OM",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "As per DoPT OM dated 07 February 2019 (in addition to individual reporting under Rule 18(3)), an employee must submit an annual intimation by 31 January if cumulative transactions in shares, securities, debentures, and mutual fund schemes during a calendar year exceed:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two months' basic pay"
+        },
+        {
+          "id": "B",
+          "text": "Four months' basic pay"
+        },
+        {
+          "id": "C",
+          "text": "Twelve months' basic pay"
+        },
+        {
+          "id": "D",
+          "text": "Six months' basic pay"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under DoPT OM 07.02.2019 (read with Rule 18(4)), where the total value of transactions in shares, securities, debentures, or mutual fund schemes during a calendar year exceeds six months' basic pay, a consolidated intimation must be sent to the prescribed authority by 31 January of the following year.",
+      "wrongOptionsNote": "Two months' basic pay is the single-transaction threshold under Rule 18(3); four and twelve months are not prescribed thresholds.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 6), Lesson 9 (p. 9) & Practice Q20 (p. 10); DoPT OM 07.02.2019",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DoPT 2019",
+        "Shares",
+        "Mutual Funds",
+        "6 Months Basic Pay"
+      ],
+      "highYield": true,
+      "revisionTip": "Single movable > 2 mo pay -> 1 month; Cumulative shares/MF > 6 mo pay/yr -> 31 Jan."
+    },
+    {
+      "id": "cond-75",
+      "number": 75,
+      "category": "office-procedure",
+      "subtopic": "Rule 18 Multi-Transaction Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Principal earning ₹80,000 basic pay per month enters into four transactions (all with non-official parties except Transaction 4): (1) buys a flat in Pune for ₹45 lakh; (2) buys a scooter worth ₹1.8 lakh; (3) buys a gold chain worth ₹1.2 lakh; and (4) sells a plot to a lab contractor supplying her school. What is the exact compliance requirement for each?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1) Previous knowledge; (2) Report in 1 month; (3) No Rule 18(3) report needed; (4) Previous sanction"
+        },
+        {
+          "id": "B",
+          "text": "(1) Previous sanction; (2) No report; (3) Report in 1 month; (4) Previous knowledge"
+        },
+        {
+          "id": "C",
+          "text": "(1) Report in 1 month; (2) Previous sanction; (3) Report in 1 month; (4) No intimation"
+        },
+        {
+          "id": "D",
+          "text": "(1) Previous knowledge; (2) Previous sanction; (3) Previous sanction; (4) Report in 1 month"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Two months' basic pay = ₹1,60,000. Flat in India with non-official seller (1) = previous knowledge under Rule 18(2) + reflect in annual IPR. Scooter at ₹1.8 lakh > ₹1.6 lakh (2) = report within 1 month under Rule 18(3). Gold chain at ₹1.2 lakh ≤ ₹1.6 lakh (3) = no single-transaction Rule 18(3) report. Selling a plot to a school contractor with official dealings (4) = previous sanction under Rule 18(2).",
+      "wrongOptionsNote": "The other choices misapply the ₹1.6 lakh (2 months' basic pay) threshold or confuse previous knowledge with previous sanction when official dealings exist.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 Class Activity (p. 6) & Scenario S4 (p. 11)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 18(2)",
+        "Rule 18(3)",
+        "Calculation",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Check 2 × basic pay first! Here 2 × ₹80k = ₹1.6L -> ₹1.8L reports; ₹1.2L doesn't."
+    },
+    {
+      "id": "cond-76",
+      "number": 76,
+      "category": "office-procedure",
+      "subtopic": "Rule 18(4) & Rule 18-A: Foreign Property",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which rule—inserted in 1973—mandates previous sanction of the prescribed authority before acquiring or disposing of any immovable property outside India or entering into transactions with foreigners, foreign governments, or foreign organisations?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 18(1)(i)"
+        },
+        {
+          "id": "B",
+          "text": "Rule 18-A"
+        },
+        {
+          "id": "C",
+          "text": "Rule 18(4)"
+        },
+        {
+          "id": "D",
+          "text": "Rule 18(3)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 18-A (inserted in 1973) prohibits acquiring or disposing of immovable property outside India, or transacting property with foreigners/foreign governments/organisations, without previous sanction of the prescribed authority. Meanwhile, Rule 18(4) empowers the Government/prescribed authority to call for a full statement of any property and its source at any time.",
+      "wrongOptionsNote": "Rule 18(1)(i) covers initial asset returns on appointment; Rule 18(3) covers domestic movable property; Rule 18(4) gives ad-hoc power to demand property statements.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 6) & Practice Q9 (p. 10); Rule 18-A (inserted 1973)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 18-A",
+        "Rule 18(4)",
+        "Property Abroad",
+        "1973 Insertion"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 18-A (1973) = Abroad/Foreigner property -> ALWAYS Previous Sanction."
+    },
+    {
+      "id": "cond-77",
+      "number": 77,
+      "category": "office-procedure",
+      "subtopic": "Cumulative Shares Disclosure Rationale",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): Cumulative transactions in shares, securities, debentures, and mutual fund schemes exceeding six months' basic pay in a calendar year must be intimated by 31 January of the following year.\nReason (R): Rule 18(3) requires every Government servant to report any single movable property transaction exceeding two months' basic pay within one month.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A."
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A."
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false."
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Both A and R are true, but R is NOT the correct explanation of A. The single-transaction 2-month threshold sits in Rule 18(3), whereas the cumulative annual 6-month basic pay intimation requirement (due by 31 January) derives from DoPT OM dated 07 February 2019 read with Rule 18(4)—an additional safeguard against piecemeal trading.",
+      "wrongOptionsNote": "Both statements are individually true, so marking either false is wrong; saying R explains A conflates the Rule 18(3) per-transaction trigger with the distinct 2019 cumulative annual reporting rule.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 5 (p. 6) & Lesson 9 (p. 9); DoPT OM 07.02.2019",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 18(4)",
+        "DoPT 2019",
+        "Mutual Funds",
+        "Speculation"
+      ],
+      "highYield": true,
+      "revisionTip": "Single movable > 2 mo pay (R.18(3)) vs Annual shares/MF > 6 mo pay (OM 07.02.2019, R.18(4))."
+    },
+    {
+      "id": "cond-78",
+      "number": 78,
+      "category": "office-procedure",
+      "subtopic": "Rule 19: Vindication of Acts & Character",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Rule 19 (Vindication of acts and character of Government servant) of the CCS (Conduct) Rules, 1964:\n1. Recourse to a court of law or the press to vindicate any official act that has been the subject of adverse criticism or attack of a defamatory character requires previous sanction of the Government.\n2. Previous sanction is NOT required to vindicate private character or private acts, though the employee must submit a report to the prescribed authority.\n3. Rule 19 applies only to Group A officers and never to teachers.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 2 only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 19(1) requires previous sanction before approaching court or press regarding official acts. Crucially, under its proviso, if no sanction is received within three months from receipt of the request by the Government, the employee is free to assume that permission has been granted. Rule 19(2) allows defending private character/acts without prior sanction, subject to reporting to the prescribed authority. It applies across all categories.",
+      "wrongOptionsNote": "Statement 3 is false: Rule 19 applies to all Government servants governed by the 1964 Rules, including teaching staff.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 6 (p. 7); Rule 19",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 19",
+        "Vindication",
+        "Defamation"
+      ],
+      "highYield": true,
+      "revisionTip": "Official act defence = Sanction (19(1)); Private character defence = Report (19(2))."
+    },
+    {
+      "id": "cond-79",
+      "number": 79,
+      "category": "office-procedure",
+      "subtopic": "Rule 19: School Admission Defamation Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A local daily publishes an article accusing a Principal of manipulating Class I lottery admissions in her official capacity. She wants to hold a press conference and file a defamation suit immediately. What does Rule 19 require?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hold the press conference immediately and merely inform the Regional Office next month"
+        },
+        {
+          "id": "B",
+          "text": "Act without sanction under Rule 19(2) because lottery admissions are her private affair"
+        },
+        {
+          "id": "C",
+          "text": "Seek previous sanction under Rule 19(1) before going to court or press on an official act"
+        },
+        {
+          "id": "D",
+          "text": "Use accumulated PTA funds to publish paid newspaper rebuttal advertisements promptly"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Because the criticism attacks an official act (conducting school admissions), Rule 19(1) prohibits approaching either the press or a court of law without previous sanction of the Government.",
+      "wrongOptionsNote": "Premature press conferences violate Rule 19(1) (and risk Rule 8/9); admissions are official, not private acts; diverting PTA funds for personal/rebuttal ads constitutes financial impropriety.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 6 (p. 7); Rule 19(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 19(1)",
+        "Press Conference",
+        "Scenario"
+      ],
+      "highYield": false,
+      "revisionTip": "Attack on official duty -> Sanction BEFORE press/court (Rule 19(1))."
+    },
+    {
+      "id": "cond-80",
+      "number": 80,
+      "category": "office-procedure",
+      "subtopic": "Rule 20: Outside Influence",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 20 of the CCS (Conduct) Rules, 1964, a Government servant shall NOT:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Submit a leave request or transfer representation strictly through the proper official channel"
+        },
+        {
+          "id": "B",
+          "text": "Bring political or outside influence on a superior authority to further service interests"
+        },
+        {
+          "id": "C",
+          "text": "Seek routine medical fitness advice from a constituted Government hospital medical board"
+        },
+        {
+          "id": "D",
+          "text": "Apply for a departmental promotion examination formally notified by central headquarters"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 20 strictly forbids bringing or attempting to bring any political or other outside influence upon any superior authority to further interests in respect of matters pertaining to service under the Government. Representations must strictly follow proper channel (updated DoPT instructions dated 23.09.2022).",
+      "wrongOptionsNote": "Proper-channel representations, medical-board advice, and notified departmental exams are standard lawful service procedures.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 6 (p. 7) & Lesson 2 (p. 3); Rule 20",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 20",
+        "Outside Influence",
+        "Proper Channel"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 20 = Zero political/outside sifarish for transfers, postings, or promotions."
+    },
+    {
+      "id": "cond-81",
+      "number": 81,
+      "category": "office-procedure",
+      "subtopic": "Rule 20: MP Recommendation Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A teacher requests a local Member of Parliament to send a recommendation letter directly to headquarters urging her transfer to her hometown. Separately, an anonymous letter arrives accusing a clerk of favouritism. Under Conduct Rules and DoPT instructions, which action is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Honour the MP's request to avoid discourtesy and punish the clerk solely on the anonymous note"
+        },
+        {
+          "id": "B",
+          "text": "Leave the MP's letter unanswered indefinitely and suspend the clerk pending anonymous probe"
+        },
+        {
+          "id": "C",
+          "text": "Forward the teacher's service book directly to the State Election Commission for scrutiny"
+        },
+        {
+          "id": "D",
+          "text": "Note Rule 20 breach, send a polite factual reply to the MP, and drop the anonymous letter"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Seeking an MP's influence for transfer violates Rule 20, yet courtesy protocol (DoPT OMs 12.01.2026 & 04.05.2026) requires giving a polite factual acknowledgement/reply without yielding to the service demand. Per standing DoPT instructions noted under Rule 20, anonymous or pseudonymous complaints are not entertained.",
+      "wrongOptionsNote": "Yielding to outside influence breaches Rule 20; ignoring an MP letter altogether breaches courtesy protocol; punishing staff purely on anonymous complaints violates standing vigilance instructions.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 6 (p. 7), Lesson 7 (p. 7) & Lesson 9 (p. 9); Rule 20",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 20",
+        "MP Protocol",
+        "Anonymous Complaints",
+        "Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 20 balance: Reply politely to MP (protocol), NEVER grant improper transfer (Rule 20), drop anonymous letters."
+    },
+    {
+      "id": "cond-82",
+      "number": 82,
+      "category": "office-procedure",
+      "subtopic": "Rule 21: Restrictions on Marriage",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding Rule 21 (Restriction regarding marriage) of the CCS (Conduct) Rules, 1964:\n1. No Government servant having a living spouse shall enter into, or contract, a marriage with any person without first obtaining permission of the Government, even if such marriage is permissible under personal law.\n2. No Government servant shall enter into or contract a marriage with a person having a living spouse without prior permission of the Government.\n3. Written consent of the first spouse or permission of the Head of Office serves as a valid substitute for prior permission of the Government.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 21 bars both contracting a second marriage while having a living spouse AND marrying a person who has a living spouse, unless prior permission of the *Government* is obtained (on grounds such as permissibility under personal law and other sufficient reasons). Consent of the first spouse or approval by the Head of Office does NOT substitute for Government permission.",
+      "wrongOptionsNote": "Statement 3 is false: the Exam Alert explicitly warns that permission must come from the Government itself—not the Head of Office—and the first spouse's consent is no substitute.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 6 Exam Alert (p. 7) & Practice Q10 (p. 10); Rule 21",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 21",
+        "Bigamy",
+        "Government Permission"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 21: Only GOVERNMENT grants permission (NOT HoO, NOT first spouse's consent!)."
+    },
+    {
+      "id": "cond-83",
+      "number": 83,
+      "category": "office-procedure",
+      "subtopic": "Rule 21 & BNS Section 82",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under the Bharatiya Nyaya Sanhita (BNS), 2023—read alongside Rule 21 of the CCS (Conduct) Rules, 1964—the criminal offence of bigamy (marrying again during the lifetime of husband or wife; earlier IPC Sections 494/495) is contained in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 64 of BNS, 2023"
+        },
+        {
+          "id": "B",
+          "text": "Section 103 of BNS, 2023"
+        },
+        {
+          "id": "C",
+          "text": "Section 82 of BNS, 2023"
+        },
+        {
+          "id": "D",
+          "text": "Section 318 of BNS, 2023"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Section 82 of the Bharatiya Nyaya Sanhita (BNS), 2023 corresponds to erstwhile IPC Sections 494 and 495 on marrying again during the lifetime of a spouse (including concealment of former marriage). It operates independently of disciplinary liability under Rule 21.",
+      "wrongOptionsNote": "Section 64 relates to rape, Section 103 to murder, and Section 318 to cheating under BNS, 2023.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 6 (p. 7) & Lesson 8 (p. 8); BNS S.82",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 21",
+        "BNS Section 82",
+        "Bigamy"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 21 bigamy <-> BNS Section 82 (old IPC 494/495)."
+    },
+    {
+      "id": "cond-84",
+      "number": 84,
+      "category": "office-procedure",
+      "subtopic": "Rule 22: Intoxicating Drinks & Drugs",
+      "type": "statement",
+      "difficulty": "easy",
+      "stem": "Under Rule 22 of the CCS (Conduct) Rules, 1964, every Government servant must:\n1. Strictly abide by any law relating to intoxicating drinks or drugs in force in the area.\n2. Not be under the influence of any intoxicating drink or drug during the course of duty.\n3. Refrain from consuming any intoxicating drink or drug in a public place and not appear in a public place in a state of intoxication.\n4. Not use any intoxicating drink or drug to excess.\nWhich of the above are duties laid down under Rule 22?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2, 3 and 4"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 2 only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "All four duties appear directly in Rule 22(a), (b), (bb), (c), and (d): obey local liquor/drug laws, ensure duty is unaffected, abstain from consumption or appearing intoxicated in public places, and avoid habitual/excessive use.",
+      "wrongOptionsNote": "Omitting any limb leaves out an explicit sub-clause of Rule 22.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 6 (p. 7); Rule 22",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 22",
+        "Intoxication",
+        "Public Place"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 22 = Obey local law + Never on duty + Never in public + Never in excess."
+    },
+    {
+      "id": "cond-85",
+      "number": 85,
+      "category": "office-procedure",
+      "subtopic": "Rule 22 & COTPA Campus Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A laboratory attendant arrives at a Vidyalaya visibly intoxicated during school hours, and a contractual guard is later seen smoking tobacco near the school gate. Which statutory/rule framework governs the Principal's response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignore both incidents completely so long as no student suffers a physical injury on campus"
+        },
+        {
+          "id": "B",
+          "text": "Invoke Rule 21 and refer both employees for prior Government permission on family conduct"
+        },
+        {
+          "id": "C",
+          "text": "Apply Rule 18 (log intoxication as property loss) and Rule 13 (treat cigarettes as gifts)"
+        },
+        {
+          "id": "D",
+          "text": "Invoke Rule 22 (bar from duty, document, report) and enforce COTPA, 2003 tobacco-free campus"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under Rule 22, an employee must never be under the influence on duty; the Principal must immediately keep the attendant off duty, document observations/medical check if needed, and report for disciplinary action. Under COTPA, 2003 (Cigarettes and Other Tobacco Products Act), educational institutions must maintain a strictly tobacco-free campus.",
+      "wrongOptionsNote": "Ignoring campus intoxication risks student safety and violates Rule 3(2); Rules 13, 18, and 21 are completely unrelated.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 7 (p. 7); Rule 22 & COTPA, 2003",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 22",
+        "COTPA 2003",
+        "School Safety",
+        "Scenario"
+      ],
+      "highYield": false,
+      "revisionTip": "Campus norms: Intoxication = Rule 22 zero tolerance; Tobacco-free = COTPA, 2003."
+    },
+    {
+      "id": "cond-86",
+      "number": 86,
+      "category": "office-procedure",
+      "subtopic": "Rule 22-A: Child Labour Prohibition",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Rule 22-A of the CCS (Conduct) Rules, 1964 (inserted on 14 October 1999 following NHRC recommendations) strictly prohibits every Government servant from employing to work any child below the age of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 years"
+        },
+        {
+          "id": "B",
+          "text": "16 years"
+        },
+        {
+          "id": "C",
+          "text": "14 years"
+        },
+        {
+          "id": "D",
+          "text": "18 years"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 22-A explicitly mandates: 'No Government servant shall employ to work any child below the age of 14 years.' Inserted vide DoPT Notification dated 14.10.1999 (Gazette 23.10.1999), it covers domestic help and all other work, aligning with the Child Labour (Prohibition and Regulation) Act and NHRC recommendations.",
+      "wrongOptionsNote": "12, 16, and 18 years are incorrect statutory ages for Rule 22-A (though hazardous/adolescent protections exist separately under amended child labour statutes).",
+      "sourceCitation": "Rule 22-A, CCS (Conduct) Rules, 1964 (inserted 14.10.1999, verified)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 22-A",
+        "Child Labour",
+        "14 Years",
+        "1999 Insertion"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 22-A (1999) = NO employment of child below 14 years (incl. domestic help!)."
+    },
+    {
+      "id": "cond-87",
+      "number": 87,
+      "category": "office-procedure",
+      "subtopic": "Rule 23: Interpretation",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 23 of the CCS (Conduct) Rules, 1964, if any question or ambiguity arises relating to the interpretation of any provision of these rules, it shall be referred to whom, and what is the status of their decision?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Head of Department, subject to review by the Principal"
+        },
+        {
+          "id": "B",
+          "text": "The Government (Central Government / DoPT), whose decision thereon shall be final"
+        },
+        {
+          "id": "C",
+          "text": "The Joint Consultative Machinery (JCM) staff council, by majority vote"
+        },
+        {
+          "id": "D",
+          "text": "The Central Vigilance Commission, whose opinion is purely advisory"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 23 provides that if any question arises relating to the interpretation of the CCS (Conduct) Rules, 1964, it shall be referred to the Government (DoPT), whose decision thereon shall be final.",
+      "wrongOptionsNote": "Heads of Departments, JCM councils, and CVC do not possess final interpretative authority under Rule 23.",
+      "sourceCitation": "Rule 23, CCS (Conduct) Rules, 1964 (verified)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 23",
+        "Interpretation",
+        "DoPT"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 23 = Interpretation doubt -> Refer to Government (final)."
+    },
+    {
+      "id": "cond-88",
+      "number": 88,
+      "category": "office-procedure",
+      "subtopic": "Rule 24: Delegation of Powers",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 24 (Delegation of Powers) of the CCS (Conduct) Rules, 1964, the Government may delegate powers exercisable by it or by any Head of Department to subordinate officers/authorities, EXCEPT powers under which two rules?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 3-C and Rule 13"
+        },
+        {
+          "id": "B",
+          "text": "Rule 18 and Rule 18-A"
+        },
+        {
+          "id": "C",
+          "text": "Rule 21 (Marriage) and Rule 22-A (Child labour)"
+        },
+        {
+          "id": "D",
+          "text": "Rule 23 (Interpretation) and Rule 24 (Delegation of powers itself)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 24 expressly permits delegation by general or special order of any power exercisable by the Government or a Head of Department under the Rules, EXCEPT the powers under Rule 23 (Interpretation) and Rule 24 itself (the rule against sub-delegating the power to delegate).",
+      "wrongOptionsNote": "Administrative powers under various operational rules may be delegated where notified, whereas Rule 23 and Rule 24 are expressly carved out as non-delegable.",
+      "sourceCitation": "Rule 24, CCS (Conduct) Rules, 1964 (verified)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 24",
+        "Delegation",
+        "Non-delegable"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 24: Government may delegate anything EXCEPT Rule 23 (Interpret) & Rule 24 (Delegate)."
+    },
+    {
+      "id": "cond-89",
+      "number": 89,
+      "category": "office-procedure",
+      "subtopic": "Rules 19–22-A Matching",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the rules in List-I with their subject headings in List-II:\nList-I\n1. Rule 19\n2. Rule 20\n3. Rule 21\n4. Rule 22\n5. Rule 22-A\nList-II\na. Consumption of intoxicating drinks and drugs\nb. Canvassing of non-official or other outside influence\nc. Prohibition of employment of children below 14 years\nd. Vindication of acts and character of Government servant\ne. Restriction regarding marriage (bigamy)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-b, 2-d, 3-e, 4-c, 5-a"
+        },
+        {
+          "id": "B",
+          "text": "1-d, 2-e, 3-b, 4-a, 5-c"
+        },
+        {
+          "id": "C",
+          "text": "1-d, 2-b, 3-e, 4-a, 5-c"
+        },
+        {
+          "id": "D",
+          "text": "1-d, 2-b, 3-a, 4-e, 5-c"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The concluding conduct prohibitions run cleanly: Rule 19 = Vindication; Rule 20 = Outside influence; Rule 21 = Marriage/Bigamy; Rule 22 = Intoxicating drinks & drugs; Rule 22-A = Child labour (<14 years).",
+      "wrongOptionsNote": "The other choices transpose Rules 20, 21, 22, and 22-A.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 6 (p. 7); Rule 22-A (verified)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rules 19-22A",
+        "Matching",
+        "Revision"
+      ],
+      "highYield": false,
+      "revisionTip": "19 Vindication -> 20 Influence -> 21 Marriage -> 22 Intoxication -> 22-A Child (<14)."
+    },
+    {
+      "id": "cond-90",
+      "number": 90,
+      "category": "office-procedure",
+      "subtopic": "Landmark Supreme Court Judgments",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match the landmark Supreme Court case in List-I with the service-law principle established in List-II:\nList-I\n1. Union of India v. J. Ahmed (1979)\n2. State of Punjab v. Ram Singh (1992)\n3. Union of India v. K.K. Dhawan (1993)\n4. Vishaka v. State of Rajasthan (1997)\nList-II\na. Guidelines against workplace sexual harassment leading to POSH Act, 2013\nb. Judicial/quasi-judicial acts attract inquiry only if reckless or with improper motive\nc. Misconduct implies conduct inconsistent with faithful duty; mere inefficiency is not always misconduct\nd. Misconduct includes conduct unbecoming or improper; rules are read purposively",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-d, 3-b, 4-a"
+        },
+        {
+          "id": "B",
+          "text": "1-d, 2-c, 3-b, 4-a"
+        },
+        {
+          "id": "C",
+          "text": "1-c, 2-d, 3-a, 4-b"
+        },
+        {
+          "id": "D",
+          "text": "1-b, 2-c, 3-d, 4-a"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "J. Ahmed (1979) separated mere inefficiency/lack of ability from misconduct; Ram Singh (1992) defined misconduct purposively to encompass unbecoming/improper acts; K.K. Dhawan (1993) framed six parameters for disciplining quasi-judicial actions; Vishaka (1997) laid down workplace sexual harassment guidelines culminating in the POSH Act, 2013.",
+      "wrongOptionsNote": "The remaining options swap J. Ahmed with Ram Singh or K.K. Dhawan with Vishaka.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 8 (p. 8)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Landmark Cases",
+        "J. Ahmed",
+        "Ram Singh",
+        "K.K. Dhawan",
+        "Vishaka"
+      ],
+      "highYield": true,
+      "revisionTip": "J. Ahmed = Not mere inefficiency; Ram Singh = Unbecoming; Dhawan = Quasi-judicial; Vishaka = POSH."
+    },
+    {
+      "id": "cond-91",
+      "number": 91,
+      "category": "office-procedure",
+      "subtopic": "J. Ahmed vs Ram Singh Nuance",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In service jurisprudence on Rule 3(1) misconduct, which statement reflects the Supreme Court's ruling in Union of India v. J. Ahmed (1979)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every minor error of judgment or inefficiency automatically amounts to grave moral turpitude"
+        },
+        {
+          "id": "B",
+          "text": "Mere inefficiency or innocent error of judgment is not always misconduct under Rule 3(1)"
+        },
+        {
+          "id": "C",
+          "text": "Government servants enjoy complete immunity from discipline for acts done after office hours"
+        },
+        {
+          "id": "D",
+          "text": "Only a formal criminal court conviction can constitute misconduct under CCS (Conduct) Rules"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "In Union of India v. J. Ahmed (1979), the Supreme Court held that deficiencies in personal character/ability or mere inefficiency without ill-motive/wilful neglect do not ipso facto amount to 'misconduct' (whereas State of Punjab v. Ram Singh, 1992 clarified that unbecoming/improper conduct purposively constitutes misconduct).",
+      "wrongOptionsNote": "Automatic dismissal for minor errors overstates liability; off-duty unbecoming acts can attract Rule 3(1); misconduct does not require a criminal conviction.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 8 (p. 8)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "J. Ahmed 1979",
+        "Misconduct",
+        "Rule 3(1)"
+      ],
+      "highYield": false,
+      "revisionTip": "J. Ahmed (1979): Honest error/inefficiency != Misconduct (requires blameworthy breach)."
+    },
+    {
+      "id": "cond-92",
+      "number": 92,
+      "category": "office-procedure",
+      "subtopic": "K.K. Dhawan Quasi-Judicial Actions",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "According to Union of India v. K.K. Dhawan (1993), an officer performing judicial or quasi-judicial functions (for instance, deciding statutory appeals or assessment orders) may face disciplinary action:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only if reckless, mala fide, with improper motive, or in patent disregard of statutory rules"
+        },
+        {
+          "id": "B",
+          "text": "Whenever a superior authority simply disagrees with the quasi-judicial decision on merits"
+        },
+        {
+          "id": "C",
+          "text": "Never, because quasi-judicial orders carry absolute lifetime immunity from service inquiries"
+        },
+        {
+          "id": "D",
+          "text": "Only after the Supreme Court of India grants special leave to initiate departmental action"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "K.K. Dhawan (1993) protects bona fide quasi-judicial discretion from hindsight witch-hunts while allowing disciplinary proceedings where an officer acts recklessly, negligently causing loss, mala fide, with improper/corrupt motive, or in brazen violation of clear legal provisions.",
+      "wrongOptionsNote": "Mere difference of opinion on merits does not justify inquiry; absolute immunity does not shield corrupt/reckless orders; prior Supreme Court leave is not required.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 8 (p. 8)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "K.K. Dhawan 1993",
+        "Quasi-Judicial",
+        "Case Law"
+      ],
+      "highYield": false,
+      "revisionTip": "K.K. Dhawan: Honest quasi-judicial decision = Protected; Reckless/mala fide = Punishable."
+    },
+    {
+      "id": "cond-93",
+      "number": 93,
+      "category": "office-procedure",
+      "subtopic": "Linked Statutes Matching",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the statute in List-I with the corresponding provision/rule link in List-II:\nList-I\n1. Prevention of Corruption Act, 1988\n2. Lokpal and Lokayuktas Act, 2013 (S.44)\n3. Dowry Prohibition Act, 1961\n4. RTE Act, 2009 (S.28)\nList-II\na. Annual declaration of assets and liabilities by public servants\nb. Ban on private tuition by teachers (read with Rule 15)\nc. Bribes, undue advantage, disproportionate assets & S.17A prior approval\nd. Definition of dowry (read with Rule 13-A)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-a, 2-c, 3-d, 4-b"
+        },
+        {
+          "id": "B",
+          "text": "1-c, 2-a, 3-d, 4-b"
+        },
+        {
+          "id": "C",
+          "text": "1-c, 2-d, 3-a, 4-b"
+        },
+        {
+          "id": "D",
+          "text": "1-c, 2-a, 3-b, 4-d"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "PC Act, 1988 links to gifts/disproportionate assets (S.7, S.13) and S.17A prior approval; Lokpal Act S.44 covers annual declaration of assets/liabilities; Dowry Prohibition Act underpins Rule 13-A; RTE Act S.28 bars private tuition by teachers alongside Rule 15.",
+      "wrongOptionsNote": "All other mappings swap the statutory linkages.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 8 (p. 8)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Statutes",
+        "PC Act",
+        "Lokpal",
+        "RTE S.28"
+      ],
+      "highYield": true,
+      "revisionTip": "PCA = S.7/13/17A; Lokpal S.44 = Assets; Dowry Act = R.13-A; RTE S.28 = No Tuition."
+    },
+    {
+      "id": "cond-94",
+      "number": 94,
+      "category": "office-procedure",
+      "subtopic": "PC Act 1988: Section 17A",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In the Prevention of Corruption Act, 1988 (linked with Rule 13 gifts and disproportionate assets under Sections 7 and 13), what safeguard does Section 17A provide to public servants?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lifetime immunity from both criminal investigation and departmental CCA disciplinary inquiries"
+        },
+        {
+          "id": "B",
+          "text": "Automatic statutory bail in all corruption trials within twenty-four hours of being arrested"
+        },
+        {
+          "id": "C",
+          "text": "Right to accept customary or vendor gifts worth up to ₹1 lakh without Government reporting"
+        },
+        {
+          "id": "D",
+          "text": "Prior approval before inquiring into recommendations/decisions made in official functions"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 17A (inserted in 2018) protects honest decision-making by barring police inquiry or investigation into any offence alleged to have been committed by a public servant relating to recommendations made or decisions taken in discharge of official functions, without prior approval of the competent authority (except spot-trap arrests).",
+      "wrongOptionsNote": "It provides neither lifetime immunity from CCA proceedings, nor gift relaxation, nor automatic bail.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 8 (p. 8); PC Act, 1988 S.17A",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "PC Act 1988",
+        "Section 17A",
+        "Prior Approval"
+      ],
+      "highYield": true,
+      "revisionTip": "PC Act: S.7/13 = Bribe/DA; S.17A = Prior approval for inquiry on official decisions."
+    },
+    {
+      "id": "cond-95",
+      "number": 95,
+      "category": "office-procedure",
+      "subtopic": "Latest DoPT Orders: iGOT Karmayogi",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements based on DoPT orders up to October 2026 on Mission Karmayogi:\n1. The Karmayogi Guidelines were issued on 28 July 2023.\n2. DoPT OMs starting 04 July 2025 (guidelines 29.08.2025), followed by Feb–Apr 2026 OMs and OM dated 07 October 2026, link mandatory iGOT Karmayogi course completion to the APAR assessment (including the 2026–27 cycle).\n3. DoPT OM dated 05 October 2026 provides for fee reimbursement of iGOT Marketplace paid courses through the Ministry/Department/Organisation after completion.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All three statements accurately reflect the latest orders recorded up to December 2026: Karmayogi Guidelines (28.07.2023), APAR-linked mandatory iGOT courses (04.07.2025, 29.08.2025, 05.02/18.03/08.04/27.04.2026, and 07.10.2026 for 2026–27 APAR cycle), and Marketplace paid-course reimbursement after completion (05.10.2026).",
+      "wrongOptionsNote": "Dropping any statement omits a verified milestone in Mission Karmayogi's integration with employee assessment.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 9 (p. 9); DoPT OMs 2023–Oct 2026",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "iGOT Karmayogi",
+        "APAR",
+        "DoPT 2026",
+        "Current Affairs"
+      ],
+      "highYield": true,
+      "revisionTip": "07.10.2026 = iGOT -> 2026-27 APAR; 05.10.2026 = Paid course reimbursement."
+    },
+    {
+      "id": "cond-96",
+      "number": 96,
+      "category": "office-procedure",
+      "subtopic": "AEBAS & Awards OMs",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In the chronology of DoPT orders on punctuality and recognition, the OM dated 23 June 2023 deals with which compliance mechanism, and which OMs govern permission/intimation for acceptance of awards?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Foreign travel clearance (23.06.2023); acceptance of awards (03.12.2021)"
+        },
+        {
+          "id": "B",
+          "text": "Online IPR on SPARROW (23.06.2023); acceptance of awards (09.07.2024)"
+        },
+        {
+          "id": "C",
+          "text": "Private tuition ban (23.06.2023); acceptance of awards (12.05.2021)"
+        },
+        {
+          "id": "D",
+          "text": "AEBAS punctuality (23.06.2023); acceptance of awards (04.12.2023 & 21.02.2024)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "DoPT OM 23.06.2023 enforces punctuality via the Aadhaar Enabled Biometric Attendance System (AEBAS), which Principals must review regularly. DoPT OMs dated 04.12.2023 and 21.02.2024 deal with permission or intimation required before accepting awards.",
+      "wrongOptionsNote": "The other dates belong to IPR reminders (30.12.2024), RSS OM (09.07.2024), doctors' teleconsultation (12.05.2021), and transfer orders (03.12.2021).",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 7 (p. 7) & Lesson 9 (p. 9)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "AEBAS",
+        "Awards OM",
+        "Punctuality",
+        "DoPT 2023-24"
+      ],
+      "highYield": false,
+      "revisionTip": "23.06.2023 = AEBAS; 04.12.2023 & 21.02.2024 = Acceptance of awards."
+    },
+    {
+      "id": "cond-97",
+      "number": 97,
+      "category": "office-procedure",
+      "subtopic": "8th Central Pay Commission (Current Affairs)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which of the following statements about the 8th Central Pay Commission (constituted on 03 November 2025) is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chaired by Justice Ranjana Prakash Desai; report due in 18 months; 7th CPC stays in force"
+        },
+        {
+          "id": "B",
+          "text": "Chaired by Justice A.K. Mathur; report already implemented from 01 January 2026 onwards"
+        },
+        {
+          "id": "C",
+          "text": "Chaired by Justice B.N. Srikrishna; covers Defence personnel and excludes civilian posts"
+        },
+        {
+          "id": "D",
+          "text": "Constituted under Rule 24 of CCS (Conduct) Rules, 1964 with a fixed five-year term"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "As noted in the teaching notes' Latest update box, the 8th Central Pay Commission was constituted on 03.11.2025 under Chairperson Justice Ranjana Prakash Desai, with Prof. Pulak Ghosh (part-time Member) and Pankaj Jain (Member-Secretary). Its report is due within 18 months (around May 2027), and the 7th CPC remains in force meanwhile.",
+      "wrongOptionsNote": "Justice A.K. Mathur chaired the 7th CPC; Justice B.N. Srikrishna chaired the 6th CPC; CPCs are constituted by Government resolution, not under Rule 24 of Conduct Rules.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 9 Latest Box (p. 9)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "8th CPC",
+        "Current Affairs",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "8th CPC (03.11.2025): Justice R.P. Desai | 18 mo (~May 2027) | 7th CPC still in force."
+    },
+    {
+      "id": "cond-98",
+      "number": 98,
+      "category": "office-procedure",
+      "subtopic": "Principal's Compliance Checklist",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "As part of institutional governance and statutory conduct compliance in a Vidyalaya (Lesson 7), a Principal must ensure:\n1. Display of Internal Committee (IC) details, annual POSH awareness programmes, and submission of the annual POSH report.\n2. Mandatory reporting of child sexual abuse offences under the POCSO Act, 2012.\n3. Maintenance of a tobacco-free school campus under COTPA, 2003.\n4. Regular review of staff attendance and punctuality (including biometric attendance where installed).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2, 3 and 4"
+        },
+        {
+          "id": "C",
+          "text": "1, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "2, 3 and 4 only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "All four duties form the Principal's core applied-conduct and statutory-compliance checklist in a Kendriya or Jawahar Navodaya Vidyalaya—blending CCS (Conduct) Rules (Rule 3(2), 3-C) with POSH Act 2013, POCSO Act 2012, COTPA 2003, and AEBAS attendance guidelines.",
+      "wrongOptionsNote": "Omitting any one item neglects an explicit legal obligation resting on the Head of School.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 7 (p. 7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Principal Duties",
+        "POSH",
+        "POCSO",
+        "COTPA"
+      ],
+      "highYield": true,
+      "revisionTip": "Vidyalaya quartet: POSH report + POCSO mandatory reporting + COTPA tobacco-free + AEBAS."
+    },
+    {
+      "id": "cond-99",
+      "number": 99,
+      "category": "office-procedure",
+      "subtopic": "Multi-Rule Vidyalaya Crisis Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "During an inspection of campus staff quarters, a Principal uncovers three separate violations: (i) a teacher has employed a 13-year-old boy as a full-time domestic worker; (ii) another teacher has leased out a spare room of her allotted quarter to a stranger for ₹6,000/month; and (iii) an exam clerk leaked the upcoming annual-exam seating plan to an outsider. Identify the exact triplet of rules violated:",
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) Rule 22, (ii) Rule 16(4), (iii) Rule 9"
+        },
+        {
+          "id": "B",
+          "text": "(i) Rule 13-A, (ii) Rule 18(2), (iii) Rule 8"
+        },
+        {
+          "id": "C",
+          "text": "(i) Rule 22-A, (ii) Rule 15-A, (iii) Rule 11"
+        },
+        {
+          "id": "D",
+          "text": "(i) Rule 3-B, (ii) Rule 12, (iii) Rule 10"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Each violation maps cleanly: employing a 13-year-old child (below 14 years) = Rule 22-A; sub-letting/leasing allotted Government accommodation = Rule 15-A; unauthorised disclosure of official exam seating records = Rule 11.",
+      "wrongOptionsNote": "Rule 22 is intoxication (not child labour); Rule 16(4) is borrowing/lending (not sub-letting); Rule 9 is Govt criticism (not info leak); Rules 13-A, 18(2), 12, and 10 cover dowry, immovable property, subscriptions, and evidence respectively.",
+      "sourceCitation": "Rules 11, 15-A & 22-A, CCS (Conduct) Rules, 1964 (verified) & Teaching Notes Lesson 4",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 22-A",
+        "Rule 15-A",
+        "Rule 11",
+        "Integrated Scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Child <14 = 22-A; Sub-let quarter = 15-A; Leak official doc = 11."
+    },
+    {
+      "id": "cond-100",
+      "number": 100,
+      "category": "office-procedure",
+      "subtopic": "Capstone Synthesis: Principal & CCA Linkage",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): Even where a Vidyalaya Principal is not the competent Disciplinary Authority to impose a major penalty on a PGT, the Principal is still duty-bound under the CCS (Conduct) Rules, 1964 to conduct preliminary fact-finding, preserve records, and report misconduct such as private tuition or political campaigning.\nReason (R): Rule 3(2) places supervisory responsibility on the Principal to ensure staff integrity and devotion to duty, while formal charge-sheets, inquiries (Rules 14/16), and penalties (Rule 11) are executed by the competent Disciplinary Authority under the CCS (CCA) Rules, 1965.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A."
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is not the correct explanation of A."
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false."
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both A and R are true, and R directly explains A. Mastering the division between Rule 3(2) supervisory vigilance (Conduct Rules, 1964) and formal disciplinary authority (CCA Rules, 1965) is essential for every KVS/NVS Principal: 'Which rule? Which authority? Which action? Which record?'",
+      "wrongOptionsNote": "Neither statement is false, and R explicitly supplies the statutory mechanism explaining why reporting upward is mandatory despite lacking major-penalty jurisdiction.",
+      "sourceCitation": "Unit-V Ch.2 Teaching Notes, Lesson 1 (p. 1), Lesson 2 (p. 2) & Lesson 7 Teaching Tip (p. 8)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule 3(2)",
+        "CCA Rules 1965",
+        "Principal Role",
+        "Synthesis"
+      ],
+      "highYield": true,
+      "revisionTip": "4-question Principal mantra: Which Rule? Which Authority? Which Action? Which Record?"
+    }
+  ]
+}

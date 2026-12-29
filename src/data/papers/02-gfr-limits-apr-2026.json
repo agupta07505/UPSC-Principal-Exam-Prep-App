@@ -1,0 +1,3967 @@
+{
+  "title": "GFR Limits (Apr 2026 Quick Drill)",
+  "subtitle": "100 Verified Threshold & Rule MCQs • Unit-V",
+  "sourceMaterialName": "GFR Limits Apr 2026.pdf",
+  "coverStyle": "emerald-grid",
+  "examConfig": {
+    "durationMinutes": 100,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "gfrlim-1",
+      "number": 1,
+      "category": "management-finance",
+      "subtopic": "Fundamental Principles of Public Buying",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under the General Financial Rules (GFR) 2017 summary sheet (published 9.4.2026 on doe.gov.in), which triad represents the core basic concept of public procurement?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Speed, secrecy, and austerity"
+        },
+        {
+          "id": "B",
+          "text": "Hierarchy, flexibility, and discretion"
+        },
+        {
+          "id": "C",
+          "text": "Centralization, uniformity, and profit"
+        },
+        {
+          "id": "D",
+          "text": "Efficiency, economy, and transparency"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The GFR summary sheet opens with \"Basic Concept: efficiency, economy, and transparency,\" reflecting Rule 144 of GFR 2017. Every authority delegated financial powers for public procurement is accountable for delivering these three foundational goals.",
+      "wrongOptionsNote": "A, B, and C contradict GFR philosophy: secrecy, unfettered discretion, and profit maximization violate accountability and openness in public spending.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 144; GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-144",
+        "principles"
+      ],
+      "highYield": true,
+      "revisionTip": "Core triad = E-E-T: Efficiency, Economy, Transparency."
+    },
+    {
+      "id": "gfrlim-2",
+      "number": 2,
+      "category": "management-finance",
+      "subtopic": "Fundamental Principles of Public Buying",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "The Apr 2026 quick-reference sheet lists three principles (efficiency, economy, transparency). Which additional obligations are explicitly mandated by official Rule 144 of GFR 2017?\n1. Fair and equitable treatment of suppliers\n2. Promotion of competition in public procurement\n3. Mandatory preference for the oldest registered vendor\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Official Rule 144 of GFR 2017 mandates five pillars: efficiency, economy, transparency, fair and equitable treatment of suppliers, and promotion of competition in public procurement. Statement 3 is contrary to open competition.",
+      "wrongOptionsNote": "A omits promotion of competition; C and D wrongly include giving preference to the oldest vendor, which violates equitable treatment.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 144 (doe.gov.in)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-144",
+        "discrepancy"
+      ],
+      "highYield": true,
+      "revisionTip": "Sheet shows 3 pillars; full Rule 144 adds Fair Treatment + Competition."
+    },
+    {
+      "id": "gfrlim-3",
+      "number": 3,
+      "category": "management-finance",
+      "subtopic": "Fundamental Principles of Public Buying",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Rule 144 (Fundamental principles of public buying) sits in Chapter 6 of GFR 2017. To which types of public procurement does it apply?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Procurement of goods only"
+        },
+        {
+          "id": "B",
+          "text": "Goods and consultancy services only"
+        },
+        {
+          "id": "C",
+          "text": "All procurements including procurement of works"
+        },
+        {
+          "id": "D",
+          "text": "Only contracts valued above Rs. 50 lakh"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 144 explicitly states in its heading: \"Fundamental principles of public buying (for all procurements including procurement of works).\" Thus, Chapter 5 works, Chapter 6 goods, and services of every value are all governed by Rule 144.",
+      "wrongOptionsNote": "A and B understate the scope by excluding works or non-consultancy services; D imposes a non-existent Rs. 50 lakh floor.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 144",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-144",
+        "scope"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 144 governs ALL procurements, explicitly including Works."
+    },
+    {
+      "id": "gfrlim-4",
+      "number": 4,
+      "category": "management-finance",
+      "subtopic": "Rule 136 Works Preconditions",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which of the following gives the exact chronological sequence prescribed under Rule 136(1) of GFR 2017 (and the Apr 2026 sheet) before a work commences?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sanction to incur expenditure -> Administrative approval -> Funds provided -> Detailed design -> Estimates -> Tenders invited -> Work Order"
+        },
+        {
+          "id": "B",
+          "text": "Administrative approval -> Detailed design -> Sanction to incur expenditure -> Funds provided -> Estimates -> Work Order -> Tenders invited"
+        },
+        {
+          "id": "C",
+          "text": "Funds provided -> Administrative approval -> Estimates -> Detailed design -> Sanction to incur expenditure -> Tenders invited -> Work Order"
+        },
+        {
+          "id": "D",
+          "text": "Administrative approval -> Sanction to incur expenditure -> Detailed design sanctioned -> Estimates (specs & quantities) -> Funds provided -> Tenders invited -> Work Order issued"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 136(1)(i)-(vii) mandates seven strict preconditions in exact order: (i) Administrative approval, (ii) Sanction to incur expenditure, (iii) Detailed design sanctioned, (iv) Estimates containing specifications and quantities, (v) Funds provided, (vi) Tenders invited and processed, and (vii) Work Order issued.",
+      "wrongOptionsNote": "A swaps AA and expenditure sanction and delays design; B places Work Order before inviting tenders; C puts funds before AA and reverses design/estimates.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 136(1)(i)-(vii); GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-136",
+        "sequence"
+      ],
+      "highYield": true,
+      "revisionTip": "Mnemonic: AA -> ES -> DD -> Est -> Funds -> Tender -> WO."
+    },
+    {
+      "id": "gfrlim-5",
+      "number": 5,
+      "category": "management-finance",
+      "subtopic": "Rule 136 Works Preconditions",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In the Rule 136(1) works-approval chain, which step falls immediately after \"Administrative approval\" and immediately before \"detailed design sanctioned\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sanction to incur expenditure"
+        },
+        {
+          "id": "B",
+          "text": "Provision of annual funds"
+        },
+        {
+          "id": "C",
+          "text": "Invitation of tenders"
+        },
+        {
+          "id": "D",
+          "text": "Issuance of Work Order"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Step (i) is administrative approval from the appropriate authority, Step (ii) is sanction to incur expenditure from the competent authority, and Step (iii) is sanction of a properly detailed design.",
+      "wrongOptionsNote": "B is Step (v), C is Step (vi), and D is Step (vii) in the seven-step sequence.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 136(1)(i)-(iii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-136",
+        "sequence"
+      ],
+      "highYield": true,
+      "revisionTip": "AA (1) -> Expenditure Sanction (2) -> Detailed Design (3)."
+    },
+    {
+      "id": "gfrlim-6",
+      "number": 6,
+      "category": "management-finance",
+      "subtopic": "Rule 136 Works Preconditions",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 136(1), once estimates containing detailed specifications and quantities have been prepared and sanctioned, which precondition must be fulfilled immediately before inviting tenders?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obtaining completion certificate from Officer-in-Charge"
+        },
+        {
+          "id": "B",
+          "text": "Setting up a Review Committee for every work"
+        },
+        {
+          "id": "C",
+          "text": "Refunding Bid Security to unsuccessful bidders"
+        },
+        {
+          "id": "D",
+          "text": "Providing funds to cover the charge during the year by the competent authority"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 136(1)(iv) covers sanctioned estimates, Step (v) requires that funds to cover the charge during the year be provided by the competent authority, and only thereafter does Step (vi) permit inviting and processing tenders.",
+      "wrongOptionsNote": "A occurs after work completion (Rule 139); B applies mandatorily only to projects costing Rs. 100 crore or above (Rule 141); C happens post-tender award (Rule 170).",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 136(1)(iv)-(vi)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-136",
+        "funds"
+      ],
+      "highYield": false,
+      "revisionTip": "No tender without funds: Estimates (4) -> Funds (5) -> Tenders (6)."
+    },
+    {
+      "id": "gfrlim-7",
+      "number": 7,
+      "category": "management-finance",
+      "subtopic": "Rule 136 Works Preconditions",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 136(1)(iv) of GFR 2017, detailed estimates containing specifications and quantities of various work items must be prepared on the basis of which reference?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Local retail price brochures only"
+        },
+        {
+          "id": "B",
+          "text": "Supplier quotations collected verbally"
+        },
+        {
+          "id": "C",
+          "text": "Schedule of Rates maintained by CPWD or other Public Works Organisations"
+        },
+        {
+          "id": "D",
+          "text": "Previous year consumer price index tables"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 136(1)(iv) mandates that estimates be prepared on the basis of the Schedule of Rates (SoR) maintained by the Central Public Works Department (CPWD) or other Public Works Organisations (PWOs) and duly sanctioned.",
+      "wrongOptionsNote": "A and B lack standardized engineering cost benchmarks; D measures general inflation rather than item-wise construction specifications and rates.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 136(1)(iv)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-136",
+        "cpwd-sor"
+      ],
+      "highYield": true,
+      "revisionTip": "Estimates under Rule 136(1)(iv) rely on CPWD/PWO Schedule of Rates."
+    },
+    {
+      "id": "gfrlim-8",
+      "number": 8,
+      "category": "management-finance",
+      "subtopic": "Rule 136 Works Preconditions",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "While sanctioning a properly detailed design under Rule 136(1)(iii) of GFR 2017, which specific economic evaluation principle may also be considered?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lowest upfront capital cost only"
+        },
+        {
+          "id": "B",
+          "text": "Principles of Life Cycle cost"
+        },
+        {
+          "id": "C",
+          "text": "Historical depreciation at flat 15%"
+        },
+        {
+          "id": "D",
+          "text": "Zero-defect warranty pricing"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 136(1)(iii) states: \"a properly detailed design has been sanctioned; while designing the projects etc., principles of Life Cycle cost may also be considered.\" This balances initial construction cost with long-term maintenance and operational costs.",
+      "wrongOptionsNote": "A ignores future upkeep costs; C is a tax/accounting concept not written in Rule 136(1)(iii); D is not the phrasing used in GFR 2017.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 136(1)(iii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-136",
+        "life-cycle-cost"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 136(1)(iii) explicitly mentions Life Cycle cost."
+    },
+    {
+      "id": "gfrlim-9",
+      "number": 9,
+      "category": "management-finance",
+      "subtopic": "Execution of Contract Agreement",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "According to the Apr 2026 GFR Limits sheet (and Rule 139 of GFR 2017), when should the execution of the Contract Agreement or Award of Work take place?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Within 30 days after physical completion of the work"
+        },
+        {
+          "id": "B",
+          "text": "Only when the first running-account bill is submitted"
+        },
+        {
+          "id": "C",
+          "text": "Before commencement of the work"
+        },
+        {
+          "id": "D",
+          "text": "At the discretion of the contractor during defect liability period"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Both the GFR Limits sheet and Rule 139 require that the execution of the contract agreement or award of work be completed before the commencement of the work, ensuring legal obligations, specifications, and timelines bind both parties from day one.",
+      "wrongOptionsNote": "A, B, and D expose the Government to unauthorized liability and disputes because work would proceed without a binding written contract.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 139; GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-139",
+        "contract-agreement"
+      ],
+      "highYield": true,
+      "revisionTip": "Sign Contract Agreement / issue Award BEFORE work begins."
+    },
+    {
+      "id": "gfrlim-10",
+      "number": 10,
+      "category": "management-finance",
+      "subtopic": "Rule 136 & 139 Compliance Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A school Principal faces monsoon seepage and directs a local contractor to start Rs. 4 lakh roof-repair work immediately on a verbal assurance, planning to issue the Work Order and arrange funds after the rains stop. Which GFR provision is directly violated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 130 definition of Repair Works"
+        },
+        {
+          "id": "B",
+          "text": "Rule 136(1) preconditions and Rule 139 pre-commencement contract mandate"
+        },
+        {
+          "id": "C",
+          "text": "Rule 149 GeM reverse auction clause"
+        },
+        {
+          "id": "D",
+          "text": "Rule 162 Registered Post requirement for goods"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Starting regular work and incurring liability before arranging funds, sanctioning estimates, inviting tenders, and executing a written Work Order/Contract Agreement violates Rule 136(1) and Rule 139. Emergency exceptions require strict recorded authority under Rule 136(2), not casual verbal assurances.",
+      "wrongOptionsNote": "A only classifies works; C and D belong to Chapter 6 goods/services procurement, not Chapter 5 works execution.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 136(1) & 139",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-136",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Verbal go-ahead without funds/WO breaches Rules 136(1) & 139."
+    },
+    {
+      "id": "gfrlim-11",
+      "number": 11,
+      "category": "management-finance",
+      "subtopic": "Rule 130 Works Classification",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which chapter and rule of GFR 2017 classify government works into Original Works, Minor Works, and Repair Works?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chapter 5, Rule 130"
+        },
+        {
+          "id": "B",
+          "text": "Chapter 6, Rule 144"
+        },
+        {
+          "id": "C",
+          "text": "Chapter 4, Rule 120"
+        },
+        {
+          "id": "D",
+          "text": "Chapter 7, Rule 178"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Chapter 5 of GFR 2017 is titled \"Works\" (Rules 130 to 141), and Rule 130 formally defines Original Works, Minor Works, and Repair Works.",
+      "wrongOptionsNote": "B is Chapter 6 (Procurement of Goods and Services); C and D cover unrelated chapters in GFR 2017.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Chapter 5, Rule 130",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "chapter-5",
+        "rule-130"
+      ],
+      "highYield": false,
+      "revisionTip": "Ch. 5 = Works (Rules 130-141); Ch. 6 = Goods & Services (142+)."
+    },
+    {
+      "id": "gfrlim-12",
+      "number": 12,
+      "category": "management-finance",
+      "subtopic": "Rule 130 Original Works",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 130 of GFR 2017, \"special repairs to newly purchased or previously abandoned buildings or structures\" are classified as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minor Works"
+        },
+        {
+          "id": "B",
+          "text": "Repair Works"
+        },
+        {
+          "id": "C",
+          "text": "Goods and incidental services"
+        },
+        {
+          "id": "D",
+          "text": "Original Works"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 130 expressly places \"special repairs to newly purchased or previously abandoned buildings or structures, including remodelling or replacement\" within the definition of Original Works—a classic exam trap because the phrase contains the word \"repairs.\"",
+      "wrongOptionsNote": "A covers capital-value additions without new assets; B covers routine maintenance of buildings and fixtures; C refers only to incidental components attached to works.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 130",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-130",
+        "original-works",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Special repairs to NEW/ABANDONED buildings = ORIGINAL WORKS!"
+    },
+    {
+      "id": "gfrlim-13",
+      "number": 13,
+      "category": "management-finance",
+      "subtopic": "Rule 130 Minor Works",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "How does Rule 130 of GFR 2017 define \"Minor Works\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Works costing strictly less than Rs. 1 lakh regardless of asset creation"
+        },
+        {
+          "id": "B",
+          "text": "Works which add capital value to existing assets but do not create new assets"
+        },
+        {
+          "id": "C",
+          "text": "Works undertaken solely to repaint classrooms and fix broken taps"
+        },
+        {
+          "id": "D",
+          "text": "Site preparation and new multi-storey constructions"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 130 defines Minor Works functionally rather than by a rupee ceiling: they are works that add capital value to existing assets but do not create new assets.",
+      "wrongOptionsNote": "A invents a false rupee cap; C describes Repair Works; D describes Original Works.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 130",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-130",
+        "minor-works"
+      ],
+      "highYield": true,
+      "revisionTip": "Minor = +Capital Value, NO New Asset."
+    },
+    {
+      "id": "gfrlim-14",
+      "number": 14,
+      "category": "management-finance",
+      "subtopic": "Rule 130 Repair Works",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 130 of GFR 2017, which category means \"works undertaken to maintain building and fixtures\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Original Works"
+        },
+        {
+          "id": "B",
+          "text": "Minor Works"
+        },
+        {
+          "id": "C",
+          "text": "Repair Works"
+        },
+        {
+          "id": "D",
+          "text": "Capital Works"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 130 defines Repair Works as works undertaken to maintain building and fixtures in proper functional condition, distinct from creating new assets (Original Works) or adding capital value (Minor Works).",
+      "wrongOptionsNote": "A includes new construction and remodelling; B adds capital value to existing assets; D is not a separate statutory category in Rule 130.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 130",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-130",
+        "repair-works"
+      ],
+      "highYield": false,
+      "revisionTip": "Repair = Maintain building & fixtures."
+    },
+    {
+      "id": "gfrlim-15",
+      "number": 15,
+      "category": "management-finance",
+      "subtopic": "Rule 130 Incidental Goods/Services",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Rule 130 of GFR 2017:\n1. \"Works\" also include services or goods incidental or consequential to original or repair works.\n2. Wiring, plumbing, or painting embedded in a building repair contract cannot be treated as part of Works and must always be split to GeM.\nWhich statement(s) is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "2 only"
+        },
+        {
+          "id": "C",
+          "text": "Both 1 and 2"
+        },
+        {
+          "id": "D",
+          "text": "Neither 1 nor 2"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 130 explicitly states that \"Works will also include services or goods incidental or consequential to the original or repair works.\" Therefore, integrated plumbing/wiring/painting tied to a building work remains part of Works under Chapter 5.",
+      "wrongOptionsNote": "Statement 2 falsely requires splitting incidental items out of works contracts; B, C, and D therefore fail.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 130",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-130",
+        "incidental-goods"
+      ],
+      "highYield": true,
+      "revisionTip": "Incidental/consequential goods & services stay inside Works."
+    },
+    {
+      "id": "gfrlim-16",
+      "number": 16,
+      "category": "management-finance",
+      "subtopic": "Rule 130 Works Classification",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match Column I (School Activity) with Column II (GFR 2017 Category):\n1. Constructing a new library building -> (a) Minor Works\n2. Upgrading existing electrical capacity adding capital value without a new building -> (b) Goods (Chapter 6)\n3. Routine plaster patching and door-hinge maintenance -> (c) Original Works\n4. Buying 10 standalone laser printers -> (d) Repair Works",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(c), 2-(d), 3-(a), 4-(b)"
+        },
+        {
+          "id": "B",
+          "text": "1-(a), 2-(c), 3-(d), 4-(b)"
+        },
+        {
+          "id": "C",
+          "text": "1-(c), 2-(a), 3-(b), 4-(d)"
+        },
+        {
+          "id": "D",
+          "text": "1-(c), 2-(a), 3-(d), 4-(b)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "New library = Original Works (1-c); capital-value upgrade without a new asset = Minor Works (2-a); routine plaster/hinge upkeep = Repair Works (3-d); standalone printers not incidental to construction = Goods under Chapter 6 (4-b).",
+      "wrongOptionsNote": "A swaps Minor and Repair; B swaps Original and Minor; C swaps Repair and Goods.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 130 & 143",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-130",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Match test: new/remodel=Original, +value/no new=Minor, upkeep=Repair."
+    },
+    {
+      "id": "gfrlim-17",
+      "number": 17,
+      "category": "management-finance",
+      "subtopic": "Rule 130 Original Works Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Kendriya Vidyalaya acquires an old, previously abandoned adjacent bungalow and carries out Rs. 22 lakh of structural remodelling and replacement to turn it into a hostel. Under Rule 130, this work is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repair Works eligible for direct execution under Rule 133(1)"
+        },
+        {
+          "id": "B",
+          "text": "Original Works, because it involves special repairs, remodelling, or replacement of a previously abandoned structure"
+        },
+        {
+          "id": "C",
+          "text": "Minor Works because the land already existed"
+        },
+        {
+          "id": "D",
+          "text": "Non-consultancy service procurement under Rule 149"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Even though it does not construct a brand-new building from bare ground, Rule 130 classifies special repairs to previously abandoned buildings—including remodelling or replacement—as Original Works. Hence, Rule 133(1) direct execution for repair works does NOT apply.",
+      "wrongOptionsNote": "A misapplies Repair Works and wrongly unlocks Rule 133(1); C misunderstands the Minor Works test; D mislabels civil works as a service.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 130 & 133(1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-130",
+        "original-works",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Abandoned building remodelling = Original Works (NO Rule 133(1)!)."
+    },
+    {
+      "id": "gfrlim-18",
+      "number": 18,
+      "category": "management-finance",
+      "subtopic": "Rule 130 Minor Works Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A school reinforces an existing classroom roof slab with steel trusses and waterproof structural jacketing, adding capital value and extending its asset life without constructing any new room or building. Under Rule 130, this is best classified as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minor Works"
+        },
+        {
+          "id": "B",
+          "text": "Original Works"
+        },
+        {
+          "id": "C",
+          "text": "Repair Works"
+        },
+        {
+          "id": "D",
+          "text": "Purchase without quotation"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Adding capital value to an existing asset without creating a new asset is the exact textbook definition of Minor Works under Rule 130.",
+      "wrongOptionsNote": "B requires new construction, additions/alterations, remodelling/replacement, or special repairs to new/abandoned structures; C is limited to maintaining building and fixtures; D is a Chapter 6 goods mode.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 130",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-130",
+        "minor-works",
+        "scenario"
+      ],
+      "highYield": false,
+      "revisionTip": "Strengthening asset (+capital value, no new asset) = Minor Works."
+    },
+    {
+      "id": "gfrlim-19",
+      "number": 19,
+      "category": "management-finance",
+      "subtopic": "Rule 130 Repair Works Scenario",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "Annual whitewashing, replacing broken window panes, clearing choked washroom drains, and repairing loose electrical switches in an operational school block are classified as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Original Works"
+        },
+        {
+          "id": "B",
+          "text": "Minor Works"
+        },
+        {
+          "id": "C",
+          "text": "Repair Works"
+        },
+        {
+          "id": "D",
+          "text": "Capital asset creation"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All four items merely maintain the existing building and fixtures in serviceable condition without adding a new asset or capital value, squarely fitting Repair Works under Rule 130.",
+      "wrongOptionsNote": "A and D involve creating/remodelling assets; B requires adding capital value to existing assets.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 130",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-130",
+        "repair-works",
+        "scenario"
+      ],
+      "highYield": false,
+      "revisionTip": "Whitewashing + window panes + plumbing = Repair Works."
+    },
+    {
+      "id": "gfrlim-20",
+      "number": 20,
+      "category": "management-finance",
+      "subtopic": "Rule 130 Original Works",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): Levelling ground and site preparation before constructing a new school auditorium are classified as Original Works under GFR 2017.\nReason (R): Rule 130 explicitly includes \"site preparation\" in its definition of Original Works.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is NOT the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 130 defines Original Works as \"all new constructions, site preparation, additions and alterations to existing works, special repairs to newly purchased or previously abandoned buildings or structures, including remodelling or replacement.\" Thus, R directly explains A.",
+      "wrongOptionsNote": "B, C, and D deny either the explicit wording of Rule 130 or its direct logical connection to auditorium site preparation.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 130",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-130",
+        "assertion-reason"
+      ],
+      "highYield": false,
+      "revisionTip": "Site preparation is explicitly named inside Original Works."
+    },
+    {
+      "id": "gfrlim-21",
+      "number": 21,
+      "category": "management-finance",
+      "subtopic": "Rule 133(1) Direct Execution Limit",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under amended Rule 133(1) of GFR 2017, what is the maximum estimated value of REPAIR works that a Ministry or Department may execute directly at its discretion (after following due procedure)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rs. 10 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Rs. 30 lakh"
+        },
+        {
+          "id": "C",
+          "text": "Rs. 50 lakh"
+        },
+        {
+          "id": "D",
+          "text": "Rs. 60 lakh"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Per DoE OM No. F.1/3/2024-PPD dated 10 July 2024, Rule 133(1) doubled the direct execution ceiling for repair works from Rs. 30 lakh to Rs. 60 lakh, subject to following the procedures in Rules 139, 159, and 160.",
+      "wrongOptionsNote": "A is the Limited Tender ceiling for works (Rule 139); B is the obsolete pre-July 2024 Rule 133(1) limit; C is the Chapter 6 goods LTE/ATE boundary (Rules 161-162).",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 133(1); DoE OM F.1/3/2024-PPD (10.07.2024)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-133",
+        "60-lakh"
+      ],
+      "highYield": true,
+      "revisionTip": "Repair direct execution (Rule 133(1)) = up to Rs. 60 lakh."
+    },
+    {
+      "id": "gfrlim-22",
+      "number": 22,
+      "category": "management-finance",
+      "subtopic": "Rule 133(1) Old vs New Amendment",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "DoE OM No. F.1/3/2024-PPD dated 10 July 2024 amended Rule 133(1), (2), and (3) of GFR 2017 by revising the repair-works threshold from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rs. 15 lakh to Rs. 30 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Rs. 40 lakh to Rs. 80 lakh"
+        },
+        {
+          "id": "C",
+          "text": "Rs. 25 lakh to Rs. 50 lakh"
+        },
+        {
+          "id": "D",
+          "text": "Rs. 30 lakh to Rs. 60 lakh"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The July 10, 2024 OM doubled the repair works threshold in all three sub-rules of Rule 133 from Rs. 30 lakh to Rs. 60 lakh—raising both direct execution authority under 133(1) and the threshold for assignment to PWOs/PSUs under 133(2)-(3).",
+      "wrongOptionsNote": "C confuses works (Rule 133: 30L->60L) with goods tender limits (Rules 161-162: 25L->50L); A and B are invented figures.",
+      "sourceCitation": "DoE OM No. F.1/3/2024-PPD dated 10.07.2024 (doe.gov.in)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-133",
+        "amendment-2024",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "July 2024 doubled WORKS (30L->60L) and GOODS tenders (25L->50L)."
+    },
+    {
+      "id": "gfrlim-23",
+      "number": 23,
+      "category": "management-finance",
+      "subtopic": "Rule 139 Works Tendering",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 139 of GFR 2017 (and the Apr 2026 GFR Limits sheet), which tendering methods apply to works costing (i) 0 to Rs. 10 lakh and (ii) Rs. 10 lakh to Rs. 60 lakh respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) Direct purchase; (ii) Limited Tender"
+        },
+        {
+          "id": "B",
+          "text": "(i) Open Tender; (ii) Advertised Global Tender"
+        },
+        {
+          "id": "C",
+          "text": "(i) Limited Tender; (ii) Open Tender"
+        },
+        {
+          "id": "D",
+          "text": "(i) Local Purchase Committee; (ii) Limited Tender"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under Rule 139 (updated via OM F.1/3/2024-PPD), works costing less than Rs. 10 lakh may be tendered via Limited Tender, whereas works from Rs. 10 lakh up to Rs. 60 lakh require Open Tender.",
+      "wrongOptionsNote": "A and D import Chapter 6 goods procurement modes (direct/LPC); B skips Limited Tender entirely.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 139; GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-139",
+        "limited-tender",
+        "open-tender"
+      ],
+      "highYield": true,
+      "revisionTip": "Works tenders: <10L Limited, 10L-60L Open."
+    },
+    {
+      "id": "gfrlim-24",
+      "number": 24,
+      "category": "management-finance",
+      "subtopic": "Rule 139 Old vs New Amendment",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Before the July 10, 2024 GFR amendments (OM F.1/3/2024-PPD), what were the Limited Tender and Open Tender bands under Rule 139 for works executed by a Ministry/Department?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Limited Tender up to Rs. 5 lakh; Open Tender Rs. 5 lakh to Rs. 30 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Limited Tender up to Rs. 2.5 lakh; Open Tender Rs. 2.5 lakh to Rs. 25 lakh"
+        },
+        {
+          "id": "C",
+          "text": "Limited Tender up to Rs. 10 lakh; Open Tender Rs. 10 lakh to Rs. 30 lakh"
+        },
+        {
+          "id": "D",
+          "text": "Limited Tender up to Rs. 25 lakh; Open Tender Rs. 25 lakh to Rs. 50 lakh"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 139 previously allowed Limited Tender for works costing less than Rs. 5 lakh and mandated Open Tender between Rs. 5 lakh and Rs. 30 lakh. OM F.1/3/2024-PPD doubled both cutoffs to Rs. 10 lakh and Rs. 60 lakh.",
+      "wrongOptionsNote": "B mixes up old non-GeM LPC (2.5L) and ATE (25L); C only doubles the lower limit; D uses Chapter 6 goods limits instead of Chapter 5 works limits.",
+      "sourceCitation": "GFR 2017 (pre- and post-10.07.2024 OM F.1/3/2024-PPD), Rule 139",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-139",
+        "amendment-2024",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Old Rule 139: 5L / 30L -> New Rule 139: 10L / 60L."
+    },
+    {
+      "id": "gfrlim-25",
+      "number": 25,
+      "category": "management-finance",
+      "subtopic": "Rule 133 & 139 Boundary Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Central Government school needs urgent plumbing and plastering repair of an existing science block estimated at Rs. 9.5 lakh. Can the Ministry/Department execute it directly, and what tendering route applies?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, must go to CPWD because it exceeds Rs. 5 lakh"
+        },
+        {
+          "id": "B",
+          "text": "No, Open Tender is mandatory above Rs. 5 lakh under current GFR"
+        },
+        {
+          "id": "C",
+          "text": "Yes, purchase directly without any tender under Rule 154"
+        },
+        {
+          "id": "D",
+          "text": "Yes, direct execution under Rule 133(1) using Limited Tender under Rule 139"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rs. 9.5 lakh is (a) a repair work below Rs. 60 lakh, so direct execution is permitted under Rule 133(1), and (b) below Rs. 10 lakh, so Limited Tender is permissible under updated Rule 139.",
+      "wrongOptionsNote": "A and B rely on the outdated pre-July 2024 Rs. 5 lakh threshold; C misapplies Rule 154 (goods without quotation up to Rs. 50,000).",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 133(1) & 139",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-133",
+        "rule-139",
+        "boundary"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 9.5L repair: <=60L (Direct OK) & <10L (Limited Tender)."
+    },
+    {
+      "id": "gfrlim-26",
+      "number": 26,
+      "category": "management-finance",
+      "subtopic": "Rule 133 & 139 Boundary Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A school proposes to repair its existing toilet block at an estimated cost of Rs. 12 lakh. Which route complies with amended GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Direct execution using Limited Tender"
+        },
+        {
+          "id": "B",
+          "text": "Direct execution without tenders using a 3-member LPC"
+        },
+        {
+          "id": "C",
+          "text": "Compulsory transfer to BRO because it crosses Rs. 10 lakh"
+        },
+        {
+          "id": "D",
+          "text": "Direct execution permitted under Rule 133(1), calling Open Tender under Rule 139"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Because Rs. 12 lakh is a repair work not exceeding Rs. 60 lakh, the Ministry/Department may execute it directly under Rule 133(1). However, because it crosses Rs. 10 lakh (falling in the Rs. 10L-60L band), Open Tender under Rule 139 is required.",
+      "wrongOptionsNote": "A stops wrongly at Limited Tender; B misapplies Chapter 6 LPC (max Rs. 5 lakh for non-GeM goods); C triggers PWO transfer prematurely (repair threshold is >Rs. 60 lakh).",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 133(1) & 139",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-133",
+        "rule-139",
+        "boundary"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 12L repair: crosses 10L -> Open Tender, still <=60L -> Direct OK."
+    },
+    {
+      "id": "gfrlim-27",
+      "number": 27,
+      "category": "management-finance",
+      "subtopic": "Rule 133 & 139 Boundary Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "Following heavy rains, a residential government school plans repair works on its existing hostel building estimated at Rs. 58 lakh. Under current GFR 2017, which statement is accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Ministry/Department may still execute it directly via Open Tender (within Rs. 60 lakh limit)"
+        },
+        {
+          "id": "B",
+          "text": "It must be assigned to CPWD because it exceeds the Rs. 30 lakh limit"
+        },
+        {
+          "id": "C",
+          "text": "It requires a mandatory Review Committee under Rule 141"
+        },
+        {
+          "id": "D",
+          "text": "It can be executed via Limited Tender since it is below Rs. 60 lakh"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rs. 58 lakh sits just inside the Rs. 60 lakh Rule 133(1) ceiling for direct execution of repair works, and inside the Rs. 10L-60L Open Tender band of Rule 139.",
+      "wrongOptionsNote": "B cites the superseded pre-July 2024 Rs. 30 lakh ceiling; C misreads Rule 141 (mandatory at >=Rs. 100 crore); D wrongly pairs Limited Tender with Rs. 58 lakh.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 133(1) & 139; OM F.1/3/2024-PPD",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-133",
+        "rule-139",
+        "boundary"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 58L repair: <=60L Direct OK + Open Tender."
+    },
+    {
+      "id": "gfrlim-28",
+      "number": 28,
+      "category": "management-finance",
+      "subtopic": "Rule 133(2)-(3) Boundary Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A cyclone causes Rs. 62 lakh of estimated repair work to an existing school campus. How does Rule 133(2)-(3) treat this estimate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Direct execution continues to be permitted up to Rs. 100 lakh"
+        },
+        {
+          "id": "B",
+          "text": "A mandatory Review Committee must be formed under Rule 141"
+        },
+        {
+          "id": "C",
+          "text": "It must be procured on GeM via Reverse Auction"
+        },
+        {
+          "id": "D",
+          "text": "It exceeds Rs. 60 lakh and may be assigned to a PWO (CPWD/State PWD/MES/BRO) or notified PSU under Rule 133(2)-(3)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Once repair works cross Rs. 60 lakh, they leave Rule 133(1) direct execution and fall under Rule 133(2) (assignment to PWOs like CPWD, State PWD, MES, BRO) or Rule 133(3) (assignment to PSUs/other notified government organisations).",
+      "wrongOptionsNote": "A invents a Rs. 100 lakh ceiling; B confuses Rs. 60 lakh with the Rs. 100 crore mandatory Review Committee threshold; C sends civil repair works to GeM goods bidding.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 133(2)-(3); GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-133",
+        "cpwd",
+        "boundary"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 62L repair: >60L -> assign to PWO (CPWD/MES/BRO) or PSU."
+    },
+    {
+      "id": "gfrlim-29",
+      "number": 29,
+      "category": "management-finance",
+      "subtopic": "Rule 133(1) Trap Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Department receives administrative approval to build a brand-new smart-classroom wing (Original Work) estimated at Rs. 15 lakh and proposes to execute it directly citing Rule 133(1). Is this valid?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, because Rs. 15 lakh is well below Rs. 60 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Yes, provided three manufacturers are compared on GeM"
+        },
+        {
+          "id": "C",
+          "text": "No, because Rule 133(1) direct execution up to Rs. 60 lakh applies strictly to Repair Works, not Original or Minor Works"
+        },
+        {
+          "id": "D",
+          "text": "No, because new wings under Rs. 20 lakh require a Review Committee"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 133(1) gives discretion to execute works directly up to Rs. 60 lakh ONLY for Repair Works (note the dashes \"-\" under Original and Minor Works on the Apr 2026 sheet!). Original and Minor Works of any value are normally entrusted to a PWO/PSU under Rule 133(2)-(3).",
+      "wrongOptionsNote": "A falls for the biggest Rule 133 trap—ignoring that the sheet puts \"-\" for Original and Minor works; B confuses works with GeM goods; D invents a Rs. 20 lakh Review Committee rule.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 133(1)-(2); GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-133",
+        "original-works",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 133(1) 60L direct power = REPAIR WORKS ONLY!"
+    },
+    {
+      "id": "gfrlim-30",
+      "number": 30,
+      "category": "management-finance",
+      "subtopic": "Rule 133 Execution Agencies",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Examine the following statements about the Apr 2026 GFR Limits sheet for Chapter 5 Works:\n1. The row \"0-60 Lakhs Min/Dept. [R.133(1)]\" shows \"DIRECT (at Discretion)\" only under Repair Works, with \"-\" under Original and Minor Works.\n2. The row \">60 Lakhs\" lists CPWD, MES, BRO, and PSU as agencies to which works may be assigned.\n3. Minor Works are eligible for direct execution under Rule 133(1) up to Rs. 60 lakh.\nWhich statement(s) is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 accurately reflect both the sheet and Rule 133(1)-(3): direct execution up to Rs. 60 lakh is exclusively for Repair Works, while above Rs. 60 lakh works go to PWOs (CPWD/MES/BRO/State PWD) or PSUs. Statement 3 is false.",
+      "wrongOptionsNote": "B, C, and D incorrectly include Statement 3, which blurs Minor Works with Repair Works.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 133(1)-(3); GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-133",
+        "statement"
+      ],
+      "highYield": true,
+      "revisionTip": "Original (-), Minor (-), Repair (DIRECT up to 60L)."
+    },
+    {
+      "id": "gfrlim-31",
+      "number": 31,
+      "category": "management-finance",
+      "subtopic": "Rule 141 Review Committee",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under official Rule 141 of GFR 2017, what is the exact project-cost threshold at which setting up a Review Committee becomes MANDATORY?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Above Rs. 60 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Above Rs. 50 crore"
+        },
+        {
+          "id": "C",
+          "text": "Rs. 100 crore or above"
+        },
+        {
+          "id": "D",
+          "text": "Strictly above Rs. 250 crore"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Official Rule 141 states: \"After a project costing Rs. 100 crore or above is approved, the Administrative Ministry or Department will set up a Review Committee...\" Note the minor shorthand on the Apr 2026 sheet, which writes \"> 100 Cr.\" instead of \">= Rs. 100 Cr.\"",
+      "wrongOptionsNote": "A is the Rule 133 repair threshold; B and D are invented numbers not found in Rule 141.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 141 (doe.gov.in)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-141",
+        "100-crore",
+        "discrepancy"
+      ],
+      "highYield": true,
+      "revisionTip": "Official Rule 141 triggers at Rs. 100 Cr OR ABOVE (>=100 Cr)."
+    },
+    {
+      "id": "gfrlim-32",
+      "number": 32,
+      "category": "management-finance",
+      "subtopic": "Rule 141 Review Committee",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "The mandatory Review Committee constituted under Rule 141 of GFR 2017 comprises one representative each from which three entities?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prime Minister Office, NITI Aayog, and CAG"
+        },
+        {
+          "id": "B",
+          "text": "Administrative Ministry, Finance (Internal Finance Wing), and the Executing Agency"
+        },
+        {
+          "id": "C",
+          "text": "CVC, GeM, and Department of Personnel"
+        },
+        {
+          "id": "D",
+          "text": "Contractor, Local MLA, and School Principal"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 141 specifies a tripartite Review Committee consisting of a representative each from: (1) the Administrative Ministry, (2) Finance (Internal Finance Wing / IFW), and (3) the Executing Agency.",
+      "wrongOptionsNote": "A and C list oversight/policy institutions not assigned to Rule 141 committees; D violates conflict-of-interest norms by putting the contractor on the review panel.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 141",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-141",
+        "composition"
+      ],
+      "highYield": true,
+      "revisionTip": "Review Committee = Admin Ministry + Finance (IFW) + Executing Agency."
+    },
+    {
+      "id": "gfrlim-33",
+      "number": 33,
+      "category": "management-finance",
+      "subtopic": "Rule 141 10% Variation",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "What percentage of cost variation from the approved estimates is the Rule 141 Review Committee empowered to accept?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Up to 5%"
+        },
+        {
+          "id": "B",
+          "text": "Up to 10%"
+        },
+        {
+          "id": "C",
+          "text": "Up to 15%"
+        },
+        {
+          "id": "D",
+          "text": "Up to 25%"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Both the Apr 2026 sheet (\"10% variation allowed\") and official Rule 141 authorize the Review Committee to accept cost variations within 10% of the approved estimates.",
+      "wrongOptionsNote": "A matches Performance Security upper ceiling for goods (5%); C and D exceed the Rule 141 delegated variation ceiling.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 141; GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-141",
+        "10-percent"
+      ],
+      "highYield": true,
+      "revisionTip": "Review Committee variation tolerance = 10% of approved estimate."
+    },
+    {
+      "id": "gfrlim-34",
+      "number": 34,
+      "category": "management-finance",
+      "subtopic": "Rule 141 Sheet Discrepancy",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Evaluate the following statements comparing the Apr 2026 sheet and official Rule 141 of GFR 2017:\n1. The sheet lists \"60 Lakh to 100 Cr.: May Setup Review Committee\" as a practical band.\n2. Official Rule 141 leaves projects costing below Rs. 100 crore to the Administrative Ministry/Department to devise a suitable review mechanism for variations within 10%.\n3. Rule 141 bars any Ministry from reviewing a project costing Rs. 50 lakh.\nWhich statement(s) is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 are true: the sheet uses Rs. 60 lakh as a practical starting point aligned with Rule 133(1), while official Rule 141 applies the discretionary clause to all projects \"below Rs. 100 crore.\" Statement 3 is false because Rule 141 never prohibits reviewing smaller projects.",
+      "wrongOptionsNote": "B, C, and D incorrectly endorse Statement 3, which invents a ban not present in GFR.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 141; GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-141",
+        "discrepancy"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 141: <100 Cr discretionary mechanism; >=100 Cr mandatory."
+    },
+    {
+      "id": "gfrlim-35",
+      "number": 35,
+      "category": "management-finance",
+      "subtopic": "Rule 141 Boundary Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A central residential-school university campus expansion is approved at a cost of EXACTLY Rs. 100.00 crore. Is setting up a Rule 141 Review Committee optional or mandatory?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Optional, because the sheet prints \"> 100 Cr.\""
+        },
+        {
+          "id": "B",
+          "text": "Optional, because only civil repair works require a Review Committee"
+        },
+        {
+          "id": "C",
+          "text": "Mandatory only if cost variation exceeds 10%"
+        },
+        {
+          "id": "D",
+          "text": "Mandatory, because official Rule 141 applies to projects costing \"Rs. 100 crore or above\""
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under official Rule 141 wording on doe.gov.in, the trigger is \"Rs. 100 crore or above\" (inclusive of exactly Rs. 100 crore). Relying on the sheet shorthand \"> 100 Cr.\" would miss this exact boundary.",
+      "wrongOptionsNote": "A treats cheat-sheet shorthand as overriding statutory text; B restricts Rule 141 wrongly to repairs; C confuses project-start constitution with variation approval.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 141 (doe.gov.in)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-141",
+        "boundary",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Exact Rs. 100 Cr = MANDATORY Review Committee (>=100 Cr)!"
+    },
+    {
+      "id": "gfrlim-36",
+      "number": 36,
+      "category": "management-finance",
+      "subtopic": "Rule 141 Variation Calculation",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A project approved at Rs. 150 crore experiences cost escalation during execution and reaches Rs. 162 crore. How is this variation handled under Rule 141?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The variation is 8%, which is within the 10% limit the Review Committee can accept"
+        },
+        {
+          "id": "B",
+          "text": "The variation is 12%, so it must go directly to Parliament"
+        },
+        {
+          "id": "C",
+          "text": "The variation exceeds Rs. 10 crore, so the Review Committee automatically loses power"
+        },
+        {
+          "id": "D",
+          "text": "No approval is needed because it is under Rs. 200 crore"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Cost escalation = Rs. 162 Cr - Rs. 150 Cr = Rs. 12 Cr. As a percentage of approved estimate: (12 / 150) x 100 = 8%. Because 8% is within 10%, the Rule 141 Review Committee has power to accept it.",
+      "wrongOptionsNote": "B confuses Rs. 12 crore with 12%; C invents a Rs. 10 crore absolute cap instead of the 10% rule; D wrongly treats Rs. 200 crore as unregulated.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 141",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-141",
+        "calculation"
+      ],
+      "highYield": true,
+      "revisionTip": "Check % of approved estimate: 12/150 = 8% <= 10%."
+    },
+    {
+      "id": "gfrlim-37",
+      "number": 37,
+      "category": "management-finance",
+      "subtopic": "Rule 141 Variation Calculation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "An approved Rs. 150 crore infrastructure project is projected to finish at Rs. 172 crore. Can the Rule 141 Review Committee alone approve this revised estimate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, because the project is above Rs. 100 crore"
+        },
+        {
+          "id": "B",
+          "text": "No, because the variation is Rs. 22 crore (14.67%), exceeding the 10% limit (Rs. 15 crore)"
+        },
+        {
+          "id": "C",
+          "text": "Yes, because Rs. 22 crore is under Rs. 25 crore"
+        },
+        {
+          "id": "D",
+          "text": "No, because Review Committees cannot approve any cost rise"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "10% of Rs. 150 crore is Rs. 15 crore (maximum Rs. 165 crore). Reaching Rs. 172 crore equals a Rs. 22 crore (14.67%) overrun, exceeding the Review Committee power under Rule 141 and requiring higher competent sanction/revised cost approval.",
+      "wrongOptionsNote": "A ignores the 10% cap; C invents a Rs. 25 crore rule; D wrongly denies the Review Committee its <=10% authority.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 141",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-141",
+        "calculation"
+      ],
+      "highYield": true,
+      "revisionTip": "10% of 150 Cr = 15 Cr (cap 165 Cr); 172 Cr = 14.67% -> exceeds!"
+    },
+    {
+      "id": "gfrlim-38",
+      "number": 38,
+      "category": "management-finance",
+      "subtopic": "Rule 141 Below-100-Cr Scenario",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "A central institution gets approval for a new academic block costing Rs. 85 crore. What is the status of constituting a Review Committee under Rule 141?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mandatory, with CAG as chairperson"
+        },
+        {
+          "id": "B",
+          "text": "Strictly prohibited under GFR 2017"
+        },
+        {
+          "id": "C",
+          "text": "Discretionary (\"may set up\") at the Administrative Ministry/Department level"
+        },
+        {
+          "id": "D",
+          "text": "Handled automatically by GeM Business Analytics"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Because Rs. 85 crore is below Rs. 100 crore, setting up a Review Committee (or other suitable review mechanism) is discretionary, not mandatory, under Rule 141 (and matches \"May Setup Review Committee\" on the sheet).",
+      "wrongOptionsNote": "A misapplies >=Rs. 100 Cr rule and wrongly adds CAG; B falsely prohibits review; D belongs to Chapter 6 GeM rate reasonableness checks.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 141; GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-141",
+        "scenario"
+      ],
+      "highYield": false,
+      "revisionTip": "85 Cr (<100 Cr) -> May set up (discretionary)."
+    },
+    {
+      "id": "gfrlim-39",
+      "number": 39,
+      "category": "management-finance",
+      "subtopic": "Rule 139 Final Payment Certification",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Before making final payment for an executed work under Rule 139 of GFR 2017, what document must be recorded by the designated Officer-in-Charge?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A newspaper advertisement announcing project closure"
+        },
+        {
+          "id": "B",
+          "text": "A joint certificate by three Local Purchase Committee members"
+        },
+        {
+          "id": "C",
+          "text": "A letter from unsuccessful bidders waiving claims"
+        },
+        {
+          "id": "D",
+          "text": "A personal certificate that the work has been executed as per specifications and standard workmanship"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 139 requires that final payment be made only on the personal certificate of the Officer-in-Charge stating that the work was executed strictly according to contract specifications and standard workmanship.",
+      "wrongOptionsNote": "A is not required for closure; B is the Chapter 6 Rule 155 LPC certificate for goods; C is not a GFR Rule 139 condition.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 139",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-139",
+        "final-payment"
+      ],
+      "highYield": true,
+      "revisionTip": "Final work bill needs Officer-in-Charge personal certificate."
+    },
+    {
+      "id": "gfrlim-40",
+      "number": 40,
+      "category": "management-finance",
+      "subtopic": "Rule 141 Review Governance",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): The 10% variation clause in GFR works governance does not mean contractors can unilaterally bill 10% extra without approval.\nReason (R): Acceptance of variations within 10% of approved estimates is an authority vested in the Review Committee / designated Ministry mechanism, subject to financial accountability.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true, and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true, but R is NOT the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true, but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false, but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The cheat sheet shorthand \"(10% variation) allowed\" is strictly governed by Rule 141: it empowers the Review Committee (or appropriate mechanism below Rs. 100 crore) to accept justified variations within 10% of approved estimates, never granting contractors an automatic 10% markup.",
+      "wrongOptionsNote": "B, C, and D incorrectly disconnect or deny the formal sanctioning role of the Review Committee.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 141",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-141",
+        "assertion-reason"
+      ],
+      "highYield": false,
+      "revisionTip": "10% variation = committee acceptance power, NOT contractor auto-bonus."
+    },
+    {
+      "id": "gfrlim-41",
+      "number": 41,
+      "category": "management-finance",
+      "subtopic": "Rule 149 GeM Portal",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 149 of GFR 2017, procurement of common-use goods and services available on which portal is mandatory for Central Ministries and Departments (replacing erstwhile DGS&D)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "State Tender Exchange (STE)"
+        },
+        {
+          "id": "B",
+          "text": "Government e-Marketplace (GeM)"
+        },
+        {
+          "id": "C",
+          "text": "National Stock Exchange Procurement Desk"
+        },
+        {
+          "id": "D",
+          "text": "India Trade Promotion Portal"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "DoE OM No. F.1/26/2018-PPD dated 02.04.2019 replaced references to DGS&D in Rule 149 with the Government e-Marketplace (GeM), making GeM mandatory for common-use goods and services listed on it.",
+      "wrongOptionsNote": "A, C, and D are either fictional or non-procurement portals.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149; DoE OM F.1/26/2018-PPD (02.04.2019)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "gem"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 149 = Mandatory GeM (replaced DGS&D in Apr 2019)."
+    },
+    {
+      "id": "gfrlim-42",
+      "number": 42,
+      "category": "management-finance",
+      "subtopic": "Rule 149(i) Direct Purchase on GeM",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under amended Rule 149(i) of GFR 2017, what is the ceiling for direct online purchase of standard goods/services from any available GeM supplier meeting quality, specification, and delivery period?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Up to Rs. 25,000"
+        },
+        {
+          "id": "B",
+          "text": "Up to Rs. 50,000"
+        },
+        {
+          "id": "C",
+          "text": "Up to Rs. 2,50,000"
+        },
+        {
+          "id": "D",
+          "text": "Up to Rs. 5,00,000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under OM No. F.1/3/2024-PPD (10.07.2024), Rule 149(i) allows direct purchase up to Rs. 50,000 on GeM from any available supplier meeting requisite quality, specification, and delivery period, while certifying reasonableness of rates (using GeM BA tools).",
+      "wrongOptionsNote": "A is the obsolete pre-July 2024 ceiling; C is the old Rule 155 LPC ceiling; D is the current Rule 155 LPC ceiling / old Rule 149(ii) upper limit.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149(i); DoE OM F.1/3/2024-PPD (10.07.2024)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "direct-purchase"
+      ],
+      "highYield": true,
+      "revisionTip": "GeM Direct (149(i)) = up to Rs. 50,000."
+    },
+    {
+      "id": "gfrlim-43",
+      "number": 43,
+      "category": "management-finance",
+      "subtopic": "Rule 149(i) Old vs New Amendment",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which exact revision did DoE OM F.1/3/2024-PPD (10 July 2024) make to the GeM direct purchase limit under Rule 149(i)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increased from Rs. 10,000 to Rs. 25,000"
+        },
+        {
+          "id": "B",
+          "text": "Increased from Rs. 25,000 to Rs. 50,000"
+        },
+        {
+          "id": "C",
+          "text": "Increased from Rs. 50,000 to Rs. 1,00,000"
+        },
+        {
+          "id": "D",
+          "text": "Decreased from Rs. 1,00,000 to Rs. 50,000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "OM F.1/3/2024-PPD doubled Rule 149(i) from Rs. 25,000 to Rs. 50,000, matching the doubled Rule 154 non-GeM direct purchase limit.",
+      "wrongOptionsNote": "A describes an irrelevant lower band; C and D invent a Rs. 1 lakh threshold not adopted under Rule 149(i).",
+      "sourceCitation": "DoE OM No. F.1/3/2024-PPD dated 10.07.2024, Rule 149(i)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "amendment-2024"
+      ],
+      "highYield": true,
+      "revisionTip": "GeM 149(i): Old 25K -> New 50K."
+    },
+    {
+      "id": "gfrlim-44",
+      "number": 44,
+      "category": "management-finance",
+      "subtopic": "Rule 149(ii) L1 Among 3 Manufacturers",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "For GeM purchases above Rs. 50,000 and up to Rs. 10 lakh under Rule 149(ii), the buyer must select the GeM seller offering the lowest price (L1) amongst available sellers of at least:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Three different resellers of the same manufacturer"
+        },
+        {
+          "id": "B",
+          "text": "Five different Indian states"
+        },
+        {
+          "id": "C",
+          "text": "Three different manufacturers"
+        },
+        {
+          "id": "D",
+          "text": "Two PSUs and one private startup"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 149(ii) strictly requires comparing available sellers of \"at least three different manufacturers\" on GeM. The sheet shorthand \"Gem L-3 Lowest 3 Comparison\" must NOT be mistaken for 3 sellers of the same brand or picking the 3rd-lowest bid!",
+      "wrongOptionsNote": "A allows brand-monopoly evasion by comparing three dealers of one OEM; B and D are invented requirements.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149(ii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "l1-comparison",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 149(ii): L1 among >=3 DIFFERENT MANUFACTURERS (not 3 resellers!)."
+    },
+    {
+      "id": "gfrlim-45",
+      "number": 45,
+      "category": "management-finance",
+      "subtopic": "Rule 149(ii) Old vs New Amendment",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Compare the pre-July 2024 and post-July 2024 monetary band for GeM L1 comparison across at least three manufacturers under Rule 149(ii):",
+      "options": [
+        {
+          "id": "A",
+          "text": "Old: >Rs. 25,000 to Rs. 5 lakh | New: >Rs. 50,000 to Rs. 10 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Old: >Rs. 50,000 to Rs. 5 lakh | New: >Rs. 1 lakh to Rs. 20 lakh"
+        },
+        {
+          "id": "C",
+          "text": "Old: >Rs. 25,000 to Rs. 2.5 lakh | New: >Rs. 50,000 to Rs. 5 lakh"
+        },
+        {
+          "id": "D",
+          "text": "Old: >Rs. 1 lakh to Rs. 10 lakh | New: >Rs. 2 lakh to Rs. 25 lakh"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "OM F.1/3/2024-PPD doubled BOTH endpoints of Rule 149(ii): from \"above Rs. 25,000 up to Rs. 5 lakh\" to \"above Rs. 50,000 up to Rs. 10 lakh.\"",
+      "wrongOptionsNote": "C confuses GeM Rule 149(ii) with non-GeM Rule 155 LPC (25K-2.5L -> 50K-5L); B and D invent wrong numbers.",
+      "sourceCitation": "DoE OM No. F.1/3/2024-PPD dated 10.07.2024, Rule 149(ii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "amendment-2024",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "GeM 149(ii): 25K-5L -> 50K-10L; LPC 155: 25K-2.5L -> 50K-5L."
+    },
+    {
+      "id": "gfrlim-46",
+      "number": 46,
+      "category": "management-finance",
+      "subtopic": "Rule 149(iii) Online Bidding / RA",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under amended Rule 149(iii) of GFR 2017, above which monetary value is obtaining bids through GeM online bidding or Reverse Auction tool mandatory?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Above Rs. 5 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Above Rs. 10 lakh"
+        },
+        {
+          "id": "C",
+          "text": "Above Rs. 25 lakh"
+        },
+        {
+          "id": "D",
+          "text": "Above Rs. 50 lakh"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under OM F.1/3/2024-PPD (10.07.2024), Rule 149(iii) makes online bidding or Reverse Auction mandatory on GeM for procurements above Rs. 10 lakh.",
+      "wrongOptionsNote": "A is the obsolete pre-July 2024 threshold; C is the old non-GeM ATE limit; D is the current non-GeM ATE limit (Rule 161).",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149(iii); OM F.1/3/2024-PPD (10.07.2024)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "reverse-auction"
+      ],
+      "highYield": true,
+      "revisionTip": "GeM mandatory Bid / Reverse Auction = ABOVE Rs. 10 lakh."
+    },
+    {
+      "id": "gfrlim-47",
+      "number": 47,
+      "category": "management-finance",
+      "subtopic": "Rule 149(iii) Old vs New Amendment",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Notice that the Apr 2026 sheet prints \">10 Lac\" and \">50 Lakhs\" both as \"Bid, Reverse Auction.\" What changed on 10 July 2024 for GeM mandatory bidding under Rule 149(iii)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The GeM mandatory bidding floor was lowered from Rs. 10 lakh to Rs. 5 lakh"
+        },
+        {
+          "id": "B",
+          "text": "No bidding is required on GeM between Rs. 10 lakh and Rs. 50 lakh"
+        },
+        {
+          "id": "C",
+          "text": "It was raised from above Rs. 5 lakh to above Rs. 10 lakh; hence purchases above Rs. 50 lakh on GeM also remain in Rule 149(iii) Bid/RA"
+        },
+        {
+          "id": "D",
+          "text": "GeM automatically shifts purchases above Rs. 50 lakh to offline Registered Post"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 149(iii) covers ALL GeM procurements above Rs. 10 lakh (raised from above Rs. 5 lakh on 10 July 2024). Thus, even a Rs. 55 lakh GeM order uses GeM online bidding/RA—only non-GeM items switch to Rule 161 Advertised Tender Enquiry at Rs. 50 lakh.",
+      "wrongOptionsNote": "A reverses the amendment direction; B skips Rule 149(iii); D mixes GeM with offline Rule 162 Registered Post.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149(iii); GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "rule-161",
+        "amendment-2024"
+      ],
+      "highYield": true,
+      "revisionTip": "On GeM, >10L (incl. >50L!) stays Bid/RA."
+    },
+    {
+      "id": "gfrlim-48",
+      "number": 48,
+      "category": "management-finance",
+      "subtopic": "Rule 149 Automobile Exception Discrepancy",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "The Apr 2026 quick sheet writes \"Direct (Automobile - No limit)\" in the GeM 0-50K row. Which statement accurately reconciles this with official DoE Office Memorandums?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Automobiles are banned from GeM entirely under Rule 149"
+        },
+        {
+          "id": "B",
+          "text": "Automobiles may only be purchased via offline Rule 154 without quotation up to Rs. 50,000"
+        },
+        {
+          "id": "C",
+          "text": "Automobiles follow the exact same Rs. 50,000 direct ceiling as stationery"
+        },
+        {
+          "id": "D",
+          "text": "While an older Rule 149 note said \"without any ceiling limit,\" DoE OM F.1/26/2018-PPD (09.08.2021) prescribes a special Rs. 30 lakh ceiling for automobile procurement under that GeM exception"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "This is an important discrepancy to note! The sheet echoes the earlier Rule 149 note (\"without any ceiling limit\"), whereas DoE OM No. F.1/26/2018-PPD dated 09.08.2021 established a specific Rs. 30,00,000 (Rs. 30 lakh) ceiling for direct/special automobile procurement on GeM.",
+      "wrongOptionsNote": "A and B contradict GeM policy; C overlooks the special automobile dispensation altogether.",
+      "sourceCitation": "GFR 2017, Rule 149 Note; DoE OM F.1/26/2018-PPD (09.08.2021); Sheet discrepancy",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "automobile",
+        "discrepancy"
+      ],
+      "highYield": true,
+      "revisionTip": "Sheet says \"No limit\" (old note); OM 09.08.2021 caps auto at Rs. 30L!"
+    },
+    {
+      "id": "gfrlim-49",
+      "number": 49,
+      "category": "management-finance",
+      "subtopic": "GeM Reverse Auction 50% Rule Nuance",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "The Apr 2026 sheet summarizes GeM Reverse Auction as \"Bid, Reverse Auction (50% of L1)\". In actual GeM Bid-to-RA workflow under Rule 149, what does the \"50% rule\" actually mean?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only the lowest-priced 50% of technically qualified bidders are allowed to enter the live Reverse Auction (subject to minimum safeguard)"
+        },
+        {
+          "id": "B",
+          "text": "Every supplier must automatically cut its quoted price by 50% below L1"
+        },
+        {
+          "id": "C",
+          "text": "Only 50% of the required order quantity may be bought via GeM"
+        },
+        {
+          "id": "D",
+          "text": "The buyer pays 50% advance to L1 before opening technical bids"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "In actual GeM Bid-to-RA rules, the \"50% elimination rule\" filters out the higher-priced half of technically qualified bidders, allowing only the lowest-priced 50% (typically subject to minimum 5 bidders, or using H1 elimination) into live Reverse Auction. The sheet shorthand \"(50% of L1)\" is imprecise—there is NO requirement to slash prices to half of L1!",
+      "wrongOptionsNote": "B misreads the shorthand literally; C invents quantity splitting; D violates public finance advance-payment controls.",
+      "sourceCitation": "GeM Bid-to-RA Guidelines; GFR 2017 Rule 149; Sheet nuance",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "reverse-auction",
+        "discrepancy"
+      ],
+      "highYield": true,
+      "revisionTip": "RA 50% rule = bidder elimination (lowest 50% enter RA), NOT 50% price cut!"
+    },
+    {
+      "id": "gfrlim-50",
+      "number": 50,
+      "category": "management-finance",
+      "subtopic": "Prohibition of Splitting Demand",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Principal needs 4 identical laser printers (Rs. 45,000 each; total Rs. 1,80,000) available on GeM. To avoid comparing 3 different manufacturers under Rule 149(ii), the Principal places 4 separate direct orders of Rs. 45,000 on consecutive days. This action is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Valid because each invoice is under Rs. 50,000"
+        },
+        {
+          "id": "B",
+          "text": "Valid if placed using four different purchase files"
+        },
+        {
+          "id": "C",
+          "text": "A violation of GFR rules against splitting a demand to avoid higher-threshold procurement procedures"
+        },
+        {
+          "id": "D",
+          "text": "Valid only for Central Schools during March rush"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "GFR 2017 (Rule 157 / Rule 149 principles) strictly prohibits splitting a demand into smaller quantities to evade the sanction of a higher authority or competitive bidding thresholds. The total demand is Rs. 1.80 lakh, which falls in Rule 149(ii) (>Rs. 50K to Rs. 10L) requiring L1 among at least 3 different manufacturers.",
+      "wrongOptionsNote": "A, B, and D rationalize splitting by invoice, file number, or financial-year-end rush—all explicitly disallowed by audit and GFR.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 149 & 157",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "rule-157",
+        "splitting",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "4 x 45K = 1.80L -> NEVER split demand to stay under 50K!"
+    },
+    {
+      "id": "gfrlim-51",
+      "number": 51,
+      "category": "management-finance",
+      "subtopic": "GeM Boundary Scenarios",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "A school needs to buy a multifunction office printer listed on GeM for Rs. 49,000. Which procurement mode applies under amended Rule 149?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 149(i) direct online purchase from any available GeM supplier meeting specs"
+        },
+        {
+          "id": "B",
+          "text": "Rule 149(ii) L1 comparison across 3 manufacturers"
+        },
+        {
+          "id": "C",
+          "text": "Rule 149(iii) mandatory online bidding/RA"
+        },
+        {
+          "id": "D",
+          "text": "Rule 155 3-member Local Purchase Committee"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rs. 49,000 is below the Rs. 50,000 ceiling of Rule 149(i), so direct online purchase from any available supplier on GeM meeting quality, specification, and delivery period is permissible (with reasonableness of rates checked).",
+      "wrongOptionsNote": "B starts above Rs. 50,000; C starts above Rs. 10 lakh; D applies only when the item is NOT available on GeM.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149(i); OM F.1/3/2024-PPD",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "boundary",
+        "gem"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 49K on GeM -> Direct purchase (<=50K)."
+    },
+    {
+      "id": "gfrlim-52",
+      "number": 52,
+      "category": "management-finance",
+      "subtopic": "GeM Boundary Scenarios",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A printer on GeM costs EXACTLY Rs. 50,000 (inclusive of all applicable taxes). Does Rule 149(i) direct purchase still cover it?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No, direct purchase ends at Rs. 49,999"
+        },
+        {
+          "id": "B",
+          "text": "No, direct purchase ended at Rs. 25,000"
+        },
+        {
+          "id": "C",
+          "text": "Yes, because Rule 149(i) says \"Up to Rs. 50,000\""
+        },
+        {
+          "id": "D",
+          "text": "No, exactly Rs. 50,000 triggers mandatory Reverse Auction"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The statutory wording of Rule 149(i) is \"Up to Rs. 50,000/-,\" which includes Rs. 50,000 exactly. Mandatory L1-of-3 comparison begins strictly \"Above Rs. 50,000/-.\"",
+      "wrongOptionsNote": "A misreads \"up to\" as strictly less than; B uses the obsolete pre-July 2024 threshold; D confuses Rs. 50,000 with Rs. 10 lakh.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149(i)-(ii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "boundary",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "\"Up to 50K\" INCLUDES Rs. 50,000; 149(ii) starts at Rs. 50,001."
+    },
+    {
+      "id": "gfrlim-53",
+      "number": 53,
+      "category": "management-finance",
+      "subtopic": "GeM Boundary Scenarios",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A heavy-duty office printer listed on GeM costs Rs. 52,000. Which mode must the school adopt under amended Rule 149?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Direct purchase on GeM under Rule 149(i)"
+        },
+        {
+          "id": "B",
+          "text": "Mandatory Reverse Auction under Rule 149(iii)"
+        },
+        {
+          "id": "C",
+          "text": "Non-GeM Limited Tender Enquiry to 4 suppliers"
+        },
+        {
+          "id": "D",
+          "text": "L1 seller among at least 3 different manufacturers on GeM under Rule 149(ii)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "At Rs. 52,000, the purchase crosses Rs. 50,000 and enters Rule 149(ii) (\"above Rs. 50,000 and up to Rs. 10 lakh\"), requiring selection of the lowest-priced GeM seller among at least three different manufacturers.",
+      "wrongOptionsNote": "A stops at Rs. 50,000; B starts only above Rs. 10 lakh; C improperly exits GeM even though the item is listed.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149(ii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "boundary",
+        "gem"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 52K on GeM -> crosses 50K -> L1 of >=3 manufacturers!"
+    },
+    {
+      "id": "gfrlim-54",
+      "number": 54,
+      "category": "management-finance",
+      "subtopic": "GeM Boundary Scenarios",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "A Principal buys interactive smart boards available on GeM costing Rs. 4.8 lakh. Is online bidding/Reverse Auction mandatory under amended GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, mandatory above Rs. 2.5 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Yes, mandatory above Rs. 3 lakh"
+        },
+        {
+          "id": "C",
+          "text": "No, Rule 149(ii) permits L1 among at least 3 different manufacturers up to Rs. 10 lakh (bidding is optional)"
+        },
+        {
+          "id": "D",
+          "text": "No, direct purchase without comparison is allowed up to Rs. 5 lakh"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under post-July 2024 Rule 149(ii), Rs. 4.8 lakh sits comfortably inside the >Rs. 50,000 to Rs. 10 lakh band. L1 comparison across at least 3 different manufacturers is compliant (though online bidding/RA remains an optional tool).",
+      "wrongOptionsNote": "A and B invent wrong mandatory RA cutoffs; D extends direct single-seller purchase tenfold past its Rs. 50,000 limit.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149(ii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "boundary",
+        "gem"
+      ],
+      "highYield": false,
+      "revisionTip": "Rs. 4.8L on GeM -> L1 of >=3 OEMs (RA optional, not mandatory)."
+    },
+    {
+      "id": "gfrlim-55",
+      "number": 55,
+      "category": "management-finance",
+      "subtopic": "GeM Boundary Scenarios",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A school plans to purchase science-lab printers and plotters on GeM valued at Rs. 6 lakh. How did the 10 July 2024 GFR amendment change the mandatory requirement for this exact order?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Earlier, above Rs. 5 lakh required mandatory Bid/RA; now, up to Rs. 10 lakh allows L1 among at least 3 different manufacturers"
+        },
+        {
+          "id": "B",
+          "text": "Earlier it was allowed via Direct Purchase; now Bid/RA is mandatory"
+        },
+        {
+          "id": "C",
+          "text": "No change occurred; Rs. 6 lakh always required Advertised Tender Enquiry offline"
+        },
+        {
+          "id": "D",
+          "text": "Earlier LPC was allowed; now GeM is barred for orders above Rs. 5 lakh"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rs. 6 lakh is a classic post-2024 transition test value: under old Rule 149 (>Rs. 5 lakh), online bidding/RA was mandatory. After OM F.1/3/2024-PPD raised the ceiling to Rs. 10 lakh, Rs. 6 lakh qualifies for L1 comparison among at least 3 different manufacturers.",
+      "wrongOptionsNote": "B reverses the liberalization; C falsely sends a GeM item offline; D confuses GeM and LPC.",
+      "sourceCitation": "DoE OM No. F.1/3/2024-PPD (10.07.2024), Rule 149(ii)-(iii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "amendment-2024",
+        "boundary"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 6L GeM: Old = mandatory Bid/RA; New = L1 of >=3 OEMs!"
+    },
+    {
+      "id": "gfrlim-56",
+      "number": 56,
+      "category": "management-finance",
+      "subtopic": "GeM Boundary Scenarios",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A desktop computer purchase on GeM is valued at EXACTLY Rs. 10,00,000 (Rs. 10 lakh). Which sub-rule applies?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 149(iii) mandatory Bid/RA only"
+        },
+        {
+          "id": "B",
+          "text": "Rule 149(ii), because it states \"above Rs. 50,000 and up to Rs. 10,00,000\""
+        },
+        {
+          "id": "C",
+          "text": "Rule 162 Limited Tender Enquiry"
+        },
+        {
+          "id": "D",
+          "text": "Rule 155 Local Purchase Committee"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 149(ii) uses the inclusive upper bound \"up to Rs. 10,00,000/-,\" while Rule 149(iii) starts strictly \"Above Rs. 10,00,000/-.\" Hence exactly Rs. 10 lakh may still use L1-of-3 comparison (with bidding optional).",
+      "wrongOptionsNote": "A starts one rupee early; C and D are non-GeM Chapter 6 routes.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149(ii)-(iii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "boundary",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "\"Up to 10L\" includes exact Rs. 10 lakh; Bid/RA mandatory at Rs. 10,00,001."
+    },
+    {
+      "id": "gfrlim-57",
+      "number": 57,
+      "category": "management-finance",
+      "subtopic": "GeM Boundary Scenarios",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "A computer lab upgrade listed on GeM totals Rs. 11 lakh. Which procurement mechanism is mandatory under Rule 149?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Direct purchase from any available seller"
+        },
+        {
+          "id": "B",
+          "text": "L1 comparison of 3 manufacturers without bidding"
+        },
+        {
+          "id": "C",
+          "text": "Offline Limited Tender Enquiry to 4 vendors"
+        },
+        {
+          "id": "D",
+          "text": "Online bidding or Reverse Auction tool on GeM"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rs. 11 lakh exceeds Rs. 10 lakh, triggering Rule 149(iii): mandatory online bidding or Reverse Auction on GeM to identify the lowest-priced compliant supplier.",
+      "wrongOptionsNote": "A stops at Rs. 50,000; B stops at Rs. 10 lakh; C illegally bypasses GeM when the item is available on it.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149(iii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "boundary",
+        "gem"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 11L on GeM -> crosses 10L -> mandatory Bid/RA."
+    },
+    {
+      "id": "gfrlim-58",
+      "number": 58,
+      "category": "management-finance",
+      "subtopic": "GeM Boundary Scenarios",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A central institute procures solar inverter equipment available on GeM worth Rs. 52 lakh. Which route applies?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Offline Advertised Tender Enquiry (ATE) bypassing GeM because it exceeds Rs. 50 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Limited Tender Enquiry under Rule 162"
+        },
+        {
+          "id": "C",
+          "text": "Local Purchase Committee under Rule 155"
+        },
+        {
+          "id": "D",
+          "text": "Online bidding or Reverse Auction on GeM under Rule 149(iii)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "If the item is available on GeM, Rule 149 mandates GeM regardless of crossing Rs. 50 lakh—using GeM online bidding or Reverse Auction (Rule 149(iii)). Notice the Apr 2026 sheet repeats \"Bid, Reverse Auction\" in the \">50 Lakhs\" row for GeM!",
+      "wrongOptionsNote": "A, B, and C apply ONLY when the item is NOT available on GeM.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149(iii); GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "boundary",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 52L ON GeM = still GeM Bid/RA (Rule 161 ATE is non-GeM!)."
+    },
+    {
+      "id": "gfrlim-59",
+      "number": 59,
+      "category": "management-finance",
+      "subtopic": "GeM Insufficient Manufacturers",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Principal wants to buy a Rs. 3.5 lakh laboratory analyser available on GeM, but ONLY TWO different manufacturers offer that specification on GeM. Can the Principal proceed under Rule 149(ii) L1 comparison?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, comparing any two manufacturers suffices"
+        },
+        {
+          "id": "B",
+          "text": "Yes, by comparing 2 dealers of Manufacturer A and 1 of Manufacturer B"
+        },
+        {
+          "id": "C",
+          "text": "No, Rule 149(ii) requires at least three different manufacturers; otherwise online bidding / alternate approved procedure must be used"
+        },
+        {
+          "id": "D",
+          "text": "Yes, by shifting straight to Rule 154 without quotation"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 149(ii) strictly requires sellers of at least three different manufacturers on GeM. Two dealers of the same manufacturer count as only ONE manufacturer. If fewer than 3 manufacturers exist, the buyer uses online bidding/RA on GeM (or documented propriety/alternate rules if applicable).",
+      "wrongOptionsNote": "A and B fail the \"three different manufacturers\" test; D violates the Rs. 50,000 ceiling of Rule 154.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149(ii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "trap",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Two dealers of 1 brand = 1 OEM, NOT 2! Need >=3 distinct OEMs."
+    },
+    {
+      "id": "gfrlim-60",
+      "number": 60,
+      "category": "management-finance",
+      "subtopic": "GeM Purchase Matrix",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match Column I (GeM Procurement Value) with Column II (Applicable Mode / Provision):\n1. Rs. 48,000 office chair -> (a) Mandatory Bid / Reverse Auction (Rule 149(iii))\n2. Rs. 7.5 lakh desktops -> (b) Special automobile exception (OM: Rs. 30L cap vs sheet \"No limit\")\n3. Rs. 12 lakh projectors -> (c) Direct purchase (Rule 149(i))\n4. Rs. 24 lakh official staff car -> (d) L1 among >=3 manufacturers (Rule 149(ii))",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(c), 2-(d), 3-(a), 4-(b)"
+        },
+        {
+          "id": "B",
+          "text": "1-(c), 2-(a), 3-(d), 4-(b)"
+        },
+        {
+          "id": "C",
+          "text": "1-(d), 2-(c), 3-(a), 4-(b)"
+        },
+        {
+          "id": "D",
+          "text": "1-(c), 2-(d), 3-(b), 4-(a)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rs. 48K = Direct (1-c); Rs. 7.5L = L1 among >=3 OEMs (2-d); Rs. 12L = Mandatory Bid/RA (3-a); Rs. 24L staff car = Special automobile GeM dispensation (4-b, capped at Rs. 30L under OM F.1/26/2018-PPD dated 09.08.2021 though sheet prints \"No limit\").",
+      "wrongOptionsNote": "B swaps 7.5L and 12L; C swaps 48K and 7.5L; D swaps 12L and automobile.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 149; OM 09.08.2021 & OM 10.07.2024",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-149",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "GeM ladder: <=50K Direct | 50K-10L L1/3 | >10L Bid/RA | Auto 30L note."
+    },
+    {
+      "id": "gfrlim-61",
+      "number": 61,
+      "category": "management-finance",
+      "subtopic": "Non-GeM Procurement Prerequisite",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "When may a Central Ministry or Department invoke Chapter 6 non-GeM procurement routes (Rules 154, 155, 162, 161)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Whenever local vendors offer 1% discount over GeM"
+        },
+        {
+          "id": "B",
+          "text": "For all orders valued below Rs. 5 lakh even if listed on GeM"
+        },
+        {
+          "id": "C",
+          "text": "Whenever the Principal prefers offline bills"
+        },
+        {
+          "id": "D",
+          "text": "Only when the required good or service is NOT available on the GeM portal"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 149 makes GeM mandatory for common-use goods/services available on it. Non-GeM routes (especially Rule 155 explicitly opening with \"In case a certain item is not available on the GeM portal\") apply only when items are unavailable on GeM (e.g., backed by GeM Non-Availability Report).",
+      "wrongOptionsNote": "A, B, and C unlawfully circumvent mandatory GeM usage.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 149 & 155",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-155",
+        "non-gem"
+      ],
+      "highYield": true,
+      "revisionTip": "No GeM bypass! Offline rules only when item NOT available on GeM."
+    },
+    {
+      "id": "gfrlim-62",
+      "number": 62,
+      "category": "management-finance",
+      "subtopic": "Rule 154 Purchase Without Quotation",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under amended Rule 154 of GFR 2017, what document must the competent authority record when buying non-GeM goods up to Rs. 50,000 on each occasion without inviting quotations?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A certificate signed by the local District Magistrate"
+        },
+        {
+          "id": "B",
+          "text": "A three-bid comparative statement"
+        },
+        {
+          "id": "C",
+          "text": "A personal satisfaction certificate confirming requisite quality, specification, reliable supplier, and reasonable price"
+        },
+        {
+          "id": "D",
+          "text": "A GeM Reverse Auction log sheet"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 154 requires the competent authority to record a signed certificate: \"I, am personally satisfied that these goods purchased are of the requisite quality and specification and have been purchased from a reliable supplier at a reasonable price.\"",
+      "wrongOptionsNote": "A involves an external officer not required by GFR; B contradicts \"without inviting quotations\"; D applies only to >Rs. 10 lakh GeM orders.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 154; OM F.1/3/2024-PPD (10.07.2024)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-154",
+        "certificate"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 154 <=50K: personal satisfaction cert (quality, spec, reliable, reasonable)."
+    },
+    {
+      "id": "gfrlim-63",
+      "number": 63,
+      "category": "management-finance",
+      "subtopic": "Rule 154 Old vs New Amendment",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "By DoE OM No. F.1/3/2024-PPD dated 10 July 2024, the Rule 154 limit for purchasing goods without quotation was revised from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rs. 15,000 to Rs. 30,000"
+        },
+        {
+          "id": "B",
+          "text": "Rs. 25,000 to Rs. 50,000"
+        },
+        {
+          "id": "C",
+          "text": "Rs. 50,000 to Rs. 1,00,000"
+        },
+        {
+          "id": "D",
+          "text": "Rs. 20,000 to Rs. 40,000"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 154 was doubled from Rs. 25,000 to Rs. 50,000 on each occasion effective 10 July 2024—synchronized exactly with Rule 149(i) on GeM.",
+      "wrongOptionsNote": "A, C, and D cite incorrect pre/post figures.",
+      "sourceCitation": "DoE OM No. F.1/3/2024-PPD dated 10.07.2024, Rule 154",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-154",
+        "amendment-2024"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 154: Old 25K -> New 50K (mirrors GeM 149(i))."
+    },
+    {
+      "id": "gfrlim-64",
+      "number": 64,
+      "category": "management-finance",
+      "subtopic": "Rule 154 Scientific Ministries Exception",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Beyond the general Rs. 50,000 ceiling in Rule 154, what enhanced limit applies to notified Scientific Ministries, ICAR/ICMR labs, and research institutes for direct purchase of research equipment/consumables without quotation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rs. 75,000"
+        },
+        {
+          "id": "B",
+          "text": "Rs. 1,00,000"
+        },
+        {
+          "id": "C",
+          "text": "Rs. 1,50,000"
+        },
+        {
+          "id": "D",
+          "text": "Rs. 2,00,000"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under dedicated DoE OMs consolidated into GFR 2017 (updated up to 31.01.2026), notified Scientific Ministries/Departments and research institutes enjoy an enhanced Rule 154 limit of Rs. 2,00,000 (Rs. 2 lakh) for research equipment and consumables.",
+      "wrongOptionsNote": "A, B, and C understate the notified Rs. 2 lakh scientific research dispensation.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 154 Note (doe.gov.in)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-154",
+        "scientific-exception"
+      ],
+      "highYield": false,
+      "revisionTip": "General Rule 154 = 50K; Scientific/Research labs = 2 Lakh."
+    },
+    {
+      "id": "gfrlim-65",
+      "number": 65,
+      "category": "management-finance",
+      "subtopic": "Rule 155 Local Purchase Committee",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "For non-GeM goods, which monetary slab is covered by a Local Purchase Committee (LPC) under amended Rule 155 of GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Above Rs. 50,000 and up to Rs. 5 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Above Rs. 50,000 and up to Rs. 10 lakh"
+        },
+        {
+          "id": "C",
+          "text": "Above Rs. 25,000 and up to Rs. 2.5 lakh"
+        },
+        {
+          "id": "D",
+          "text": "Above Rs. 5 lakh and up to Rs. 50 lakh"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 155 (as amended by OM F.1/3/2024-PPD) covers non-GeM purchases costing above Rs. 50,000 and up to Rs. 5,00,000 (Rs. 5 lakh) on each occasion through a duly constituted LPC.",
+      "wrongOptionsNote": "B confuses non-GeM LPC (Rs. 5L) with GeM L1-of-3 (Rs. 10L); C is the obsolete pre-July 2024 slab; D is the Rule 162 LTE slab.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 155; GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-155",
+        "lpc"
+      ],
+      "highYield": true,
+      "revisionTip": "Non-GeM LPC = >50K to 5L (HALF of GeM 10L limit!)."
+    },
+    {
+      "id": "gfrlim-66",
+      "number": 66,
+      "category": "management-finance",
+      "subtopic": "Rule 155 Old vs New Amendment",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which exact change did OM F.1/3/2024-PPD (10 July 2024) make to Rule 155 (Local Purchase Committee) limits?",
+      "options": [
+        {
+          "id": "A",
+          "text": ">Rs. 25,000 to Rs. 2.5 lakh -> >Rs. 50,000 to Rs. 5 lakh"
+        },
+        {
+          "id": "B",
+          "text": ">Rs. 50,000 to Rs. 5 lakh -> >Rs. 1 lakh to Rs. 10 lakh"
+        },
+        {
+          "id": "C",
+          "text": ">Rs. 25,000 to Rs. 5 lakh -> >Rs. 50,000 to Rs. 10 lakh"
+        },
+        {
+          "id": "D",
+          "text": ">Rs. 15,000 to Rs. 2 lakh -> >Rs. 30,000 to Rs. 4 lakh"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 155 doubled both bounds from \">Rs. 25,000 up to Rs. 2.5 lakh\" to \">Rs. 50,000 up to Rs. 5 lakh.\"",
+      "wrongOptionsNote": "C confuses Rule 155 (LPC) with Rule 149(ii) (GeM L1-of-3); B and D are invented numbers.",
+      "sourceCitation": "DoE OM No. F.1/3/2024-PPD dated 10.07.2024, Rule 155",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-155",
+        "amendment-2024"
+      ],
+      "highYield": true,
+      "revisionTip": "LPC doubled: 25K-2.5L -> 50K-5L."
+    },
+    {
+      "id": "gfrlim-67",
+      "number": 67,
+      "category": "management-finance",
+      "subtopic": "Rule 155 LPC Composition",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "How many members must constitute a duly formed Local Purchase Committee (LPC) under Rule 155 of GFR 2017, and who decides their level?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two members decided by the supplier"
+        },
+        {
+          "id": "B",
+          "text": "Five members decided by the Finance Ministry"
+        },
+        {
+          "id": "C",
+          "text": "Four members including one external auditor"
+        },
+        {
+          "id": "D",
+          "text": "Three members of an appropriate level as decided by the Head of Department"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 155 explicitly specifies a duly constituted Local Purchase Committee consisting of three members of an appropriate level as decided by the Head of the Department.",
+      "wrongOptionsNote": "A, B, and C cite wrong member counts and incorrect appointing authorities.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 155",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-155",
+        "lpc-composition"
+      ],
+      "highYield": true,
+      "revisionTip": "LPC = 3 members chosen by Head of Department (HoD)."
+    },
+    {
+      "id": "gfrlim-68",
+      "number": 68,
+      "category": "management-finance",
+      "subtopic": "Rule 155 LPC Joint Certificate",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Under Rule 155, before recommending placement of a purchase order, the three LPC members must record a certificate stating that they are \"jointly and individually satisfied\" regarding:\n1. Requisite specification, quality, and prevailing market rate\n2. Reliability and competence of the recommended supplier\n3. Supplier is NOT debarred by the Department of Commerce or Ministry/Department concerned\n4. Supplier has deposited 10% Performance Security before market survey\nSelect the correct answer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The verbatim Rule 155 joint certificate covers (1) requisite specification, quality & prevailing market rate, (2) reliable and competent supplier, and (3) confirmation that the supplier is NOT debarred by the Department of Commerce or Ministry/Department concerned. Statement 4 is absurd—Performance Security comes only after contract award (Rule 171).",
+      "wrongOptionsNote": "A omits the critical debarment declaration; C and D wrongly insert Statement 4.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 155 (doe.gov.in)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-155",
+        "certificate"
+      ],
+      "highYield": true,
+      "revisionTip": "LPC cert checks: specs/rate + reliable + NOT DEBARRED."
+    },
+    {
+      "id": "gfrlim-69",
+      "number": 69,
+      "category": "management-finance",
+      "subtopic": "Rule 155 Non-GeM Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A visually-impaired unit in a central school needs specialized tactile Braille equipment NOT available on GeM, costing Rs. 3.2 lakh. Which procurement route complies with amended GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 154 purchase without quotation"
+        },
+        {
+          "id": "B",
+          "text": "Rule 161 Advertised Tender Enquiry"
+        },
+        {
+          "id": "C",
+          "text": "Rule 162 Limited Tender Enquiry (mandatory since it exceeds Rs. 2.5 lakh)"
+        },
+        {
+          "id": "D",
+          "text": "Rule 155 Local Purchase Committee (3 members)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Because the item is unavailable on GeM and Rs. 3.2 lakh falls inside >Rs. 50,000 to Rs. 5 lakh under post-July 2024 Rule 155, a 3-member LPC may survey the market and recommend the purchase. (Under old GFR, >Rs. 2.5 lakh required moving beyond LPC.)",
+      "wrongOptionsNote": "A exceeds Rs. 50,000; B starts at Rs. 50 lakh; C relies on the obsolete pre-July 2024 Rs. 2.5 lakh LPC cap.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 155; OM F.1/3/2024-PPD",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-155",
+        "amendment-2024",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 3.2L non-GeM: Old = LTE; New = 3-member LPC!"
+    },
+    {
+      "id": "gfrlim-70",
+      "number": 70,
+      "category": "management-finance",
+      "subtopic": "Rule 155 Boundary Scenario",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "A specialized lab chemical apparatus is NOT available on GeM and costs Rs. 5.2 lakh. Can a 3-member Local Purchase Committee (Rule 155) approve the purchase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, LPC covers up to Rs. 10 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Yes, if all 3 members sign unanimously"
+        },
+        {
+          "id": "C",
+          "text": "No, because it exceeds Rs. 5 lakh and must use Limited Tender Enquiry (Rule 162)"
+        },
+        {
+          "id": "D",
+          "text": "No, it must use Advertised Tender Enquiry (Rule 161)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 155 LPC stops strictly at Rs. 5 lakh. At Rs. 5.2 lakh (non-GeM), the school must shift to Rule 162 Limited Tender Enquiry (>Rs. 5 lakh up to Rs. 50 lakh).",
+      "wrongOptionsNote": "A confuses LPC (5L) with GeM L1-of-3 (10L); B cannot override a statutory monetary ceiling; D triggers only at Rs. 50 lakh and above.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 155 & 162",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-155",
+        "rule-162",
+        "boundary"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 5.2L non-GeM -> crosses 5L LPC -> Rule 162 LTE!"
+    },
+    {
+      "id": "gfrlim-71",
+      "number": 71,
+      "category": "management-finance",
+      "subtopic": "Rule 162 Limited Tender Enquiry",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "For non-GeM goods valued above Rs. 5 lakh, up to what maximum ceiling is Limited Tender Enquiry (LTE) permitted under amended Rule 162 of GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Up to Rs. 10 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Up to Rs. 25 lakh"
+        },
+        {
+          "id": "C",
+          "text": "Up to Rs. 50 lakh"
+        },
+        {
+          "id": "D",
+          "text": "Up to Rs. 60 lakh"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under OM F.1/3/2024-PPD (10.07.2024), Rule 162 allows Limited Tender Enquiry up to Rs. 50 lakh (covering the >Rs. 5 lakh to Rs. 50 lakh non-GeM band on the Apr 2026 sheet).",
+      "wrongOptionsNote": "A is the GeM L1-of-3 cap; B is the obsolete pre-July 2024 LTE ceiling; D is the Chapter 5 repair works ceiling (Rule 133(1)).",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 162; OM F.1/3/2024-PPD",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-162",
+        "lte"
+      ],
+      "highYield": true,
+      "revisionTip": "Non-GeM LTE (Rule 162) = up to Rs. 50 lakh (NOT 60L!)."
+    },
+    {
+      "id": "gfrlim-72",
+      "number": 72,
+      "category": "management-finance",
+      "subtopic": "Rules 161 & 162 Old vs New Amendment",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "The July 10, 2024 GFR amendment shifted the non-GeM dividing line between Limited Tender Enquiry (Rule 162) and Advertised Tender Enquiry (Rule 161) from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rs. 10 lakh to Rs. 25 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Rs. 25 lakh to Rs. 50 lakh"
+        },
+        {
+          "id": "C",
+          "text": "Rs. 30 lakh to Rs. 60 lakh"
+        },
+        {
+          "id": "D",
+          "text": "Rs. 20 lakh to Rs. 40 lakh"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "OM F.1/3/2024-PPD doubled the LTE/ATE threshold in Chapter 6 from Rs. 25 lakh to Rs. 50 lakh (whereas Chapter 5 Works doubled from Rs. 30 lakh to Rs. 60 lakh—a very common UPSC swap trap!).",
+      "wrongOptionsNote": "C confuses Goods (25L->50L) with Works (30L->60L); A and D are wrong numbers.",
+      "sourceCitation": "DoE OM No. F.1/3/2024-PPD (10.07.2024), Rules 161 & 162",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-161",
+        "rule-162",
+        "amendment-2024",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Goods ATE/LTE = 25L->50L; Works Rule 133 = 30L->60L!"
+    },
+    {
+      "id": "gfrlim-73",
+      "number": 73,
+      "category": "management-finance",
+      "subtopic": "Rule 162 Minimum Suppliers",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Rule 162(i) specifies that the number of supplier firms in a Limited Tender Enquiry should be \"more than three.\" What is the practical minimum number of registered suppliers that must be invited?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two suppliers"
+        },
+        {
+          "id": "B",
+          "text": "Three suppliers"
+        },
+        {
+          "id": "C",
+          "text": "Four suppliers"
+        },
+        {
+          "id": "D",
+          "text": "Ten suppliers"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Because \"more than three\" is a strict inequality (>3), inviting exactly 3 suppliers violates Rule 162(i)—at least FOUR (4) firms on the list of registered suppliers must be sent the bidding document, with efforts to include even more.",
+      "wrongOptionsNote": "A and B fall short of \"more than three\" (a favorite boundary MCQ trap!); D exaggerates the statutory minimum.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 162(i)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-162",
+        "more-than-three",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "\"More than 3\" = MINIMUM 4 suppliers! (3 is NON-compliant!)."
+    },
+    {
+      "id": "gfrlim-74",
+      "number": 74,
+      "category": "management-finance",
+      "subtopic": "Rule 162 Dispatch Mode Nuance",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "The Apr 2026 sheet notes \"(by Reg. Post)\" next to Limited Tender Enquiry. Which dispatch modes are actually permitted by official Rule 162(i) of GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Registered post only, with email strictly prohibited"
+        },
+        {
+          "id": "B",
+          "text": "Speed post, registered post, courier, or e-mail"
+        },
+        {
+          "id": "C",
+          "text": "WhatsApp group message only"
+        },
+        {
+          "id": "D",
+          "text": "Verbal phone call followed by cash memo"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Official Rule 162(i) permits sending copies of the bidding document directly by speed post, registered post, courier, or e-mail to firms borne on the list of registered suppliers. \"Reg. Post\" on the sheet is simply shorthand for traceable dispatch.",
+      "wrongOptionsNote": "A wrongly bars speed post/courier/email; C and D fail formal traceable procurement communication standards.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 162(i) (doe.gov.in)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-162",
+        "discrepancy"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 162(i) allows Speed Post, Reg. Post, Courier, or E-mail."
+    },
+    {
+      "id": "gfrlim-75",
+      "number": 75,
+      "category": "management-finance",
+      "subtopic": "Rule 161 Advertised Tender Enquiry",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Notice the Apr 2026 sheet writes \"> 50 Lakhs\" for Advertised Tender Enquiry (ATE). What is the exact statutory phrasing of official Rule 161(i) of GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Strictly above Rs. 50 lakh (i.e., Rs. 50,00,001 onwards)"
+        },
+        {
+          "id": "B",
+          "text": "Above Rs. 60 lakh only"
+        },
+        {
+          "id": "C",
+          "text": "Rs. 50 lakh and above (inclusive of Rs. 50 lakh)"
+        },
+        {
+          "id": "D",
+          "text": "Above Rs. 1 crore only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Official Rule 161(i) triggers Advertised Tender Enquiry for procurement of goods of estimated value \"Rs. 50 lakh and above\" (inclusive of exact Rs. 50 lakh). Note that Rule 162 says \"up to Rs. 50 lakh\"—so at exact Rs. 50 lakh, applying Rule 161 ATE is the safer, exact rule-compliant choice!",
+      "wrongOptionsNote": "A follows sheet shorthand blindly without catching official wording; B imports Chapter 5 works limit; D invents a Rs. 1 crore limit.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 161(i); Sheet nuance",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-161",
+        "boundary",
+        "discrepancy"
+      ],
+      "highYield": true,
+      "revisionTip": "Official Rule 161 = Rs. 50 lakh AND ABOVE (>=50L)."
+    },
+    {
+      "id": "gfrlim-76",
+      "number": 76,
+      "category": "management-finance",
+      "subtopic": "Rule 161 Minimum Bid Time",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under GFR 2017 tendering norms (Rules 161/159-160), what minimum period is ordinarily allowed for submission of bids in an Advertised Tender Enquiry?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Three days"
+        },
+        {
+          "id": "B",
+          "text": "One week (7 days)"
+        },
+        {
+          "id": "C",
+          "text": "Two weeks (14 days)"
+        },
+        {
+          "id": "D",
+          "text": "Three weeks (21 days) from publication/availability of bid document"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ordinarily, the minimum time allowed for submission of bids under Advertised Tender Enquiry is three weeks (21 days) from the date of publication of the tender notice or availability of the bidding document for sale, whichever is later (longer—typically four weeks—for global tenders).",
+      "wrongOptionsNote": "A, B, and C give insufficient response windows that restrict fair competition under Rule 144.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 161(v)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-161",
+        "21-days"
+      ],
+      "highYield": true,
+      "revisionTip": "Standard ATE bid window = min. 3 weeks (21 days)."
+    },
+    {
+      "id": "gfrlim-77",
+      "number": 77,
+      "category": "management-finance",
+      "subtopic": "Rule 162 Boundary Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A university school needs specialized scientific hardware NOT available on GeM, estimated at Rs. 48 lakh. Which procurement route complies with amended GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 161 Advertised Tender Enquiry is compulsory because it exceeds Rs. 25 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Rule 155 3-member Local Purchase Committee"
+        },
+        {
+          "id": "C",
+          "text": "Rule 162 Limited Tender Enquiry sent to more than three (at least 4) registered suppliers"
+        },
+        {
+          "id": "D",
+          "text": "Rule 149(ii) GeM L1 comparison"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Because Rs. 48 lakh is non-GeM and below Rs. 50 lakh, amended Rule 162 allows Limited Tender Enquiry to more than three (minimum 4) registered suppliers.",
+      "wrongOptionsNote": "A uses the obsolete pre-July 2024 Rs. 25 lakh cutoff; B exceeds the Rs. 5 lakh LPC limit; D applies only to items on GeM.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 162; OM F.1/3/2024-PPD",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-162",
+        "boundary",
+        "amendment-2024"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 48L non-GeM: Old=ATE; New=Rule 162 LTE (>3 suppliers)."
+    },
+    {
+      "id": "gfrlim-78",
+      "number": 78,
+      "category": "management-finance",
+      "subtopic": "Rule 161/162 Exact Boundary Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A non-GeM laboratory instrument estimate comes to EXACTLY Rs. 50,00,000 (Rs. 50 lakh). Why do audit advisors recommend issuing an Advertised Tender Enquiry (Rule 161) rather than Limited Tender Enquiry (Rule 162)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Because Rule 162 caps at Rs. 25 lakh"
+        },
+        {
+          "id": "B",
+          "text": "Because Rule 161 covers \"Rs. 50 lakh and above,\" whereas open publication maximizes competition and eliminates overlap risk"
+        },
+        {
+          "id": "C",
+          "text": "Because GeM Reverse Auction automatically locks at Rs. 50 lakh"
+        },
+        {
+          "id": "D",
+          "text": "Because LPC covers exact Rs. 50 lakh"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Official wording shows a tiny wording overlap at exact Rs. 50 lakh (Rule 161: \"Rs. 50 lakh and above\"; Rule 162: \"up to Rs. 50 lakh\"). Opting for Rule 161 Advertised Tender Enquiry clearly satisfies both the statutory text of Rule 161 and Rule 144 competition principles.",
+      "wrongOptionsNote": "A cites old pre-2024 cap; C confuses non-GeM with GeM; D misplaces LPC (5L cap).",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 161(i) & 162(i)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-161",
+        "rule-162",
+        "boundary"
+      ],
+      "highYield": true,
+      "revisionTip": "At exact Rs. 50L non-GeM, prefer Rule 161 ATE (\"50L and above\")."
+    },
+    {
+      "id": "gfrlim-79",
+      "number": 79,
+      "category": "management-finance",
+      "subtopic": "Rule 161 Boundary Scenario",
+      "type": "scenario",
+      "difficulty": "easy",
+      "stem": "An autonomous school board needs non-GeM Braille printing presses estimated at Rs. 52 lakh. Which tender route is mandatory?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 161 Advertised Tender Enquiry (ATE)"
+        },
+        {
+          "id": "B",
+          "text": "Rule 162 Limited Tender Enquiry"
+        },
+        {
+          "id": "C",
+          "text": "Rule 155 Local Purchase Committee"
+        },
+        {
+          "id": "D",
+          "text": "Rule 154 Purchase without quotation"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rs. 52 lakh clearly exceeds Rs. 50 lakh for non-GeM goods, making Advertised Tender Enquiry (Rule 161) mandatory—published on CPPP and the Ministry/Department website.",
+      "wrongOptionsNote": "B stops at Rs. 50 lakh; C stops at Rs. 5 lakh; D stops at Rs. 50,000.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 161",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-161",
+        "boundary"
+      ],
+      "highYield": false,
+      "revisionTip": "Rs. 52L non-GeM -> crosses 50L -> Rule 161 ATE."
+    },
+    {
+      "id": "gfrlim-80",
+      "number": 80,
+      "category": "management-finance",
+      "subtopic": "Non-GeM Rules Match",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match Column I (Non-GeM GFR Rule) with Column II (Slab & Key Requirement):\n1. Rule 154 -> (a) >Rs. 5L to Rs. 50L; >3 registered suppliers\n2. Rule 155 -> (b) Rs. 50L and above; open advertisement (CPPP)\n3. Rule 162 -> (c) Up to Rs. 50,000; personal satisfaction certificate\n4. Rule 161 -> (d) >Rs. 50K to Rs. 5L; 3-member committee certificate",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(c), 2-(a), 3-(d), 4-(b)"
+        },
+        {
+          "id": "B",
+          "text": "1-(d), 2-(c), 3-(a), 4-(b)"
+        },
+        {
+          "id": "C",
+          "text": "1-(c), 2-(d), 3-(b), 4-(a)"
+        },
+        {
+          "id": "D",
+          "text": "1-(c), 2-(d), 3-(a), 4-(b)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 154 = <=Rs. 50K without quotation (1-c); Rule 155 = >Rs. 50K-5L LPC (2-d); Rule 162 = >Rs. 5L-50L LTE to >3 suppliers (3-a); Rule 161 = >=Rs. 50L ATE (4-b).",
+      "wrongOptionsNote": "A swaps 155 and 162; B swaps 154 and 155; C swaps 162 and 161.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 154, 155, 161, 162",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "non-gem",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Non-GeM ladder: 154 (50K) -> 155 (5L) -> 162 (50L) -> 161 (>=50L)."
+    },
+    {
+      "id": "gfrlim-81",
+      "number": 81,
+      "category": "management-finance",
+      "subtopic": "Rule 170 Bid Security Quantum",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 170(i) of GFR 2017, Bid Security (Earnest Money Deposit / EMD) should ordinarily range between:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1% to 2% of contract value"
+        },
+        {
+          "id": "B",
+          "text": "2% to 5% of the estimated value of the goods/works"
+        },
+        {
+          "id": "C",
+          "text": "5% to 10% of the estimated value"
+        },
+        {
+          "id": "D",
+          "text": "3% to 5% of the final invoice value"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 170(i) sets Bid Security (EMD) at 2% to 5% of the ESTIMATED value of the goods/works to be procured (since the final contract value is not yet known at bid stage!).",
+      "wrongOptionsNote": "A and C cite incorrect percentages; D confuses EMD (2-5% of estimated value) with Performance Security (3-5% of contract value for goods/services).",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 170(i)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-170",
+        "emd"
+      ],
+      "highYield": true,
+      "revisionTip": "EMD (Rule 170) = 2-5% of ESTIMATED value."
+    },
+    {
+      "id": "gfrlim-82",
+      "number": 82,
+      "category": "management-finance",
+      "subtopic": "Rule 170 Validity Discrepancy",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "The Apr 2026 quick sheet reads \"45 Days Validity till Opening of Tender\" for Bid Security. What does official Rule 170(i) of GFR 2017 actually mandate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "45 days from the date of printing the tender notice"
+        },
+        {
+          "id": "B",
+          "text": "45 days beyond the final bid validity period"
+        },
+        {
+          "id": "C",
+          "text": "30 days before opening of technical bids"
+        },
+        {
+          "id": "D",
+          "text": "60 days beyond completion of warranty"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Major sheet-accuracy alert! The sheet phrase \"till Opening of Tender\" is misleading—official Rule 170(i) explicitly mandates that Bid Security must remain valid for \"forty-five days BEYOND the final bid validity period,\" so it stays enforceable until the contract is finalized.",
+      "wrongOptionsNote": "A and C expire prematurely before contract signing; D is the validity formula for Performance Security under Rule 171(ii), not Bid Security.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 170(i) (doe.gov.in); Sheet discrepancy",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-170",
+        "45-days",
+        "discrepancy"
+      ],
+      "highYield": true,
+      "revisionTip": "EMD validity = 45 days BEYOND final bid validity (NOT till opening!)."
+    },
+    {
+      "id": "gfrlim-83",
+      "number": 83,
+      "category": "management-finance",
+      "subtopic": "Rule 170 EMD Refund Timeline",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 170(ii) of GFR 2017, Bid Securities of unsuccessful bidders must be returned earliest after expiry of final bid validity and latest on or before:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The 7th day after tender opening"
+        },
+        {
+          "id": "B",
+          "text": "The 15th day after publishing NIT"
+        },
+        {
+          "id": "C",
+          "text": "The 30th day after the award of the contract"
+        },
+        {
+          "id": "D",
+          "text": "The 60th day after warranty expiry"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 170(ii) requires returning unsuccessful bidders EMD at the earliest after final bid validity expires, and latest on or before the 30th day after the award of the contract.",
+      "wrongOptionsNote": "A and B are incorrect timelines; D confuses EMD refund with Performance Security release (60 days beyond contractual obligations).",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 170(ii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-170",
+        "30-days",
+        "refund"
+      ],
+      "highYield": true,
+      "revisionTip": "Refund unsuccessful EMD <=30th day after award of contract."
+    },
+    {
+      "id": "gfrlim-84",
+      "number": 84,
+      "category": "management-finance",
+      "subtopic": "Rule 170 Two-Stage Bidding Refund",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In two-packet or two-stage bidding under Rule 170(ii), when should Bid Security be refunded to bidders who fail the first stage (technical evaluation)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only after the successful bidder completes the 1-year warranty"
+        },
+        {
+          "id": "B",
+          "text": "Within 30 days of declaration of the result of the first stage (technical evaluation)"
+        },
+        {
+          "id": "C",
+          "text": "Only after financial bids are forfeited"
+        },
+        {
+          "id": "D",
+          "text": "Within 45 days of final contract completion"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 170(ii) expressly provides that in two-packet/two-stage bidding, bidders rejected at Stage 1 (technical evaluation) should receive their EMD back within 30 days of declaration of the Stage 1 result—they need not wait until final contract award.",
+      "wrongOptionsNote": "A, C, and D unfairly lock up working capital of technically disqualified bidders.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 170(ii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-170",
+        "two-stage",
+        "refund"
+      ],
+      "highYield": true,
+      "revisionTip": "Two-stage Stage-1 fail -> EMD back within 30 days of tech result."
+    },
+    {
+      "id": "gfrlim-85",
+      "number": 85,
+      "category": "management-finance",
+      "subtopic": "Rule 170 EMD Calculation Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A tender has an estimated value of Rs. 20 lakh, specifies 3% Bid Security (EMD), and prescribes a final bid validity period of 90 days. What EMD amount and minimum validity period are required under Rule 170?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rs. 60,000 valid for 135 days"
+        },
+        {
+          "id": "B",
+          "text": "Rs. 60,000 valid for 45 days"
+        },
+        {
+          "id": "C",
+          "text": "Rs. 40,000 valid for 90 days"
+        },
+        {
+          "id": "D",
+          "text": "Rs. 1,00,000 valid for 150 days"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "EMD amount = 3% of Rs. 20,00,000 = Rs. 60,000. Minimum validity = 90 days (final bid validity) + 45 days = 135 days under Rule 170(i).",
+      "wrongOptionsNote": "B forgets to add the 90-day bid validity (falling for the sheet shorthand); C uses 2% and 0 buffer; D uses 5% and the 60-day Performance Security buffer.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 170(i)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-170",
+        "calculation",
+        "scenario"
+      ],
+      "highYield": true,
+      "revisionTip": "EMD validity formula = Bid Validity + 45 days (90+45=135)."
+    },
+    {
+      "id": "gfrlim-86",
+      "number": 86,
+      "category": "management-finance",
+      "subtopic": "Rule 171 Performance Security Goods/Services",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 171(i) of GFR 2017 (as amended by DoE OM No. F.1/2/2023-PPD dated 01.01.2024), what is the Performance Security percentage for Goods, Consultancy Services, and Non-Consultancy Services?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2% to 5% of estimated value"
+        },
+        {
+          "id": "B",
+          "text": "3% to 5% of the value of the contract"
+        },
+        {
+          "id": "C",
+          "text": "5% to 10% of the value of the contract"
+        },
+        {
+          "id": "D",
+          "text": "10% to 15% of the value of the contract"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "OM No. F.1/2/2023-PPD dated 01.01.2024 narrowed Performance Security under Rule 171(i) for Goods, Consultancy, and Non-Consultancy Services specifically to 3% to 5% of the CONTRACT value (as specified in bid documents).",
+      "wrongOptionsNote": "A gives Bid Security (EMD) range and base; C gives the original 2017 range before revision; D is not a GFR limit.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 171(i); DoE OM F.1/2/2023-PPD (01.01.2024)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-171",
+        "performance-security"
+      ],
+      "highYield": true,
+      "revisionTip": "Goods/Services PS (01.01.2024 OM) = 3-5% of CONTRACT value."
+    },
+    {
+      "id": "gfrlim-87",
+      "number": 87,
+      "category": "management-finance",
+      "subtopic": "Rule 171 Works Discrepancy",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "The Apr 2026 sheet lists only \"3-5% of Contract\" for Performance Security. How does official GFR/DoE policy handle Performance Security for WORKS and Plants contracts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Works contracts require 0% Performance Security"
+        },
+        {
+          "id": "B",
+          "text": "Works contracts are capped at 2%"
+        },
+        {
+          "id": "C",
+          "text": "Works and Plants contracts may carry 3% to 10% (combined Performance Security plus Security Deposit/retention money)"
+        },
+        {
+          "id": "D",
+          "text": "Works contracts require 20% cash deposit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Important omission on the 1-page sheet! While OM F.1/2/2023-PPD (01.01.2024) set 3%-5% for Goods, Consultancy, and Non-Consultancy Services, Works and Plants contracts remain governed separately within the 3% to 10% combined band (Performance Security + retention/security deposit).",
+      "wrongOptionsNote": "A, B, and D invent ceilings inconsistent with DoE Works guidelines.",
+      "sourceCitation": "DoE OM F.1/2/2023-PPD (01.01.2024 & 03.04.2023), Rule 171(i)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-171",
+        "works",
+        "discrepancy"
+      ],
+      "highYield": true,
+      "revisionTip": "PS: Goods/Services = 3-5%; Works/Plants = 3-10% (combined)!"
+    },
+    {
+      "id": "gfrlim-88",
+      "number": 88,
+      "category": "management-finance",
+      "subtopic": "Rule 171 Policy Evolution",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which sequence accurately traces the evolution of the Performance Security band under Rule 171(i) of GFR 2017 for Goods and Services from 2017 to 2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5%-10% (2017) -> 3% (COVID relief) -> 3%-10% (Apr 2023) -> 3%-5% (Jan 2024)"
+        },
+        {
+          "id": "B",
+          "text": "2%-5% (2017) -> 10% (2020) -> 15% (2023) -> 3%-5% (2024)"
+        },
+        {
+          "id": "C",
+          "text": "3%-5% (2017) -> 5%-10% (2022) -> 2% (2024)"
+        },
+        {
+          "id": "D",
+          "text": "10% flat (2017) -> 5% flat (2021) -> abolished (2024)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Original GFR 2017 mandated 5%-10%. Post-pandemic relief reduced it to 3%. OM F.1/2/2023-PPD dated 03.04.2023 formally set 3%-10%, and the follow-up OM dated 01.01.2024 narrowed Goods, Consultancy, and Non-Consultancy Services to 3%-5%.",
+      "wrongOptionsNote": "B, C, and D reverse or fabricate the policy timeline.",
+      "sourceCitation": "GFR 2017 & DoE OMs F.1/2/2023-PPD (03.04.2023 & 01.01.2024)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-171",
+        "amendment-2024"
+      ],
+      "highYield": false,
+      "revisionTip": "PS timeline: 5-10% -> 3% -> 3-10% (2023) -> 3-5% Goods/Services (2024)."
+    },
+    {
+      "id": "gfrlim-89",
+      "number": 89,
+      "category": "management-finance",
+      "subtopic": "Rule 171 Validity Period",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "The sheet writes \"60 Days Validity\" for Performance Security. What is the exact statutory validity under Rule 171(ii) of GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 days from the date of opening of financial bid"
+        },
+        {
+          "id": "B",
+          "text": "60 days from the date of signing the contract only"
+        },
+        {
+          "id": "C",
+          "text": "60 days beyond the date of completion of all contractual obligations including warranty obligations"
+        },
+        {
+          "id": "D",
+          "text": "60 days after tender publication"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 171(ii) mandates that Performance Security remain valid for 60 days beyond the date of completion of ALL contractual obligations of the supplier, including warranty obligations (or defect liability period in works).",
+      "wrongOptionsNote": "A, B, and D expire long before delivery or warranty ends, defeating the security purpose.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 171(ii)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-171",
+        "60-days"
+      ],
+      "highYield": true,
+      "revisionTip": "PS validity = 60 days BEYOND all obligations + warranty!"
+    },
+    {
+      "id": "gfrlim-90",
+      "number": 90,
+      "category": "management-finance",
+      "subtopic": "Rules 170 & 171 Instruments & Release",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements about Bid Security (Rule 170) and Performance Security (Rule 171) under updated GFR 2017:\n1. Insurance Surety Bonds, Account Payee DD, FDR, Bank Guarantee (incl. e-BG), and acceptable online payments are recognized instruments.\n2. Bid Security of the successful bidder should be refunded on receipt of Performance Security.\n3. Post-dated personal cheques from the vendor proprietor are the preferred statutory form.\nWhich statement(s) is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 are fully accurate: amended Rules 170 and 171 accept Insurance Surety Bonds alongside DD, FDR, BG/e-BG, and online payment, and Rule 170(iii) mandates returning the successful bidder EMD upon receipt of Performance Security. Statement 3 is invalid.",
+      "wrongOptionsNote": "B, C, and D incorrectly endorse personal post-dated cheques, which are NOT recognized GFR security instruments.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 170 & 171; GFR Limits Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-170",
+        "rule-171",
+        "instruments"
+      ],
+      "highYield": true,
+      "revisionTip": "Valid forms include Surety Bonds & e-BG; refund EMD on PS receipt."
+    },
+    {
+      "id": "gfrlim-91",
+      "number": 91,
+      "category": "management-finance",
+      "subtopic": "GeM vs Non-GeM Matrix",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "Compare two identical Rs. 4.8 lakh procurement proposals: Item X is AVAILABLE on GeM; Item Y is NOT available on GeM. Which pair of procedures applies?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Item X: Direct purchase | Item Y: LPC"
+        },
+        {
+          "id": "B",
+          "text": "Item X: L1 among >=3 manufacturers (Rule 149(ii)) | Item Y: 3-member LPC (Rule 155)"
+        },
+        {
+          "id": "C",
+          "text": "Item X: Bid/RA | Item Y: LTE"
+        },
+        {
+          "id": "D",
+          "text": "Item X: L1 among >=3 manufacturers | Item Y: LTE (Rule 162)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "At Rs. 4.8 lakh, GeM uses Rule 149(ii) (>Rs. 50K to Rs. 10L -> L1 among >=3 different manufacturers), while Non-GeM uses Rule 155 (>Rs. 50K to Rs. 5L -> 3-member LPC). Both caps comfortably hold Rs. 4.8 lakh.",
+      "wrongOptionsNote": "A exceeds Rs. 50K direct ceiling; C jumps prematurely to >10L / >5L bands; D wrongly skips LPC for Rs. 4.8L non-GeM.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 149(ii) & 155",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "comparison",
+        "gem",
+        "non-gem"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 4.8L: GeM = L1/3; Non-GeM = LPC."
+    },
+    {
+      "id": "gfrlim-92",
+      "number": 92,
+      "category": "management-finance",
+      "subtopic": "GeM vs Non-GeM Matrix",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "At Rs. 8 lakh, Item P IS available on GeM while Item Q is NOT available on GeM. Why do their procurement modes diverge sharply?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Item P uses GeM Bid/RA; Item Q uses LPC"
+        },
+        {
+          "id": "B",
+          "text": "Item P uses Direct purchase; Item Q uses ATE"
+        },
+        {
+          "id": "C",
+          "text": "Item P still qualifies for L1 among >=3 manufacturers (Rule 149(ii), cap Rs. 10L), whereas Item Q crosses the Rs. 5L LPC cap and requires LTE to >3 suppliers (Rule 162)"
+        },
+        {
+          "id": "D",
+          "text": "Both must use Advertised Tender Enquiry"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The \"divergence zone\" between Rs. 5 lakh and Rs. 10 lakh is a prime exam favourite: GeM L1-of-3 stretches up to Rs. 10 lakh, while non-GeM LPC ends at Rs. 5 lakh—so Rs. 8 lakh stays L1-of-3 on GeM but requires Rule 162 LTE (>3 suppliers) off GeM!",
+      "wrongOptionsNote": "A wrongly shifts GeM RA down to 8L and LPC up to 8L; B and D misstate both sides.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 149(ii), 155 & 162",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "comparison",
+        "boundary",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 5L-10L gap: GeM = L1/3 (<=10L); Non-GeM = LTE (>5L)!"
+    },
+    {
+      "id": "gfrlim-93",
+      "number": 93,
+      "category": "management-finance",
+      "subtopic": "GeM vs Non-GeM Matrix",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "At Rs. 15 lakh, how does purchasing an available GeM item compare to purchasing an unavailable (non-GeM) item?",
+      "options": [
+        {
+          "id": "A",
+          "text": "GeM: Mandatory Bid/RA (Rule 149(iii)) | Non-GeM: Limited Tender Enquiry to >3 suppliers (Rule 162)"
+        },
+        {
+          "id": "B",
+          "text": "GeM: L1-of-3 | Non-GeM: LPC"
+        },
+        {
+          "id": "C",
+          "text": "GeM: Bid/RA | Non-GeM: Advertised Tender Enquiry (Rule 161)"
+        },
+        {
+          "id": "D",
+          "text": "GeM: Direct purchase | Non-GeM: LTE"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rs. 15 lakh exceeds Rs. 10 lakh on GeM (triggering mandatory online bidding/RA under Rule 149(iii)) while staying inside Rs. 5L-50L off GeM (allowing Limited Tender Enquiry to >3 registered suppliers under Rule 162).",
+      "wrongOptionsNote": "B uses rules capped at 10L/5L; C triggers ATE prematurely (starts at Rs. 50 lakh); D applies direct purchase wrongly.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 149(iii) & 162",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "comparison",
+        "gem",
+        "non-gem"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 15L: GeM = Bid/RA (>10L); Non-GeM = LTE (5L-50L)."
+    },
+    {
+      "id": "gfrlim-94",
+      "number": 94,
+      "category": "management-finance",
+      "subtopic": "Cross-Chapter Rs. 60 Lakh Boundary",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "Compare an EXACT Rs. 60 lakh estimate across three categories under updated GFR 2017: (i) Repair Works, (ii) GeM Goods, and (iii) Non-GeM Goods. Which option maps all three correctly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) Must go to CPWD | (ii) L1-of-3 | (iii) LTE"
+        },
+        {
+          "id": "B",
+          "text": "(i) Direct execution allowed (Open Tender) | (ii) Mandatory Bid/RA | (iii) Advertised Tender Enquiry (ATE)"
+        },
+        {
+          "id": "C",
+          "text": "(i) Direct execution (Limited Tender) | (ii) Direct | (iii) LPC"
+        },
+        {
+          "id": "D",
+          "text": "(i) Mandatory Review Committee | (ii) Bid/RA | (iii) LTE"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Exact Rs. 60 lakh: (i) Repair Works sits at the upper bound of Rule 133(1) direct execution using Rule 139 Open Tender; (ii) GeM Goods exceeds Rs. 10 lakh -> Rule 149(iii) Bid/RA; (iii) Non-GeM Goods exceeds Rs. 50 lakh -> Rule 161 ATE.",
+      "wrongOptionsNote": "A pushes repair to CPWD prematurely and under-tenders goods; C uses entry-level ceilings; D confuses Rs. 60 lakh with Rs. 100 crore and caps LTE wrongly.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 133(1), 139, 149(iii) & 161",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "comparison",
+        "60-lakh",
+        "boundary"
+      ],
+      "highYield": true,
+      "revisionTip": "Rs. 60L: Repair=Direct/Open | GeM=Bid/RA | Non-GeM=ATE."
+    },
+    {
+      "id": "gfrlim-95",
+      "number": 95,
+      "category": "management-finance",
+      "subtopic": "Pre- vs Post-July 2024 Summary",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Which of the following pairs comparing PRE-July 2024 vs POST-July 2024 GFR 2017 limits (OM F.1/3/2024-PPD) are ALL accurate?\n1. Rule 133(1) Repair Works direct: Rs. 30L -> Rs. 60L\n2. Rule 149(i) / Rule 154 direct purchase: Rs. 25K -> Rs. 50K\n3. Rule 155 LPC: Rs. 2.5L -> Rs. 5L\n4. Rules 161/162 ATE/LTE cutoff: Rs. 25L -> Rs. 50L",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2, 3 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3 and 4"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All four pairs reflect the exact \"doubling package\" enacted by DoE OM No. F.1/3/2024-PPD dated 10 July 2024—every single monetary limit doubled cleanly: Works 30L->60L (and Rule 139: 5L->10L), Direct 25K->50K, GeM L1/3 5L->10L, LPC 2.5L->5L, and ATE/LTE 25L->50L.",
+      "wrongOptionsNote": "A, B, and C omit one or more genuine July 2024 doubling revisions.",
+      "sourceCitation": "DoE OM No. F.1/3/2024-PPD dated 10.07.2024 (doe.gov.in)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "amendment-2024",
+        "summary"
+      ],
+      "highYield": true,
+      "revisionTip": "Golden Rule of 10 Jul 2024 OM: ALL key limits DOUBLED (x2)!"
+    },
+    {
+      "id": "gfrlim-96",
+      "number": 96,
+      "category": "management-finance",
+      "subtopic": "EMD vs Performance Security Calculation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Goods tender had an estimated value of Rs. 45 lakh, and the winning supplier later signed the contract at Rs. 40 lakh. What are the valid statutory ranges for (a) Bid Security (EMD) and (b) Performance Security?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(a) Rs. 90,000 to Rs. 2,25,000 (2-5% of Rs. 45L) | (b) Rs. 1,20,000 to Rs. 2,00,000 (3-5% of Rs. 40L)"
+        },
+        {
+          "id": "B",
+          "text": "(a) Rs. 80,000 to Rs. 2,00,000 (2-5% of Rs. 40L) | (b) Rs. 1,35,000 to Rs. 2,25,000 (3-5% of Rs. 45L)"
+        },
+        {
+          "id": "C",
+          "text": "(a) Rs. 1,35,000 to Rs. 2,25,000 | (b) Rs. 80,000 to Rs. 2,00,000"
+        },
+        {
+          "id": "D",
+          "text": "(a) Rs. 90,000 to Rs. 4,50,000 | (b) Rs. 1,20,000 to Rs. 4,00,000"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "EMD (Rule 170) is computed on ESTIMATED value (Rs. 45L): 2% = Rs. 90,000 to 5% = Rs. 2,25,000. Performance Security (Rule 171 for Goods) is computed on CONTRACT value (Rs. 40L): 3% = Rs. 1,20,000 to 5% = Rs. 2,00,000.",
+      "wrongOptionsNote": "B swaps the two base amounts; C swaps the two percentage ranges; D uses 10% for Goods (wrong since 01.01.2024 OM).",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 170 & 171; OM 01.01.2024",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-170",
+        "rule-171",
+        "calculation"
+      ],
+      "highYield": true,
+      "revisionTip": "EMD = 2-5% of ESTIMATE; Goods PS = 3-5% of CONTRACT."
+    },
+    {
+      "id": "gfrlim-97",
+      "number": 97,
+      "category": "management-finance",
+      "subtopic": "Works Performance Security Calculation",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Rs. 50 lakh school-renovation WORKS contract includes a 12-month defect liability (warranty) period after completion. What Performance Security band and minimum validity beyond completion apply?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3% to 5% (Rs. 1.5L-2.5L), valid for 45 days after completion"
+        },
+        {
+          "id": "B",
+          "text": "3% to 10% (Rs. 1.5L-5.0L combined), valid for 60 days beyond the 12-month defect liability period"
+        },
+        {
+          "id": "C",
+          "text": "2% to 5% (Rs. 1.0L-2.5L), valid for 30 days after award"
+        },
+        {
+          "id": "D",
+          "text": "Fixed 10% (Rs. 5.0L), valid for 1 year from tender opening"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "For Works contracts, combined Performance Security + Security Deposit/retention sits in the 3%-10% range (Rs. 1.5 lakh to Rs. 5 lakh on Rs. 50 lakh), and validity must extend 60 days beyond completion of all contractual obligations including the 12-month defect liability period (~14 months post-work).",
+      "wrongOptionsNote": "A uses Goods/Services 3-5% and EMD 45-day buffer; C describes EMD; D ignores the 60-day post-warranty buffer.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rule 171; DoE OM F.1/2/2023-PPD",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-171",
+        "works",
+        "calculation"
+      ],
+      "highYield": true,
+      "revisionTip": "Works PS: 3-10% + valid 60 days past defect liability/warranty."
+    },
+    {
+      "id": "gfrlim-98",
+      "number": 98,
+      "category": "management-finance",
+      "subtopic": "Sheet Shorthand vs Official GFR Match",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match Column I (Apr 2026 Cheat-Sheet Shorthand) with Column II (Exact Official GFR / DoE Clarification):\n1. \"Automobile - No limit\" -> (a) 3-5% for Goods/Services; 3-10% combined for Works/Plants\n2. \"Reverse Auction (50% of L1)\" -> (b) Valid 45 days BEYOND final bid validity period\n3. \"45 Days Validity till Opening of Tender\" -> (c) OM 09.08.2021 sets Rs. 30 lakh cap on GeM dispensation\n4. \"Perf. Security: 3-5% of Contract\" -> (d) Lowest 50% of technically qualified bidders enter RA",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(c), 2-(d), 3-(a), 4-(b)"
+        },
+        {
+          "id": "B",
+          "text": "1-(d), 2-(c), 3-(b), 4-(a)"
+        },
+        {
+          "id": "C",
+          "text": "1-(c), 2-(a), 3-(d), 4-(b)"
+        },
+        {
+          "id": "D",
+          "text": "1-(c), 2-(d), 3-(b), 4-(a)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Every item captures a real discrepancy/nuance spotted by fact-checking the 1-page Apr 2026 sheet against doe.gov.in: Automobile (1-c), RA 50% elimination rule (2-d), EMD 45-day buffer beyond bid validity (3-b), and Works 3-10% Performance Security (4-a).",
+      "wrongOptionsNote": "A swaps EMD and PS; B swaps Automobile and RA; C mismatches 2, 3, and 4.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026) & DoE OMs vs Apr 2026 Sheet",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "discrepancy",
+        "match"
+      ],
+      "highYield": true,
+      "revisionTip": "Keep all 4 sheet nuances sharp for tricky UPSC options!"
+    },
+    {
+      "id": "gfrlim-99",
+      "number": 99,
+      "category": "management-finance",
+      "subtopic": "EMD vs Performance Security Comparison",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements comparing Bid Security (Rule 170) and Performance Security (Rule 171):\n1. Bid Security ensures bid seriousness before award; Performance Security ensures due execution after award.\n2. Bid Security buffer is 45 days beyond bid validity; Performance Security buffer is 60 days beyond all contractual/warranty obligations.\n3. Both are calculated strictly on the same base—the estimated tender value.\nWhich statement(s) is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 are exact. Statement 3 is FALSE: Bid Security is calculated on ESTIMATED value (Rule 170), whereas Performance Security is calculated on actual CONTRACT value (Rule 171).",
+      "wrongOptionsNote": "B, C, and D incorrectly treat Statement 3 as true.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 170 & 171",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "rule-170",
+        "rule-171",
+        "comparison"
+      ],
+      "highYield": true,
+      "revisionTip": "EMD: 2-5% Estimate + 45d | PS: 3-5%(G/S) Contract + 60d."
+    },
+    {
+      "id": "gfrlim-100",
+      "number": 100,
+      "category": "management-finance",
+      "subtopic": "Capstone Principal Audit Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "During an annual audit of a Central School, four FY 2026-27 procurements are reviewed:\nI. Rs. 45,000 non-GeM craft item bought without quotation with Principal personal satisfaction certificate\nII. Rs. 8 lakh smart projectors bought on GeM from L1 among 4 different manufacturers\nIII. Rs. 55 lakh hostel repair executed directly by the Department after Open Tender\nIV. Rs. 12 lakh non-GeM science machine bought via Limited Tender Enquiry sent to EXACTLY 3 registered suppliers by registered post\nWhich single procurement violates GFR 2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "I only"
+        },
+        {
+          "id": "B",
+          "text": "II only"
+        },
+        {
+          "id": "C",
+          "text": "III only"
+        },
+        {
+          "id": "D",
+          "text": "IV only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Procurement I complies with Rule 154 (<=Rs. 50K + certificate). Procurement II complies with Rule 149(ii) (>Rs. 50K-10L, >=3 OEMs). Procurement III complies with Rules 133(1) & 139 (repair <=Rs. 60L + Open Tender). Procurement IV VIOLATES Rule 162(i), which mandates inviting MORE THAN THREE suppliers (minimum 4), NOT exactly 3!",
+      "wrongOptionsNote": "A, B, and C wrongly flag compliant post-July 2024 actions.",
+      "sourceCitation": "GFR 2017 (upd. 31.01.2026), Rules 133(1), 139, 149(ii), 154 & 162(i)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "gfr-2017",
+        "capstone",
+        "audit",
+        "rule-162",
+        "trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Audit eye: I (50K OK), II (10L OK), III (60L OK), IV (need >=4, not 3!)."
+    }
+  ]
+}

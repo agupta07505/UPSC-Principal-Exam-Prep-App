@@ -20,6 +20,19 @@ npm install
 npm run dev
 ```
 
+## MongoDB Setup (Optional Cloud / Local Sync)
+The app works offline-first with IndexedDB (`dexie`). To save and sync all notebooks, folders, saved questions, mistakes, attempts, and progress in MongoDB:
+1. Copy `.env.example` to `.env` and add your `MONGODB_URI` (MongoDB Atlas or local `mongodb://127.0.0.1:27017/prepnotes`).
+2. Run both frontend and backend together:
+```bash
+npm run dev:full
+```
+Or build and serve everything from the Express server:
+```bash
+npm start
+```
+On first connection, your local notebooks automatically sync into MongoDB. Check status or click **Sync Now** under **Settings & API** in the sidebar. Raw Gemini API keys remain local to each device and are never stored in MongoDB.
+
 ## Build & Lint
 ```bash
 npm run lint

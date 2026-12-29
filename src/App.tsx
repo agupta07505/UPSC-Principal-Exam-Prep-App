@@ -20,6 +20,12 @@ import {
   recordMistakesFromAnswers,
   recordSingleMistakeOrCorrect,
 } from './db/database';
+import {
+  mongoSync,
+  pushAllLocalToMongo,
+  syncStartupWithMongo,
+  type MongoHealth,
+} from './db/mongoSync';
 import { getDaysUntilExam } from './data/syllabus';
 import {
   computeAttemptResult,
@@ -65,6 +71,10 @@ export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const [settings, setSettings] = useState<AppSettings>(DEFAULT_SETTINGS);
+  const [mongoHealth, setMongoHealth] = useState<MongoHealth>({
+    reachable: false,
+    connected: false,
+  });
   const [folders, setFolders] = useState<Folder[]>([]);
   const [notebooks, setNotebooks] = useState<Notebook[]>([]);
   const [savedRecords, setSavedRecords] = useState<SavedQuestionRecord[]>([]);
@@ -127,6 +137,8 @@ export default function App() {
   useEffect(() => {
     void (async () => {
       await initializeDatabase();
+      const health = await syncStartupWithMongo();
+      setMongoHealth(health);
       await refreshAll();
       setReady(true);
     })();
@@ -148,6 +160,7 @@ export default function App() {
   // Settings save
   const handleSaveSettings = async (updated: AppSettings) => {
     await db.settings.put(updated);
+    mongoSync.putSettings(updated);
     setSettings(updated);
     showToast('Settings saved.');
   };
@@ -155,12 +168,15 @@ export default function App() {
   // Folder CRUD
   const handleCreateFolder = async (folder: Folder) => {
     await db.folders.put(folder);
+    mongoSync.putFolder(folder);
     await refreshAll();
     showToast(`Folder "${folder.name}" created.`);
   };
 
   const handleToggleStarFolder = async (folder: Folder) => {
-    await db.folders.put({ ...folder, starred: !folder.starred });
+    const updated = { ...folder, starred: !folder.starred };
+    await db.folders.put(updated);
+    mongoSync.putFolder(updated);
     await refreshAll();
   };
 
@@ -174,9 +190,12 @@ export default function App() {
     }
     const inside = notebooks.filter((n) => n.folderId === folder.id);
     for (const nb of inside) {
-      await db.notebooks.put({ ...nb, folderId: null });
+      const moved = { ...nb, folderId: null };
+      await db.notebooks.put(moved);
+      mongoSync.putNotebook(moved);
     }
     await db.folders.delete(folder.id);
+    mongoSync.deleteFolder(folder.id);
     if (currentFolderId === folder.id) setCurrentFolderId(null);
     await refreshAll();
     showToast(`Deleted folder "${folder.name}".`);
@@ -185,17 +204,22 @@ export default function App() {
   // Notebook CRUD
   const handleCreateNotebook = async (notebook: Notebook) => {
     await db.notebooks.put(notebook);
+    mongoSync.putNotebook(notebook);
     await refreshAll();
     showToast(`Notebook "${notebook.title}" saved (${notebook.questions.length} Qs).`);
   };
 
   const handleToggleStarNotebook = async (nb: Notebook) => {
-    await db.notebooks.put({ ...nb, starred: !nb.starred });
+    const updated = { ...nb, starred: !nb.starred };
+    await db.notebooks.put(updated);
+    mongoSync.putNotebook(updated);
     await refreshAll();
   };
 
   const handleMoveNotebook = async (nb: Notebook, folderId: string | null) => {
-    await db.notebooks.put({ ...nb, folderId, updatedAt: Date.now() });
+    const updated = { ...nb, folderId, updatedAt: Date.now() };
+    await db.notebooks.put(updated);
+    mongoSync.putNotebook(updated);
     await refreshAll();
     showToast(`Moved "${nb.title}".`);
   };
@@ -230,6 +254,7 @@ export default function App() {
     await db.notebooks.delete(nb.id);
     await db.savedQuestions.where('notebookId').equals(nb.id).delete();
     await db.mistakes.where('notebookId').equals(nb.id).delete();
+    mongoSync.deleteNotebook(nb.id);
     await refreshAll();
     showToast(`Deleted "${nb.title}".`);
   };
@@ -275,6 +300,7 @@ export default function App() {
     };
 
     await db.notebooks.put(nb);
+    mongoSync.putNotebook(nb);
     await refreshAll();
     setNav('documents');
     showToast(`Imported "${nb.title}" with ${nb.questions.length} verified MCQs!`);
@@ -295,15 +321,18 @@ export default function App() {
     const existing = await db.savedQuestions.get(key);
     if (existing) {
       await db.savedQuestions.delete(key);
+      mongoSync.deleteSaved(key);
       showToast('Removed from Saved.');
     } else {
-      await db.savedQuestions.put({
+      const rec: SavedQuestionRecord = {
         key,
         notebookId,
         questionId,
         savedAt: Date.now(),
         note: '',
-      });
+      };
+      await db.savedQuestions.put(rec);
+      mongoSync.putSaved(rec);
       showToast('Saved for revision.');
     }
     await refreshAll();
@@ -324,6 +353,7 @@ export default function App() {
       note,
     };
     await db.savedQuestions.put(updated);
+    mongoSync.putSaved(updated);
     setSavedRecords((prev) => {
       const others = prev.filter((r) => r.key !== key);
       return [...others, updated];
@@ -332,12 +362,15 @@ export default function App() {
 
   // Mistakes management
   const handleToggleMastered = async (mistake: MistakeRecord) => {
-    await db.mistakes.put({ ...mistake, mastered: !mistake.mastered });
+    const updated = { ...mistake, mastered: !mistake.mastered };
+    await db.mistakes.put(updated);
+    mongoSync.putMistake(updated);
     await refreshAll();
   };
 
   const handleRemoveMistake = async (mistake: MistakeRecord) => {
     await db.mistakes.delete(mistake.key);
+    mongoSync.deleteMistake(mistake.key);
     await refreshAll();
     showToast('Removed from Mistakes report.');
   };
@@ -401,6 +434,8 @@ export default function App() {
 
     await db.inProgress.clear();
     await db.inProgress.put(session);
+    mongoSync.clearInProgress();
+    mongoSync.putInProgress(session);
     setInProgress(session);
     setSetupState(null);
     setActiveResult(null);
@@ -438,6 +473,8 @@ export default function App() {
 
     await db.inProgress.clear();
     await db.inProgress.put(session);
+    mongoSync.clearInProgress();
+    mongoSync.putInProgress(session);
     setInProgress(session);
     setActiveResult(null);
     setActiveSession(session);
@@ -447,6 +484,7 @@ export default function App() {
     setActiveSession(updated);
     setInProgress(updated);
     await db.inProgress.put(updated);
+    mongoSync.putInProgress(updated);
   };
 
   const handlePracticeCheck = async (
@@ -476,6 +514,7 @@ export default function App() {
     });
 
     await db.attempts.put(attempt);
+    mongoSync.putAttempt(attempt);
     await recordMistakesFromAnswers(
       session.questionRefs,
       session.answers,
@@ -483,6 +522,7 @@ export default function App() {
       session.mode === 'practice'
     );
     await db.inProgress.clear();
+    mongoSync.clearInProgress();
     setActiveSession(null);
     setInProgress(null);
     setActiveResult(attempt);
@@ -490,14 +530,17 @@ export default function App() {
   };
 
   const handleExitKeepProgress = async (session: InProgressSession) => {
-    await db.inProgress.put({ ...session, updatedAt: Date.now() });
-    setInProgress(session);
+    const saved = { ...session, updatedAt: Date.now() };
+    await db.inProgress.put(saved);
+    mongoSync.putInProgress(saved);
+    setInProgress(saved);
     setActiveSession(null);
     showToast('Progress saved. You can resume anytime.');
   };
 
   const handleDiscardSession = async (session: InProgressSession) => {
     await db.inProgress.delete(session.id);
+    mongoSync.deleteInProgress(session.id);
     setInProgress(null);
     showToast('Paused session discarded.');
   };
@@ -551,6 +594,7 @@ export default function App() {
     try {
       const text = await file.text();
       const summary = await importFullBackup(text);
+      void pushAllLocalToMongo();
       await refreshAll();
       showToast(
         `Restored ${summary.notebooks} papers, ${summary.folders} folders & ${summary.attempts} attempts.`
@@ -698,6 +742,7 @@ export default function App() {
           onDeleteAttempt={async (att) => {
             if (!window.confirm(`Delete attempt for "${att.notebookTitle}"?`)) return;
             await db.attempts.delete(att.id);
+            mongoSync.deleteAttempt(att.id);
             await refreshAll();
             showToast('Attempt deleted.');
           }}
@@ -731,6 +776,15 @@ export default function App() {
       {settingsOpen && (
         <SettingsModal
           settings={settings}
+          mongoHealth={mongoHealth}
+          onSyncMongo={async () => {
+            const result = await pushAllLocalToMongo();
+            const health = await syncStartupWithMongo();
+            setMongoHealth(health);
+            await refreshAll();
+            showToast(result.message);
+            return result;
+          }}
           onSave={(updated) => void handleSaveSettings(updated)}
           onExportBackup={handleExportBackup}
           onImportBackup={handleImportBackup}
@@ -765,17 +819,21 @@ export default function App() {
           onClose={() => setRenameTarget(null)}
           onSave={async (newName) => {
             if (renameTarget.type === 'folder') {
-              await db.folders.put({
+              const updated = {
                 ...renameTarget.item,
                 name: newName,
                 updatedAt: Date.now(),
-              });
+              };
+              await db.folders.put(updated);
+              mongoSync.putFolder(updated);
             } else {
-              await db.notebooks.put({
+              const updated = {
                 ...renameTarget.item,
                 title: newName,
                 updatedAt: Date.now(),
-              });
+              };
+              await db.notebooks.put(updated);
+              mongoSync.putNotebook(updated);
             }
             await refreshAll();
             showToast('Renamed successfully.');

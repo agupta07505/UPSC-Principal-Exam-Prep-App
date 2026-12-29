@@ -1,0 +1,3982 @@
+{
+  "title": "Ch 5: TA & LTC Rules",
+  "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+  "sourceMaterialName": "UNIT 5 CHAPT  5 TA AND LTC RULES.pdf",
+  "coverStyle": "academic-cream",
+  "examConfig": {
+    "durationMinutes": 100,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "taltc-1",
+      "number": 1,
+      "category": "management-finance",
+      "subtopic": "Framework & Governing Orders",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which pair correctly matches the two Central Government rulebooks for Travelling Allowance (TA) and Leave Travel Concession (LTC) with their administering Ministries/Departments?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TA: Department of Expenditure (OM dated 13.07.2017); LTC: Department of Personnel & Training (CCS (LTC) Rules, 1988)"
+        },
+        {
+          "id": "B",
+          "text": "TA: DoPT (CCS (TA) Rules, 1988); LTC: Ministry of Tourism (LTC Guidelines, 2017)"
+        },
+        {
+          "id": "C",
+          "text": "TA: Ministry of Home Affairs (SR 114–147); LTC: Department of Financial Services (FR 9(5))"
+        },
+        {
+          "id": "D",
+          "text": "TA: Comptroller & Auditor General; LTC: Ministry of Finance (Department of Economic Affairs)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "TA for official journeys (tour, training, transfer, retirement) is administered by the Department of Expenditure (Ministry of Finance) under OM No. 19030/1/2017-E.IV dated 13.07.2017 (effective 01.07.2017) read with Supplementary Rules. LTC for family holiday travel is governed by the CCS (LTC) Rules, 1988 administered by DoPT (Estt. A-IV / PP.A-IV).",
+      "wrongOptionsNote": "B reverses the ministries and fabricates 'CCS (TA) Rules, 1988' and Ministry of Tourism jurisdiction. C misattributes TA to MHA and LTC to DFS/FR 9(5). D incorrectly assigns rulemaking to CAG and DEA.",
+      "sourceCitation": "DoE OM No. 19030/1/2017-E.IV dated 13.07.2017; CCS (LTC) Rules, 1988 (Ch. 5, p. 1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "framework",
+        "DoE",
+        "DoPT",
+        "OM-13-07-2017"
+      ],
+      "highYield": true,
+      "revisionTip": "Two rulebooks, two ministries: TA = DoE (13.07.2017); LTC = DoPT (1988)."
+    },
+    {
+      "id": "taltc-2",
+      "number": 2,
+      "category": "management-finance",
+      "subtopic": "Framework & Principles",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Fundamental Rule 9(5), Travelling Allowance (TA) is classified as a 'compensatory allowance'. How does it conceptually differ from Leave Travel Concession (LTC)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TA is part of substantive pay counted for pension, whereas LTC is a compensatory allowance"
+        },
+        {
+          "id": "B",
+          "text": "TA meets personal expenditure incurred in the performance of official duty, whereas LTC is a concession for family travel and is neither pay nor a duty allowance"
+        },
+        {
+          "id": "C",
+          "text": "Both TA and LTC are treated as dearness-linked pay under Rule 3(8) of CCS (RP) Rules, 2016"
+        },
+        {
+          "id": "D",
+          "text": "LTC is a statutory compensatory allowance under FR 9(5), whereas TA is an ex-gratia welfare grant"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "FR 9(5) defines compensatory allowance as an allowance granted to meet personal expenditure necessitated by the special circumstances in which duty is performed, and expressly includes Travelling Allowance. By contrast, LTC is a concession granted for leave travel by self and family; it is neither pay nor an allowance for duty.",
+      "wrongOptionsNote": "A is incorrect because compensatory allowances are never counted as pay for pension. C confuses allowances with basic pay under CCS (RP) Rules, 2016. D reverses the nature of both benefits.",
+      "sourceCitation": "FR 9(5); CCS (LTC) Rules, 1988 (Ch. 5, Section 1, p. 1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "FR-9-5",
+        "compensatory-allowance",
+        "TA-vs-LTC"
+      ],
+      "highYield": true,
+      "revisionTip": "Allowance ≠ pay: TA = FR 9(5) duty reimbursement; LTC = holiday concession."
+    },
+    {
+      "id": "taltc-3",
+      "number": 3,
+      "category": "management-finance",
+      "subtopic": "Pay Level Basis",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the basis of TA entitlements under the 7th CPC:\n1. Entitlements are determined by Pay Level in the Pay Matrix under CCS (RP) Rules, 2016, rather than erstwhile Grade Pay.\n2. 'Pay in the Level' refers to basic pay drawn in the cell of the Pay Matrix under Rule 3(8) of CCS (RP) Rules, 2016.\n3. Non-Practising Allowance (NPA) and Military Service Pay (MSP) are included in 'basic pay' when computing Composite Transfer Grant (CTG).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Statements 1 and 2 are correct: under DoE OM 13.07.2017, all TA entitlements are keyed to the 7th CPC Pay Level (CCS (RP) Rules, 2016), and 'Pay in the Level' means basic pay in the Pay Matrix per Rule 3(8). Statement 3 is incorrect because NPA and MSP are expressly excluded from basic pay for calculating CTG on transfer or retirement.",
+      "wrongOptionsNote": "A, B, and D erroneously include Statement 3; DoE OM 13.07.2017 specifically excludes NPA and MSP from CTG computation.",
+      "sourceCitation": "DoE OM 13.07.2017; CCS (RP) Rules, 2016 Rule 3(8) (Ch. 5, Section 1, p. 1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "pay-level",
+        "Rule-3-8",
+        "NPA",
+        "MSP",
+        "CTG"
+      ],
+      "highYield": true,
+      "revisionTip": "Pay Level replaced Grade Pay; NPA & MSP are ALWAYS excluded from CTG."
+    },
+    {
+      "id": "taltc-4",
+      "number": 4,
+      "category": "management-finance",
+      "subtopic": "GFR & Sanctioning Authority",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In a Kendriya/Navodaya Vidyalaya, while the Controlling Officer/Head of Office sanctions official tour TA, the Principal acting as DDO passes the bills. Which General Financial Rules (GFR 2017) govern standards of financial propriety and sanctioning powers respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 14 and Rules 15–18"
+        },
+        {
+          "id": "B",
+          "text": "Rule 149 and Rules 150–155"
+        },
+        {
+          "id": "C",
+          "text": "Rule 290 and Rules 291–295"
+        },
+        {
+          "id": "D",
+          "text": "Rule 21 and Rules 22–32"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "GFR 2017 Rule 21 lays down the Standards of Financial Propriety (every officer incurring or authorizing expenditure must exercise the same vigilance as a person of ordinary prudence). Rules 22–32 govern the delegation, communication, and lapse of financial sanctions. Note that Rule 290 specifically deals with the 60-day time limit for TA claims.",
+      "wrongOptionsNote": "A confuses GFR with CCS (LTC) Rules 14–15. B relates to GeM public procurement (Rule 149). C cites Rule 290 (time limit for TA claims), not general standards of financial propriety or sanctioning rules.",
+      "sourceCitation": "GFR 2017 Rules 21 & 22–32 (Ch. 5, Section 1, p. 1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "GFR-21",
+        "GFR-22-32",
+        "DDO",
+        "sanction"
+      ],
+      "highYield": false,
+      "revisionTip": "GFR 21 = Financial propriety; GFR 22–32 = Sanctions; GFR 290 = 60-day TA claim limit."
+    },
+    {
+      "id": "taltc-5",
+      "number": 5,
+      "category": "management-finance",
+      "subtopic": "Supplementary Rules",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (Supplementary Rule) with List-II (Subject Matter):\nList-I\n1. SR 25\n2. SR 114\n3. SR 116\n4. SR 147\nList-II\n(i) Conveyance transport entitlement on transfer\n(ii) Fixed / permanent conveyance allowance\n(iii) General conditions of admissibility of TA on retirement\n(iv) General conditions of admissibility of TA on transfer",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(ii), 2-(iv), 3-(i), 4-(iii)"
+        },
+        {
+          "id": "B",
+          "text": "1-(iv), 2-(ii), 3-(iii), 4-(i)"
+        },
+        {
+          "id": "C",
+          "text": "1-(ii), 2-(i), 3-(iv), 4-(iii)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iii), 2-(iv), 3-(i), 4-(ii)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under the Fundamental & Supplementary Rules (FR/SR): SR 25 governs Fixed Conveyance Allowance for frequent official local journeys; SR 114 lays down general conditions of admissibility for TA on transfer; SR 116 governs transport of conveyance on transfer; and SR 147 governs TA on retirement.",
+      "wrongOptionsNote": "B scrambles SR 25 and SR 114 as well as SR 116 and SR 147. C swaps SR 114 and SR 116. D swaps SR 25 and SR 147.",
+      "sourceCitation": "SR 25, SR 114, SR 116, SR 147; DoE OM 13.07.2017 (Ch. 5, pp. 1, 3–4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "SR-25",
+        "SR-114",
+        "SR-116",
+        "SR-147"
+      ],
+      "highYield": true,
+      "revisionTip": "25 = Conveyance allowance; 114 = Transfer TA; 116 = Vehicle on transfer; 147 = Retirement TA."
+    },
+    {
+      "id": "taltc-6",
+      "number": 6,
+      "category": "management-finance",
+      "subtopic": "DA-Linked Revision",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under DoE OM dated 13.07.2017, TA ceilings for hotel, local taxi, food lump sum, road mileage, and personal effects rise by 25% whenever Dearness Allowance (DA) increases by 50%. Given that Central Government DA reached 50% on 01.01.2024 and stands at 63% w.e.f. 01.07.2026, when will the next automatic 25% upward step take place?",
+      "options": [
+        {
+          "id": "A",
+          "text": "When DA reaches 75%"
+        },
+        {
+          "id": "B",
+          "text": "When DA reaches 100%"
+        },
+        {
+          "id": "C",
+          "text": "Automatically every 1 January irrespective of DA"
+        },
+        {
+          "id": "D",
+          "text": "It already triggered a second 25% rise when DA crossed 60% in January 2026"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The enhancement operates in steps of 50% DA: the first 25% rise took effect from 01.01.2024 when DA touched 50% (notified vide DoE OM dated 12.03.2024). With DA at 63% w.e.f. 01.07.2026 (verified against Union Cabinet approval; Jan 2026 was 60%), the next 25% step triggers only when DA reaches 100% (assuming 7th CPC rules continue).",
+      "wrongOptionsNote": "A assumes a 25% DA interval instead of 50%. C falsely claims annual calendar indexing. D wrongly states a trigger occurred at 60% DA.",
+      "sourceCitation": "DoE OM 13.07.2017; DoE OM 12.03.2024; 2026 DA Order (Ch. 5, pp. 1, 9)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DA-50-percent",
+        "DA-63-percent",
+        "25-percent-hike",
+        "2026-update"
+      ],
+      "highYield": true,
+      "revisionTip": "25% hike per 50% DA: triggered at 50% (01.01.2024); DA is 63% (01.07.2026); next step = 100% DA."
+    },
+    {
+      "id": "taltc-7",
+      "number": 7,
+      "category": "management-finance",
+      "subtopic": "Suspension & Joining Time",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which statement correctly describes the TA/pay position of (i) a Government servant under suspension and (ii) a transferred employee during the relief-to-joining interval?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A suspended employee may claim full tour TA if summoned as a witness in a private suit; pay continues unchanged under FR 17(1)"
+        },
+        {
+          "id": "B",
+          "text": "A suspended employee gets 50% of tour TA; joining time is governed by CCS (Leave) Rules, 1972"
+        },
+        {
+          "id": "C",
+          "text": "A suspended employee cannot perform official tours for TA (subsistence allowance only); joining time and journey on transfer fall under CCS (Joining Time) Rules, 1979, with duty pay ceasing on relief under FR 17(1)"
+        },
+        {
+          "id": "D",
+          "text": "Suspension cancels transfer TA eligibility permanently, including after reinstatement with full exoneration"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "During suspension, an employee is not on active duty and receives subsistence allowance only—no tour TA is admissible (contrast this with LTC, where the suspended employee's family may still travel). On transfer, duty pay at the old post stops upon relief (FR 17(1)) and the journey/joining interval is regulated under the CCS (Joining Time) Rules, 1979.",
+      "wrongOptionsNote": "A and B wrongly permit tour TA for suspended employees and misstate FR 17(1) / Joining Time rules. D falsely asserts permanent forfeiture even after exoneration.",
+      "sourceCitation": "FR 17(1); CCS (Joining Time) Rules, 1979 (Ch. 5, Section 1, p. 1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "suspension",
+        "joining-time",
+        "FR-17-1"
+      ],
+      "highYield": false,
+      "revisionTip": "Suspension: NO tour TA (subsistence only) and NO self-LTC (family CAN take LTC)."
+    },
+    {
+      "id": "taltc-8",
+      "number": 8,
+      "category": "management-finance",
+      "subtopic": "TA Claim Submission Limit",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under GFR 2017 Rule 290 and DoE OM dated 13.03.2018, what is the revised time limit for submitting a Travelling Allowance (TA) claim on official tour, transfer, training, or retirement—and from when is it counted for personal effects?",
+      "options": [
+        {
+          "id": "A",
+          "text": "30 days from completion of journey; 30 days from date of transfer order for personal effects"
+        },
+        {
+          "id": "B",
+          "text": "90 days from completion of journey; 1 year from retirement for personal effects"
+        },
+        {
+          "id": "C",
+          "text": "6 months from completion of journey; 6 months from dispatch of goods"
+        },
+        {
+          "id": "D",
+          "text": "60 days succeeding completion of the journey; 60 days from actual delivery of goods at the new station"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Verified current rule: DoE OM dated 13.03.2018 (following GFR 2017 Rule 290) reduced the TA claim submission limit from 1 year to 60 days succeeding the date of completion of the journey, failing which the right is forfeited. Where family members travel separately, 60 days run individually; for personal effects/conveyance, 60 days run from actual delivery at the new station. Contrast this with CCS (LTC) Rules 14–15 (1 month with advance / 3 months without advance).",
+      "wrongOptionsNote": "A understates the limit as 30 days and uses the transfer order date. B cites 90 days (which is the no-advance LTC limit of 3 months, not TA). C cites 6 months (which is the FA-relaxed LTC limit without advance).",
+      "sourceCitation": "DoE OM dated 13.03.2018; GFR 2017 Rule 290 (Verified update)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "GFR-290",
+        "60-days",
+        "claim-limit",
+        "forfeiture"
+      ],
+      "highYield": true,
+      "revisionTip": "TA claims = 60 days (GFR 290). LTC claims = 1 month (advance) / 3 months (no advance)."
+    },
+    {
+      "id": "taltc-9",
+      "number": 9,
+      "category": "management-finance",
+      "subtopic": "7th CPC TA Effective Date",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Revised 7th CPC Travelling Allowance entitlements under DoE OM No. 19030/1/2017-E.IV took effect retrospectively from 01.01.2016 alongside revised pay scales.\nReason (R): The Department of Expenditure issued OM No. 19030/1/2017-E.IV on 13.07.2017 implementing the 7th CPC recommendations on TA.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Assertion (A) is false: while 7th CPC pay scales took effect from 01.01.2016, allowances including revised TA took effect from 01.07.2017—NOT 01.01.2016 and NOT the issue date 13.07.2017. Reason (R) is true: DoE issued OM No. 19030/1/2017-E.IV on 13.07.2017.",
+      "wrongOptionsNote": "A, B, and C wrongly treat (A) as true; 01.01.2016 is the classic exam trap for 7th CPC allowances.",
+      "sourceCitation": "DoE OM No. 19030/1/2017-E.IV dated 13.07.2017 (Ch. 5, p. 1 & Practice Q1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "OM-13-07-2017",
+        "effective-date",
+        "01-07-2017"
+      ],
+      "highYield": true,
+      "revisionTip": "7th CPC Pay = 01.01.2016; TA OM issued 13.07.2017, effective 01.07.2017!"
+    },
+    {
+      "id": "taltc-10",
+      "number": 10,
+      "category": "management-finance",
+      "subtopic": "Framework & Principles",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which of the following is NOT one of the four situations in which Travelling Allowance (TA) is granted under DoE OM 13.07.2017 and the Supplementary Rules?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Official tour"
+        },
+        {
+          "id": "B",
+          "text": "Annual family holiday to a hill station during summer vacation"
+        },
+        {
+          "id": "C",
+          "text": "Transfer in public interest"
+        },
+        {
+          "id": "D",
+          "text": "Retirement settlement journey"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "TA covers official journeys: tour, training, transfer, and retirement. An annual family holiday during summer vacation is personal leave travel covered (if eligible) under Leave Travel Concession (CCS (LTC) Rules, 1988), not TA.",
+      "wrongOptionsNote": "A, C, and D are all core official categories of Travelling Allowance under DoE OM 13.07.2017.",
+      "sourceCitation": "DoE OM 13.07.2017 (Ch. 5, p. 1 & Section 11, p. 7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "TA-scope",
+        "LTC-scope",
+        "tour-transfer-retirement"
+      ],
+      "highYield": false,
+      "revisionTip": "TA = Tour, Training, Transfer, Retirement. Holiday = LTC."
+    },
+    {
+      "id": "taltc-11",
+      "number": 11,
+      "category": "management-finance",
+      "subtopic": "Tour TA Entitlements",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (7th CPC Pay Level) with List-II (Domestic Tour Entitlement by Rail / Air under DoE OM 13.07.2017):\nList-I\n1. Level 14 and above\n2. Level 12 and 13\n3. Level 6 to 11\n4. Level 5 and below\nList-II\n(i) AC-II by train or Economy class by air\n(ii) First Class / AC-III / AC Chair Car (no air)\n(iii) AC-I by train or Business/Club class by air\n(iv) AC-I by train or Economy class by air",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(iii), 2-(iv), 3-(i), 4-(ii)"
+        },
+        {
+          "id": "B",
+          "text": "1-(iii), 2-(i), 3-(iv), 4-(ii)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iv), 2-(iii), 3-(i), 4-(ii)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iii), 2-(iv), 3-(ii), 4-(i)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Domestic tour rail/air entitlements under OM 13.07.2017 para 2A: Level 14+ = AC-I / Business or Club air; Levels 12–13 (incl. Principal Level 12) = AC-I / Economy air; Levels 6–11 = AC-II / Economy air; Level 5 & below = First Class / AC-III / AC Chair Car (no air).",
+      "wrongOptionsNote": "B incorrectly places Levels 12–13 in AC-II and 6–11 in AC-I. C swaps 14+ and 12–13. D swaps 6–11 and 5 & below.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2A (Ch. 5, Section 2, p. 1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "domestic-air",
+        "rail-entitlement",
+        "pay-matrix"
+      ],
+      "highYield": true,
+      "revisionTip": "Breakpoints (domestic): 14+ Biz | 12–13 AC-I+Econ | 6–11 AC-II+Econ | ≤5 AC-III (no air)."
+    },
+    {
+      "id": "taltc-12",
+      "number": 12,
+      "category": "management-finance",
+      "subtopic": "Tour TA Entitlements (Principal)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "A Kendriya Vidyalaya Principal (Pay Level 12) is deputed on official tour to attend a national workshop. What is the Principal's highest admissible class by Shatabdi Express and by domestic air respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AC Chair Car and Economy class"
+        },
+        {
+          "id": "B",
+          "text": "Executive Class and Economy class"
+        },
+        {
+          "id": "C",
+          "text": "Executive Class and Business/Club class"
+        },
+        {
+          "id": "D",
+          "text": "AC 2nd Class and Premium Economy class"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A Principal is in Pay Level 12 (grouped with Level 13). On Shatabdi/Rajdhani/Duronto, Levels 12 and 13 are entitled to Executive / AC 1st Class (highest available). By domestic air, however, Levels 12 and 13 fly Economy class; Business/Club class begins only at Pay Level 14.",
+      "wrongOptionsNote": "A reflects Levels 6–11 train entitlement (AC Chair Car). C wrongly grants Business/Club class (Level 14+ only). D reflects lower train class and a non-listed air category.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2A (Ch. 5, Section 2, pp. 1–2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Principal-Level-12",
+        "Shatabdi",
+        "Executive-Class"
+      ],
+      "highYield": true,
+      "revisionTip": "Level 12 Principal: Train = AC-I / Executive; Domestic Air = Economy (Biz starts at 14!)."
+    },
+    {
+      "id": "taltc-13",
+      "number": 13,
+      "category": "management-finance",
+      "subtopic": "Tour TA Entitlements (KVS/NVS)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A PRT (Level 6), TGT (Level 7), or PGT (Level 8) travelling on official tour by Shatabdi Express or domestic airline is entitled to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Executive Class in Shatabdi; no air travel allowed"
+        },
+        {
+          "id": "B",
+          "text": "AC 3rd Class / Chair Car in Shatabdi; no air travel allowed"
+        },
+        {
+          "id": "C",
+          "text": "AC 2nd Class / Chair Car in Shatabdi; Economy class by air on official tour"
+        },
+        {
+          "id": "D",
+          "text": "AC 1st Class in Rajdhani; Economy class by air"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "PRT (Level 6), TGT (Level 7), and PGT (Level 8) all fall in the Level 6–11 bracket for domestic rail/air tour TA: AC-II / Chair Car in Shatabdi/Rajdhani/Duronto and Economy class by air on official tour. (Important trap: on ordinary LTC, Levels 6–8 are NOT entitled to air travel!)",
+      "wrongOptionsNote": "A gives Level 12+ train class and wrongly bans tour air. B reflects Level 5 & below. D gives Level 12+ Rajdhani entitlement.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2A (Ch. 5, Sections 2 & 12, pp. 1, 7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "PRT",
+        "TGT",
+        "PGT",
+        "Level-6-8"
+      ],
+      "highYield": true,
+      "revisionTip": "Levels 6–8: Tour = Economy Air OK; Ordinary LTC = NO Air (only SDS routes)."
+    },
+    {
+      "id": "taltc-14",
+      "number": 14,
+      "category": "management-finance",
+      "subtopic": "Tour TA Entitlements",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "An office clerk in Pay Level 4 is sent on official training to another city. Which rail/air travel entitlement applies?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AC-II tier by train or Economy air if distance exceeds 500 km"
+        },
+        {
+          "id": "B",
+          "text": "Sleeper Class only; AC Chair Car is prohibited"
+        },
+        {
+          "id": "C",
+          "text": "AC-III tier by train; Economy air permitted with HoD sanction"
+        },
+        {
+          "id": "D",
+          "text": "First Class / AC-III / AC Chair Car by train; no air entitlement"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under DoE OM 13.07.2017 para 2A, all employees in Pay Level 5 and below are entitled to First Class / AC-III / AC Chair Car by train (AC 3rd Class/Chair Car in Shatabdi/Rajdhani/Duronto) with no domestic air entitlement.",
+      "wrongOptionsNote": "A confuses Level 4 with Level 6–11. B incorrectly restricts them to Sleeper Class. C invents a routine HoD air-entitlement rule.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2A (Ch. 5, Section 2, p. 1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Level-5-below",
+        "AC-III",
+        "no-air"
+      ],
+      "highYield": false,
+      "revisionTip": "Level 5 & below: AC-III / First Class / Chair Car; NO air on tour."
+    },
+    {
+      "id": "taltc-15",
+      "number": 15,
+      "category": "management-finance",
+      "subtopic": "International Official Air Travel",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A Principal (Pay Level 12) and a Joint Commissioner (Pay Level 14) are deputed on an official international educational delegation. What are their respective air travel entitlements under DoE OM 13.07.2017 para 2B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Principal: Economy class; Joint Commissioner: Business/Club class"
+        },
+        {
+          "id": "B",
+          "text": "Principal: Business/Club class; Joint Commissioner: First class"
+        },
+        {
+          "id": "C",
+          "text": "Both are entitled to Business/Club class"
+        },
+        {
+          "id": "D",
+          "text": "Both are entitled to Economy class"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "International official air travel has different breakpoints (13 / 14–16 / 17+) from domestic: Pay Level 17 & above = First class; Pay Levels 14 to 16 = Business/Club class; Pay Level 13 and below = Economy class. Hence a Level 12 Principal flies Economy abroad, while a Level 14 officer flies Business/Club class.",
+      "wrongOptionsNote": "B upgrades both by one tier (First class starts only at Level 17). C wrongly grants Business class to Level 12. D denies Business class to Level 14.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2B (Ch. 5, Section 2, p. 2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "international-air",
+        "breakpoints",
+        "Level-13",
+        "Level-14-16",
+        "Level-17"
+      ],
+      "highYield": true,
+      "revisionTip": "International air: ≤13 Econ | 14–16 Biz/Club | 17+ First."
+    },
+    {
+      "id": "taltc-16",
+      "number": 16,
+      "category": "management-finance",
+      "subtopic": "Road Travel Conditions (Tour)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding road travel on official tour under para 2A(iii) of DoE OM 13.07.2017:\n1. Where a place is not connected by rail, employees entitled to AC-II and above may travel by AC bus, while others may travel by Deluxe/ordinary bus.\n2. Where two places are connected by rail, road travel by any public transport is permissible provided the total fare does not exceed the train fare of the entitled class.\nWhich of the statements given above is/are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "Both 1 and 2"
+        },
+        {
+          "id": "C",
+          "text": "2 only"
+        },
+        {
+          "id": "D",
+          "text": "Neither 1 nor 2"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Both statements accurately reproduce para 2A(iii) of DoE OM 13.07.2017. For places not connected by rail, AC-II+ entitled officials (Levels 6+) may take AC bus and others Deluxe/ordinary bus. Between rail-connected stations, any public transport by road is allowed if total fare does not exceed the entitled-class train fare.",
+      "wrongOptionsNote": "A and C each omit one valid sub-rule of para 2A(iii); D rejects both valid provisions.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2A(iii) (Ch. 5, Section 2, pp. 1–2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "para-2A-iii",
+        "AC-bus",
+        "rail-connected"
+      ],
+      "highYield": true,
+      "revisionTip": "Rail-connected road travel cap = train fare of entitled class."
+    },
+    {
+      "id": "taltc-17",
+      "number": 17,
+      "category": "management-finance",
+      "subtopic": "Non-Availability of Seat",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "If a confirmed seat/berth is not available in the entitled class on official tour under para 2A(iii), what may a Government servant do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Automatically upgrade to the next higher class and claim full reimbursement"
+        },
+        {
+          "id": "B",
+          "text": "Cancel the official tour without informing the Controlling Officer"
+        },
+        {
+          "id": "C",
+          "text": "Travel in the class immediately below the entitled class"
+        },
+        {
+          "id": "D",
+          "text": "Hire an unapproved private helicopter regardless of pay level"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under para 2A(iii) of DoE OM 13.07.2017, when accommodation is not available in the entitled class, the Government servant may travel in the class below the entitled class (claiming actual fare for that lower class).",
+      "wrongOptionsNote": "A violates TA economy norms—automatic upgrade to a higher class is not admissible. B neglects official duty. D is clearly inadmissible.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2A(iii) (Ch. 5, Section 2, p. 2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "lower-class",
+        "seat-unavailable",
+        "para-2A-iii"
+      ],
+      "highYield": false,
+      "revisionTip": "Entitled class full? Travel in the class BELOW, not above."
+    },
+    {
+      "id": "taltc-18",
+      "number": 18,
+      "category": "management-finance",
+      "subtopic": "Loyalty / Mileage Points",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A Principal frequently flies on official duty tickets paid by the Vidyalaya and accumulates 18,000 frequent-flyer mileage points. Using them for a personal family holiday would be:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Permissible, since points accrue to the passenger's name"
+        },
+        {
+          "id": "B",
+          "text": "Permissible if the Principal pays 10% GST on the redeemed ticket value"
+        },
+        {
+          "id": "C",
+          "text": "Permissible only for Home Town LTC"
+        },
+        {
+          "id": "D",
+          "text": "Impermissible and liable to departmental action, because all points earned on official tickets belong to the Department"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "DoE instructions clarify that all mileage/loyalty points earned on official air or rail tickets belong strictly to the Department and must be utilized for official travel only. Private use of official-ticket mileage points attracts departmental action.",
+      "wrongOptionsNote": "A confuses passenger identity with ownership of Government-funded perks. B and C fabricate unauthorized exceptions.",
+      "sourceCitation": "DoE OM 13.07.2017 / Loyalty points rule (Ch. 5, Section 2, p. 2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "mileage-points",
+        "loyalty",
+        "departmental-action"
+      ],
+      "highYield": true,
+      "revisionTip": "Official ticket mileage points = Government property; private use = misconduct."
+    },
+    {
+      "id": "taltc-19",
+      "number": 19,
+      "category": "management-finance",
+      "subtopic": "Tatkal & Dynamic Fare",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Regarding reimbursement of Premium Tatkal charges and dynamic/flexi fares in Shatabdi, Rajdhani, and Duronto trains on official tour or training, which statement is accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reimbursement of both Premium Tatkal charges and dynamic/flexi fare is allowed"
+        },
+        {
+          "id": "B",
+          "text": "Normal base fare only is allowed; both Tatkal and flexi fares are banned"
+        },
+        {
+          "id": "C",
+          "text": "Only ordinary Tatkal is allowed; Premium Tatkal and dynamic fares are excluded"
+        },
+        {
+          "id": "D",
+          "text": "Dynamic fare is allowed only for Pay Level 14 and above"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under the 7th CPC TA rules (DoE OM 13.07.2017 and subsequent clarifications), reimbursement of Premium Tatkal charges as well as dynamic/flexi fare in Shatabdi, Rajdhani, and Duronto trains is permissible on official tour or training, within the employee's entitled class.",
+      "wrongOptionsNote": "B, C, and D incorrectly restrict or deny reimbursement that is expressly permitted under current 7th CPC tour TA orders.",
+      "sourceCitation": "DoE OM 13.07.2017 / Railway flexi-fare orders (Ch. 5, Section 2, p. 2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Premium-Tatkal",
+        "dynamic-fare",
+        "flexi-fare"
+      ],
+      "highYield": true,
+      "revisionTip": "On tour/training: Premium Tatkal + dynamic/flexi fare ARE reimbursable."
+    },
+    {
+      "id": "taltc-20",
+      "number": 20,
+      "category": "management-finance",
+      "subtopic": "Sea Travel — A&N / Lakshadweep",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match List-I (Pay Level) with List-II (Shipping Corporation of India ship entitlement to Andaman & Nicobar Islands or Lakshadweep on tour):\nList-I\n1. Level 9 and above\n2. Level 6 to 8\n3. Level 4 and 5\n4. Level 3 and below\nList-II\n(i) Bunk class\n(ii) First / 'A' Cabin class\n(iii) Deluxe class\n(iv) Second / 'B' Cabin class",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(ii), 2-(iii), 3-(iv), 4-(i)"
+        },
+        {
+          "id": "B",
+          "text": "1-(iii), 2-(ii), 3-(iv), 4-(i)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iii), 2-(iv), 3-(ii), 4-(i)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iii), 2-(ii), 3-(i), 4-(iv)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "For SCI ships plying between mainland and A&N Islands / Lakshadweep under OM 13.07.2017: Level 9 & above = Deluxe; Levels 6–8 = First / 'A' Cabin; Levels 4–5 = Second / 'B' Cabin; Level 3 & below = Bunk class.",
+      "wrongOptionsNote": "A swaps Deluxe and First/'A' Cabin. C swaps First/'A' Cabin and Second/'B' Cabin. D swaps Second/'B' Cabin and Bunk class.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2C (Ch. 5, Section 2, p. 2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "sea-travel",
+        "SCI-ships",
+        "Andaman",
+        "Lakshadweep"
+      ],
+      "highYield": false,
+      "revisionTip": "SCI ships: 9+ Deluxe | 6–8 A-Cabin | 4–5 B-Cabin | ≤3 Bunk."
+    },
+    {
+      "id": "taltc-21",
+      "number": 21,
+      "category": "management-finance",
+      "subtopic": "Sea Travel — Other Routes",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "For official sea travel on routes OTHER than Andaman & Nicobar and Lakshadweep, a Government servant in Pay Level 6 to 8 is entitled to which class if the ship offers only two classes?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Highest class"
+        },
+        {
+          "id": "B",
+          "text": "Bunk class"
+        },
+        {
+          "id": "C",
+          "text": "Lower class"
+        },
+        {
+          "id": "D",
+          "text": "Sea travel is barred for Level 6–8"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "For sea travel other than A&N / Lakshadweep: Level 9 & above get the highest class; Levels 6–8 get the lower class if there are only two classes (middle if more); Levels 4–5 get second/middle class; Level 3 & below get the lowest class.",
+      "wrongOptionsNote": "A applies to Level 9 and above. B pertains to A&N/Lakshadweep ships for Level 3 and below. D is factually wrong.",
+      "sourceCitation": "DoE OM 13.07.2017 (Ch. 5, Section 2, p. 1)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "sea-travel",
+        "non-island",
+        "Level-6-8"
+      ],
+      "highYield": false,
+      "revisionTip": "Non-island sea: 9+ Highest | 6–8 Lower (of 2) | 4–5 Second/Middle | ≤3 Lowest."
+    },
+    {
+      "id": "taltc-22",
+      "number": 22,
+      "category": "management-finance",
+      "subtopic": "Tour TA Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A PGT (Pay Level 8) is nominated to attend (i) a CBSE evaluation meeting in Bengaluru (domestic) and (ii) a 3-day UNESCO teacher workshop in Singapore (international). What is the maximum air class entitlement for the two journeys?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Domestic: Not entitled; International: Economy"
+        },
+        {
+          "id": "B",
+          "text": "Domestic: Economy; International: Business"
+        },
+        {
+          "id": "C",
+          "text": "Domestic: Premium Economy; International: Not entitled"
+        },
+        {
+          "id": "D",
+          "text": "Domestic: Economy; International: Economy"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "On official tour within India, Levels 6–11 (including PGT at Level 8) are entitled to Economy class by air. On official international travel, all officers in Pay Level 13 and below are entitled to Economy class. Thus both journeys are Economy class.",
+      "wrongOptionsNote": "A wrongly denies domestic tour air (that ban applies to ordinary LTC, not TA!). B wrongly gives Business class abroad (starts at Level 14). C introduces non-existent categories.",
+      "sourceCitation": "DoE OM 13.07.2017 paras 2A & 2B (Ch. 5, Sections 2 & 12, pp. 1–2, 7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "PGT",
+        "Level-8",
+        "domestic-vs-international"
+      ],
+      "highYield": true,
+      "revisionTip": "Level 8 on official duty: Economy domestic AND Economy international."
+    },
+    {
+      "id": "taltc-23",
+      "number": 23,
+      "category": "management-finance",
+      "subtopic": "Road Travel — Specific Rates",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (Pay Level) with List-II (Road travel entitlement on tour where specific rates are prescribed, OM 13.07.2017 para 2D):\nList-I\n1. Level 9 and above\n2. Level 6 to 8\n3. Level 4 and 5\n4. Level 3 and below\nList-II\n(i) Public bus other than AC bus, or auto/own vehicle at prescribed rates\n(ii) Ordinary public bus only, or auto/own scooter etc. at prescribed rates\n(iii) Actual fare by any public bus incl. AC bus, or AC taxi, or auto/own vehicle\n(iv) Actual fare by any public bus incl. AC bus, or auto/own vehicle, but NO AC taxi",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(iii), 2-(iv), 3-(i), 4-(ii)"
+        },
+        {
+          "id": "B",
+          "text": "1-(iv), 2-(iii), 3-(i), 4-(ii)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iii), 2-(i), 3-(iv), 4-(ii)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iii), 2-(iv), 3-(ii), 4-(i)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under para 2D of OM 13.07.2017: Level 9+ may use AC bus OR AC taxi (when actually travelled by AC taxi) OR auto/own car/scooter; Levels 6–8 get the same EXCEPT AC taxi is not permissible; Levels 4–5 get non-AC public bus or auto/own vehicle; Level 3 & below get ordinary public bus only or auto/own scooter.",
+      "wrongOptionsNote": "B falsely grants AC taxi to Levels 6–8. C denies AC bus to Levels 6–8. D swaps Levels 4–5 and 3 & below.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2D (Ch. 5, Section 3, p. 2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "para-2D",
+        "road-travel",
+        "AC-taxi"
+      ],
+      "highYield": true,
+      "revisionTip": "Road (para 2D): AC bus starts at Level 6; AC taxi starts at Level 9!"
+    },
+    {
+      "id": "taltc-24",
+      "number": 24,
+      "category": "management-finance",
+      "subtopic": "Road Travel — AC Taxi Trap",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A TGT (Pay Level 7) on official tour submits a bill for travel by an AC taxi between two stations where specific Transport Directorate rates exist. How should the Principal (DDO) regulate the claim?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pass the full AC taxi bill since Level 7 is entitled to Economy air"
+        },
+        {
+          "id": "B",
+          "text": "Disallow AC taxi entitlement as such (AC taxi begins only at Level 9) and restrict reimbursement to non-AC/prescribed eligible rate"
+        },
+        {
+          "id": "C",
+          "text": "Pay 70% of the AC taxi bill under the timing rule"
+        },
+        {
+          "id": "D",
+          "text": "Forward the bill to DoPT for post-facto relaxation"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Para 2D explicitly differentiates Level 6–8 from Level 9 and above: while Level 6–8 officials may take an AC public bus, AC taxi is NOT permissible below Pay Level 9. The 70% timing rule applies only to food lump sum, not taxi bills.",
+      "wrongOptionsNote": "A conflates air entitlement with AC taxi entitlement. C misapplies the DA food timing percentage. D erroneously routes TA relaxation to DoPT.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2D (Ch. 5, Sections 3 & 12, pp. 2, 7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "AC-taxi",
+        "Level-7",
+        "DDO-check"
+      ],
+      "highYield": true,
+      "revisionTip": "Level 6–8 trap: AC bus = YES; AC taxi = NO (starts at Level 9)."
+    },
+    {
+      "id": "taltc-25",
+      "number": 25,
+      "category": "management-finance",
+      "subtopic": "Road Mileage (No Prescribed Rates)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Where no specific rates are notified by the State/neighbouring State Directorate of Transport, what are the road mileage rates for (i) own car / taxi and (ii) auto-rickshaw / own scooter/motorcycle/moped—showing BOTH the 2017 base rates and the 25%-enhanced rates effective 01.01.2024 (after DA reached 50%)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Base: ₹20/km & ₹10/km; Enhanced: ₹25/km & ₹12.50/km"
+        },
+        {
+          "id": "B",
+          "text": "Base: ₹50/km & ₹25/km; Enhanced: ₹62.50/km & ₹31.25/km"
+        },
+        {
+          "id": "C",
+          "text": "Base: ₹24/km & ₹12/km; Enhanced: ₹30/km & ₹15/km"
+        },
+        {
+          "id": "D",
+          "text": "Base: ₹16/km & ₹8/km; Enhanced: ₹20/km & ₹10/km"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under DoE OM 13.07.2017 para 2D, where no State Directorate of Transport rates exist, base mileage is ₹24/km for own car/taxi and ₹12/km for auto-rickshaw/own scooter/motorcycle/moped. Because DA touched 50% on 01.01.2024, both rose by 25% to ₹30/km and ₹15/km respectively.",
+      "wrongOptionsNote": "A and D understate the 7th CPC rates. B quotes the road transport rates for personal effects on transfer (Level 6+ / Level 5), not passenger road mileage.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2D; 50% DA enhancement w.e.f. 01.01.2024 (Ch. 5, p. 2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "mileage-rate",
+        "24-per-km",
+        "30-per-km",
+        "12-per-km",
+        "15-per-km"
+      ],
+      "highYield": true,
+      "revisionTip": "Mileage: Car ₹24→₹30/km | Scooter/Auto ₹12→₹15/km (post-50% DA)."
+    },
+    {
+      "id": "taltc-26",
+      "number": 26,
+      "category": "management-finance",
+      "subtopic": "Road Mileage Calculation",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "In a district where no State Transport rates are prescribed, a Principal uses her own car for an official 45 km journey in November 2026 (DA = 63%). Using the 25%-enhanced road mileage rate effective after DA crossed 50%, how much mileage allowance is admissible? (For comparison, what would it be on the 2017 base rate?)",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹1,350 enhanced (₹1,080 at 2017 base rate)"
+        },
+        {
+          "id": "B",
+          "text": "₹1,080 enhanced (₹864 at 2017 base rate)"
+        },
+        {
+          "id": "C",
+          "text": "₹675 enhanced (₹540 at 2017 base rate)"
+        },
+        {
+          "id": "D",
+          "text": "₹1,755 enhanced (₹1,080 at 2017 base rate)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Enhanced own-car mileage rate (post-01.01.2024, +25% over ₹24/km) = ₹30/km. For 45 km: 45 × ₹30 = ₹1,350. On the 2017 base rate (₹24/km): 45 × ₹24 = ₹1,080. Note that DA at 63% does NOT add another step because the next 25% revision occurs only at 100% DA.",
+      "wrongOptionsNote": "B treats the 2017 base rate as enhanced. C uses the auto/scooter rate (₹15 enhanced / ₹12 base). D mistakenly multiplies the 2017 base by 1.63 (current DA%).",
+      "sourceCitation": "DoE OM 13.07.2017 para 2D; verified 50% DA revision (Ch. 5, Section 3, p. 2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "road-mileage",
+        "own-car"
+      ],
+      "highYield": true,
+      "revisionTip": "45 km × ₹30/km (enhanced) = ₹1,350; × ₹24/km (base) = ₹1,080."
+    },
+    {
+      "id": "taltc-27",
+      "number": 27,
+      "category": "management-finance",
+      "subtopic": "Fixed Conveyance Allowance",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Fixed Conveyance Allowance under SR 25 (DoE OM No. 19039/03/2017-E.IV dated 19.07.2017, eff. 01.07.2017) is revised by 25% whenever DA rises by 50%. What is the enhanced monthly rate (w.e.f. 01.01.2024) for an officer using his own motor car for (i) 201–300 km/month and (ii) over 800 km/month of official duty?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹1,680 and ₹4,500"
+        },
+        {
+          "id": "B",
+          "text": "₹2,100 and ₹5,625"
+        },
+        {
+          "id": "C",
+          "text": "₹2,520 and ₹5,000"
+        },
+        {
+          "id": "D",
+          "text": "₹1,950 and ₹4,800"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under DoE OM dated 19.07.2017, the 2017 base monthly rates for own motor car were ₹1,680 (201–300 km) and ₹4,500 (>800 km). After the 25% upward revision when DA reached 50% on 01.01.2024: ₹1,680 × 1.25 = ₹2,100 and ₹4,500 × 1.25 = ₹5,625.",
+      "wrongOptionsNote": "A gives the unenhanced 2017 base rates rather than the post-01.01.2024 enhanced rates. C mixes the 301–450 km base rate (₹2,520) with an arbitrary figure. D lists non-standard rates.",
+      "sourceCitation": "DoE OM No. 19039/03/2017-E.IV dated 19.07.2017; SR 25 (Verified update)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "conveyance-allowance",
+        "SR-25",
+        "2024-revision"
+      ],
+      "highYield": false,
+      "revisionTip": "Conveyance Allowance (car, post-50% DA): 201–300 km = ₹2,100; >800 km = ₹5,625."
+    },
+    {
+      "id": "taltc-28",
+      "number": 28,
+      "category": "management-finance",
+      "subtopic": "Fixed Conveyance Allowance Conditions",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "An officer maintains her own scooter and clocks an average of 350 km per month on official local business. Under DoE OM dated 19.07.2017 (SR 25), what condition must she satisfy, and what is her monthly Conveyance Allowance after the 25% DA-linked hike?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Self-declaration only; ₹720/month"
+        },
+        {
+          "id": "B",
+          "text": "Ticket vouchers required; ₹3,150/month"
+        },
+        {
+          "id": "C",
+          "text": "Logbook/mileage record of official journeys must be maintained; ₹900/month (base ₹720)"
+        },
+        {
+          "id": "D",
+          "text": "Approval of DoPT; ₹1,200/month"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "For 301–450 km/month on other modes (scooter/motorcycle/moped), the 2017 base rate is ₹720/month; enhanced by 25% post-01.01.2024, it equals ₹900/month (₹720 × 1.25). Under SR 25, maintaining the vehicle and keeping a proper logbook tracking official journeys/mileage is mandatory to establish the distance bracket.",
+      "wrongOptionsNote": "A gives the unenhanced base figure and omits the logbook requirement. B cites the enhanced motor-car rate (₹2,520 × 1.25 = ₹3,150). D cites the enhanced 451–600 km scooter rate (₹960 × 1.25 = ₹1,200) and wrongly requires DoPT approval.",
+      "sourceCitation": "DoE OM 19.07.2017; SR 25 (Verified update)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "conveyance-allowance",
+        "scooter",
+        "logbook",
+        "calculation"
+      ],
+      "highYield": false,
+      "revisionTip": "Scooter 301–450 km: Base ₹720 → Enhanced ₹900/mo; keep mileage logbook."
+    },
+    {
+      "id": "taltc-29",
+      "number": 29,
+      "category": "management-finance",
+      "subtopic": "Cycle / Conveyance Allowance",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under the 7th CPC framework, Cycle (Bicycle) Maintenance Allowance for eligible Group C/MTS employees who maintain a bicycle for official duties was fixed by a separate DoE order at a base rate of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹90 per month"
+        },
+        {
+          "id": "B",
+          "text": "₹450 per month"
+        },
+        {
+          "id": "C",
+          "text": "₹556 per month"
+        },
+        {
+          "id": "D",
+          "text": "₹180 per month"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Following the 7th CPC, the Department of Expenditure fixed Cycle (Bicycle) Maintenance Allowance at ₹180 per month (base rate) under a separate order distinct from the Fixed Conveyance Allowance OM for motor cars/scooters/mopeds.",
+      "wrongOptionsNote": "A cites the pre-7th CPC (6th CPC) rate of ₹90/month. B is an arbitrary figure. C quotes the base 201–300 km scooter/moped Conveyance Allowance rate.",
+      "sourceCitation": "DoE 7th CPC Order on Cycle Maintenance Allowance (Verified update)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "cycle-allowance",
+        "7th-CPC",
+        "conveyance"
+      ],
+      "highYield": false,
+      "revisionTip": "Cycle Allowance (7th CPC base) = ₹180/mo (doubled from 6th CPC ₹90)."
+    },
+    {
+      "id": "taltc-30",
+      "number": 30,
+      "category": "management-finance",
+      "subtopic": "DA on Tour — Hotel Base Ceilings",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (Pay Level) with List-II (Base per-day Hotel/Guest House ceiling under DoE OM 13.07.2017, BEFORE the 50% DA enhancement):\nList-I\n1. Level 14 and above\n2. Level 12 and 13\n3. Level 9 to 11\n4. Level 6 to 8\nList-II\n(i) ₹750\n(ii) ₹2,250\n(iii) ₹4,500\n(iv) ₹7,500",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(iv), 2-(iii), 3-(ii), 4-(i)"
+        },
+        {
+          "id": "B",
+          "text": "1-(iii), 2-(iv), 3-(ii), 4-(i)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iv), 2-(ii), 3-(iii), 4-(i)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iv), 2-(iii), 3-(i), 4-(ii)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Base 2017 per-day hotel ceilings under DoE OM 13.07.2017: Level 14+ = ₹7,500; Levels 12–13 = ₹4,500; Levels 9–11 = ₹2,250; Levels 6–8 = ₹750; and Level 5 & below = ₹450. (All rise by 25% post-01.01.2024.)",
+      "wrongOptionsNote": "B, C, and D scramble the exact 7th CPC base hotel ceiling ladder.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2E (Ch. 5, Section 4, p. 2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "hotel-ceiling",
+        "base-rates",
+        "DA-on-tour"
+      ],
+      "highYield": true,
+      "revisionTip": "Hotel base: ₹7,500 | ₹4,500 | ₹2,250 | ₹750 | ₹450 (notice ×1/2 pattern for 14→12→9!)."
+    },
+    {
+      "id": "taltc-31",
+      "number": 31,
+      "category": "management-finance",
+      "subtopic": "DA on Tour — Enhanced Hotel Ceilings",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "After Dearness Allowance reached 50% on 01.01.2024, all hotel/guest house ceilings rose by 25%. What are the enhanced per-day ceilings for (i) Level 14+, (ii) Levels 12–13 (Principal), and (iii) Levels 6–8 (PRT/TGT/PGT) in non-Class 'X' cities?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹9,000; ₹5,400; ₹900"
+        },
+        {
+          "id": "B",
+          "text": "₹9,375; ₹5,625; ₹938"
+        },
+        {
+          "id": "C",
+          "text": "₹10,000; ₹6,000; ₹1,000"
+        },
+        {
+          "id": "D",
+          "text": "₹7,500; ₹4,500; ₹750"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Multiplying the 2017 base hotel ceilings by 1.25: Level 14+ = ₹7,500 × 1.25 = ₹9,375; Levels 12–13 = ₹4,500 × 1.25 = ₹5,625; Levels 6–8 = ₹750 × 1.25 = ₹937.50 (rounded to ₹938). Likewise Levels 9–11 = ₹2,813 and Level 5 & below = ₹563.",
+      "wrongOptionsNote": "A applies a 20% hike instead of 25%. C applies a 33.3% hike. D lists the unenhanced 2017 base ceilings.",
+      "sourceCitation": "DoE OM 13.07.2017; 50% DA revision w.e.f. 01.01.2024 (Verified update)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "hotel-ceiling",
+        "enhanced-2024",
+        "Principal-Level-12"
+      ],
+      "highYield": true,
+      "revisionTip": "Hotel +25%: ₹9,375 | ₹5,625 | ₹2,813 | ₹938 | ₹563 (+ taxes)."
+    },
+    {
+      "id": "taltc-32",
+      "number": 32,
+      "category": "management-finance",
+      "subtopic": "Class 'X' City Hotel Rule",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "A PGT (Pay Level 8) stays in a hotel in Delhi (a Class 'X' city) during official training. Which hotel-reimbursement rule applies to Pay Level 8 and below?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Self-certified claim up to ₹1,500/day without vouchers"
+        },
+        {
+          "id": "B",
+          "text": "No hotel reimbursement in Class 'X' cities; food lump sum doubled instead"
+        },
+        {
+          "id": "C",
+          "text": "Enhanced ceiling of ₹1,250/day (2017 base ₹1,000/day), admissible ONLY against actual vouchers"
+        },
+        {
+          "id": "D",
+          "text": "Same ₹4,500/day base ceiling as Level 12 Principals"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Normally, Levels 8 and below can claim hotel accommodation up to their standard ceiling (base ₹750 / enhanced ₹938 for 6–8; base ₹450 / enhanced ₹563 for ≤5) on self-certification stating period of stay and name of dwelling. However, for Class 'X' cities, their ceiling is higher—₹1,000/day base (₹1,250/day enhanced post-01.01.2024)—payable ONLY against actual vouchers.",
+      "wrongOptionsNote": "A falsely permits self-certification in Class 'X' cities and quotes a wrong figure. B is fabricated. D confuses Level 8 with Level 12.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2E(i) (Ch. 5, Section 4, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Class-X-city",
+        "Level-8-below",
+        "vouchers",
+        "self-certification"
+      ],
+      "highYield": true,
+      "revisionTip": "Level 8 & below hotel: elsewhere = self-certified; Class 'X' = ₹1,000→₹1,250 WITH vouchers!"
+    },
+    {
+      "id": "taltc-33",
+      "number": 33,
+      "category": "management-finance",
+      "subtopic": "DA on Tour — Local Taxi Charges",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under DoE OM 13.07.2017, what is the local taxi entitlement within the tour station for a Pay Level 12–13 officer (Principal) and a Pay Level 9–11 officer respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Level 12–13: Actual AC taxi commensurate with official engagements; Level 9–11: ₹225/day base"
+        },
+        {
+          "id": "B",
+          "text": "Level 12–13: Non-AC taxi up to 25 km/day; Level 9–11: ₹113/day base"
+        },
+        {
+          "id": "C",
+          "text": "Both Level 12–13 and 9–11: AC taxi up to 50 km/day"
+        },
+        {
+          "id": "D",
+          "text": "Level 12–13: AC taxi up to 50 km/day; Level 9–11: Non-AC taxi up to ₹338/day base (enhanced ₹423/day post-01.01.2024)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under the 13.07.2017 OM table: Level 14+ gets AC taxi as per actual commensurate with official engagements; Levels 12–13 get AC taxi up to 50 km/day; Levels 9–11 get non-AC taxi up to ₹338/day base (₹423/day enhanced); Levels 6–8 get ₹225 base (₹281 enhanced); and Level 5 & below get ₹113 base (₹141 enhanced).",
+      "wrongOptionsNote": "A gives the Level 14+ taxi wording to Level 12–13 and Level 6–8 base rate to Level 9–11. B severely understates both. C wrongly extends AC taxi 50 km/day down to Level 9.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2E (Ch. 5, Section 4, p. 2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "local-taxi",
+        "50-km",
+        "Principal-Level-12",
+        "338-423"
+      ],
+      "highYield": true,
+      "revisionTip": "Local taxi: 14+ actual | 12–13 AC 50 km/day | 9–11 ₹338→₹423 | 6–8 ₹225→₹281 | ≤5 ₹113→₹141."
+    },
+    {
+      "id": "taltc-34",
+      "number": 34,
+      "category": "management-finance",
+      "subtopic": "Travel on Foot & Self-Certification",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding local travel charges on official tour:\n1. Employees in Pay Level 8 and below may submit a self-certified claim indicating the vehicle number and period of travel.\n2. An extra allowance for travel on foot is payable at a base rate of ₹12 per km (enhanced to ₹15 per km after DA reached 50%).\n3. Local taxi monetary ceilings for Levels 11 and below do not increase with DA.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 are correct per DoE OM 13.07.2017: Levels 8 and below may self-certify local travel (giving vehicle number and period), and travel on foot attracts ₹12/km extra (enhanced to ₹15/km post-01.01.2024). Statement 3 is incorrect because the monetary ceilings for Levels 11 and below DO rise by 25% whenever DA rises by 50%.",
+      "wrongOptionsNote": "B, C, and D incorrectly include Statement 3; DoE OM 13.07.2017 expressly indexes Levels 11 and below local travel ceilings to the 50% DA rule.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2E(ii) (Ch. 5, Section 4, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "on-foot",
+        "12-per-km",
+        "15-per-km",
+        "self-certification"
+      ],
+      "highYield": false,
+      "revisionTip": "On foot: ₹12/km base → ₹15/km enhanced. Self-cert (Level ≤8): vehicle no. + period."
+    },
+    {
+      "id": "taltc-35",
+      "number": 35,
+      "category": "management-finance",
+      "subtopic": "Food Lump Sum — Base & Enhanced",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under DoE OM 13.07.2017, food reimbursement on official tour is paid as a daily lump sum without vouchers. Which row correctly lists the 2017 base rates AND post-01.01.2024 (+25%) enhanced rates for Pay Levels 14+, 12–13, 9–11, 6–8, and 5 & below?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Base: ₹1,000 / ₹900 / ₹800 / ₹600 / ₹400; Enhanced: ₹1,250 / ₹1,125 / ₹1,000 / ₹750 / ₹500"
+        },
+        {
+          "id": "B",
+          "text": "Base: ₹1,200 / ₹1,000 / ₹900 / ₹800 / ₹500; Enhanced: ₹1,500 / ₹1,250 / ₹1,125 / ₹1,000 / ₹625"
+        },
+        {
+          "id": "C",
+          "text": "Base: ₹1,500 / ₹1,200 / ₹1,000 / ₹800 / ₹500; Enhanced: ₹1,875 / ₹1,500 / ₹1,250 / ₹1,000 / ₹625"
+        },
+        {
+          "id": "D",
+          "text": "Base: ₹1,200 / ₹1,000 / ₹900 / ₹800 / ₹500; Enhanced: unchanged since food is fixed"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The 2017 base daily food lump sums are ₹1,200 (14+), ₹1,000 (12–13), ₹900 (9–11), ₹800 (6–8), and ₹500 (≤5). Applying the automatic 25% hike when DA reached 50% on 01.01.2024 gives ₹1,500, ₹1,250, ₹1,125, ₹1,000, and ₹625 respectively. No food bills/vouchers are required.",
+      "wrongOptionsNote": "A and C shift or misquote the 2017 base table. D falsely claims the food lump sum is exempt from the 25% DA-linked increase.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2E(iii); 50% DA revision w.e.f. 01.01.2024 (Ch. 5, p. 2)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "food-lump-sum",
+        "no-vouchers",
+        "enhanced-2024"
+      ],
+      "highYield": true,
+      "revisionTip": "Food Base→+25%: 1,200→1,500 | 1,000→1,250 | 900→1,125 | 800→1,000 | 500→625."
+    },
+    {
+      "id": "taltc-36",
+      "number": 36,
+      "category": "management-finance",
+      "subtopic": "DA Timing Slabs (6/12 Hours)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "For calculating the daily food lump sum on official tour, how is absence from headquarters reckoned and apportioned?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24 hours from departure: <8 hrs = 25%, 8–16 hrs = 50%, >16 hrs = 100%"
+        },
+        {
+          "id": "B",
+          "text": "Midnight to midnight per calendar day: <12 hrs = 50%, ≥12 hrs = 100%"
+        },
+        {
+          "id": "C",
+          "text": "Midnight to midnight per day: <6 hrs = 30%, 6–12 hrs = 70%, >12 hrs = 100%"
+        },
+        {
+          "id": "D",
+          "text": "Actual meal count: breakfast 20%, lunch 40%, dinner 40%"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under DoE OM 13.07.2017 para 2E(v), absence from headquarters is reckoned on a midnight-to-midnight per-day basis: less than 6 hours = 30% of the food lump sum; 6 to 12 hours = 70%; and more than 12 hours = 100%.",
+      "wrongOptionsNote": "A uses incorrect hour brackets and percentages. B omits the 30% slab and wrongly states 50%. D replaces the lump-sum system with per-meal splits.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2E(v) (Ch. 5, Section 4, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "timing-rule",
+        "30-70-100",
+        "midnight-to-midnight"
+      ],
+      "highYield": true,
+      "revisionTip": "Food timing (midnight→midnight): <6h = 30% | 6–12h = 70% | >12h = 100%."
+    },
+    {
+      "id": "taltc-37",
+      "number": 37,
+      "category": "management-finance",
+      "subtopic": "DA Timing Calculation",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Principal (Pay Level 12) leaves headquarters at 7:00 AM for a CBSE meeting in a nearby city and returns at 5:00 PM the same day (total absence: 10 hours). What food lump sum is admissible at the 2017 base rate AND at the post-01.01.2024 enhanced rate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Base ₹300; Enhanced ₹375"
+        },
+        {
+          "id": "B",
+          "text": "Base ₹1,000; Enhanced ₹1,250"
+        },
+        {
+          "id": "C",
+          "text": "Base ₹500; Enhanced ₹625"
+        },
+        {
+          "id": "D",
+          "text": "Base ₹700; Enhanced ₹875"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "10 hours falls in the 6–12 hours bracket, earning 70% of the daily food lump sum. For Level 12: Base rate = 70% × ₹1,000 = ₹700. Enhanced rate (post-01.01.2024) = 70% × ₹1,250 = ₹875. No vouchers are needed.",
+      "wrongOptionsNote": "A uses 30% (which applies only under 6 hours). B uses 100% (over 12 hours). C wrongly uses 50%.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2E(v) (Ch. 5, Section 4 Worked Example, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "Principal-Level-12",
+        "70-percent",
+        "food-DA"
+      ],
+      "highYield": true,
+      "revisionTip": "10 hrs = 70%: Level 12 base = ₹700; enhanced = ₹875."
+    },
+    {
+      "id": "taltc-38",
+      "number": 38,
+      "category": "management-finance",
+      "subtopic": "Hotel + Food Calculation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Principal (Pay Level 12) stays overnight on official tour in a city, submits a hotel voucher for ₹5,200 (excl. taxes) for one day, and on the day of return is absent from 8:00 AM to 10:00 PM (14 hours). Comparing the post-01.01.2024 enhanced ceilings with the 2017 base ceilings, what is the maximum combined reimbursement for (that hotel night + that 14-hour day's food)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹6,450 under enhanced rates (₹5,500 under 2017 base rates)"
+        },
+        {
+          "id": "B",
+          "text": "₹6,875 under enhanced rates (₹5,500 under 2017 base rates)"
+        },
+        {
+          "id": "C",
+          "text": "₹5,500 under enhanced rates (₹4,500 under 2017 base rates)"
+        },
+        {
+          "id": "D",
+          "text": "₹6,200 under enhanced rates (₹6,200 under 2017 base rates)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "14 hours (>12 hours) earns 100% of food lump sum: enhanced ₹1,250 (base ₹1,000). For the hotel bill of ₹5,200: under the enhanced Level 12 ceiling (₹5,625), the ACTUAL bill of ₹5,200 is reimbursed (not the full ceiling ₹5,625!), giving ₹5,200 + ₹1,250 = ₹6,450. Under the 2017 base ceiling (₹4,500), hotel is capped at ₹4,500, giving ₹4,500 + ₹1,000 = ₹5,500.",
+      "wrongOptionsNote": "B mistakenly reimburses the maximum hotel ceiling ₹5,625 instead of actual voucher ₹5,200. C applies the 2017 base cap as if it were enhanced. D ignores the base cap entirely.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2E; 50% DA revision (Ch. 5, pp. 2–3, 8)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "hotel-voucher",
+        "actual-vs-ceiling",
+        "Level-12"
+      ],
+      "highYield": true,
+      "revisionTip": "Hotel = actual bill OR ceiling, whichever is LESS; food = flat lump sum!"
+    },
+    {
+      "id": "taltc-39",
+      "number": 39,
+      "category": "management-finance",
+      "subtopic": "Midnight-to-Midnight Multi-Day Calculation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A TGT (Pay Level 7) leaves headquarters at 10:00 PM on Day 1 for an official tour and returns at 2:00 PM on Day 2 (total continuous absence = 16 hours). Applying the midnight-to-midnight rule at the post-01.01.2024 enhanced food lump sum (₹1,000/day for Level 6–8), what food allowance is admissible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹1,000 (100% of one day)"
+        },
+        {
+          "id": "B",
+          "text": "₹1,300 (30% for Day 1 + 100% for Day 2)"
+        },
+        {
+          "id": "C",
+          "text": "₹1,400 (70% for Day 1 + 70% for Day 2)"
+        },
+        {
+          "id": "D",
+          "text": "₹1,700 (70% for Day 1 + 100% for Day 2)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Absence is calculated midnight to midnight per calendar day, NOT by rolling 24-hour blocks. Day 1: 10:00 PM to 12:00 midnight = 2 hours (<6 hrs → 30% × ₹1,000 = ₹300). Day 2: 12:00 midnight to 2:00 PM = 14 hours (>12 hrs → 100% × ₹1,000 = ₹1,000). Total = ₹300 + ₹1,000 = ₹1,300. (At the 2017 base of ₹800/day, it would be ₹240 + ₹800 = ₹1,040.)",
+      "wrongOptionsNote": "A wrongly collapses two calendar days into one rolling 16-hour day. C and D assign 70% to Day 1 even though only 2 hours fell on Day 1.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2E(v) (Ch. 5, Section 4, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "midnight-to-midnight",
+        "TGT",
+        "Level-7"
+      ],
+      "highYield": true,
+      "revisionTip": "Split overnight trips at midnight: calculate each calendar day separately!"
+    },
+    {
+      "id": "taltc-40",
+      "number": 40,
+      "category": "management-finance",
+      "subtopic": "Remote / Government Ship Journeys",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "For officials travelling on Government ships or undertaking remote scientific journeys where commercial hotels/restaurants are unavailable, how is Daily Allowance regulated under DoE OM 13.07.2017?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Double the hotel ceiling in cash without approval"
+        },
+        {
+          "id": "B",
+          "text": "No DA is payable when food is cooked on board"
+        },
+        {
+          "id": "C",
+          "text": "DA at the rate of the food lump sum, sanctioned irrespective of actual expense with HoD/Controlling Officer approval"
+        },
+        {
+          "id": "D",
+          "text": "Actual expenditure certified by the ship's captain only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "On Government ships and remote scientific journeys, DA is granted at the rate of the applicable food lump sum, sanctioned irrespective of actual expenditure, with the approval of the Head of Department / Controlling Officer.",
+      "wrongOptionsNote": "A fabricates double hotel allowance. B denies DA altogether. D introduces an unauthorized certification procedure.",
+      "sourceCitation": "DoE OM 13.07.2017 (Ch. 5, Section 4, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Government-ships",
+        "remote-journeys",
+        "DA"
+      ],
+      "highYield": false,
+      "revisionTip": "Gov ships / remote scientific trips: DA = food lump sum rate with HoD approval."
+    },
+    {
+      "id": "taltc-41",
+      "number": 41,
+      "category": "management-finance",
+      "subtopic": "Foreign Travel Daily Allowance",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Daily Allowance (DA) rates and regulations for official tours ABROAD are governed by which Ministry/Department?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ministry of Finance (Department of Revenue)"
+        },
+        {
+          "id": "B",
+          "text": "Department of Personnel & Training"
+        },
+        {
+          "id": "C",
+          "text": "Ministry of Civil Aviation"
+        },
+        {
+          "id": "D",
+          "text": "Ministry of External Affairs"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "While domestic TA/DA is issued by the Department of Expenditure (OM 13.07.2017), Daily Allowance for official foreign travel is regulated separately by the Ministry of External Affairs (MEA).",
+      "wrongOptionsNote": "A, B, and C do not prescribe foreign-tour Daily Allowance rates.",
+      "sourceCitation": "DoE OM 13.07.2017 (Ch. 5, Section 4, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "foreign-DA",
+        "MEA"
+      ],
+      "highYield": false,
+      "revisionTip": "Domestic DA = DoE; Foreign travel DA = MEA."
+    },
+    {
+      "id": "taltc-42",
+      "number": 42,
+      "category": "management-finance",
+      "subtopic": "Voucher Rules Comparison",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Under 7th CPC tour TA rules, an employee in Pay Level 7 claiming hotel stay in a Class 'X' city does NOT need vouchers, whereas she MUST attach restaurant bills to claim food allowance.\nReason (R): Under DoE OM 13.07.2017, food reimbursement was replaced by a flat daily lump sum requiring no vouchers, while Class 'X' city hotel claims for Levels 8 and below require actual vouchers.",
+      "options": [
+        {
+          "id": "A",
+          "text": "(A) is false, but (R) is true"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)"
+        },
+        {
+          "id": "D",
+          "text": "(A) is true, but (R) is false"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Assertion (A) is completely reversed and therefore false. Reason (R) accurately states the 7th CPC rule: NO food vouchers are ever required because food is a flat lump sum, whereas hotel stay in a Class 'X' city for Levels 8 and below is reimbursable (base ₹1,000 / enhanced ₹1,250) ONLY against actual vouchers.",
+      "wrongOptionsNote": "B, C, and D incorrectly treat (A) as true or (R) as false.",
+      "sourceCitation": "DoE OM 13.07.2017 para 2E (Ch. 5, Section 4, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "vouchers",
+        "food-vs-hotel"
+      ],
+      "highYield": true,
+      "revisionTip": "Food = NEVER vouchers. Class 'X' hotel (Level ≤8) = ALWAYS vouchers."
+    },
+    {
+      "id": "taltc-43",
+      "number": 43,
+      "category": "management-finance",
+      "subtopic": "TA on Transfer — Four Components",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under para 3 of DoE OM 13.07.2017, Travelling Allowance on transfer in public interest comprises four components. Which option lists all four correctly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Travel for self & family (with Daily Allowance); House Rent Advance; Personal effects; Leave encashment"
+        },
+        {
+          "id": "B",
+          "text": "Travel for self & family (same as tour, excl. international); Composite Transfer Grant (CTG); Transportation of personal effects; Transportation of conveyance"
+        },
+        {
+          "id": "C",
+          "text": "CTG; Daily Allowance during joining time; Hotel charges for 30 days; Conveyance"
+        },
+        {
+          "id": "D",
+          "text": "Travel for self only; CTG equal to 1 month's pay; Personal effects; Children Education Allowance"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "DoE OM 13.07.2017 para 3 specifies exactly four components of TA on transfer: (i) Travel entitlement for self & family (same as tour except international; subject to SR 114 and small-family norms OM dated 17.04.1998), (ii) Composite Transfer Grant (CTG), (iii) Transportation of personal effects, and (iv) Transportation of conveyance (SR 116).",
+      "wrongOptionsNote": "A lists House Rent Advance and leave encashment (not TA components). C adds DA/hotel charges during joining time. D excludes family and cites the outdated pre-7th CPC 1-month CTG.",
+      "sourceCitation": "DoE OM 13.07.2017 para 3 (Ch. 5, Section 5, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "transfer-TA",
+        "four-components",
+        "OM-17-04-1998"
+      ],
+      "highYield": true,
+      "revisionTip": "Transfer TA = (1) Travel (2) CTG (3) Personal effects (4) Conveyance."
+    },
+    {
+      "id": "taltc-44",
+      "number": 44,
+      "category": "management-finance",
+      "subtopic": "Composite Transfer Grant (Standard)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "For a routine transfer in public interest involving a change of station located 20 km or more away (mainland India), what is the rate of Composite Transfer Grant (CTG) under the 7th CPC?",
+      "options": [
+        {
+          "id": "A",
+          "text": "One month's full basic pay plus Dearness Allowance"
+        },
+        {
+          "id": "B",
+          "text": "One month's basic pay including NPA and MSP"
+        },
+        {
+          "id": "C",
+          "text": "80% of last month's basic pay, excluding NPA and MSP"
+        },
+        {
+          "id": "D",
+          "text": "50% of last month's basic pay plus HRA"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under DoE OM 13.07.2017 para 3(ii), CTG was revised from the old 6th CPC rate of one full month's basic pay to 80% of the last month's basic pay (excluding NPA and MSP) when the old and new stations are 20 km or more apart.",
+      "wrongOptionsNote": "A and B cite the obsolete 6th CPC 1-month rule and wrongly add DA/NPA/MSP. D understates the rate and wrongly includes HRA.",
+      "sourceCitation": "DoE OM 13.07.2017 para 3(ii) (Ch. 5, Section 5, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "CTG",
+        "80-percent",
+        "20-km",
+        "NPA-MSP"
+      ],
+      "highYield": true,
+      "revisionTip": "CTG (≥20 km) = 80% of basic pay (NOT 1 month!); exclude NPA & MSP."
+    },
+    {
+      "id": "taltc-45",
+      "number": 45,
+      "category": "management-finance",
+      "subtopic": "Composite Transfer Grant (Islands)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "When a Government servant is transferred in public interest to or from the island territories of Andaman & Nicobar Islands or Lakshadweep, Composite Transfer Grant (CTG) is admissible at:",
+      "options": [
+        {
+          "id": "A",
+          "text": "80% of last month's basic pay"
+        },
+        {
+          "id": "B",
+          "text": "120% of last month's basic pay"
+        },
+        {
+          "id": "C",
+          "text": "One-third of last month's basic pay"
+        },
+        {
+          "id": "D",
+          "text": "100% of last month's basic pay (excluding NPA and MSP)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under para 3(ii)(a) of DoE OM 13.07.2017, transfers to and from the island territories of Andaman & Nicobar and Lakshadweep carry an enhanced CTG of 100% of last month's basic pay (still excluding NPA and MSP).",
+      "wrongOptionsNote": "A states the standard mainland rate (80%). B fabricates 120%. C states the short-distance (<20 km) fraction.",
+      "sourceCitation": "DoE OM 13.07.2017 para 3(ii)(a) (Ch. 5, Section 5, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "CTG",
+        "100-percent",
+        "Andaman",
+        "Lakshadweep"
+      ],
+      "highYield": true,
+      "revisionTip": "Islands (A&N / Lakshadweep) CTG = 100% of basic pay!"
+    },
+    {
+      "id": "taltc-46",
+      "number": 46,
+      "category": "management-finance",
+      "subtopic": "CTG — Short Distance / Same City",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A Vice-Principal is transferred in public interest to another Vidyalaya located 11 km away within the same city. When is one-third of the normal Composite Transfer Grant payable?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only if an actual change of residence is involved"
+        },
+        {
+          "id": "B",
+          "text": "Automatically in all same-city transfers regardless of residence"
+        },
+        {
+          "id": "C",
+          "text": "Never; same-city transfers always earn zero CTG"
+        },
+        {
+          "id": "D",
+          "text": "Only if the officer belongs to Pay Level 12 or above"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "For transfers within the same city or to a station less than 20 km away, one-third (1/3rd) of the admissible CTG (i.e., 1/3 × 80% of basic pay) is payable ONLY when a change of residence is actually involved.",
+      "wrongOptionsNote": "B ignores the mandatory change-of-residence condition. C denies the valid one-third entitlement. D invents a Pay Level restriction.",
+      "sourceCitation": "DoE OM 13.07.2017 para 3(ii) (Ch. 5, Section 5, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "CTG",
+        "one-third",
+        "same-city",
+        "change-of-residence"
+      ],
+      "highYield": true,
+      "revisionTip": "<20 km / same city = 1/3rd of CTG ONLY if residence actually changes."
+    },
+    {
+      "id": "taltc-47",
+      "number": 47,
+      "category": "management-finance",
+      "subtopic": "CTG — Spouse Transfer Rule",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "When both husband and wife are Central Government employees and are transferred to the same new station, how is Composite Transfer Grant (CTG) regulated for the spouse transferred later?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Within 60 days: 50%; between 60 days and 6 months: nil; after 6 months: full"
+        },
+        {
+          "id": "B",
+          "text": "Within 60 days: nil; after 60 days but within 6 months: 50% of transfer grant; after 6 months: full"
+        },
+        {
+          "id": "C",
+          "text": "Within 6 months: always nil; after 6 months: 50%"
+        },
+        {
+          "id": "D",
+          "text": "Both spouses receive 100% of their respective CTG regardless of timing"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under DoE OM 13.07.2017 para 3(ii)(c): if both transfers are ordered within 60 days of each other, NO transfer grant is admissible to the later-transferred spouse; if the later transfer occurs after 60 days but within six months of the first, 50% of the transfer grant is paid to the later spouse; after six months, full CTG applies.",
+      "wrongOptionsNote": "A reverses the nil and 50% brackets. C misstates the 6-month rule. D ignores the anti-duplication ceiling for spouse transfers.",
+      "sourceCitation": "DoE OM 13.07.2017 para 3(ii)(c) (Ch. 5, Section 5, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "spouse-transfer",
+        "60-days",
+        "six-months",
+        "50-percent"
+      ],
+      "highYield": true,
+      "revisionTip": "Spouse CTG: ≤60 days = NIL | >60 days to 6 mo = 50% | >6 mo = FULL."
+    },
+    {
+      "id": "taltc-48",
+      "number": 48,
+      "category": "management-finance",
+      "subtopic": "CTG — Own-Request Transfer",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "A PGT applies for an inter-regional transfer purely on personal grounds (at own request) to a station 850 km away and shifts residence with his entire family. What Composite Transfer Grant is admissible?",
+      "options": [
+        {
+          "id": "A",
+          "text": "80% of basic pay"
+        },
+        {
+          "id": "B",
+          "text": "50% of basic pay"
+        },
+        {
+          "id": "C",
+          "text": "Nil—no transfer grant is admissible on own-request transfers not in public interest"
+        },
+        {
+          "id": "D",
+          "text": "One-third of CTG since distance exceeds 20 km"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under TA rules (SR 114 & OM 13.07.2017 para 3), no Composite Transfer Grant or transfer TA is payable for a transfer ordered at the employee's own request or otherwise not in the public interest.",
+      "wrongOptionsNote": "A, B, and D all apply exclusively to transfers ordered in the public interest.",
+      "sourceCitation": "DoE OM 13.07.2017 para 3(ii); SR 114 (Ch. 5, Section 5, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "own-request",
+        "public-interest",
+        "no-CTG"
+      ],
+      "highYield": true,
+      "revisionTip": "Own-request / not in public interest = ZERO transfer grant!"
+    },
+    {
+      "id": "taltc-49",
+      "number": 49,
+      "category": "management-finance",
+      "subtopic": "CTG Calculation (Principal)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Principal (Pay Level 12, last basic pay ₹78,800, no NPA/MSP) faces three hypothetical transfers in public interest: (i) 400 km away on the mainland, (ii) to Port Blair (A&N Islands), and (iii) 12 km away in the same city with actual change of residence. What are the respective CTG amounts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹78,800; ₹78,800; ₹26,267"
+        },
+        {
+          "id": "B",
+          "text": "₹63,040; ₹63,040; ₹21,013"
+        },
+        {
+          "id": "C",
+          "text": "₹63,040; ₹78,800; ₹26,267"
+        },
+        {
+          "id": "D",
+          "text": "₹63,040; ₹78,800; ₹21,013 (approx.)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "(i) Mainland ≥20 km: 80% × ₹78,800 = ₹63,040. (ii) Port Blair (A&N Islands): 100% × ₹78,800 = ₹78,800. (iii) Same city 12 km with change of residence: 1/3 × ₹63,040 = ₹21,013.33 ≈ ₹21,013.",
+      "wrongOptionsNote": "A uses 100% for mainland and 1/3 of ₹78,800. B forgets the 100% island rate for Port Blair. C takes 1/3 of ₹78,800 instead of 1/3 of ₹63,040.",
+      "sourceCitation": "DoE OM 13.07.2017 para 3(ii) (Ch. 5, Section 5 Worked Example, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "CTG",
+        "Port-Blair",
+        "Principal-Level-12"
+      ],
+      "highYield": true,
+      "revisionTip": "₹78,800 → 80% = ₹63,040 | 100% = ₹78,800 | 1/3 of CTG = ₹21,013."
+    },
+    {
+      "id": "taltc-50",
+      "number": 50,
+      "category": "management-finance",
+      "subtopic": "Spouse Gap & NPA Calculation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A husband (Basic ₹78,800 + NPA ₹15,760) is transferred 350 km away in public interest on 1 March (non-leap year). His wife (Basic ₹67,700, no NPA/MSP) is transferred to the same station on 20 April (Case X) or alternatively on 10 June (Case Y). What are (i) the husband's CTG and (ii) the wife's CTG in Cases X and Y?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Husband: ₹63,040; Wife in Case X (50 days): Nil; Wife in Case Y (101 days): ₹27,080"
+        },
+        {
+          "id": "B",
+          "text": "Husband: ₹75,648; Wife in Case X: ₹27,080; Wife in Case Y: ₹54,160"
+        },
+        {
+          "id": "C",
+          "text": "Husband: ₹63,040; Wife in Case X: ₹27,080; Wife in Case Y: ₹54,160"
+        },
+        {
+          "id": "D",
+          "text": "Husband: ₹63,040; Wife in Case X: Nil; Wife in Case Y: ₹33,850"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "NPA is excluded from CTG, so husband's CTG = 80% × ₹78,800 = ₹63,040. Wife's full CTG = 80% × ₹67,700 = ₹54,160. Case X (1 March → 20 April): 30 + 20 = 50 days (≤60 days) → NIL. Case Y (1 March → 10 June): 30 + 30 + 31 + 10 = 101 days (>60 days and ≤6 months) → 50% × ₹54,160 = ₹27,080.",
+      "wrongOptionsNote": "B includes NPA in husband's CTG (₹94,560 × 0.80 = ₹75,648) and misapplies the date brackets. C misses the 50-day NIL rule. D takes 50% of basic pay (₹33,850) instead of 50% of her 80% CTG (₹27,080).",
+      "sourceCitation": "DoE OM 13.07.2017 para 3(ii) (Ch. 5, Section 13 Worked Example 3, p. 8)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "spouse-transfer",
+        "NPA-excluded",
+        "50-days-101-days"
+      ],
+      "highYield": true,
+      "revisionTip": "Always take 50% of the 80% CTG (not 50% of basic pay) and exclude NPA/MSP!"
+    },
+    {
+      "id": "taltc-51",
+      "number": 51,
+      "category": "management-finance",
+      "subtopic": "Personal Effects — Weight & Containers",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (Pay Level) with List-II (Maximum personal effects entitlement by goods train / 4-wheeler wagon / container on transfer under DoE OM 13.07.2017):\nList-I\n1. Level 12 and above\n2. Level 6 to 11\n3. Level 5\n4. Level 4 and below\nList-II\n(i) 3,000 kg\n(ii) 1,500 kg\n(iii) 6,000 kg (1 double container)\n(iv) 6,000 kg (1 single container)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(iv), 2-(iii), 3-(i), 4-(ii)"
+        },
+        {
+          "id": "B",
+          "text": "1-(iii), 2-(iv), 3-(i), 4-(ii)"
+        },
+        {
+          "id": "C",
+          "text": "1-(iii), 2-(iv), 3-(ii), 4-(i)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iii), 2-(i), 3-(iv), 4-(ii)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under para 3(iii) of DoE OM 13.07.2017: Level 12 & above (incl. Principal Level 12) = 6,000 kg / 1 double container; Levels 6–11 (PRT/TGT/PGT) = 6,000 kg / 1 single container; Level 5 = 3,000 kg; Level 4 & below = 1,500 kg.",
+      "wrongOptionsNote": "A swaps double and single container between 12+ and 6–11. C swaps 3,000 kg and 1,500 kg. D swaps Level 6–11 and Level 5.",
+      "sourceCitation": "DoE OM 13.07.2017 para 3(iii) (Ch. 5, Sections 5 & 12, pp. 3, 7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "personal-effects",
+        "6000-kg",
+        "double-container",
+        "transfer"
+      ],
+      "highYield": true,
+      "revisionTip": "Weight: 12+ 6,000 kg (double) | 6–11 6,000 kg (single) | 5: 3,000 kg | ≤4: 1,500 kg."
+    },
+    {
+      "id": "taltc-52",
+      "number": 52,
+      "category": "management-finance",
+      "subtopic": "Personal Effects by Road — Calculation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Principal (Pay Level 12) transports household goods by road over a distance of 300 km on transfer in public interest and produces valid transport receipts. Knowing the 2017 base road rates are ₹50/km (Level 6+), ₹25/km (Level 5), and ₹15/km (Level 4 & below)—each rising by 25% after DA hit 50% on 01.01.2024—what is the maximum admissible road ceiling at the enhanced rate (and 2017 base rate)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹9,375 enhanced (₹7,500 base)"
+        },
+        {
+          "id": "B",
+          "text": "₹9,000 enhanced (₹7,200 base)"
+        },
+        {
+          "id": "C",
+          "text": "₹18,750 enhanced (₹15,000 base)"
+        },
+        {
+          "id": "D",
+          "text": "₹5,625 enhanced (₹4,500 base)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Level 12 falls in Level 6+: 2017 base road rate = ₹50/km; enhanced post-01.01.2024 rate = ₹50 × 1.25 = ₹62.50/km. For 300 km: Enhanced = 300 × ₹62.50 = ₹18,750. Base = 300 × ₹50 = ₹15,000. Road transportation is strictly on a kilometre basis and requires receipts/vouchers.",
+      "wrongOptionsNote": "A uses the Level 5 rate (₹31.25 enhanced / ₹25 base). B uses the car mileage rate (₹30 enhanced / ₹24 base). D uses the Level 4 & below rate (₹18.75 enhanced / ₹15 base).",
+      "sourceCitation": "DoE OM 13.07.2017 para 3(iii); 50% DA revision (Ch. 5, Section 5, p. 3)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "personal-effects",
+        "road-rate",
+        "62-50-per-km"
+      ],
+      "highYield": true,
+      "revisionTip": "Road personal effects: L6+ ₹50→₹62.50 | L5 ₹25→₹31.25 | ≤L4 ₹15→₹18.75 per km."
+    },
+    {
+      "id": "taltc-53",
+      "number": 53,
+      "category": "management-finance",
+      "subtopic": "Personal Effects — Vouchers & NE/Island Relaxation",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Regarding production of receipts/vouchers for transportation of personal effects on transfer, which statement accurately reflects DoE OM 13.07.2017 and the DoE clarification dated 16.06.2022?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vouchers are waived entirely for all mainland transfers below 500 km"
+        },
+        {
+          "id": "B",
+          "text": "Only Level 12 and above must submit vouchers; Levels 11 and below may self-certify"
+        },
+        {
+          "id": "C",
+          "text": "Vouchers are strictly waived for full 6,000 kg loads to A&N Islands"
+        },
+        {
+          "id": "D",
+          "text": "Receipts/vouchers are mandatory (including for NE Region, A&N, Lakshadweep, and Ladakh); however, if the family does NOT accompany an employee posted to/from those regions, up to 1/3rd entitlement may be claimed without vouchers"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "DoE OM 13.07.2017 makes actual receipts/vouchers mandatory for claiming personal effects—including for NE Region, A&N, and Lakshadweep. Under the subsequent clarification in the same file series (OM dated 16.06.2022), when an employee is transferred to/from NER, A&N, Lakshadweep, or Ladakh and the family does NOT accompany them, 1/3rd of the personal effects entitlement may be claimed without receipts/vouchers.",
+      "wrongOptionsNote": "A and B fabricate broad mainland exemptions. C exaggerates the unaccompanied 1/3rd relaxation to the full 6,000 kg.",
+      "sourceCitation": "DoE OM 13.07.2017 para 3(iii) & OM 16.06.2022 (Ch. 5, p. 3 & Verified update)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "vouchers",
+        "NE-region",
+        "Ladakh",
+        "one-third-rule"
+      ],
+      "highYield": true,
+      "revisionTip": "Vouchers mandatory everywhere — EXCEPT 1/3rd without voucher if family doesn't accompany to NER/A&N/Lakshadweep/Ladakh."
+    },
+    {
+      "id": "taltc-54",
+      "number": 54,
+      "category": "management-finance",
+      "subtopic": "Conveyance on Transfer (SR 116)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under SR 116 and DoE OM 13.07.2017 para 3(iv), what is the conveyance-transportation entitlement on transfer for (i) Pay Level 6 and above and (ii) Pay Level 5 and below?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Level 6+: one motor car OR one motorcycle/scooter; Level 5 & below: one motorcycle/scooter/moped/bicycle"
+        },
+        {
+          "id": "B",
+          "text": "Level 6+: one motor car AND one scooter; Level 5 & below: bicycle only"
+        },
+        {
+          "id": "C",
+          "text": "Only Level 12+ may transport a motor car; Levels 6–11 get scooter only"
+        },
+        {
+          "id": "D",
+          "text": "Only Level 14+ may transport a motor car; all others get moped/bicycle"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "On transfer (and retirement), Level 6 and above (so PRT, TGT, PGT, and Principal alike!) are entitled to transport either one motor car OR one motorcycle/scooter. Level 5 and below may transport one motorcycle/scooter/moped/bicycle. General conditions remain in SR 116.",
+      "wrongOptionsNote": "B falsely allows both a car and a scooter simultaneously. C and D raise the motor-car threshold above Level 6.",
+      "sourceCitation": "DoE OM 13.07.2017 para 3(iv); SR 116 (Ch. 5, Sections 5 & 12, pp. 3, 7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "conveyance-transfer",
+        "SR-116",
+        "motor-car"
+      ],
+      "highYield": true,
+      "revisionTip": "SR 116: Level 6+ = 1 car OR 1 scooter/bike; ≤Level 5 = 1 bike/scooter/moped/bicycle."
+    },
+    {
+      "id": "taltc-55",
+      "number": 55,
+      "category": "management-finance",
+      "subtopic": "TA on Retirement (SR 147)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "A Principal retiring on superannuation settles at her home town 600 km away. Which Supplementary Rule prescribes the general conditions of admissibility of TA on retirement?",
+      "options": [
+        {
+          "id": "A",
+          "text": "SR 25"
+        },
+        {
+          "id": "B",
+          "text": "SR 147"
+        },
+        {
+          "id": "C",
+          "text": "SR 114"
+        },
+        {
+          "id": "D",
+          "text": "SR 116"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "General conditions of admissibility of TA on retirement are laid down in SR 147 (read with DoE OM 13.07.2017 para 4).",
+      "wrongOptionsNote": "A (SR 25) covers Fixed Conveyance Allowance. C (SR 114) covers transfer travel. D (SR 116) covers transport of conveyance on transfer.",
+      "sourceCitation": "SR 147; DoE OM 13.07.2017 para 4 (Ch. 5, Section 6, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "SR-147",
+        "retirement-TA"
+      ],
+      "highYield": true,
+      "revisionTip": "SR 114 = Transfer; SR 116 = Conveyance on transfer; SR 147 = Retirement TA!"
+    },
+    {
+      "id": "taltc-56",
+      "number": 56,
+      "category": "management-finance",
+      "subtopic": "Retirement CTG Conditions",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which statement correctly describes Composite Transfer Grant (CTG) on retirement under DoE OM 13.07.2017 para 4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No CTG is paid if the retiree settles within 20 km, even with a change of residence"
+        },
+        {
+          "id": "B",
+          "text": "Retirees always receive 100% of basic pay including NPA/MSP regardless of distance"
+        },
+        {
+          "id": "C",
+          "text": "80% (100% for A&N/Lakshadweep) if settling ≥20 km from the last station; one-third if settling at the last station or <20 km away WITH change of residence"
+        },
+        {
+          "id": "D",
+          "text": "Retirement CTG is paid only if the retiree vacates a private rented house"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "CTG on retirement mirrors transfer CTG: 80% of last basic pay (100% for settlement to/from A&N or Lakshadweep islands) if settling 20 km or more from the last duty station; and one-third of CTG if settling at the last station itself or within 20 km, provided a real change of residence takes place. NPA and MSP are excluded.",
+      "wrongOptionsNote": "A denies the valid one-third entitlement when residence changes. B wrongly grants 100% everywhere and includes NPA/MSP. D invents a restriction against Government quarters.",
+      "sourceCitation": "DoE OM 13.07.2017 para 4 (Ch. 5, Section 6, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "retirement-CTG",
+        "one-third",
+        "80-percent"
+      ],
+      "highYield": true,
+      "revisionTip": "Retirement CTG: ≥20 km = 80% | Islands = 100% | Last station/<20 km + house shift = 1/3rd."
+    },
+    {
+      "id": "taltc-57",
+      "number": 57,
+      "category": "management-finance",
+      "subtopic": "Transfer vs Retirement Subtle Difference",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "A retiring officer claims a separate local taxi bill from his residence to the railway station on the day of departure for his post-retirement home town. How is this regulated under DoE OM 13.07.2017 para 4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reimbursed separately at ₹30/km"
+        },
+        {
+          "id": "B",
+          "text": "Reimbursed up to the tour daily local taxi ceiling"
+        },
+        {
+          "id": "C",
+          "text": "Payable only with DoPT approval"
+        },
+        {
+          "id": "D",
+          "text": "Not separately admissible because road journeys to/from the station are subsumed in the Composite Transfer Grant (CTG)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under DoE OM 13.07.2017, road journeys to and from the railway station / airport / bus stand at both ends are included/subsumed in the Composite Transfer Grant (CTG) and are NOT separately admissible on retirement (or transfer).",
+      "wrongOptionsNote": "A and B wrongly allow double-claiming local station transfers outside CTG. C misroutes TA claims to DoPT.",
+      "sourceCitation": "DoE OM 13.07.2017 para 4 (Ch. 5, Section 6 Table, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "retirement-TA",
+        "CTG",
+        "subsumed"
+      ],
+      "highYield": false,
+      "revisionTip": "Station-to-home road fare on transfer/retirement is subsumed in CTG—do NOT claim twice!"
+    },
+    {
+      "id": "taltc-58",
+      "number": 58,
+      "category": "management-finance",
+      "subtopic": "Transfer & Retirement Common Rules",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements comparing TA on Transfer and TA on Retirement:\n1. International travel entitlements apply if a retiring officer settles abroad.\n2. NPA and MSP are excluded from basic pay for CTG calculation in both transfer and retirement.\n3. Personal effects weight limits and conveyance entitlements are identical for both transfer and retirement.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 2 and 3 are correct: both transfer and retirement exclude NPA/MSP from CTG and share identical personal-effects and conveyance entitlements. Statement 1 is false because both transfer and retirement travel entitlements expressly EXCLUDE international travel (only domestic tour entitlements apply).",
+      "wrongOptionsNote": "B, C, and D incorrectly include Statement 1; foreign settlement travel is not admissible under transfer/retirement TA.",
+      "sourceCitation": "DoE OM 13.07.2017 paras 3 & 4 (Ch. 5, Section 6 Table, pp. 3–4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "transfer-vs-retirement",
+        "no-international",
+        "NPA-MSP"
+      ],
+      "highYield": false,
+      "revisionTip": "No international entitlement on transfer OR retirement TA."
+    },
+    {
+      "id": "taltc-59",
+      "number": 59,
+      "category": "management-finance",
+      "subtopic": "Retirement TA Claim Window",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A retiring teacher completes her settlement journey on 10 March 2027, while her household goods are actually delivered by the transporter at her new station on 25 March 2027. Under GFR 2017 Rule 290 (DoE OM 13.03.2018), what are the last dates to submit (i) the passenger fare TA claim and (ii) the personal-effects claim?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 April 2027 and 25 April 2027 (30 days each)"
+        },
+        {
+          "id": "B",
+          "text": "9 May 2027 and 24 May 2027 (60 days succeeding completion / actual delivery)"
+        },
+        {
+          "id": "C",
+          "text": "10 June 2027 and 25 June 2027 (3 months each)"
+        },
+        {
+          "id": "D",
+          "text": "10 March 2028 (1 year from journey)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under DoE OM dated 13.03.2018 (GFR 2017 Rule 290), TA claims must be submitted within 60 days succeeding the date of completion of the journey; for personal effects/conveyance, the 60-day clock runs from actual delivery at the new station. Count check (non-leap 2027): 10 March + 60 days = 21 remaining in March + 30 in April + 9 in May = 9 May 2027; 25 March + 60 days = 6 remaining in March + 30 in April + 24 in May = 24 May 2027.",
+      "wrongOptionsNote": "A uses 30 days instead of 60. C uses the 3-month no-advance LTC limit. D uses the obsolete pre-2018 1-year TA limit.",
+      "sourceCitation": "DoE OM 13.03.2018; GFR 2017 Rule 290 (Verified update)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "GFR-290",
+        "60-days",
+        "retirement-TA"
+      ],
+      "highYield": true,
+      "revisionTip": "TA personal effects 60-day clock starts from ACTUAL DELIVERY date!"
+    },
+    {
+      "id": "taltc-60",
+      "number": 60,
+      "category": "management-finance",
+      "subtopic": "Retirement CTG Calculation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A retiring officer in Pay Level 13 (last basic pay ₹1,23,100; no NPA/MSP) calculates his CTG under two options: Option A—settling 35 km from his last station; Option B—settling 8 km away in the same city while shifting from Government quarters to his own house. What are the CTG amounts under Option A and Option B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Option A: ₹1,23,100; Option B: ₹41,033"
+        },
+        {
+          "id": "B",
+          "text": "Option A: ₹98,480; Option B: Nil"
+        },
+        {
+          "id": "C",
+          "text": "Option A: ₹98,480; Option B: ₹32,827 (approx.)"
+        },
+        {
+          "id": "D",
+          "text": "Option A: ₹98,480; Option B: ₹41,033"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Option A (35 km ≥ 20 km): 80% × ₹1,23,100 = ₹98,480. Option B (8 km < 20 km WITH actual change of residence): 1/3rd of CTG = ₹98,480 ÷ 3 = ₹32,826.67 ≈ ₹32,827.",
+      "wrongOptionsNote": "A uses 100% (old 1-month rule) and 1/3 of full pay. B forgets the 1/3rd rule when residence changes. D incorrectly computes 1/3 of ₹1,23,100 instead of 1/3 of ₹98,480.",
+      "sourceCitation": "DoE OM 13.07.2017 para 4 (Ch. 5, Section 6, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "retirement-CTG",
+        "Level-13",
+        "one-third"
+      ],
+      "highYield": true,
+      "revisionTip": "Always take 1/3rd of the 80% CTG—NOT 1/3rd of basic pay!"
+    },
+    {
+      "id": "taltc-61",
+      "number": 61,
+      "category": "management-finance",
+      "subtopic": "LTC Master Framework",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under the CCS (LTC) Rules, 1988 and DoPT's consolidated FAQ OM No. 31011/07/2025-PP.A-IV dated 01.07.2025, which expenses are reimbursable under LTC?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fare plus 50% of tour Daily Allowance"
+        },
+        {
+          "id": "B",
+          "text": "Fare plus hotel accommodation up to ₹1,000/day"
+        },
+        {
+          "id": "C",
+          "text": "Fare plus taxi charges from residence to railway station"
+        },
+        {
+          "id": "D",
+          "text": "Fare for self and eligible family only—no daily allowance, incidental, hotel, or local travel expenses"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "CCS (LTC) Rules, 1988 (consolidated in DoPT FAQ OM 31011/07/2025-PP.A-IV dated 01.07.2025) strictly cover fare for self and eligible family members only. Daily allowance, hotel bills, local travel (residence to station), and incidental expenses are NOT reimbursable.",
+      "wrongOptionsNote": "A, B, and C wrongly import tour TA elements (DA, hotel, local conveyance) into LTC.",
+      "sourceCitation": "CCS (LTC) Rules, 1988; DoPT FAQ OM 01.07.2025 (Ch. 5, Section 7, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "LTC-framework",
+        "FAQ-01-07-2025",
+        "no-DA"
+      ],
+      "highYield": true,
+      "revisionTip": "LTC = FARE only. Zero DA, zero hotel, zero local conveyance, zero incidentals."
+    },
+    {
+      "id": "taltc-62",
+      "number": 62,
+      "category": "management-finance",
+      "subtopic": "Rule 4(d) — Children",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 4(d) of the CCS (LTC) Rules, 1988, how many children are covered in the definition of 'family', and what is the sole exception allowing more than two?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two eldest surviving unmarried children (incl. step and legally adopted); more than two allowed ONLY if the second birth results in multiple children (e.g., twins/triplets)"
+        },
+        {
+          "id": "B",
+          "text": "All surviving children below 18 years regardless of number"
+        },
+        {
+          "id": "C",
+          "text": "Two eldest children including married sons studying in college"
+        },
+        {
+          "id": "D",
+          "text": "Three surviving children if born before 01.07.2017"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 4(d) covers the two eldest surviving unmarried children (including stepchildren and legally adopted children). More than two children are permitted only when the second birth results in multiple children (twins/triplets). Note: divorced, abandoned, separated, or widowed daughters wholly dependent and residing with the employee are also included.",
+      "wrongOptionsNote": "B ignores the two-child restriction. C falsely includes married sons. D fabricates a 2017 cutoff.",
+      "sourceCitation": "CCS (LTC) Rule 4(d) (Ch. 5, Section 7, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule-4-d",
+        "two-children",
+        "twins-exception"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 4(d): 2 eldest surviving unmarried children (step/adopted OK); >2 only if 2nd birth = multiple."
+    },
+    {
+      "id": "taltc-63",
+      "number": 63,
+      "category": "management-finance",
+      "subtopic": "Rule 4(d) — Parents vs Daughters",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Comparing (i) wholly dependent parents/step-parents and (ii) wholly dependent divorced/widowed/abandoned/separated daughters under Rule 4(d) of CCS (LTC) Rules, 1988, what is the critical difference in the 'residing with the employee' condition?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neither needs to reside with the employee"
+        },
+        {
+          "id": "B",
+          "text": "Parents and step-parents qualify whether residing with the employee OR not; divorced/widowed/abandoned/separated daughters must be BOTH wholly dependent AND residing with the employee"
+        },
+        {
+          "id": "C",
+          "text": "Parents must reside with the employee; widowed daughters need not"
+        },
+        {
+          "id": "D",
+          "text": "Both must reside at the employee's headquarters permanently"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Rule 4(d), wholly dependent parents and step-parents are covered whether residing with the Government servant or not. By contrast, divorced, abandoned, separated, or widowed daughters are covered only if they are BOTH wholly dependent AND residing with the employee.",
+      "wrongOptionsNote": "A and D erase the statutory distinction. C reverses which group requires residence with the employee.",
+      "sourceCitation": "CCS (LTC) Rule 4(d) (Ch. 5, Section 7, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule-4-d",
+        "parents",
+        "widowed-daughter",
+        "residence"
+      ],
+      "highYield": true,
+      "revisionTip": "Parents = residing OR not. Divorced/widowed daughter = dependent AND residing with!"
+    },
+    {
+      "id": "taltc-64",
+      "number": 64,
+      "category": "management-finance",
+      "subtopic": "Rule 4(d) — Siblings",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under Rule 4(d), when are an employee's brothers and sisters included in 'family' for LTC?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All unmarried brothers and sisters under age 30, regardless of parents' income"
+        },
+        {
+          "id": "B",
+          "text": "Major unemployed brothers and married sisters living nearby"
+        },
+        {
+          "id": "C",
+          "text": "Unmarried minor brothers and unmarried/divorced/widowed sisters, residing with and wholly dependent on the employee, ONLY if the parents are not alive or are themselves dependent"
+        },
+        {
+          "id": "D",
+          "text": "Siblings are never covered under CCS (LTC) Rules, 1988"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 4(d) includes unmarried minor brothers and unmarried, divorced, abandoned, separated, or widowed sisters who reside with and are wholly dependent on the employee—provided the parents are either not alive or are themselves wholly dependent on the employee.",
+      "wrongOptionsNote": "A removes the minor/marital and parent conditions. B wrongly includes major brothers and married sisters. D falsely excludes all siblings.",
+      "sourceCitation": "CCS (LTC) Rule 4(d) (Ch. 5, Section 7, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule-4-d",
+        "siblings",
+        "minor-brother",
+        "dependent-sister"
+      ],
+      "highYield": false,
+      "revisionTip": "Siblings need: residing + dependent + parents dead OR themselves dependent!"
+    },
+    {
+      "id": "taltc-65",
+      "number": 65,
+      "category": "management-finance",
+      "subtopic": "Excluded from LTC Family",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which of the following groups is ENTIRELY excluded from the definition of 'family' under Rule 4(d) of the CCS (LTC) Rules, 1988?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Step-parents who are wholly dependent"
+        },
+        {
+          "id": "B",
+          "text": "Legally adopted unmarried children"
+        },
+        {
+          "id": "C",
+          "text": "Unmarried dependent son aged 27 years"
+        },
+        {
+          "id": "D",
+          "text": "Parents-in-law, grandparents, and children of divorced/widowed sisters or daughters"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Rule 4(d) excludes parents-in-law, grandparents, children of divorced/widowed sisters or daughters (grandchildren/nieces/nephews), and more than one wife. By contrast, wholly dependent step-parents, legally adopted children, and an unmarried wholly dependent child above age 25 ARE eligible.",
+      "wrongOptionsNote": "A, B, and C are all expressly eligible under Rule 4(d) and DoPT FAQ clarifications.",
+      "sourceCitation": "CCS (LTC) Rule 4(d) (Ch. 5, Section 7, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule-4-d",
+        "excluded",
+        "parents-in-law",
+        "grandparents"
+      ],
+      "highYield": true,
+      "revisionTip": "NOT family: In-laws, grandparents, daughter's/sister's kids, >1 wife. Unmarried child >25 IS OK if dependent!"
+    },
+    {
+      "id": "taltc-66",
+      "number": 66,
+      "category": "management-finance",
+      "subtopic": "Dependency Income Test",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the 'wholly dependent' income test for LTC:\n1. A family member whose income from all sources (including pension) does not exceed the minimum pension (₹9,000/month under 7th CPC) plus Dearness Relief is deemed wholly dependent.\n2. The income dependency test applies equally to the employee's spouse.\n3. An unmarried, wholly dependent child aged above 25 years remains eligible for LTC.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 3 are correct: the dependency threshold is minimum pension (₹9,000/month) + DR from all sources (incl. pension), and there is no age bar of 25 years for an unmarried dependent child under LTC (unlike some CGHS/pension ceilings). Statement 2 is FALSE because the dependency test does NOT apply to the spouse.",
+      "wrongOptionsNote": "B, C, and D incorrectly include Statement 2; an earning spouse is still eligible for LTC (subject to non-duplication if both are Government servants).",
+      "sourceCitation": "OM 23.09.2008; DoPT FAQ OM 01.07.2025 (Ch. 5, Section 7, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "dependency-test",
+        "9000-plus-DR",
+        "spouse-exempt",
+        "age-25"
+      ],
+      "highYield": true,
+      "revisionTip": "Dependency test = ₹9,000 + DR; does NOT apply to spouse; no age-25 cutoff!"
+    },
+    {
+      "id": "taltc-67",
+      "number": 67,
+      "category": "management-finance",
+      "subtopic": "Dependency Threshold Calculation (2026)",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "With Central Government Dearness Relief (DR) at 63% effective from 01.07.2026, what is the exact monthly income ceiling (from all sources including pension) below or equal to which an employee's parent is deemed 'wholly dependent' for LTC?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹9,000 per month"
+        },
+        {
+          "id": "B",
+          "text": "₹14,670 per month"
+        },
+        {
+          "id": "C",
+          "text": "₹13,500 per month"
+        },
+        {
+          "id": "D",
+          "text": "₹14,400 per month"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Minimum 7th CPC pension = ₹9,000/month. DR at 63% (w.e.f. 01.07.2026) = 0.63 × ₹9,000 = ₹5,670. Total monthly dependency ceiling = ₹9,000 + ₹5,670 = ₹14,670 per month. (Note: at 50% DR it was ₹13,500; at 60% DR in Jan 2026 it was ₹14,400.)",
+      "wrongOptionsNote": "A omits Dearness Relief. C computes the ceiling at 50% DR (₹13,500). D computes the January 2026 ceiling at 60% DR (₹14,400).",
+      "sourceCitation": "DoPT FAQ OM 01.07.2025; DR 63% w.e.f. 01.07.2026 (Verified update)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "dependency-limit",
+        "DR-63",
+        "14670"
+      ],
+      "highYield": true,
+      "revisionTip": "At 63% DR (01.07.2026): ₹9,000 × 1.63 = ₹14,670/month."
+    },
+    {
+      "id": "taltc-68",
+      "number": 68,
+      "category": "management-finance",
+      "subtopic": "Rule 9 — Separate Travel & Private Spouse",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 9 of the CCS (LTC) Rules, 1988 and DoPT FAQs, which statement about residence and travel of family members is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All family members must travel together on the exact same train/flight with the employee"
+        },
+        {
+          "id": "B",
+          "text": "A spouse employed in the private sector cannot avail that employer's LTA if the other spouse is a Central Government employee"
+        },
+        {
+          "id": "C",
+          "text": "Spouse and children need not reside with the employee and may travel separately, in groups, and at different times; a private-sector spouse may also take that employer's LTA"
+        },
+        {
+          "id": "D",
+          "text": "Separate family travel requires prior permission of the Finance Ministry"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 9 permits the employee and family members (who need not reside with the employee for spouse/children) to travel separately, in different groups, and at different times within the applicable block. Further, a spouse working in the private sector may also avail that private employer's LTA.",
+      "wrongOptionsNote": "A and D invent non-existent restrictions. B confuses a Central Government spouse (non-duplication applies) with a private-sector spouse.",
+      "sourceCitation": "CCS (LTC) Rule 9; DoPT FAQ OM 01.07.2025 (Ch. 5, Section 7, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule-9",
+        "separate-travel",
+        "private-spouse"
+      ],
+      "highYield": false,
+      "revisionTip": "Rule 9: Family may travel separately/in groups; private-sector spouse can take private LTA."
+    },
+    {
+      "id": "taltc-69",
+      "number": 69,
+      "category": "management-finance",
+      "subtopic": "LTC During Suspension",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "A Government servant is placed under suspension pending a departmental inquiry. What is the LTC position under DoPT FAQ 12?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The employee may avail LTC with the Principal's consent, excluding EL encashment"
+        },
+        {
+          "id": "B",
+          "text": "Neither the employee nor any family member can avail LTC"
+        },
+        {
+          "id": "C",
+          "text": "The employee may avail Home Town LTC only, not All India LTC"
+        },
+        {
+          "id": "D",
+          "text": "The suspended employee CANNOT avail LTC, but his eligible family members CAN"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under DoPT FAQ 12, a Government servant under suspension cannot leave headquarters on LTC because he cannot be granted leave; however, his eligible family members ARE entitled to avail LTC (since leave is not required when only family travels).",
+      "wrongOptionsNote": "A and C wrongly permit the suspended employee to travel on LTC. B unfairly bars the innocent family members.",
+      "sourceCitation": "DoPT FAQ 12; OM 01.07.2025 (Ch. 5, Section 7, p. 4 & Practice Q17)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "suspension",
+        "family-LTC",
+        "FAQ-12"
+      ],
+      "highYield": true,
+      "revisionTip": "Suspension: Employee = NO LTC; Family = YES LTC!"
+    },
+    {
+      "id": "taltc-70",
+      "number": 70,
+      "category": "management-finance",
+      "subtopic": "Rule 7(2) — Leave Requirement",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding leave requirements under Rule 7(2) of the CCS (LTC) Rules, 1988:\n1. LTC is admissible during any kind of leave, including Casual Leave (CL), Special Casual Leave (SCL), and Child Care Leave (CCL).\n2. No leave is required if only the employee's family members travel on LTC.\n3. LTC may be availed solely on weekends and closed public holidays without taking any leave.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Statements 1 and 2 are correct under Rule 7(2): any regular/special leave including CL, SCL, and CCL qualifies for LTC, and if only family travels, the employee need not take leave. Statement 3 is FALSE: availing LTC exclusively during weekends/holidays without taking leave is strictly prohibited.",
+      "wrongOptionsNote": "B, C, and D incorrectly include Statement 3; at least some admissible leave (even CL) is required when the employee travels.",
+      "sourceCitation": "CCS (LTC) Rule 7(2) (Ch. 5, Section 7, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule-7-2",
+        "CL",
+        "CCL",
+        "weekends-only"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 7(2): CL/SCL/CCL = OK; family-only = no leave needed; weekends/holidays alone = NO!"
+    },
+    {
+      "id": "taltc-71",
+      "number": 71,
+      "category": "management-finance",
+      "subtopic": "Children Under 12 — Fare Rules",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A PRT (Pay Level 6, not normally air-entitled on ordinary LTC) travels by train with a 3-year-old child and an 8-year-old child on Home Town LTC. What fare reimbursement applies to the two children?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Full berth fare reimbursed for both the 3-year-old and the 8-year-old"
+        },
+        {
+          "id": "B",
+          "text": "Below 5 years: NO reimbursement for a separate rail seat/berth (and no airfare if non-entitled, except SDS); 5 to under 12 years: actual rail fare reimbursed"
+        },
+        {
+          "id": "C",
+          "text": "Half of adult fare flat for both children regardless of actual ticket"
+        },
+        {
+          "id": "D",
+          "text": "No reimbursement for children below 12 years"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under CCS (LTC) child-fare rules: children below 5 years earn NO reimbursement for a separate rail seat/berth (and no airfare when the employee is not air-entitled, except under the Special Dispensation Scheme). Children aged 5 to under 12 years are reimbursed actual rail fare paid (half or full depending on whether a berth was opted for).",
+      "wrongOptionsNote": "A wrongly reimburses a separate berth for an under-5 child. C ignores actual-ticket reimbursement. D wrongly bars under-12 children.",
+      "sourceCitation": "DoPT FAQ OM 01.07.2025 (Ch. 5, Section 7, p. 4)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "children-under-5",
+        "5-to-12",
+        "rail-fare"
+      ],
+      "highYield": false,
+      "revisionTip": "<5 yrs: no separate rail berth reimbursement; 5 to <12 yrs: actual rail fare."
+    },
+    {
+      "id": "taltc-72",
+      "number": 72,
+      "category": "management-finance",
+      "subtopic": "LTC Block 2026–2029 & Sub-Blocks",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "For a regular Central Government employee whose headquarters and Home Town are DIFFERENT, what is the entitlement during the current four-year LTC block 2026–2029?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two Home Town LTCs and two All India LTCs (four total)"
+        },
+        {
+          "id": "B",
+          "text": "One Home Town LTC only for the entire four-year block"
+        },
+        {
+          "id": "C",
+          "text": "One LTC in each two-year sub-block (2026–27 and 2028–29): either Option 1 (Home Town then All India) or Option 2 (All India then Home Town)"
+        },
+        {
+          "id": "D",
+          "text": "Two All India LTCs, one in each two-year sub-block"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The current 4-year block is 2026–2029, split into two 2-year sub-blocks: 2026–27 and 2028–29. A regular employee (HQ ≠ Home Town) gets exactly two LTCs—one per sub-block: Option 1 = HT (2026–27) + Any Place in India (2028–29); Option 2 = Any Place in India (2026–27) + HT (2028–29). Home Town LTC is admissible irrespective of distance.",
+      "wrongOptionsNote": "A doubles the entitlement. B denies All India LTC. D wrongly grants two All India LTCs.",
+      "sourceCitation": "DoPT FAQ OM 01.07.2025, Table 2 (Ch. 5, Section 8, p. 5)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "block-2026-29",
+        "sub-blocks",
+        "Option-1-Option-2"
+      ],
+      "highYield": true,
+      "revisionTip": "2026–29 block = 2026–27 + 2028–29: 1 HT + 1 All India (in either order)."
+    },
+    {
+      "id": "taltc-73",
+      "number": 73,
+      "category": "management-finance",
+      "subtopic": "HQ = Home Town & NCR Rule",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which statement correctly describes LTC entitlement when an employee's headquarters and Home Town are the same place (DoPT OM 18.05.2015)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The employee gets two All India LTCs in the 2026–29 block"
+        },
+        {
+          "id": "B",
+          "text": "Cities outside Delhi in NCR States count as Delhi headquarters, barring Home Town LTC"
+        },
+        {
+          "id": "C",
+          "text": "The employee may convert the unavailable Home Town LTC under the Special Dispensation Scheme"
+        },
+        {
+          "id": "D",
+          "text": "The employee is eligible for only ONE Any-Place-in-India LTC per 4-year block and NO Home Town LTC; cities outside Delhi in other NCR States do not count as Delhi HQ"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under DoPT OM 18.05.2015, if HQ = Home Town, the employee gets only ONE Any-Place-in-India LTC per 4-year block and NO Home Town LTC (and therefore cannot convert a Home Town LTC under the Special Dispensation Scheme). Importantly, satellite cities outside Delhi in neighbouring NCR States (e.g., Gurugram, Noida, Faridabad, Ghaziabad) do NOT count as Delhi HQ, so those employees remain eligible for Home Town LTC.",
+      "wrongOptionsNote": "A falsely grants two All India LTCs. B reverses the NCR clarification. C illegally attempts to convert a non-existent Home Town LTC.",
+      "sourceCitation": "DoPT OM 18.05.2015; FAQ 14, 19 (Ch. 5, Section 8, p. 5)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "HQ-equals-HT",
+        "NCR-rule",
+        "OM-18-05-2015"
+      ],
+      "highYield": true,
+      "revisionTip": "HQ = HT → 1 All India ONLY per 4 yrs (no HT, no SDS conversion). NCR ≠ Delhi HQ!"
+    },
+    {
+      "id": "taltc-74",
+      "number": 74,
+      "category": "management-finance",
+      "subtopic": "Grace Period / Carry-Forward (FAQ 18)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under DoPT FAQ 18, how long is the automatic extension (grace period) for an unavailed LTC block or sub-block, and what did that allow during calendar year 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "One calendar year (up to 31 December of the next year): an unavailed 2022–25 (2024–25) LTC could be used during 2026 alongside one LTC of 2026–27"
+        },
+        {
+          "id": "B",
+          "text": "Six months (up to 30 June 2026) only"
+        },
+        {
+          "id": "C",
+          "text": "Two years (up to 31 December 2027)"
+        },
+        {
+          "id": "D",
+          "text": "No carry-forward is allowed for regular employees"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "For regular employees, both the 4-year block and each 2-year sub-block are automatically extended by one calendar year (up to 31 December of the following year). Hence an unavailed LTC of 2022–25 / 2024–25 remained usable up to 31.12.2026 alongside a 2026–27 LTC. (No carry-forward applies only to FRESH RECRUITS!)",
+      "wrongOptionsNote": "B cuts the grace period to 6 months. C doubles it to 2 years. D confuses regular employees with fresh recruits.",
+      "sourceCitation": "DoPT FAQ 18; OM 01.07.2025 (Ch. 5, Section 8, p. 5)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "carry-forward",
+        "grace-period",
+        "31-12-2026",
+        "FAQ-18"
+      ],
+      "highYield": true,
+      "revisionTip": "Regular LTC = 1-yr automatic grace period (2022–25 usable until 31.12.2026)!"
+    },
+    {
+      "id": "taltc-75",
+      "number": 75,
+      "category": "management-finance",
+      "subtopic": "Family Staying Away from HQ/HT",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "An employee is posted at Bhopal (HQ) with declared Home Town Jaipur (distance 600 km). His family resides at Chennai (1,600 km from Jaipur) and travels directly from Chennai to Jaipur on Home Town LTC. Under DoPT OM 31.10.2017, how is the fare regulated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Full actual Chennai–Jaipur fare (1,600 km) is reimbursed"
+        },
+        {
+          "id": "B",
+          "text": "Limited to the HQ–Home Town distance (Bhopal–Jaipur, 600 km) fare or actual, whichever is less"
+        },
+        {
+          "id": "C",
+          "text": "Not admissible unless the family travels via Bhopal first"
+        },
+        {
+          "id": "D",
+          "text": "Automatically treated as an All India LTC"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under DoPT OM 31.10.2017, when family members stay away from HQ/HT and travel to the declared Home Town, it counts as Home Town LTC, with fare restricted to the HQ–HT distance or actual fare, whichever is less. Any travel by them to a place other than Home Town counts as All India LTC.",
+      "wrongOptionsNote": "A allows excess reimbursement beyond HQ–HT. C imposes an unnecessary detour. D wrongly converts a Home Town journey into All India LTC.",
+      "sourceCitation": "DoPT OM 31.10.2017 (Ch. 5, Section 8, p. 5)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "OM-31-10-2017",
+        "family-away-from-HQ",
+        "fare-cap"
+      ],
+      "highYield": false,
+      "revisionTip": "Family away visiting HT: counts as HT, fare capped at HQ–HT distance (or actual, lower)."
+    },
+    {
+      "id": "taltc-76",
+      "number": 76,
+      "category": "management-finance",
+      "subtopic": "Fresh Recruits — 8-Year Pattern",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under DoPT OM 26.09.2014, what is the LTC entitlement of a fresh recruit to Central Government service during the first eight years (counted on calendar-year basis after completing one year of regular service)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "One Home Town LTC every 2 years (4 total)"
+        },
+        {
+          "id": "B",
+          "text": "Two All India LTCs in years 1–4 and two in years 5–8"
+        },
+        {
+          "id": "C",
+          "text": "Eight occasions (1 per year): 1st–3rd Home Town, 4th All India, 5th–7th Home Town, 8th All India (6 HT + 2 AI)"
+        },
+        {
+          "id": "D",
+          "text": "Four Home Town LTCs followed by four All India LTCs"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Fresh recruits get 3 Home Town + 1 All India in each 4-year cycle for their first 8 years—specifically: 1st, 2nd, 3rd = HT; 4th = All India; 5th, 6th, 7th = HT; 8th = All India (one occasion per calendar year after completing 1 year of regular service).",
+      "wrongOptionsNote": "A applies half the regular block. B gives 4 All India LTCs instead of 2. D groups all 4 HTs then all 4 AIs wrongly.",
+      "sourceCitation": "DoPT OM 26.09.2014 (Ch. 5, Section 8, p. 5 & Practice Q18)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "fresh-recruits",
+        "OM-26-09-2014",
+        "8-occasions"
+      ],
+      "highYield": true,
+      "revisionTip": "Fresh recruits: HT·HT·HT·AI·HT·HT·HT·AI (4th & 8th = All India!)."
+    },
+    {
+      "id": "taltc-77",
+      "number": 77,
+      "category": "management-finance",
+      "subtopic": "Fresh Recruits — Lapse, HQ=HT & Opt-Out",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding fresh-recruit LTC rules (DoPT OM 26.09.2014):\n1. A fresh recruit can carry over an unavailed annual LTC to the next calendar year under the automatic 1-year grace period.\n2. A fresh recruit whose HQ equals Home Town cannot take Home Town LTC and gets All India LTC only on the 4th and 8th occasions.\n3. A fresh recruit may opt for normal regular-block LTC instead, in which case fresh-recruit LTCs cannot be taken in that block.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "D",
+          "text": "2 and 3 only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Statements 2 and 3 are correct per DoPT OM 26.09.2014. Statement 1 is FALSE: unlike regular employees, fresh recruits have NO carry-over facility—an unavailed LTC lapses strictly at the end of that calendar year.",
+      "wrongOptionsNote": "A, B, and C wrongly include Statement 1; fresh-recruit LTCs NEVER carry over.",
+      "sourceCitation": "DoPT OM 26.09.2014 (Ch. 5, Section 8, p. 5)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "fresh-recruits",
+        "no-carry-over",
+        "HQ-equals-HT"
+      ],
+      "highYield": true,
+      "revisionTip": "Fresh recruit unavailed LTC = LAPSES at year-end (zero carry-over!)."
+    },
+    {
+      "id": "taltc-78",
+      "number": 78,
+      "category": "management-finance",
+      "subtopic": "Fresh Recruit Calendar Mapping",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A newly recruited TGT joins regular service on 1 January 2025 (HQ ≠ Home Town). Assuming she continues under fresh-recruit LTC rules and skips calendar year 2027, which sequence accurately reflects her eligibility?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eligible from 01.01.2026: HT 2026, 2027 (lapses—cannot be used in 2028), 2028; All India 2029; HT 2030–32; All India 2033; regular block 2034–37 thereafter"
+        },
+        {
+          "id": "B",
+          "text": "Eligible from 01.01.2025: AI 2025, HT 2026–28, carried over 2027 to 2028"
+        },
+        {
+          "id": "C",
+          "text": "Eligible from 01.01.2026: 2027 LTC rolls into 2028, shifting All India to 2030"
+        },
+        {
+          "id": "D",
+          "text": "Joins regular block 2026–29 immediately after probation"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Joining on 01.01.2025 → completes 1 year of regular service on 31.12.2025 → eligible from 01.01.2026. Eight calendar years: HT (2026, 2027, 2028), All India (2029), HT (2030, 2031, 2032), All India (2033), transitioning to regular 4-year block 2034–37 thereafter. Skipping 2027 causes that occasion to lapse permanently—it does NOT carry over or push 2029 back.",
+      "wrongOptionsNote": "B starts immediately without 1 year of service and allows carry-over. C illegally shifts the fixed occasion calendar. D ignores the 8-year fresh-recruit scheme.",
+      "sourceCitation": "DoPT OM 26.09.2014 (Ch. 5, Section 13 Worked Example 5, p. 8)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "fresh-recruit",
+        "2026-2033",
+        "regular-2034-37"
+      ],
+      "highYield": true,
+      "revisionTip": "Joined 01.01.2025 → AI in 2029 & 2033 → Regular block 2034–37."
+    },
+    {
+      "id": "taltc-79",
+      "number": 79,
+      "category": "management-finance",
+      "subtopic": "Block Carry-Forward Scenario",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A regular teacher (HQ ≠ Home Town) could not use his 2024–25 Home Town LTC (block 2022–25). In the 2026–29 block, he chooses Option 1. Which journeys can he legitimately perform during calendar year 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only one LTC total; the 2024–25 LTC lapsed on 31.12.2025"
+        },
+        {
+          "id": "B",
+          "text": "Both the carried-forward 2024–25 Home Town LTC (before 31.12.2026) AND his 2026–27 sub-block Home Town LTC (keeping All India for 2028–29)"
+        },
+        {
+          "id": "C",
+          "text": "Two All India LTCs in 2026"
+        },
+        {
+          "id": "D",
+          "text": "Carried-forward 2024–25 LTC usable any time up to 31.12.2029"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under automatic 1-year extension (FAQ 18), the unavailed 2024–25 (2022–25 block) LTC remains valid throughout calendar year 2026 (up to 31.12.2026), and can be taken in 2026 alongside one LTC from the 2026–27 sub-block (Home Town under Option 1), leaving All India for 2028–29.",
+      "wrongOptionsNote": "A denies the automatic 1-year grace period. C converts Home Town LTCs into All India LTCs without authorization. D extends the grace period from 1 year to 4 years.",
+      "sourceCitation": "DoPT FAQ 18 (Ch. 5, Section 13 Worked Example 4, p. 8)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "scenario",
+        "block-2026-29",
+        "carry-forward",
+        "2024-25"
+      ],
+      "highYield": true,
+      "revisionTip": "In 2026, a regular employee can legally take 2 LTCs: carried-forward 2024–25 + one from 2026–27!"
+    },
+    {
+      "id": "taltc-80",
+      "number": 80,
+      "category": "management-finance",
+      "subtopic": "Rule 13 — Shortest Route & Class Cap",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 13 of CCS (LTC) Rules, 1988, an employee entitled to AC-II tier travels on LTC to her destination by a circuitous scenic route in AC-I class. How is reimbursement restricted?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Full actual AC-I fare on the scenic route"
+        },
+        {
+          "id": "B",
+          "text": "Actual AC-II fare on the scenic route"
+        },
+        {
+          "id": "C",
+          "text": "Point-to-point through fare by the shortest direct route, capped at the entitled class (AC-II)"
+        },
+        {
+          "id": "D",
+          "text": "Claim is completely forfeited for travelling in a higher class"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Rule 13 allows reimbursement strictly on a point-to-point through ticket by the shortest direct route, capped at the employee's entitled class. Travelling in a higher class restricts reimbursement to the entitled class (while travelling in a lower class yields actual fare paid).",
+      "wrongOptionsNote": "A and B reimburse the longer route or higher class. D wrongly forfeits the whole claim instead of capping it.",
+      "sourceCitation": "CCS (LTC) Rule 13 (Ch. 5, Section 9, p. 5)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule-13",
+        "shortest-route",
+        "higher-class-cap"
+      ],
+      "highYield": true,
+      "revisionTip": "Rule 13: Shortest direct point-to-point route. Higher class = entitled cap; lower = actual."
+    },
+    {
+      "id": "taltc-81",
+      "number": 81,
+      "category": "management-finance",
+      "subtopic": "LTC Trains — OM 14.01.2025 Update",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which three modern express train services were newly permitted for reimbursement under LTC vide DoPT OM No. 31011/3/2022-PP.A-IV dated 14.01.2025?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Palace on Wheels, Deccan Odyssey, and Maharajas' Express"
+        },
+        {
+          "id": "B",
+          "text": "Garib Rath, Jan Shatabdi, and Sampark Kranti only"
+        },
+        {
+          "id": "C",
+          "text": "Metro Rail, Suburban EMU, and Heritage Toy Train"
+        },
+        {
+          "id": "D",
+          "text": "Tejas Express, Vande Bharat Express, and Humsafar Express"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Verified recent update: DoPT OM F.No. 31011/3/2022-PP.A-IV dated 14.01.2025 (in consultation with DoE) added Tejas Express, Vande Bharat Express, and Humsafar Express alongside Rajdhani, Shatabdi, and Duronto for LTC travel per entitlement. E-ticket booking charges and catering charges (OM 10.08.2023) are also reimbursable.",
+      "wrongOptionsNote": "A lists luxury tourist trains. B names older trains not covered by the 14.01.2025 OM. C names local/urban or heritage services.",
+      "sourceCitation": "DoPT OM 31011/3/2022-PP.A-IV dated 14.01.2025; OM 10.08.2023 (Ch. 5, pp. 5, 10)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Vande-Bharat",
+        "Tejas",
+        "Humsafar",
+        "OM-14-01-2025",
+        "2025-update"
+      ],
+      "highYield": true,
+      "revisionTip": "OM 14.01.2025 adds Vande Bharat, Tejas, Humsafar to LTC (+ catering per OM 10.08.2023)!"
+    },
+    {
+      "id": "taltc-82",
+      "number": 82,
+      "category": "management-finance",
+      "subtopic": "Vande Bharat / Tejas / Humsafar Class Matrix",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Under DoPT OM dated 14.01.2025, match List-I (Pay Level & Train Type) with List-II (Entitled Class on LTC):\nList-I\n1. Level 12+ on Vande Bharat / Tejas\n2. Level 12+ on Humsafar Express\n3. Level 6–11 on Humsafar Express\n4. Level 5 & below on Vande Bharat / Tejas\nList-II\n(i) AC 2nd Class\n(ii) Executive Class\n(iii) Chair Car\n(iv) AC 1st Class",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-(ii), 2-(iv), 3-(i), 4-(iii)"
+        },
+        {
+          "id": "B",
+          "text": "1-(iv), 2-(ii), 3-(i), 4-(iii)"
+        },
+        {
+          "id": "C",
+          "text": "1-(ii), 2-(i), 3-(iv), 4-(iii)"
+        },
+        {
+          "id": "D",
+          "text": "1-(iii), 2-(iv), 3-(i), 4-(ii)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "DoPT OM 14.01.2025 aligns Vande Bharat/Tejas (chair-car type) with Shatabdi, and Humsafar (berth type) with Rajdhani: Level 12+ = Executive Class (Vande Bharat/Tejas) & AC 1st Class (Humsafar); Levels 6–11 = Chair Car & AC 2nd Class; Level 5 & below = Chair Car & AC 3rd Class.",
+      "wrongOptionsNote": "B swaps Executive Class and AC 1st Class. C confuses Humsafar class for 12+ vs 6–11. D swaps Executive and Chair Car.",
+      "sourceCitation": "DoPT OM 14.01.2025 (Verified update)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Vande-Bharat",
+        "Tejas",
+        "Humsafar",
+        "class-entitlement"
+      ],
+      "highYield": true,
+      "revisionTip": "Vande Bharat/Tejas ≈ Shatabdi (12+ Exec, ≤11 CC); Humsafar ≈ Rajdhani (12+ AC-I, 6–11 AC-II, ≤5 AC-III)."
+    },
+    {
+      "id": "taltc-83",
+      "number": 83,
+      "category": "management-finance",
+      "subtopic": "Tour Packages & Circular Trips",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "When are package tours and circular-trip railway tickets admissible under CCS (LTC) Rules, 1988?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Any private travel agency tour package is allowed with GST invoice"
+        },
+        {
+          "id": "B",
+          "text": "Tour packages ONLY if operated by ITDC, State TDC, IRCTC (and SPORTS to Lakshadweep)—fare component only, separately certified; circular-trip tickets regulated from HQ to destination by shortest route or actual, whichever is less"
+        },
+        {
+          "id": "C",
+          "text": "Both tour packages and circular-trip tickets are strictly banned"
+        },
+        {
+          "id": "D",
+          "text": "Only ITDC luxury hotel charges are reimbursed under tour packages"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Private tour packages are inadmissible. Exceptions are tours conducted by ITDC, State Tourism Development Corporations (State TDC), IRCTC, and SPORTS (for Lakshadweep)—and even there, ONLY the transportation fare component (separately certified) is reimbursed, never hotel/sightseeing/meals. Circular-trip tickets are permitted, capped at shortest-route entitled-class fare from HQ to destination or actual, whichever is less.",
+      "wrongOptionsNote": "A erroneously accepts private operators. C bans valid statutory exceptions. D falsely reimburses hotel charges.",
+      "sourceCitation": "DoPT FAQ OM 01.07.2025 (Ch. 5, Section 9, p. 6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "tour-packages",
+        "ITDC",
+        "State-TDC",
+        "IRCTC",
+        "SPORTS",
+        "circular-trip"
+      ],
+      "highYield": true,
+      "revisionTip": "Allowed tours: ITDC, State TDC, IRCTC, SPORTS (Lakshadweep) — FARE component only!"
+    },
+    {
+      "id": "taltc-84",
+      "number": 84,
+      "category": "management-finance",
+      "subtopic": "Private Vehicle / Taxi (200 km Cap)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Where NO public transport exists for a stretch of an LTC journey and an employee uses a private vehicle/taxi, what maximum distance is reimbursable (and what special rule applies to employees with disabilities)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Up to 100 km total; no exception for disability"
+        },
+        {
+          "id": "B",
+          "text": "Actual unlimited distance on production of fuel receipts"
+        },
+        {
+          "id": "C",
+          "text": "Up to 200 km (100 km each side) at transfer-journey rates on self-certification; for disability, own/hired taxi allowed with medical certificate + undertaking, capped at entitled shortest-route rail/air fare"
+        },
+        {
+          "id": "D",
+          "text": "Up to 500 km (250 km each side) with HoD sanction"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Under DoPT OM 09.02.2017 (FAQ 31), where no public transport exists, private vehicle/taxi reimbursement follows transfer-journey entitlement limited to 200 km total (100 km each side) on self-certification. For employees with disabilities, own/hired taxi may be used on furnishing a medical certificate and undertaking, capped at entitled rail/air fare by the shortest direct route.",
+      "wrongOptionsNote": "A halves the 200 km cap and omits disability relaxation. B and D fabricate higher/unlimited caps.",
+      "sourceCitation": "DoPT OM 09.02.2017; FAQ 31 (Ch. 5, Section 9, p. 6 & Practice Q24)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "200-km",
+        "private-vehicle",
+        "disability",
+        "self-certification"
+      ],
+      "highYield": true,
+      "revisionTip": "No public transport on LTC: max 200 km (100 km each way), self-certified."
+    },
+    {
+      "id": "taltc-85",
+      "number": 85,
+      "category": "management-finance",
+      "subtopic": "Level 6–8 Air Travel Trap (TA vs LTC)",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): A TGT (Pay Level 7) who flies Economy class to Goa on All India LTC can claim full Economy airfare because Level 7 officers are entitled to air travel on official tour.\nReason (R): Under CCS (LTC) Rules, air travel for Pay Levels 6 to 8 is admissible ONLY on official tour/TA—not on ordinary LTC (except on notified sectors under the Special Dispensation Scheme).",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Assertion (A) is false: Goa is NOT a Special Dispensation Scheme destination, so a Level 7 TGT flying to Goa on ordinary All India LTC gets restricted to entitled train fare (AC-II), NOT airfare! Reason (R) accurately states the critical distinction between TA and LTC for Levels 6–8 (PRT/TGT/PGT).",
+      "wrongOptionsNote": "A, B, and C wrongly treat (A) as true—this is one of the most frequently tested traps in KVS/NVS Principal exams.",
+      "sourceCitation": "DoPT OM 31011/8/2017-Estt.A-IV dated 19.09.2017; DoE OM 13.07.2017 (Ch. 5, pp. 6–7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "assertion-reason",
+        "Level-6-8",
+        "TA-vs-LTC",
+        "air-travel"
+      ],
+      "highYield": true,
+      "revisionTip": "Levels 6–8 (PRT/TGT/PGT): Tour = Air OK | Ordinary LTC = Train only (AC-II)!"
+    },
+    {
+      "id": "taltc-86",
+      "number": 86,
+      "category": "management-finance",
+      "subtopic": "LTC Air Ticket Booking Rules",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under DoPT OMs dated 29.08.2022 and 20.10.2023, which rule set governs booking of LTC air tickets?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Book only through BLCL (Balmer Lawrie), ATT (Ashok Travels & Tours), or IRCTC under the 'LTC' category (not 'Corporate'); cheapest fare or ≤10% above cheapest in the intended 3-hour slot; booking 21 days ahead encouraged; no helicopter or break-journey by air"
+        },
+        {
+          "id": "B",
+          "text": "Book directly on any airline website or private aggregator using the old 'LTC-80' fare"
+        },
+        {
+          "id": "C",
+          "text": "Book through any IATA-approved agent up to 25% above the cheapest fare in a 6-hour slot"
+        },
+        {
+          "id": "D",
+          "text": "Only Air India flights are eligible under LTC-80 fare; private airlines are barred"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "DoPT OMs 29.08.2022 and 20.10.2023 mandate booking strictly through the three Authorized Travel Agents (ATAs)—Balmer Lawrie & Co. Ltd (BLCL), Ashok Travels & Tours (ATT), and IRCTC—under the 'LTC' category (not 'Corporate'). Employees must select the cheapest fare or at most 10% above the cheapest in the intended 3-hour slot; booking 21 days in advance is encouraged. LTC-80 no longer exists; helicopter travel and break-journey by air are barred.",
+      "wrongOptionsNote": "B and D cite the defunct LTC-80 fare and unauthorized portals. C misstates the authorized agents, percentage tolerance (25% vs 10%), and time slot (6 hrs vs 3 hrs).",
+      "sourceCitation": "DoPT OM 29.08.2022 & OM 20.10.2023 (Ch. 5, Section 9, p. 6 & Practice Q21)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "BLCL",
+        "ATT",
+        "IRCTC",
+        "cheapest-plus-10",
+        "3-hour-slot"
+      ],
+      "highYield": true,
+      "revisionTip": "Air LTC: BLCL/ATT/IRCTC ('LTC' tab) | Cheapest +10% in 3-hr slot | 21 days ahead | No LTC-80!"
+    },
+    {
+      "id": "taltc-87",
+      "number": 87,
+      "category": "management-finance",
+      "subtopic": "Unauthorized Air Agent Relaxation",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "If an employee inadvertently books an LTC air ticket from an unauthorized travel agent/portal, who is empowered to relax the irregularity?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Vidyalaya Principal (DDO) at school level"
+        },
+        {
+          "id": "B",
+          "text": "Financial Adviser (for employees directly under a Ministry) or Head of Department not below Joint Secretary rank (for subordinate/attached offices)"
+        },
+        {
+          "id": "C",
+          "text": "The concerned airline's Station Manager"
+        },
+        {
+          "id": "D",
+          "text": "No relaxation is legally possible under any circumstances"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Relaxation for booking air tickets through an unauthorized agent rests with the Financial Adviser (in respect of employees directly under a Ministry/Department) or the Head of Department not below the rank of Joint Secretary (for subordinate/attached offices)—not the school Principal/DDO.",
+      "wrongOptionsNote": "A improperly empowers a DDO/Principal. C gives Government financial power to an airline official. D ignores the delegated relaxation mechanism.",
+      "sourceCitation": "DoPT Air Booking Guidelines / FAQ OM 01.07.2025 (Ch. 5, Section 9, p. 6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "relaxation",
+        "unauthorized-agent",
+        "FA",
+        "Joint-Secretary"
+      ],
+      "highYield": false,
+      "revisionTip": "Unauthorized air agent relaxation: FA (Ministry) OR HoD ≥ Joint Secretary (subordinate)."
+    },
+    {
+      "id": "taltc-88",
+      "number": 88,
+      "category": "management-finance",
+      "subtopic": "Special Dispensation Scheme — Regions",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which of the following destinations is NOT covered under DoPT's LTC Special Dispensation Scheme allowing conversion of one Home Town LTC into air travel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "North East Region (including Sikkim)"
+        },
+        {
+          "id": "B",
+          "text": "UT of Jammu & Kashmir and UT of Ladakh"
+        },
+        {
+          "id": "C",
+          "text": "Lakshadweep Islands"
+        },
+        {
+          "id": "D",
+          "text": "Andaman & Nicobar Islands"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The Special Dispensation Scheme covers exactly four destinations: North East Region (including Sikkim), UT of Jammu & Kashmir, UT of Ladakh, and Andaman & Nicobar Islands. Lakshadweep is NOT included in the Special Dispensation Scheme (though SPORTS package tours to Lakshadweep are allowed on regular All India LTC).",
+      "wrongOptionsNote": "A, B, and D are all expressly covered regions under the Special Dispensation Scheme.",
+      "sourceCitation": "DoPT OM 31011/15/2022-Estt.A-IV dated 09.09.2026 (Ch. 5, Section 9, p. 6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "SDS",
+        "NER",
+        "J&K",
+        "Ladakh",
+        "Andaman",
+        "Lakshadweep-excluded"
+      ],
+      "highYield": true,
+      "revisionTip": "SDS = NER (incl. Sikkim), J&K, Ladakh, A&N. Lakshadweep = NOT in SDS!"
+    },
+    {
+      "id": "taltc-89",
+      "number": 89,
+      "category": "management-finance",
+      "subtopic": "Special Dispensation — 09.09.2026 Extension",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Vide DoPT OM F.No. 31011/15/2022-Estt.A-IV dated 09.09.2026, the LTC Special Dispensation Scheme for air travel to NER, J&K, Ladakh, and A&N Islands has been extended for two years up to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "25.09.2027"
+        },
+        {
+          "id": "B",
+          "text": "31.12.2029"
+        },
+        {
+          "id": "C",
+          "text": "31.03.2028"
+        },
+        {
+          "id": "D",
+          "text": "25.09.2028 (effective 26.09.2026 to 25.09.2028)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Verified latest order: DoPT OM F.No. 31011/15/2022-Estt.A-IV dated 09.09.2026 extended the Special Dispensation Scheme beyond 25.09.2026 for another two years—from 26.09.2026 up to 25.09.2028 (previous extension was OM 17.09.2024 for 2024–26).",
+      "wrongOptionsNote": "A gives only 1 year. B mixes it up with the 2026–29 LTC block end. C cites a financial-year date rather than the notified date.",
+      "sourceCitation": "DoPT OM F.No. 31011/15/2022-Estt.A-IV dated 09.09.2026 (Ch. 5, pp. 6, 10)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "SDS",
+        "09-09-2026",
+        "25-09-2028",
+        "latest-OM"
+      ],
+      "highYield": true,
+      "revisionTip": "Latest SDS OM: 09.09.2026 → valid 26.09.2026 to 25.09.2028!"
+    },
+    {
+      "id": "taltc-90",
+      "number": 90,
+      "category": "management-finance",
+      "subtopic": "Special Dispensation — Conditions & Gateways",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding eligibility conditions under the LTC Special Dispensation Scheme (SDS):\n1. Employees whose HQ and Home Town are the same cannot convert a Home Town LTC under SDS.\n2. An employee whose Home Town lies in NER may visit another SDS region (e.g., Ladakh or A&N), but not NER itself under SDS.\n3. Non-air-entitled staff (e.g., Levels 6–8) may fly Economy from notified gateways (Kolkata/Guwahati↔NER; Kolkata/Chennai/Visakhapatnam↔Port Blair; Delhi/Amritsar↔J&K/Ladakh) or direct from HQ, capped at actual or scheme fare, whichever is less.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "All three statements are accurate: HQ = HT employees have no HT LTC to convert; employees belonging to an SDS region may visit one of the other SDS regions (not their own region) under SDS; and non-entitled staff fly Economy via the notified gateways or direct from HQ, reimbursed at actual direct fare or scheme fare, whichever is less. (Also, once HT LTC is already exhausted in the block, the employee can visit only against All India LTC.)",
+      "wrongOptionsNote": "B, C, and D each omit one valid rule of the Special Dispensation Scheme.",
+      "sourceCitation": "DoPT OM 31011/15/2022-Estt.A-IV; FAQ OM 01.07.2025 (Ch. 5, Section 9, p. 6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "SDS",
+        "gateways",
+        "HQ-equals-HT",
+        "non-entitled-air"
+      ],
+      "highYield": true,
+      "revisionTip": "SDS gateways: Kol/Ghy↔NER | Kol/Che/Vzg↔Port Blair | Del/Asr↔J&K/Ladakh."
+    },
+    {
+      "id": "taltc-91",
+      "number": 91,
+      "category": "management-finance",
+      "subtopic": "EL Encashment — Rule 38-A Limits",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under Rule 38-A of the CCS (Leave) Rules, 1972, while availing LTC, what are (i) the per-occasion EL encashment cap, (ii) the lifetime career cap, and (iii) the minimum EL balance that must remain at credit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 days; 90 days; 45 days balance"
+        },
+        {
+          "id": "B",
+          "text": "10 days; 60 days; 30 days balance (independent of the 300-day retirement encashment cap)"
+        },
+        {
+          "id": "C",
+          "text": "10 days; 30 days; 15 days balance"
+        },
+        {
+          "id": "D",
+          "text": "30 days; 60 days; deducted from the 300-day retirement cap"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 38-A permits encashment of up to 10 days of Earned Leave with each LTC, capped at 60 days across the entire career. A minimum balance of 30 days EL must remain after encashment (and any leave taken). Crucially, this 60-day career cap does NOT reduce the separate 300-day EL encashment ceiling at retirement under Rule 39.",
+      "wrongOptionsNote": "A and C misquote the statutory day caps. D incorrectly states 30 days per occasion and wrongly deducts it from the 300-day retirement ceiling.",
+      "sourceCitation": "CCS (Leave) Rules, 1972 Rule 38-A (Ch. 5, Section 10, p. 6 & Verified update)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "EL-encashment",
+        "Rule-38-A",
+        "10-60-30",
+        "300-day-independent"
+      ],
+      "highYield": true,
+      "revisionTip": "EL on LTC (Rule 38-A): 10/occasion | 60/career | 30 min balance | Separate from 300!"
+    },
+    {
+      "id": "taltc-92",
+      "number": 92,
+      "category": "management-finance",
+      "subtopic": "EL Encashment Calculation (2026)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A Principal (basic pay ₹78,800; DA 63% w.e.f. 01.07.2026; HRA 27%) avails LTC and encashes 10 days of Earned Leave. Using the formula 10 × (Basic + DA) / 30, what is the cash equivalent payable?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹26,267"
+        },
+        {
+          "id": "B",
+          "text": "₹49,907"
+        },
+        {
+          "id": "C",
+          "text": "₹42,815 (approx.)"
+        },
+        {
+          "id": "D",
+          "text": "₹39,400"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "HRA is excluded from EL encashment. Basic = ₹78,800. DA (63%) = 0.63 × ₹78,800 = ₹49,644. Basic + DA = ₹1,28,444. Cash equivalent = 10 × ₹1,28,444 ÷ 30 = ₹1,28,444 ÷ 3 = ₹42,814.67 ≈ ₹42,815. This deducts 10 days from the 60-day career cap.",
+      "wrongOptionsNote": "A omits DA entirely (₹78,800 ÷ 3). B erroneously includes 27% HRA (₹21,276 ÷ 3 = ₹7,092 extra). D computes using 50% DA (₹1,18,200 ÷ 3 = ₹39,400).",
+      "sourceCitation": "CCS (Leave) Rules Rule 38-A; DA 63% (Ch. 5, Section 13 Worked Example 1, p. 8)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "EL-encashment",
+        "DA-63",
+        "HRA-excluded"
+      ],
+      "highYield": true,
+      "revisionTip": "EL encashment = 10 × (Basic + DA)/30; NEVER include HRA!"
+    },
+    {
+      "id": "taltc-93",
+      "number": 93,
+      "category": "management-finance",
+      "subtopic": "EL Encashment Special Cases",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding EL encashment on LTC:\n1. Application should be made before the outward journey commences, with at most one encashment per block/sub-block.\n2. If both spouses are Central Government employees, both may independently claim EL encashment (subject to their own 60-day career caps).\n3. EL encashment is allowed even if only the family travels, AND where the employee travels by private vehicle claiming no fare (OM 29.03.2023: intimation + leave sanction + self-declaration).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three statements are verified rules under Rule 38-A and DoPT OM 29.03.2023. Simultaneous EL is NOT required (deleted w.e.f. 03.06.2009), both CG spouses can encash independently, family-only travel qualifies, and private-vehicle travel with nil fare claim also qualifies with intimation, leave sanction, and self-declaration.",
+      "wrongOptionsNote": "A, B, and C each omit one valid DoPT provision on EL encashment.",
+      "sourceCitation": "DoPT OM 29.03.2023; FAQ OM 01.07.2025 (Ch. 5, Section 10, p. 6)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "EL-encashment",
+        "OM-29-03-2023",
+        "both-spouses",
+        "private-vehicle"
+      ],
+      "highYield": true,
+      "revisionTip": "OM 29.03.2023: Private vehicle + nil fare claim still allows 10-day EL encashment!"
+    },
+    {
+      "id": "taltc-94",
+      "number": 94,
+      "category": "management-finance",
+      "subtopic": "LTC Advance — Rule 15 Timelines",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Rule 15 of the CCS (LTC) Rules, 1988 and current DoPT guidelines, which set of figures accurately governs an LTC advance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Max 90% of estimated fare; both ways if leave/absence ≤90 days (else outward only); apply up to 65 days ahead (air/sea/road) or 125 days (train); ticket/PNR proof within 10 days; refund full advance if journey not commenced within 30 days"
+        },
+        {
+          "id": "B",
+          "text": "Max 50% of basic salary; ticket proof within 30 days; both ways regardless of leave length"
+        },
+        {
+          "id": "C",
+          "text": "Max 100% of estimated fare + hotel estimate; apply 15 days ahead only"
+        },
+        {
+          "id": "D",
+          "text": "Max 75% of estimated fare; ticket proof within 60 days"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Operative LTC advance rules: up to 90% of estimated entitled fare (not salary!). Both outward and return journeys are covered if leave/absence does not exceed 90 days (otherwise outward only). Application window: up to 65 days prior (air/sea/road) or 125 days prior (train, linked to ARP). Ticket/PNR proof must be produced within 10 days of drawing advance; if outward journey does not begin within 30 days of grant, the entire advance must be refunded.",
+      "wrongOptionsNote": "B mistakenly bases advance on salary (50%) instead of fare. C wrongly adds hotel estimate and 100%. D understates the cap (75% vs 90%) and exaggerates proof time.",
+      "sourceCitation": "CCS (LTC) Rule 15; DoPT FAQ OM 01.07.2025 (Ch. 5, Section 10, p. 6 & Verified update)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rule-15",
+        "LTC-advance",
+        "90-percent",
+        "10-days",
+        "65-125-days"
+      ],
+      "highYield": true,
+      "revisionTip": "Advance: 90% fare | ≤90d leave = both ways | PNR in 10 days | 65d (air)/125d (train) ahead."
+    },
+    {
+      "id": "taltc-95",
+      "number": 95,
+      "category": "management-finance",
+      "subtopic": "LTC Claim Deadlines (Rules 14 & 15)",
+      "type": "scenario",
+      "difficulty": "medium",
+      "stem": "A teacher completes her return LTC journey on 20 January 2027. Under CCS (LTC) Rules 14 and 15, what are her standard last dates for submitting the final reimbursement claim (i) IF she drew an LTC advance, and (ii) IF she did NOT draw an advance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "(i) 20 March 2027 (2 months); (ii) 20 July 2027 (6 months)"
+        },
+        {
+          "id": "B",
+          "text": "(i) 20 February 2027 (1 month); (ii) 20 April 2027 (3 months), else forfeited"
+        },
+        {
+          "id": "C",
+          "text": "(i) 21 March 2027 (60 days); (ii) 21 March 2027 (60 days)"
+        },
+        {
+          "id": "D",
+          "text": "(i) 20 February 2027 (1 month); (ii) 20 March 2027 (2 months)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "CCS (LTC) Rules 14 & 15 strictly prescribe: WITH advance = 1 month from completion of return journey (20 February 2027); WITHOUT advance = 3 months from completion of return journey (20 April 2027), failing which the claim is forfeited. (Notice the contrast with TA claims under GFR Rule 290, which are 60 days!)",
+      "wrongOptionsNote": "A states 2 and 6 months (6 months is only the FA-relaxed ceiling without advance). C mistakenly applies the 60-day TA claim rule to LTC. D shortens the no-advance window from 3 months to 2 months.",
+      "sourceCitation": "CCS (LTC) Rules 14 & 15 (Ch. 5, Section 13 Worked Example 2, pp. 6, 8)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "Rules-14-15",
+        "1-month",
+        "3-months",
+        "forfeiture"
+      ],
+      "highYield": true,
+      "revisionTip": "LTC claim: 1 mo (advance) | 3 mo (no advance) — contrast TA = 60 days!"
+    },
+    {
+      "id": "taltc-96",
+      "number": 96,
+      "category": "management-finance",
+      "subtopic": "Delegated Relaxation (OM 21.12.2023)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Under DoPT OM dated 21.12.2023, Administrative Ministries (with Financial Adviser concurrence and WITHOUT referring to DoPT) may relax belated LTC claims under Rules 14 & 15 up to what maximum limits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "No advance: up to 1 year; Advance drawn: up to 6 months without interest"
+        },
+        {
+          "id": "B",
+          "text": "No advance: up to 4 months; Advance drawn: up to 2 months"
+        },
+        {
+          "id": "C",
+          "text": "No advance: up to 6 months; Advance drawn: up to 3 months, provided the entire advance is refunded in a lump sum with penal interest"
+        },
+        {
+          "id": "D",
+          "text": "Relaxation is delegated exclusively to the DDO/Principal"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "DoPT OM dated 21.12.2023 delegates relaxation of belated claims to Ministries/Departments with Financial Adviser concurrence (no reference to DoPT): up to 6 months (no advance) and up to 3 months (advance drawn, provided the entire advance is refunded in a lump sum with penal interest). Any further relaxation goes to DoPT with Secretary's approval via e-office and a self-contained note.",
+      "wrongOptionsNote": "A doubles both ceilings and waives penal interest. B understates both ceilings. D wrongly gives relaxation power to DDO/Principal.",
+      "sourceCitation": "DoPT OM dated 21.12.2023 (Ch. 5, Section 10, pp. 6–7, 10)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "OM-21-12-2023",
+        "relaxation",
+        "6-months",
+        "3-months",
+        "penal-interest"
+      ],
+      "highYield": true,
+      "revisionTip": "FA relaxation (no DoPT ref): No adv = 6 mo | Adv = 3 mo (refund + penal interest)."
+    },
+    {
+      "id": "taltc-97",
+      "number": 97,
+      "category": "management-finance",
+      "subtopic": "Integrated LTC Advance + EL Calculation",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A TGT (Pay Level 7, Basic ₹44,900, DA 63% w.e.f. 01.07.2026) takes 12 days of leave on All India LTC with his spouse and two eldest unmarried children (4 eligible passengers). If the entitled AC-II round-trip rail fare is ₹6,000 per person, and he takes the maximum 90% LTC advance plus 10 days' EL encashment, what total cash is drawn upfront?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹48,396"
+        },
+        {
+          "id": "B",
+          "text": "₹36,567"
+        },
+        {
+          "id": "C",
+          "text": "₹44,050"
+        },
+        {
+          "id": "D",
+          "text": "₹45,996 (approx.)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Step 1 — Total estimated fare = 4 × ₹6,000 = ₹24,000. Since leave (12 days) ≤ 90 days, advance covers both ways: 90% × ₹24,000 = ₹21,600. Step 2 — 10-day EL encashment: DA = 0.63 × ₹44,900 = ₹28,287; Basic + DA = ₹44,900 + ₹28,287 = ₹73,187; Encashment = 10 × ₹73,187 ÷ 30 = ₹24,395.67 ≈ ₹24,396. Total upfront = ₹21,600 + ₹24,396 = ₹45,996.",
+      "wrongOptionsNote": "A takes 100% of fare (₹24,000) instead of 90% (₹21,600). B excludes DA from EL encashment (₹44,900 ÷ 3 = ₹14,967). C computes EL encashment at 50% DA instead of 63% (1.5 × ₹44,900 ÷ 3 = ₹22,450; ₹21,600 + ₹22,450 = ₹44,050).",
+      "sourceCitation": "CCS (LTC) Rule 15 & CCS (Leave) Rule 38-A; DA 63% (Verified calculation)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "calculation",
+        "LTC-advance",
+        "EL-encashment",
+        "TGT",
+        "DA-63"
+      ],
+      "highYield": true,
+      "revisionTip": "90% of (4 × ₹6,000) = ₹21,600; 10×(44,900+28,287)/30 = ₹24,396; Sum = ₹45,996."
+    },
+    {
+      "id": "taltc-98",
+      "number": 98,
+      "category": "management-finance",
+      "subtopic": "TA vs LTC — Side-by-Side Comparison",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which row in a TA-versus-LTC comparison table contains NO error?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Daily allowance: Yes on TA / No on LTC | Air for Levels 6–8: Yes on TA / No on ordinary LTC | Local conveyance: Reimbursable within limits on TA / Not reimbursable on LTC | Standard claim limit: 60 days on TA / 1 month (advance) or 3 months (no advance) on LTC"
+        },
+        {
+          "id": "B",
+          "text": "Daily allowance: Yes on both | Air for Levels 6–8: Yes on both | Local conveyance: Yes on TA / Yes on LTC"
+        },
+        {
+          "id": "C",
+          "text": "Periodicity: 4-year block on TA / Whenever duty arises on LTC | EL encashment: 10 days on TA / Joining time on LTC"
+        },
+        {
+          "id": "D",
+          "text": "Source: DoPT on TA / DoE on LTC | Standard claim limit: 3 months on TA / 60 days on LTC"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Option A captures every major contrast accurately: DA (TA yes, LTC no); Level 6–8 air (TA yes, ordinary LTC no); local conveyance (TA within limits, LTC no per Rule 13); claim limits (TA 60 days per GFR 290/DoE OM 13.03.2018; LTC 1 month with advance / 3 months without advance per Rules 14–15).",
+      "wrongOptionsNote": "B falsely extends DA, air, and local travel to ordinary LTC. C swaps periodicity and leave linkage. D swaps both the ministries and claim timelines.",
+      "sourceCitation": "DoE OM 13.07.2017; GFR 290; CCS (LTC) Rules 1988 (Ch. 5, Section 11, p. 7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "TA-vs-LTC",
+        "comparison",
+        "exam-favourite"
+      ],
+      "highYield": true,
+      "revisionTip": "Remember 4 contrasts: DA, Level 6–8 air, local fare, and 60d vs 1/3 mo."
+    },
+    {
+      "id": "taltc-99",
+      "number": 99,
+      "category": "management-finance",
+      "subtopic": "Principal as DDO — Audit Scenario",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "While auditing an LTC reimbursement file of a non-suspended clerk (with advance drawn), the Principal (DDO) notices four items:\n1. Tickets booked on MakeMyTrip (private portal) without 'LTC' category.\n2. Claim includes fare for the employee's dependent father-in-law.\n3. Ticket/PNR copy was submitted on Day 24 after drawing the advance.\n4. Return journey completed 25 days ago.\nWhich items constitute procedural violations?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Item 4 only"
+        },
+        {
+          "id": "B",
+          "text": "Items 1, 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "Items 2 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "All four items (1, 2, 3 and 4)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Item 1 violates the mandatory BLCL/ATT/IRCTC 'LTC' category air-booking rule (requires FA/JS-level HoD relaxation, not DDO approval). Item 2 violates Rule 4(d) (parents-in-law are excluded from family). Item 3 violates the 10-day deadline to produce ticket/PNR after drawing LTC advance. Item 4 is COMPLIANT because with advance drawn, the employee has 1 month (30 days) to submit the final claim, and only 25 days have passed.",
+      "wrongOptionsNote": "A and C wrongly flag Item 4 (25 days is within the 1-month limit). D wrongly includes Item 4 as a violation.",
+      "sourceCitation": "DoPT FAQ OM 01.07.2025; Rules 4(d), 14 & 15 (Ch. 5, Section 10 Principal's Point, p. 7)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "DDO-audit",
+        "scenario",
+        "BLCL-ATT-IRCTC",
+        "Rule-4-d",
+        "10-days"
+      ],
+      "highYield": true,
+      "revisionTip": "DDO 8-point checklist: HT register, Rule 4(d) + ₹9k+DR, 90% adv, PNR in 10d, 1/3 mo claim, 60d EL cap, no suspended self-LTC, 3 ATAs."
+    },
+    {
+      "id": "taltc-100",
+      "number": 100,
+      "category": "management-finance",
+      "subtopic": "Integrated Principal TA & LTC Mastery",
+      "type": "scenario",
+      "difficulty": "hard",
+      "stem": "A Kendriya Vidyalaya Principal (Pay Level 12) audits her own official tour TA bill (mainland India, 10-hour absence) alongside a Vice-Principal's All India LTC air ticket (Level 10). Which combined statement is completely CORRECT under current rules?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Principal flies Business class domestically and takes ₹1,000 enhanced food lump sum; Vice-Principal books air on any private website"
+        },
+        {
+          "id": "B",
+          "text": "Principal takes AC taxi actual unlimited km; Vice-Principal gets zero air entitlement on LTC"
+        },
+        {
+          "id": "C",
+          "text": "Principal gets Economy air (or AC-I rail), local AC taxi up to 50 km/day, and 70% of enhanced food lump sum (₹875; base ₹700); Vice-Principal (Level 10) IS entitled to Economy air on ordinary LTC, booked strictly via BLCL/ATT/IRCTC within 10% of cheapest fare in a 3-hour slot"
+        },
+        {
+          "id": "D",
+          "text": "Principal submits tour TA bill within 3 months under Rule 14; Vice-Principal submits LTC bill within 60 days under GFR 290"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Every component in C is verified: Level 12 Principal on domestic tour = Economy air (or AC-I/Executive train), local AC taxi up to 50 km/day, and 70% of enhanced food lump sum (0.70 × ₹1,250 = ₹875; base 0.70 × ₹1,000 = ₹700). Under DoPT OM 31011/8/2017-Estt.A-IV dated 19.09.2017, Level 10 Vice-Principal (Levels 9–13) IS entitled to Economy air on ordinary LTC, subject to BLCL/ATT/IRCTC booking at cheapest or ≤10% above in a 3-hour slot.",
+      "wrongOptionsNote": "A wrongly gives Business class to Level 12 and allows private-portal booking. B applies Level 14+ taxi wording and wrongly denies Level 10 air entitlement on LTC (only Levels 6–8 are barred on ordinary LTC!). D swaps the TA (60 days, GFR 290) and LTC (1/3 months, Rules 14–15) deadlines.",
+      "sourceCitation": "DoE OM 13.07.2017; GFR 290; DoPT OMs 29.08.2022 & 01.07.2025 (Ch. 5 synthesis)",
+      "verifiedDate": "2026-12-29",
+      "tags": [
+        "synthesis",
+        "Principal-Level-12",
+        "Vice-Principal-Level-10",
+        "exam-trap"
+      ],
+      "highYield": true,
+      "revisionTip": "Air on ordinary LTC begins at Level 9 (Levels 6–8 are TA-only!); Level 12 domestic air = Economy!"
+    }
+  ]
+}
