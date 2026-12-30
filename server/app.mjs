@@ -287,6 +287,135 @@ app.post('/api/auth/logout', (req, res) => {
 
 // ---------- Protected Data Endpoints ----------
 
+// Lightweight startup metadata (excludes bulky question arrays / snapshots!)
+app.get('/api/sync/meta', requireAuth, async (_req, res) => {
+  const db = await requireDb(res);
+  if (!db) return;
+
+  try {
+    const [
+      notebooks,
+      folders,
+      savedQuestions,
+      mistakes,
+      attempts,
+      inProgress,
+      settingsDoc,
+      deletions,
+    ] = await Promise.all([
+      db
+        .collection('notebooks')
+        .aggregate([
+          {
+            $addFields: {
+              questionCount: {
+                $ifNull: [
+                  '$questionCount',
+                  { $size: { $ifNull: ['$questions', []] } },
+                ],
+              },
+            },
+          },
+          { $project: { _id: 0, questions: 0 } },
+        ])
+        .toArray(),
+      db.collection('folders').find({}, { projection: { _id: 0 } }).toArray(),
+      db.collection('saved_questions').find({}, { projection: { _id: 0 } }).toArray(),
+      db.collection('mistakes').find({}, { projection: { _id: 0 } }).toArray(),
+      db
+        .collection('attempts')
+        .find({}, { projection: { _id: 0, questionSnapshots: 0 } })
+        .toArray(),
+      db
+        .collection('in_progress')
+        .aggregate([
+          {
+            $addFields: {
+              totalQuestions: {
+                $ifNull: [
+                  '$totalQuestions',
+                  { $size: { $ifNull: ['$questionRefs', []] } },
+                ],
+              },
+              answeredCount: {
+                $size: {
+                  $filter: {
+                    input: { $objectToArray: { $ifNull: ['$answers', {}] } },
+                    as: 'a',
+                    cond: { $ne: ['$$a.v.selectedOptionId', null] },
+                  },
+                },
+              },
+            },
+          },
+          { $project: { _id: 0, questionRefs: 0, answers: 0 } },
+        ])
+        .toArray(),
+      db.collection('settings').findOne({ id: 'default' }, { projection: { _id: 0 } }),
+      db.collection('sync_deletions').find({}, { projection: { _id: 0 } }).toArray(),
+    ]);
+
+    res.json({
+      notebooks,
+      folders,
+      savedQuestions,
+      mistakes,
+      attempts,
+      inProgress,
+      settings: settingsDoc ? sanitizeSettings(settingsDoc) : null,
+      deletions,
+    });
+  } catch (err) {
+    res.status(500).json({ error: err instanceof Error ? err.message : String(err) });
+  }
+});
+
+// Single-item lazy fetch endpoints
+app.get('/api/notebooks/:id', requireAuth, async (req, res) => {
+  const db = await requireDb(res);
+  if (!db) return;
+  try {
+    const doc = await db.collection('notebooks').findOne({ id: req.params.id });
+    if (!doc) {
+      res.status(404).json({ error: 'Notebook not found' });
+      return;
+    }
+    res.json(stripMongoId(doc));
+  } catch (err) {
+    res.status(500).json({ error: err instanceof Error ? err.message : String(err) });
+  }
+});
+
+app.get('/api/attempts/:id', requireAuth, async (req, res) => {
+  const db = await requireDb(res);
+  if (!db) return;
+  try {
+    const doc = await db.collection('attempts').findOne({ id: req.params.id });
+    if (!doc) {
+      res.status(404).json({ error: 'Attempt not found' });
+      return;
+    }
+    res.json(stripMongoId(doc));
+  } catch (err) {
+    res.status(500).json({ error: err instanceof Error ? err.message : String(err) });
+  }
+});
+
+app.get('/api/in-progress/:id', requireAuth, async (req, res) => {
+  const db = await requireDb(res);
+  if (!db) return;
+  try {
+    const doc = await db.collection('in_progress').findOne({ id: req.params.id });
+    if (!doc) {
+      res.status(404).json({ error: 'Session not found' });
+      return;
+    }
+    res.json(stripMongoId(doc));
+  } catch (err) {
+    res.status(500).json({ error: err instanceof Error ? err.message : String(err) });
+  }
+});
+
 app.get('/api/sync/state', requireAuth, async (_req, res) => {
   const db = await requireDb(res);
   if (!db) return;
@@ -356,7 +485,14 @@ app.put('/api/notebooks/:id', requireAuth, async (req, res) => {
   const db = await requireDb(res);
   if (!db) return;
   try {
-    const doc = { ...stripMongoId(req.body), id: req.params.id };
+    const raw = stripMongoId(req.body);
+    const doc = {
+      ...raw,
+      id: req.params.id,
+      questionCount: Array.isArray(raw.questions)
+        ? raw.questions.length
+        : raw.questionCount ?? 0,
+    };
     await Promise.all([
       db.collection('notebooks').replaceOne({ id: req.params.id }, doc, { upsert: true }),
       clearTombstone(db, 'notebooks', req.params.id),
@@ -522,7 +658,14 @@ app.put('/api/in-progress/:id', requireAuth, async (req, res) => {
   const db = await requireDb(res);
   if (!db) return;
   try {
-    const doc = { ...stripMongoId(req.body), id: req.params.id };
+    const raw = stripMongoId(req.body);
+    const doc = {
+      ...raw,
+      id: req.params.id,
+      totalQuestions: Array.isArray(raw.questionRefs)
+        ? raw.questionRefs.length
+        : raw.totalQuestions ?? 0,
+    };
     await Promise.all([
       db.collection('in_progress').replaceOne({ id: req.params.id }, doc, { upsert: true }),
       clearTombstone(db, 'in_progress', req.params.id),

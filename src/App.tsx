@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react';
 import type {
   AppSettings,
   ExamAttempt,
@@ -17,6 +17,9 @@ import {
   exportFullBackup,
   importFullBackup,
   initializeDatabase,
+  loadAttemptWithSnapshots,
+  loadInProgressWithRefs,
+  loadNotebookWithQuestions,
   recordMistakesFromAnswers,
   recordSingleMistakeOrCorrect,
 } from './db/database';
@@ -36,26 +39,40 @@ import {
   shuffleArray,
   type QuestionRef,
 } from './services/scoring';
-import { extractAndValidatePaperJson } from './services/gemini';
+import { extractAndValidatePaperJson } from './services/jsonExtract';
 import type { CommandTemplate } from './data/commands';
 
 import { Sidebar } from './components/Sidebar';
 import { LoginPage } from './components/LoginPage';
 import { HomeDocuments } from './components/HomeDocuments';
 import { ExamSetupModal } from './components/ExamSetupModal';
-import { ExamRunner } from './components/ExamRunner';
-import { ResultView } from './components/ResultView';
 import { SavedView } from './components/SavedView';
 import { MistakesView } from './components/MistakesView';
-import { ReportsView } from './components/ReportsView';
-import { CommandsView } from './components/CommandsView';
-import { GenerateModal } from './components/GenerateModal';
-import { SettingsModal } from './components/SettingsModal';
 import {
   NewFolderModal,
   NewNotebookModal,
   RenameModal,
 } from './components/NewItemModals';
+
+// Code-split heavy views (Recharts, pdfjs-dist, @google/genai) so initial load stays tiny & instant!
+const SettingsModal = lazy(() =>
+  import('./components/SettingsModal').then((m) => ({ default: m.SettingsModal }))
+);
+const ExamRunner = lazy(() =>
+  import('./components/ExamRunner').then((m) => ({ default: m.ExamRunner }))
+);
+const ResultView = lazy(() =>
+  import('./components/ResultView').then((m) => ({ default: m.ResultView }))
+);
+const ReportsView = lazy(() =>
+  import('./components/ReportsView').then((m) => ({ default: m.ReportsView }))
+);
+const CommandsView = lazy(() =>
+  import('./components/CommandsView').then((m) => ({ default: m.CommandsView }))
+);
+const GenerateModal = lazy(() =>
+  import('./components/GenerateModal').then((m) => ({ default: m.GenerateModal }))
+);
 
 function downloadJsonFile(fileName: string, content: string) {
   const blob = new Blob([content], { type: 'application/json' });
@@ -149,18 +166,22 @@ export default function App() {
       },
     });
     void (async () => {
-      await initializeDatabase();
+      // Check auth immediately — render Login page right away if signed out!
       const auth = await checkAuthSession();
       setAuthenticated(auth.authenticated);
       setAuthChecked(true);
-      if (auth.authenticated) {
-        const health = await syncStartupWithMongo();
-        setMongoHealth(health);
-        await refreshAll();
-      } else {
-        await refreshAll();
-      }
+
+      // Load ONLY tiny local metadata shells (~5 KB) — never blocks on 1,000 MCQs or Atlas!
+      await initializeDatabase();
+      await refreshAll();
       setReady(true);
+
+      // Sync lightweight metadata (/api/sync/meta ~2 KB) in background
+      if (auth.authenticated) {
+        void syncStartupWithMongo().then((health) => {
+          setMongoHealth(health);
+        });
+      }
     })();
   }, [refreshAll]);
 
@@ -168,9 +189,14 @@ export default function App() {
     const res = await loginWithCredentials(userId, password);
     if (!res.ok) return res;
     setAuthenticated(true);
-    const health = await syncStartupWithMongo();
-    setMongoHealth(health);
-    await refreshAll();
+    // Show UI immediately from tiny local metadata, sync remote in background
+    void initializeDatabase()
+      .then(() => refreshAll())
+      .then(() => syncStartupWithMongo())
+      .then((health) => {
+        setMongoHealth(health);
+        void refreshAll();
+      });
     showToast('Signed in.');
     return { ok: true };
   };
@@ -239,7 +265,8 @@ export default function App() {
     }
     const inside = notebooks.filter((n) => n.folderId === folder.id);
     for (const nb of inside) {
-      const moved = { ...nb, folderId: null };
+      const full = nb.questions.length > 0 ? nb : await loadNotebookWithQuestions(nb.id);
+      const moved = { ...(full ?? nb), folderId: null, updatedAt: Date.now() };
       await db.notebooks.put(moved);
       mongoSync.putNotebook(moved);
     }
@@ -259,22 +286,26 @@ export default function App() {
   };
 
   const handleToggleStarNotebook = async (nb: Notebook) => {
-    const updated = { ...nb, starred: !nb.starred };
+    const full = nb.questions.length > 0 ? nb : await loadNotebookWithQuestions(nb.id);
+    const updated = { ...(full ?? nb), starred: !nb.starred, updatedAt: Date.now() };
     await db.notebooks.put(updated);
     mongoSync.putNotebook(updated);
     await refreshAll();
   };
 
   const handleMoveNotebook = async (nb: Notebook, folderId: string | null) => {
-    const updated = { ...nb, folderId, updatedAt: Date.now() };
+    const full = nb.questions.length > 0 ? nb : await loadNotebookWithQuestions(nb.id);
+    const updated = { ...(full ?? nb), folderId, updatedAt: Date.now() };
     await db.notebooks.put(updated);
     mongoSync.putNotebook(updated);
     await refreshAll();
     showToast(`Moved "${nb.title}".`);
   };
 
-  const handleExportNotebook = (nb: Notebook) => {
-    const slug = nb.title
+  const handleExportNotebook = async (nb: Notebook) => {
+    const full = nb.questions.length > 0 ? nb : await loadNotebookWithQuestions(nb.id);
+    const target = full ?? nb;
+    const slug = target.title
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, '-')
       .replace(/^-|-$/g, '');
@@ -282,12 +313,12 @@ export default function App() {
       `${slug || 'paper'}.json`,
       JSON.stringify(
         {
-          title: nb.title,
-          subtitle: nb.subtitle,
-          sourceMaterialName: nb.sourceMaterialName,
-          coverStyle: nb.coverStyle,
-          examConfig: nb.examConfig,
-          questions: nb.questions,
+          title: target.title,
+          subtitle: target.subtitle,
+          sourceMaterialName: target.sourceMaterialName,
+          coverStyle: target.coverStyle,
+          examConfig: target.examConfig,
+          questions: target.questions,
         },
         null,
         2
@@ -435,7 +466,8 @@ export default function App() {
 
   // Start Exam / Practice Session
   const handleOpenNotebook = (nb: Notebook, preferredMode: ExamMode = 'practice') => {
-    if (nb.questions.length === 0) {
+    const totalCount = nb.questionCount ?? nb.questions.length;
+    if (totalCount === 0) {
       setGenerateState({
         open: true,
         title: nb.title,
@@ -455,7 +487,17 @@ export default function App() {
     negativeFraction: number;
   }) => {
     if (!setupState) return;
-    const nb = setupState.notebook;
+    // Lazy-load ONLY this paper's questions when user taps Start!
+    let nb = setupState.notebook;
+    if (nb.questions.length === 0) {
+      showToast('Loading paper...');
+      const loaded = await loadNotebookWithQuestions(nb.id);
+      if (!loaded || loaded.questions.length === 0) {
+        showToast('Could not load questions. Check connection and try again.');
+        return;
+      }
+      nb = loaded;
+    }
 
     const refs: QuestionRef[] = nb.questions.map((q) => ({
       notebookId: nb.id,
@@ -507,6 +549,21 @@ export default function App() {
     setSetupState(null);
     setActiveResult(null);
     setActiveSession(session);
+  };
+
+  const handleResumeSession = async (savedSession: InProgressSession) => {
+    let full: InProgressSession | null = savedSession;
+    if (!savedSession.questionRefs?.length) {
+      showToast('Resuming paper...');
+      full = await loadInProgressWithRefs(savedSession.id);
+    }
+    if (!full || !full.questionRefs?.length) {
+      showToast('Could not restore saved session. Try starting from scratch.');
+      return;
+    }
+    setSetupState(null);
+    setActiveResult(null);
+    setActiveSession(full);
   };
 
   const handleStartCustomPractice = async (title: string, refs: QuestionRef[]) => {
@@ -668,7 +725,7 @@ export default function App() {
     }
   };
 
-  // Pull latest deletions/updates from MongoDB when switching to Mistakes/Saved/Reports
+  // Pull latest deletions/updates from MongoDB when switching views
   useEffect(() => {
     if (!ready || !authenticated) return;
     if (nav === 'mistakes' || nav === 'saved' || nav === 'reports' || nav === 'documents') {
@@ -676,7 +733,33 @@ export default function App() {
     }
   }, [nav, ready, authenticated]);
 
-  if (!ready || !authChecked) {
+  // Lazy-load ONLY the notebooks referenced in Saved or Mistakes when user visits those tabs
+  useEffect(() => {
+    if (!ready || !authenticated) return;
+    if (nav !== 'saved' && nav !== 'mistakes') return;
+    const neededIds = new Set<string>();
+    const source = nav === 'saved' ? savedRecords : mistakes;
+    for (const item of source) {
+      const nb = notebooks.find((n) => n.id === item.notebookId);
+      if (!nb || nb.questions.length === 0) {
+        neededIds.add(item.notebookId);
+      }
+    }
+    if (neededIds.size === 0) return;
+    void (async () => {
+      await Promise.all([...neededIds].map((id) => loadNotebookWithQuestions(id)));
+      await refreshAll();
+    })();
+  }, [nav, ready, authenticated, savedRecords, mistakes, notebooks, refreshAll]);
+
+  const lazyFallback = (
+    <div className="flex flex-1 items-center justify-center bg-white py-20 text-[13.5px] font-medium text-slate-400">
+      Loading...
+    </div>
+  );
+
+  // Render Login immediately as soon as auth check finishes (never wait on papers/Atlas!)
+  if (!authChecked) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-[#f5f6f8]">
         <div className="text-[14px] font-medium text-slate-500">
@@ -690,20 +773,32 @@ export default function App() {
     return <LoginPage onLogin={handleLogin} />;
   }
 
+  if (!ready) {
+    return (
+      <div className="flex min-h-screen items-center justify-center bg-white">
+        <div className="text-[14px] font-medium text-slate-500">
+          Opening workspace...
+        </div>
+      </div>
+    );
+  }
+
   // Fullscreen Exam / Practice runner
   if (activeSession) {
     return (
       <>
-        <ExamRunner
-          session={activeSession}
-          savedMap={savedMap}
-          onUpdateSession={(s) => void handleUpdateSession(s)}
-          onToggleSave={(nbId, qId) => void handleToggleSave(nbId, qId)}
-          onUpdateNote={(nbId, qId, note) => void handleUpdateNote(nbId, qId, note)}
-          onPracticeCheck={(ref, opt) => void handlePracticeCheck(ref, opt)}
-          onSubmitExam={(s) => void handleSubmitExam(s)}
-          onExitKeepProgress={(s) => void handleExitKeepProgress(s)}
-        />
+        <Suspense fallback={<div className="flex min-h-screen items-center justify-center bg-white text-[14px] text-slate-500">Opening paper...</div>}>
+          <ExamRunner
+            session={activeSession}
+            savedMap={savedMap}
+            onUpdateSession={(s) => void handleUpdateSession(s)}
+            onToggleSave={(nbId, qId) => void handleToggleSave(nbId, qId)}
+            onUpdateNote={(nbId, qId, note) => void handleUpdateNote(nbId, qId, note)}
+            onPracticeCheck={(ref, opt) => void handlePracticeCheck(ref, opt)}
+            onSubmitExam={(s) => void handleSubmitExam(s)}
+            onExitKeepProgress={(s) => void handleExitKeepProgress(s)}
+          />
+        </Suspense>
         {toast && (
           <div className="fixed bottom-5 left-1/2 z-50 -translate-x-1/2 rounded-full bg-slate-900 px-4 py-2 text-[13px] font-medium text-white shadow-lg no-print">
             {toast}
@@ -717,17 +812,19 @@ export default function App() {
   if (activeResult) {
     return (
       <>
-        <ResultView
-          attempt={activeResult}
-          savedMap={savedMap}
-          onToggleSave={(nbId, qId) => void handleToggleSave(nbId, qId)}
-          onRetryWrong={() => handleRetryWrongFromResult(activeResult)}
-          onRetakeFull={() => handleRetakeFromResult(activeResult)}
-          onBackHome={() => {
-            setActiveResult(null);
-            setNav('documents');
-          }}
-        />
+        <Suspense fallback={<div className="flex min-h-screen items-center justify-center bg-white text-[14px] text-slate-500">Loading scorecard...</div>}>
+          <ResultView
+            attempt={activeResult}
+            savedMap={savedMap}
+            onToggleSave={(nbId, qId) => void handleToggleSave(nbId, qId)}
+            onRetryWrong={() => handleRetryWrongFromResult(activeResult)}
+            onRetakeFull={() => handleRetakeFromResult(activeResult)}
+            onBackHome={() => {
+              setActiveResult(null);
+              setNav('documents');
+            }}
+          />
+        </Suspense>
         {toast && (
           <div className="fixed bottom-5 left-1/2 z-50 -translate-x-1/2 rounded-full bg-slate-900 px-4 py-2 text-[13px] font-medium text-white shadow-lg no-print">
             {toast}
@@ -813,31 +910,41 @@ export default function App() {
       )}
 
       {nav === 'reports' && (
-        <ReportsView
-          attempts={attempts}
-          studentName={settings.studentName}
-          onViewAttempt={(att) => setActiveResult(att)}
-          onDeleteAttempt={async (att) => {
-            if (!window.confirm(`Delete attempt for "${att.notebookTitle}"?`)) return;
-            await db.attempts.delete(att.id);
-            mongoSync.deleteAttempt(att.id);
-            await refreshAll();
-            showToast('Attempt deleted.');
-          }}
-          onOpenMobileMenu={() => setMobileMenuOpen(true)}
-        />
+        <Suspense fallback={lazyFallback}>
+          <ReportsView
+            attempts={attempts}
+            studentName={settings.studentName}
+            onViewAttempt={async (att) => {
+              const full =
+                att.questionSnapshots?.length
+                  ? att
+                  : await loadAttemptWithSnapshots(att.id);
+              setActiveResult(full ?? att);
+            }}
+            onDeleteAttempt={async (att) => {
+              if (!window.confirm(`Delete attempt for "${att.notebookTitle}"?`)) return;
+              await db.attempts.delete(att.id);
+              mongoSync.deleteAttempt(att.id);
+              await refreshAll();
+              showToast('Attempt deleted.');
+            }}
+            onOpenMobileMenu={() => setMobileMenuOpen(true)}
+          />
+        </Suspense>
       )}
 
       {nav === 'commands' && (
-        <CommandsView
-          onCopyPrompt={(text, label) => {
-            void navigator.clipboard.writeText(text);
-            showToast(`Copied ${label} prompt!`);
-          }}
-          onRunCommand={handleRunCommand}
-          onImportRawJson={(raw) => importRawPaperJson(raw, currentFolderId)}
-          onOpenMobileMenu={() => setMobileMenuOpen(true)}
-        />
+        <Suspense fallback={lazyFallback}>
+          <CommandsView
+            onCopyPrompt={(text, label) => {
+              void navigator.clipboard.writeText(text);
+              showToast(`Copied ${label} prompt!`);
+            }}
+            onRunCommand={handleRunCommand}
+            onImportRawJson={(raw) => importRawPaperJson(raw, currentFolderId)}
+            onOpenMobileMenu={() => setMobileMenuOpen(true)}
+          />
+        </Suspense>
       )}
 
       {/* Modals */}
@@ -848,38 +955,36 @@ export default function App() {
           initialMode={setupState.preferredMode}
           savedSession={inProgressByNotebook[setupState.notebook.id] ?? null}
           onClose={() => setSetupState(null)}
-          onResume={(session) => {
-            setSetupState(null);
-            setActiveResult(null);
-            setActiveSession(session);
-          }}
+          onResume={(session) => void handleResumeSession(session)}
           onStart={(cfg) => void handleStartSession(cfg)}
         />
       )}
 
       {settingsOpen && (
-        <SettingsModal
-          key={settings.updatedAt ?? 0}
-          settings={settings}
-          mongoHealth={mongoHealth}
-          onSyncMongo={async () => {
-            const syncHealth = await syncStartupWithMongo();
-            setMongoHealth(syncHealth);
-            if (!syncHealth.connected) {
-              const msg = syncHealth.reason || 'MongoDB not connected.';
-              showToast(msg);
-              return { ok: false, message: msg };
-            }
-            const result = await pushAllLocalToMongo();
-            await refreshAll();
-            showToast(result.message);
-            return result;
-          }}
-          onSave={(updated) => void handleSaveSettings(updated)}
-          onExportBackup={handleExportBackup}
-          onImportBackup={handleImportBackup}
-          onClose={() => setSettingsOpen(false)}
-        />
+        <Suspense fallback={null}>
+          <SettingsModal
+            key={settings.updatedAt ?? 0}
+            settings={settings}
+            mongoHealth={mongoHealth}
+            onSyncMongo={async () => {
+              const syncHealth = await syncStartupWithMongo();
+              setMongoHealth(syncHealth);
+              if (!syncHealth.connected) {
+                const msg = syncHealth.reason || 'MongoDB not connected.';
+                showToast(msg);
+                return { ok: false, message: msg };
+              }
+              const result = await pushAllLocalToMongo();
+              await refreshAll();
+              showToast(result.message);
+              return result;
+            }}
+            onSave={(updated) => void handleSaveSettings(updated)}
+            onExportBackup={handleExportBackup}
+            onImportBackup={handleImportBackup}
+            onClose={() => setSettingsOpen(false)}
+          />
+        </Suspense>
       )}
 
       {newFolderOpen && (
@@ -917,8 +1022,12 @@ export default function App() {
               await db.folders.put(updated);
               mongoSync.putFolder(updated);
             } else {
+              const full =
+                renameTarget.item.questions.length > 0
+                  ? renameTarget.item
+                  : await loadNotebookWithQuestions(renameTarget.item.id);
               const updated = {
-                ...renameTarget.item,
+                ...(full ?? renameTarget.item),
                 title: newName,
                 updatedAt: Date.now(),
               };
@@ -932,20 +1041,22 @@ export default function App() {
       )}
 
       {generateState.open && (
-        <GenerateModal
-          settings={settings}
-          folders={folders}
-          initialFolderId={currentFolderId}
-          initialCount={generateState.count}
-          initialTitle={generateState.title}
-          initialExtraPrompt={generateState.extraPrompt}
-          onClose={() => setGenerateState({ open: false })}
-          onCreatedNotebook={(nb) => void handleCreateNotebook(nb)}
-        />
+        <Suspense fallback={null}>
+          <GenerateModal
+            settings={settings}
+            folders={folders}
+            initialFolderId={currentFolderId}
+            initialCount={generateState.count}
+            initialTitle={generateState.title}
+            initialExtraPrompt={generateState.extraPrompt}
+            onClose={() => setGenerateState({ open: false })}
+            onCreatedNotebook={(nb) => void handleCreateNotebook(nb)}
+          />
+        </Suspense>
       )}
 
       {toast && (
-        <div className="fixed right-5 bottom-5 z-50 rounded-full bg-slate-900 px-4 py-2 text-[13px] font-medium text-white shadow-lg no-print">
+        <div className="fixed bottom-5 left-1/2 z-50 -translate-x-1/2 rounded-full bg-slate-900 px-4 py-2 text-[13px] font-medium text-white shadow-lg no-print">
           {toast}
         </div>
       )}

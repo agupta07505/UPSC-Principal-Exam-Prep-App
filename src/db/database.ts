@@ -2,6 +2,7 @@ import Dexie, { type Table } from 'dexie';
 import {
   ImportPaperPayloadSchema,
   type AppSettings,
+  type CoverStyle,
   type ExamAttempt,
   type Folder,
   type InProgressSession,
@@ -10,8 +11,22 @@ import {
   type SavedQuestionRecord,
 } from '../types/schema';
 import { OFFICIAL_EXAM_INFO } from '../data/syllabus';
+import papersMetaJson from '../data/papersMeta.json';
 import type { QuestionRef } from '../services/scoring';
 import { mongoSync } from './mongoSync';
+
+interface PaperMetaEntry {
+  id: string;
+  file: string;
+  title: string;
+  subtitle?: string;
+  sourceMaterialName?: string;
+  coverStyle: CoverStyle;
+  examConfig: Notebook['examConfig'];
+  questionCount: number;
+}
+
+const PAPERS_META = papersMetaJson as PaperMetaEntry[];
 
 const SAMPLE_NOTEBOOK_IDS = [
   'nb-sample-high-yield',
@@ -64,18 +79,23 @@ export const DEFAULT_SETTINGS: AppSettings = {
 };
 
 /**
- * Auto-discover any verified paper JSON files dropped into src/data/papers/*.json
- * (for example, generated via `/create-100q` in chat!).
+ * LAZY paper loaders — NOT eager!
+ * Keeps all 1,000 MCQs (~1.8 MB JSON) OUT of the initial JS bundle.
+ * Each paper loads on demand ONLY when the user taps that notebook.
  */
-const bundledPaperModules = import.meta.glob('../data/papers/*.json', {
-  eager: true,
-}) as Record<string, { default?: unknown } | unknown>;
+const lazyPaperLoaders = import.meta.glob('../data/papers/*.json') as Record<
+  string,
+  () => Promise<{ default?: unknown } | unknown>
+>;
 
-function slugFromPath(filePath: string): string {
-  const base = filePath.split('/').pop() ?? 'paper';
-  return base.replace(/\.json$/i, '').toLowerCase().replace(/[^a-z0-9-]+/g, '-');
+export function getBundledPaperMeta(notebookId: string): PaperMetaEntry | undefined {
+  return PAPERS_META.find((m) => m.id === notebookId);
 }
 
+/**
+ * Fast, lightweight DB initialization — inserts ONLY tiny metadata shells
+ * (questions: [], questionCount: 100) so the homepage renders in milliseconds!
+ */
 export async function initializeDatabase(): Promise<void> {
   const existingSettings = await db.settings.get('default');
   if (!existingSettings) {
@@ -93,85 +113,183 @@ export async function initializeDatabase(): Promise<void> {
     });
   }
 
-  // Remove any previously seeded sample notebooks, folders, and related records
-  const allNotebooks = await db.notebooks.toArray();
-  const sampleIds = new Set(
-    allNotebooks
-      .filter((nb) => nb.isSample || SAMPLE_NOTEBOOK_IDS.includes(nb.id))
-      .map((nb) => nb.id)
-  );
-  for (const id of SAMPLE_NOTEBOOK_IDS) sampleIds.add(id);
-
-  for (const id of sampleIds) {
-    await db.notebooks.delete(id);
-    await db.savedQuestions.where('notebookId').equals(id).delete();
-    await db.mistakes.where('notebookId').equals(id).delete();
-    await db.attempts.where('notebookId').equals(id).delete();
-    await db.inProgress.where('notebookId').equals(id).delete();
-  }
-
-  for (const fId of SAMPLE_FOLDER_IDS) {
-    const insideCount = await db.notebooks.where('folderId').equals(fId).count();
-    if (insideCount === 0) {
-      await db.folders.delete(fId);
+  // Clean up any legacy sample notebooks/folders if present
+  const existingSample = await db.notebooks
+    .filter((nb) => nb.isSample || SAMPLE_NOTEBOOK_IDS.includes(nb.id))
+    .toArray();
+  if (existingSample.length > 0) {
+    for (const nb of existingSample) {
+      await db.notebooks.delete(nb.id);
+      await db.savedQuestions.where('notebookId').equals(nb.id).delete();
+      await db.mistakes.where('notebookId').equals(nb.id).delete();
+      await db.attempts.where('notebookId').equals(nb.id).delete();
+      await db.inProgress.where('notebookId').equals(nb.id).delete();
+    }
+    for (const fId of SAMPLE_FOLDER_IDS) {
+      if ((await db.notebooks.where('folderId').equals(fId).count()) === 0) {
+        await db.folders.delete(fId);
+      }
     }
   }
 
-  // Also clear any leftover custom-drill sessions/attempts from deleted sample questions
-  const validNotebookIds = new Set((await db.notebooks.toArray()).map((n) => n.id));
-  for (const prog of await db.inProgress.toArray()) {
-    const hasMissing = prog.questionRefs.some((r) => !validNotebookIds.has(r.notebookId));
-    if (hasMissing) await db.inProgress.delete(prog.id);
-  }
-  for (const att of await db.attempts.toArray()) {
-    if (
-      att.isMistakeRetry ||
-      (att.notebookId === 'custom-drill' && !validNotebookIds.has(att.notebookId)) ||
-      (att.questionSnapshots ?? []).some((r) => sampleIds.has(r.notebookId))
-    ) {
-      await db.attempts.delete(att.id);
-    }
-  }
-
-  // Sync any newly added JSON files in src/data/papers/*.json
-  for (const [path, mod] of Object.entries(bundledPaperModules)) {
-    const raw =
-      mod && typeof mod === 'object' && 'default' in mod
-        ? (mod as { default?: unknown }).default
-        : mod;
-    const parsed = ImportPaperPayloadSchema.safeParse(raw);
-    if (!parsed.success) continue;
-
-    const id = `bundled-${slugFromPath(path)}`;
-    const existing = await db.notebooks.get(id);
+  // Seed ONLY tiny metadata shells (0 question bytes loaded on startup!)
+  const now = Date.now();
+  const shellsToPut: Notebook[] = [];
+  for (let i = 0; i < PAPERS_META.length; i++) {
+    const meta = PAPERS_META[i];
+    const existing = await db.notebooks.get(meta.id);
     if (!existing) {
-      const now = Date.now();
-      await db.notebooks.put({
-        id,
-        title: parsed.data.title,
-        subtitle: parsed.data.subtitle,
+      shellsToPut.push({
+        id: meta.id,
+        title: meta.title,
+        subtitle: meta.subtitle,
         folderId: null,
-        coverStyle: parsed.data.coverStyle ?? 'minimal-blue',
+        coverStyle: meta.coverStyle,
         starred: false,
         isSample: false,
-        sourceMaterialName: parsed.data.sourceMaterialName ?? path.split('/').pop(),
-        examConfig: {
-          durationMinutes:
-            parsed.data.examConfig?.durationMinutes ??
-            Math.max(10, parsed.data.questions.length),
-          marksPerQuestion: parsed.data.examConfig?.marksPerQuestion ?? 3,
-          negativeFraction: parsed.data.examConfig?.negativeFraction ?? 1 / 3,
-          bilingual: false,
-        },
-        questions: parsed.data.questions.map((q, idx) => ({
-          ...q,
-          number: q.number ?? idx + 1,
-        })),
-        createdAt: now,
-        updatedAt: now,
+        sourceMaterialName: meta.sourceMaterialName,
+        examConfig: meta.examConfig,
+        questions: [],
+        questionCount: meta.questionCount,
+        createdAt: now + i,
+        updatedAt: now + i,
+      });
+    } else if (existing.questionCount === undefined) {
+      shellsToPut.push({
+        ...existing,
+        questionCount:
+          existing.questions.length > 0 ? existing.questions.length : meta.questionCount,
       });
     }
   }
+  if (shellsToPut.length > 0) {
+    await db.notebooks.bulkPut(shellsToPut);
+  }
+}
+
+/**
+ * Lazy-load a single notebook's full questions ONLY when tapped/opened!
+ * Checks: local Dexie cache -> dynamic bundled JSON chunk -> MongoDB API.
+ */
+export async function loadNotebookWithQuestions(
+  notebookId: string
+): Promise<Notebook | null> {
+  const existing = await db.notebooks.get(notebookId);
+  if (existing && existing.questions.length > 0) {
+    return existing;
+  }
+
+  // 1. Try lazy-loading the split bundled JSON chunk (super fast, ~30 KB gzipped)
+  const meta = getBundledPaperMeta(notebookId);
+  if (meta) {
+    const loader = lazyPaperLoaders[`../data/papers/${meta.file}`];
+    if (loader) {
+      try {
+        const mod = await loader();
+        const raw =
+          mod && typeof mod === 'object' && 'default' in mod
+            ? (mod as { default?: unknown }).default
+            : mod;
+        const parsed = ImportPaperPayloadSchema.safeParse(raw);
+        if (parsed.success) {
+          const questions = parsed.data.questions.map((q, idx) => ({
+            ...q,
+            number: q.number ?? idx + 1,
+          }));
+          const hydrated: Notebook = {
+            ...(existing ?? {
+              id: meta.id,
+              title: parsed.data.title,
+              subtitle: parsed.data.subtitle,
+              folderId: null,
+              coverStyle: parsed.data.coverStyle ?? meta.coverStyle,
+              starred: false,
+              isSample: false,
+              sourceMaterialName: parsed.data.sourceMaterialName ?? meta.file,
+              examConfig: meta.examConfig,
+              createdAt: Date.now(),
+              updatedAt: Date.now(),
+            }),
+            questions,
+            questionCount: questions.length,
+          };
+          await db.notebooks.put(hydrated);
+          return hydrated;
+        }
+      } catch {
+        // fall through to API fetch
+      }
+    }
+  }
+
+  // 2. Try fetching the single notebook from MongoDB API
+  try {
+    const res = await fetch(`/api/notebooks/${encodeURIComponent(notebookId)}`, {
+      credentials: 'include',
+      cache: 'no-store',
+    });
+    if (res.ok) {
+      const doc = (await res.json()) as Notebook;
+      const hydrated: Notebook = {
+        ...doc,
+        questionCount: doc.questions?.length ?? doc.questionCount ?? 0,
+      };
+      await db.notebooks.put(hydrated);
+      return hydrated;
+    }
+  } catch {
+    // ignore offline error
+  }
+
+  return existing ?? null;
+}
+
+/** Lazy-load full attempt (with questionSnapshots) only when opening a scorecard */
+export async function loadAttemptWithSnapshots(
+  attemptId: string
+): Promise<ExamAttempt | null> {
+  const existing = await db.attempts.get(attemptId);
+  if (existing && existing.questionSnapshots?.length) {
+    return existing;
+  }
+  try {
+    const res = await fetch(`/api/attempts/${encodeURIComponent(attemptId)}`, {
+      credentials: 'include',
+      cache: 'no-store',
+    });
+    if (res.ok) {
+      const doc = (await res.json()) as ExamAttempt;
+      await db.attempts.put(doc);
+      return doc;
+    }
+  } catch {
+    // ignore offline error
+  }
+  return existing ?? null;
+}
+
+/** Lazy-load full paused session (with questionRefs & answers) only when clicking Resume */
+export async function loadInProgressWithRefs(
+  sessionId: string
+): Promise<InProgressSession | null> {
+  const existing = await db.inProgress.get(sessionId);
+  if (existing && existing.questionRefs?.length) {
+    return existing;
+  }
+  try {
+    const res = await fetch(`/api/in-progress/${encodeURIComponent(sessionId)}`, {
+      credentials: 'include',
+      cache: 'no-store',
+    });
+    if (res.ok) {
+      const doc = (await res.json()) as InProgressSession;
+      await db.inProgress.put(doc);
+      return doc;
+    }
+  } catch {
+    // ignore offline error
+  }
+  return existing ?? null;
 }
 
 export async function recordMistakesFromAnswers(
@@ -254,9 +372,16 @@ export async function recordSingleMistakeOrCorrect(
 }
 
 export async function exportFullBackup(): Promise<string> {
-  const [notebooks, folders, savedQuestions, mistakes, attempts, settings] =
+  // Hydrate all notebooks before exporting backup
+  const allNbs = await db.notebooks.toArray();
+  const hydratedNotebooks: Notebook[] = [];
+  for (const nb of allNbs) {
+    const full = nb.questions.length > 0 ? nb : await loadNotebookWithQuestions(nb.id);
+    if (full) hydratedNotebooks.push(full);
+  }
+
+  const [folders, savedQuestions, mistakes, attempts, settings] =
     await Promise.all([
-      db.notebooks.toArray(),
       db.folders.toArray(),
       db.savedQuestions.toArray(),
       db.mistakes.toArray(),
@@ -264,7 +389,6 @@ export async function exportFullBackup(): Promise<string> {
       db.settings.get('default'),
     ]);
 
-  // Never export raw Gemini API key in backup JSON for safety
   const safeSettings = settings
     ? { ...settings, geminiApiKey: '' }
     : undefined;
@@ -273,7 +397,7 @@ export async function exportFullBackup(): Promise<string> {
     {
       version: 1,
       exportedAt: new Date().toISOString(),
-      notebooks,
+      notebooks: hydratedNotebooks,
       folders,
       savedQuestions,
       mistakes,
@@ -300,7 +424,14 @@ export async function importFullBackup(jsonStr: string): Promise<{
   };
 
   if (parsed.folders?.length) await db.folders.bulkPut(parsed.folders);
-  if (parsed.notebooks?.length) await db.notebooks.bulkPut(parsed.notebooks);
+  if (parsed.notebooks?.length) {
+    await db.notebooks.bulkPut(
+      parsed.notebooks.map((nb) => ({
+        ...nb,
+        questionCount: nb.questions?.length ?? nb.questionCount ?? 0,
+      }))
+    );
+  }
   if (parsed.savedQuestions?.length) await db.savedQuestions.bulkPut(parsed.savedQuestions);
   if (parsed.mistakes?.length) await db.mistakes.bulkPut(parsed.mistakes);
   if (parsed.attempts?.length) await db.attempts.bulkPut(parsed.attempts);
@@ -312,7 +443,7 @@ export async function importFullBackup(jsonStr: string): Promise<{
       studentName: 'Surya Nath',
       defaultLanguage: 'en',
       hasOnboardedName: true,
-      geminiApiKey: current.geminiApiKey, // preserve local API key
+      geminiApiKey: current.geminiApiKey,
       id: 'default',
     });
   }

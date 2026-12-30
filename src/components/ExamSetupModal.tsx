@@ -45,10 +45,16 @@ export function ExamSetupModal({
 
   const marksPerQuestion = notebook.examConfig.marksPerQuestion;
   const negativeFraction = notebook.examConfig.negativeFraction;
-  const totalMarks = notebook.questions.length * marksPerQuestion;
+  const qCount = notebook.questionCount ?? notebook.questions.length;
+  const totalMarks = qCount * marksPerQuestion;
 
+  const savedTotal = savedSession
+    ? savedSession.totalQuestions ?? savedSession.questionRefs?.length ?? qCount
+    : 0;
   const savedAnsweredCount = savedSession
-    ? Object.values(savedSession.answers).filter((a) => a?.selectedOptionId).length
+    ? savedSession.answeredCount ??
+      Object.values(savedSession.answers ?? {}).filter((a) => a?.selectedOptionId)
+        .length
     : 0;
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -70,7 +76,7 @@ export function ExamSetupModal({
           <div className="min-w-0 pr-3">
             <div className="flex items-center gap-2">
               <span className="rounded-full bg-blue-50 px-2.5 py-0.5 text-[11px] font-semibold text-[#2f6fed]">
-                {notebook.questions.length} MCQs
+                {qCount} MCQs
               </span>
               {savedSession && (
                 <span className="rounded-full bg-amber-50 px-2.5 py-0.5 text-[11px] font-semibold text-amber-700">
@@ -114,8 +120,9 @@ export function ExamSetupModal({
                 </div>
                 <div className="text-[12px] text-slate-600">
                   {savedSession.mode === 'exam' ? 'Exam' : 'Practice'} · Q
-                  {savedSession.currentIndex + 1} of {savedSession.questionRefs.length}{' '}
-                  · {savedAnsweredCount} answered · {formatDuration(savedSession.elapsedSec)}
+                  {savedSession.currentIndex + 1} of {savedTotal} ·{' '}
+                  {savedAnsweredCount} answered ·{' '}
+                  {formatDuration(savedSession.elapsedSec)}
                 </div>
               </div>
               <button
@@ -227,7 +234,7 @@ export function ExamSetupModal({
             </button>
             <button
               type="submit"
-              disabled={notebook.questions.length === 0}
+              disabled={qCount === 0}
               className={`flex items-center gap-1.5 rounded-full px-5 py-2 text-[13.5px] font-semibold transition disabled:opacity-50 ${
                 savedSession
                   ? 'border border-slate-300 bg-white text-slate-800 hover:bg-slate-50'

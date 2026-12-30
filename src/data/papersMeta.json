@@ -1,0 +1,152 @@
+[
+  {
+    "id": "bundled-01-contract-labour-act-1970",
+    "file": "01-contract-labour-act-1970.json",
+    "title": "Contract Labour (R&A) Act, 1970",
+    "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+    "sourceMaterialName": "Contract-Labour-Regulation-and-Abolition-Act-1970.pdf",
+    "coverStyle": "ruled-navy",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
+  },
+  {
+    "id": "bundled-02-gfr-limits-apr-2026",
+    "file": "02-gfr-limits-apr-2026.json",
+    "title": "GFR Limits (Apr 2026 Quick Drill)",
+    "subtitle": "100 Verified Threshold & Rule MCQs • Unit-V",
+    "sourceMaterialName": "GFR Limits Apr 2026.pdf",
+    "coverStyle": "emerald-grid",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
+  },
+  {
+    "id": "bundled-03-unit-5-chapter-roadmap",
+    "file": "03-unit-5-chapter-roadmap.json",
+    "title": "Unit-V Roadmap & Core Chapters",
+    "subtitle": "100 High-Yield MCQs • Budget, Pension/NPS, CGHS & Ch 1-11",
+    "sourceMaterialName": "Road Map.docx",
+    "coverStyle": "academic-cream",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
+  },
+  {
+    "id": "bundled-04-income-tax-and-gst",
+    "file": "04-income-tax-and-gst.json",
+    "title": "Ch 6: Income Tax & GST Basics",
+    "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+    "sourceMaterialName": "UNIT  5 CHAP   6  INCOME TAX AND GST.pdf",
+    "coverStyle": "minimal-blue",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
+  },
+  {
+    "id": "bundled-05-gfr-2017-2019",
+    "file": "05-gfr-2017-2019.json",
+    "title": "Ch 4: GFR 2017 & Amendments",
+    "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+    "sourceMaterialName": "UNIT 5 CHAPT  4  GFR 2017 AND 2019 DEWANGAN SIR.pdf",
+    "coverStyle": "geometric-white",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
+  },
+  {
+    "id": "bundled-06-ta-and-ltc-rules",
+    "file": "06-ta-and-ltc-rules.json",
+    "title": "Ch 5: TA & LTC Rules",
+    "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+    "sourceMaterialName": "UNIT 5 CHAPT  5 TA AND LTC RULES.pdf",
+    "coverStyle": "academic-cream",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
+  },
+  {
+    "id": "bundled-07-ccs-conduct-rules-1964",
+    "file": "07-ccs-conduct-rules-1964.json",
+    "title": "Ch 2: CCS (Conduct) Rules, 1964",
+    "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+    "sourceMaterialName": "UNIT 5 CHAPTER 2 CCS_Conduct_Rules_1964_Teaching_Notes_UPSC_CRT_2026.pdf",
+    "coverStyle": "minimal-blue",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
+  },
+  {
+    "id": "bundled-08-fr-sr-exam-notes",
+    "file": "08-fr-sr-exam-notes.json",
+    "title": "Ch 3: FR & SR Exam Notes",
+    "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+    "sourceMaterialName": "UNIT 5 CHAPTER 3 FR_SR_Exam_Notes_and_25_MCQs_Dewangan_Sir.pdf",
+    "coverStyle": "ruled-navy",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
+  },
+  {
+    "id": "bundled-09-unit-5-analysis-guide",
+    "file": "09-unit-5-analysis-guide.json",
+    "title": "Unit-V Analysis & Allied Laws",
+    "subtitle": "100 High-Yield MCQs • Syllabus Map & Non-Core Acts",
+    "sourceMaterialName": "UNIT 5 ROAD MAP MANAGEMENT AND FINANCIAL MANAGEMENT.pdf",
+    "coverStyle": "geometric-white",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
+  },
+  {
+    "id": "bundled-10-ccs-cca-rules-1965",
+    "file": "10-ccs-cca-rules-1965.json",
+    "title": "Ch 1: CCS (CCA) Rules, 1965",
+    "subtitle": "100 Verified High-Yield MCQs • Unit-V",
+    "sourceMaterialName": "Unit5_Ch1_CCS_CCA_Rules_1965_Dewangan_Sir WITH OUT MCQS.pdf",
+    "coverStyle": "emerald-grid",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
+  }
+]

@@ -151,7 +151,12 @@ export function HomeDocuments({
     if (onlyStarred) list = list.filter((nb) => nb.starred);
     return [...list].sort((a, b) => {
       if (sortBy === 'name') return a.title.localeCompare(b.title);
-      if (sortBy === 'questions') return b.questions.length - a.questions.length;
+      if (sortBy === 'questions') {
+        return (
+          (b.questionCount ?? b.questions.length) -
+          (a.questionCount ?? a.questions.length)
+        );
+      }
       return b.updatedAt - a.updatedAt;
     });
   }, [notebooks, currentFolderId, query, sortBy, onlyStarred]);
@@ -460,7 +465,7 @@ export function HomeDocuments({
                   bestScoreLabel={bestScoreByNotebook[nb.id]}
                   resumeLabel={
                     saved
-                      ? `Q${saved.currentIndex + 1}/${saved.questionRefs.length}`
+                      ? `Q${saved.currentIndex + 1}/${saved.totalQuestions ?? saved.questionRefs?.length ?? (nb.questionCount ?? nb.questions.length)}`
                       : undefined
                   }
                   onOpen={onOpenNotebook}

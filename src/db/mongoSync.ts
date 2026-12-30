@@ -278,6 +278,8 @@ export async function pushAllLocalToMongo(): Promise<{
       ]);
 
     for (const nb of notebooks) {
+      // Safety invariant: never overwrite Atlas questions with an unloaded metadata shell
+      if (!nb.questions || nb.questions.length === 0) continue;
       const r = await apiFetch(`/api/notebooks/${encodeURIComponent(nb.id)}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -309,6 +311,7 @@ export async function pushAllLocalToMongo(): Promise<{
     }
 
     for (const att of attempts) {
+      if (!att.questionSnapshots?.length) continue;
       const r = await apiFetch(`/api/attempts/${encodeURIComponent(att.id)}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -318,6 +321,7 @@ export async function pushAllLocalToMongo(): Promise<{
     }
 
     for (const sess of inProgress) {
+      if (!sess.questionRefs?.length) continue;
       const r = await apiFetch(`/api/in-progress/${encodeURIComponent(sess.id)}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -369,7 +373,8 @@ export async function syncStartupWithMongo(): Promise<MongoHealth> {
       // 1. Replay offline deletes first so deleted items aren't pulled back
       await flushPendingDeletes();
 
-      const res = await apiFetch('/api/sync/state');
+      // Use lightweight /api/sync/meta (~2 KB instead of ~2.5 MB!)
+      const res = await apiFetch('/api/sync/meta');
       if (!res.ok) return health;
       const remote = (await res.json()) as RemoteStatePayload;
       const remoteTombstones = makeTombstoneMap(remote.deletions);
@@ -485,19 +490,34 @@ export async function syncStartupWithMongo(): Promise<MongoHealth> {
         return !lf || rf.updatedAt > lf.updatedAt;
       });
 
-      // 2. Notebooks
+      // 2. Notebooks (merge metadata ONLY without clobbering cached full questions!)
       const remoteNbMap = new Map(remote.notebooks.map((n) => [n.id, n]));
       const localNbMap = new Map(survNotebooks.map((n) => [n.id, n]));
       const nbsToPush = survNotebooks.filter((ln) => {
         if (isPendingLocalDelete('notebooks', ln.id)) return false;
+        if (!ln.questions || ln.questions.length === 0) return false;
         const rn = remoteNbMap.get(ln.id);
         return !rn || ln.updatedAt > rn.updatedAt;
       });
-      const nbsToPull = remote.notebooks.filter((rn) => {
-        if (isPendingLocalDelete('notebooks', rn.id)) return false;
-        const ln = localNbMap.get(rn.id);
-        return !ln || rn.updatedAt > ln.updatedAt;
-      });
+      const nbsToPull: Notebook[] = remote.notebooks
+        .filter((rn) => {
+          if (isPendingLocalDelete('notebooks', rn.id)) return false;
+          const ln = localNbMap.get(rn.id);
+          return !ln || rn.updatedAt > ln.updatedAt;
+        })
+        .map((rn) => {
+          const ln = localNbMap.get(rn.id);
+          const remoteQuestions = Array.isArray(rn.questions) ? rn.questions : [];
+          const keptQuestions =
+            remoteQuestions.length > 0 ? remoteQuestions : (ln?.questions ?? []);
+          return {
+            ...rn,
+            questions: keptQuestions,
+            questionCount:
+              rn.questionCount ??
+              (keptQuestions.length > 0 ? keptQuestions.length : ln?.questionCount ?? 0),
+          };
+        });
 
       // 3. Saved questions
       const remoteSavedMap = new Map(remote.savedQuestions.map((s) => [s.key, s]));
@@ -555,29 +575,51 @@ export async function syncStartupWithMongo(): Promise<MongoHealth> {
         }
       }
 
-      // 5. Attempts (union by id minus tombstones)
+      // 5. Attempts (union by id minus tombstones; never clobber cached snapshots)
       const remoteAttIds = new Set(remote.attempts.map((a) => a.id));
       const localAttIds = new Set(survAttempts.map((a) => a.id));
       const attemptsToPush = survAttempts.filter(
-        (a) => !remoteAttIds.has(a.id) && !isPendingLocalDelete('attempts', a.id)
+        (a) =>
+          !remoteAttIds.has(a.id) &&
+          !isPendingLocalDelete('attempts', a.id) &&
+          Boolean(a.questionSnapshots?.length)
       );
       const attemptsToPull = remote.attempts.filter(
         (a) => !localAttIds.has(a.id) && !isPendingLocalDelete('attempts', a.id)
       );
 
-      // 6. Per-paper in-progress sessions
+      // 6. Per-paper in-progress sessions (preserve cached questionRefs/answers)
       const remoteProgMap = new Map(remote.inProgress.map((p) => [p.id, p]));
       const localProgMap = new Map(survProg.map((p) => [p.id, p]));
       const progToPush = survProg.filter((lp) => {
         if (isPendingLocalDelete('in_progress', lp.id)) return false;
+        if (!lp.questionRefs?.length) return false;
         const rp = remoteProgMap.get(lp.id);
         return !rp || lp.updatedAt > rp.updatedAt;
       });
-      const progToPull = remote.inProgress.filter((rp) => {
-        if (isPendingLocalDelete('in_progress', rp.id)) return false;
-        const lp = localProgMap.get(rp.id);
-        return !lp || rp.updatedAt > lp.updatedAt;
-      });
+      const progToPull: InProgressSession[] = remote.inProgress
+        .filter((rp) => {
+          if (isPendingLocalDelete('in_progress', rp.id)) return false;
+          const lp = localProgMap.get(rp.id);
+          return !lp || rp.updatedAt > lp.updatedAt;
+        })
+        .map((rp) => {
+          const lp = localProgMap.get(rp.id);
+          return {
+            ...rp,
+            questionRefs: rp.questionRefs?.length ? rp.questionRefs : (lp?.questionRefs ?? []),
+            answers: rp.answers ?? lp?.answers ?? {},
+            totalQuestions:
+              rp.totalQuestions ??
+              lp?.totalQuestions ??
+              lp?.questionRefs?.length ??
+              0,
+            answeredCount:
+              rp.answeredCount ??
+              lp?.answeredCount ??
+              Object.values(lp?.answers ?? {}).filter((a) => a?.selectedOptionId).length,
+          };
+        });
 
       // Apply pulls into local Dexie
       if (foldersToPull.length) await db.folders.bulkPut(foldersToPull);
@@ -734,6 +776,8 @@ if (typeof window !== 'undefined') {
 
 export const mongoSync = {
   putNotebook(nb: Notebook) {
+    // Safety invariant: never overwrite Atlas questions with an empty metadata shell
+    if (!nb.questions || nb.questions.length === 0) return;
     sendPutBg('notebooks', nb.id, `/api/notebooks/${encodeURIComponent(nb.id)}`, nb);
   },
   deleteNotebook(id: string) {

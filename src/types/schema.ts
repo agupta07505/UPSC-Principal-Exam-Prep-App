@@ -122,6 +122,7 @@ export const NotebookSchema = z.object({
     bilingual: true,
   }),
   questions: z.array(QuestionSchema),
+  questionCount: z.number().int().nonnegative().optional(),
   createdAt: z.number(),
   updatedAt: z.number(),
 });
@@ -223,6 +224,8 @@ export interface InProgressSession {
   language: LanguageView;
   isMistakeRetry?: boolean;
   questionRefs: Array<{ notebookId: string; notebookTitle: string; question: Question }>;
+  totalQuestions?: number;
+  answeredCount?: number;
   answers: Record<string, AnswerEntry>;
   currentIndex: number;
   startedAt: number;

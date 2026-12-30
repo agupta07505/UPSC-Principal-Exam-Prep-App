@@ -215,7 +215,7 @@ export function NotebookCard({
       >
         <CoverGraphic
           title={notebook.title}
-          count={notebook.questions.length}
+          count={notebook.questionCount ?? notebook.questions.length}
           style={notebook.coverStyle}
           isSample={notebook.isSample}
         />
@@ -390,7 +390,7 @@ export function NotebookCard({
         ) : bestScoreLabel ? (
           <span className="font-medium text-emerald-600">{bestScoreLabel} · </span>
         ) : null}
-        {notebook.questions.length} Qs · {dateLabel}
+        {notebook.questionCount ?? notebook.questions.length} Qs · {dateLabel}
       </div>
     </div>
   );
