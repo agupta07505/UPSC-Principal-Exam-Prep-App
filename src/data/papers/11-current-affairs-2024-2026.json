@@ -1,0 +1,4031 @@
+{
+  "title": "Current Affairs (2024–2026)",
+  "subtitle": "100 Verified UPSC MCQs • Last 3 Years",
+  "sourceMaterialName": "UPSC Current Affairs Compendium (2024–2026)",
+  "coverStyle": "minimal-blue",
+  "examConfig": {
+    "durationMinutes": 100,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "ca3y-1",
+      "number": 1,
+      "category": "gk-current",
+      "subtopic": "Constitutional Appointments",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Who was sworn in as the 53rd Chief Justice of India (CJI) on November 24, 2025, succeeding Justice B.R. Gavai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Justice Sanjiv Khanna"
+        },
+        {
+          "id": "B",
+          "text": "Justice Surya Kant"
+        },
+        {
+          "id": "C",
+          "text": "Justice Vikram Nath"
+        },
+        {
+          "id": "D",
+          "text": "Justice J.K. Maheshwari"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Justice Surya Kant assumed office as the 53rd Chief Justice of India on November 24, 2025, following Justice B.R. Gavai (52nd CJI). Earlier, Justice Sanjiv Khanna served as the 51st CJI after assuming office on November 11, 2024.",
+      "wrongOptionsNote": "A (Justice Sanjiv Khanna) was the 51st CJI, while C and D were senior Supreme Court judges who did not succeed Justice Gavai in November 2025.",
+      "sourceCitation": "PIB / Supreme Court of India",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "polity",
+        "judiciary",
+        "cji",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "CJI succession: 51st Sanjiv Khanna → 52nd B.R. Gavai → 53rd Surya Kant (Nov 2025)."
+    },
+    {
+      "id": "ca3y-2",
+      "number": 2,
+      "category": "gk-current",
+      "subtopic": "Constitutional & Statutory Heads",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (Dignitary) with List-II (Office Assumed during 2024–2025):\nList-I:\n1. Gyanesh Kumar\n2. K. Sanjay Murthy\n3. Sanjay Malhotra\n4. Dr. V. Narayanan\n\nList-II:\na. Comptroller and Auditor General (CAG) of India\nb. Chairman, ISRO\nc. 26th Chief Election Commissioner (CEC) of India\nd. 26th Governor, Reserve Bank of India (RBI)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-a, 3-d, 4-b"
+        },
+        {
+          "id": "B",
+          "text": "1-a, 2-c, 3-d, 4-b"
+        },
+        {
+          "id": "C",
+          "text": "1-c, 2-d, 3-a, 4-b"
+        },
+        {
+          "id": "D",
+          "text": "1-d, 2-a, 3-b, 4-c"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Gyanesh Kumar assumed charge as the 26th CEC on February 19, 2025; K. Sanjay Murthy became CAG in November 2024; Sanjay Malhotra took charge as the 26th RBI Governor on December 11, 2024; and Dr. V. Narayanan assumed office as ISRO Chairman and Secretary, Department of Space, in January 2025.",
+      "wrongOptionsNote": "B swaps CEC and CAG; C swaps CAG and RBI Governor; D mismatches three of the four appointments.",
+      "sourceCitation": "PIB / ECI / RBI / ISRO",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "appointments",
+        "polity",
+        "2024",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "26th CEC: Gyanesh Kumar; CAG: K. Sanjay Murthy; 26th RBI Gov: Sanjay Malhotra; ISRO: V. Narayanan."
+    },
+    {
+      "id": "ca3y-3",
+      "number": 3,
+      "category": "gk-current",
+      "subtopic": "Criminal Law Reforms",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "India’s three new criminal laws—Bharatiya Nyaya Sanhita (BNS), Bharatiya Nagarik Suraksha Sanhita (BNSS), and Bharatiya Sakshya Adhiniyam (BSA)—came into effect on which date?",
+      "options": [
+        {
+          "id": "A",
+          "text": "January 26, 2024"
+        },
+        {
+          "id": "B",
+          "text": "April 1, 2024"
+        },
+        {
+          "id": "C",
+          "text": "July 1, 2024"
+        },
+        {
+          "id": "D",
+          "text": "August 15, 2024"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The BNS, 2023, BNSS, 2023, and BSA, 2023 came into force across India on July 1, 2024. They replaced the Indian Penal Code (1860), the Code of Criminal Procedure (1973), and the Indian Evidence Act (1872), respectively.",
+      "wrongOptionsNote": "A, B, and D are calendar/fiscal milestone dates; the Ministry of Home Affairs notified July 1, 2024 as the commencement date for all three enactments.",
+      "sourceCitation": "PIB / Ministry of Home Affairs",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "polity",
+        "criminal-laws",
+        "bns-bnss-bsa",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "BNS/BNSS/BSA enforced 1 July 2024 — replacing IPC 1860, CrPC 1973, Evidence Act 1872."
+    },
+    {
+      "id": "ca3y-4",
+      "number": 4,
+      "category": "gk-current",
+      "subtopic": "Anti-Paper Leak Legislation",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the Public Examinations (Prevention of Unfair Means) Act, 2024:\n1. The Act came into force on June 21, 2024, following Presidential assent in February 2024.\n2. All offences under the Act are cognizable, non-bailable, and non-compoundable.\n3. A service provider found guilty faces a fine of up to ₹1 crore along with a four-year ban from conducting public examinations.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The Public Examinations (Prevention of Unfair Means) Act, 2024 received assent on February 12, 2024 and was notified into force on June 21, 2024. All offences under it are cognizable, non-bailable, and non-compoundable, and guilty service providers face fines up to ₹1 crore, proportionate cost recovery, and a four-year bar from conducting public examinations. (A 2026 amendment further enhanced individual penalties.)",
+      "wrongOptionsNote": "A, B, and C each omit one valid statutory provision of the 2024 Act.",
+      "sourceCitation": "PRS India / Gazette of India (S.O. 2422(E))",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "legislation",
+        "education-governance",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "Public Exams Act 2024: in force 21 June 2024; cognizable/non-bailable; service provider ₹1 cr + 4-yr ban."
+    },
+    {
+      "id": "ca3y-5",
+      "number": 5,
+      "category": "gk-current",
+      "subtopic": "Waqf Governance",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "The Waqf (Amendment) Act, 2025, which received Presidential assent on April 5, 2025, is associated with the acronym \"UMEED\". What does \"UMEED\" stand for?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urban Waqf Modernisation, Empowerment, Equity and Development"
+        },
+        {
+          "id": "B",
+          "text": "Universal Waqf Monitoring, Equity, Endowment and Digitisation"
+        },
+        {
+          "id": "C",
+          "text": "Unified Muslim Endowment Evaluation, Efficiency and Development"
+        },
+        {
+          "id": "D",
+          "text": "Unified Waqf Management, Empowerment, Efficiency and Development"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The Waqf (Amendment) Act, 2025 amended the Waqf Act, 1995 and received Presidential assent on April 5, 2025. The legislative reform framework uses the acronym UMEED: Unified Waqf Management, Empowerment, Efficiency and Development, emphasizing transparency, governance, and digitised property records.",
+      "wrongOptionsNote": "A, B, and C substitute incorrect words such as Urban/Modernisation, Universal/Monitoring, or Evaluation for the official expansion.",
+      "sourceCitation": "PRS India / Sansad",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "legislation",
+        "polity",
+        "waqf",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Waqf Amendment Act (assent 5 Apr 2025): UMEED = Unified Waqf Management, Empowerment, Efficiency and Development."
+    },
+    {
+      "id": "ca3y-6",
+      "number": 6,
+      "category": "gk-current",
+      "subtopic": "Nuclear Energy Legislation",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding the Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India (SHANTI) Act, 2025:\n1. It replaced both the Atomic Energy Act, 1962 and the Civil Liability for Nuclear Damage Act, 2010.\n2. It granted statutory status to the Atomic Energy Regulatory Board (AERB).\n3. It opened uranium enrichment and spent-fuel reprocessing to private Indian companies alongside power generation.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Enacted in December 2025, the SHANTI Act replaced the Atomic Energy Act, 1962 and the Civil Liability for Nuclear Damage Act, 2010, and conferred statutory status on the AERB as an independent regulator. While it permits qualified private Indian firms and JVs to build, own, operate, and decommission nuclear power plants, sensitive activities such as uranium enrichment, spent-fuel reprocessing, heavy-water production, and high-level waste management remain exclusively with the Central Government.",
+      "wrongOptionsNote": "Statement 3 is false because upstream and downstream sensitive fuel-cycle activities remain under exclusive Central Government control; hence C and D are wrong, and A omits statement 2.",
+      "sourceCitation": "PIB / PRS India",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "legislation",
+        "nuclear-energy",
+        "shanti-act",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "SHANTI Act 2025: replaces 1962 & 2010 Acts; statutory AERB; private BOOD allowed, enrichment/reprocessing stays Govt."
+    },
+    {
+      "id": "ca3y-7",
+      "number": 7,
+      "category": "gk-current",
+      "subtopic": "Labour Law Reforms",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "India’s Four Labour Codes, brought into effect on November 21, 2025, consolidated how many existing central labour laws into a unified framework?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19 central labour laws"
+        },
+        {
+          "id": "B",
+          "text": "24 central labour laws"
+        },
+        {
+          "id": "C",
+          "text": "29 central labour laws"
+        },
+        {
+          "id": "D",
+          "text": "35 central labour laws"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "On November 21, 2025, the Government of India implemented all Four Labour Codes, rationalising and consolidating 29 central labour laws covering wages, social security, industrial relations, and occupational safety, health and working conditions.",
+      "wrongOptionsNote": "A (19), B (24), and D (35) are incorrect counts; official PIB documentation consistently specifies 29 central labour laws subsumed by the four codes.",
+      "sourceCitation": "PIB / Ministry of Labour & Employment",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "labour-codes",
+        "legislation",
+        "governance",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Four Labour Codes (effective 21 Nov 2025) replaced 29 central labour laws."
+    },
+    {
+      "id": "ca3y-8",
+      "number": 8,
+      "category": "gk-current",
+      "subtopic": "Labour Law Reforms",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match List-I (Labour Code) with List-II (Primary Subject Area / Enactment Year):\nList-I:\n1. Code on Wages\n2. Industrial Relations Code\n3. Code on Social Security\n4. Occupational Safety, Health and Working Conditions (OSH&WC) Code\n\nList-II:\na. Enacted 2020; covers trade unions, standing orders, and industrial disputes\nb. Enacted 2019; covers minimum wages, bonuses, and equal remuneration\nc. Enacted 2020; covers workplace safety, health standards, and welfare provisions\nd. Enacted 2020; covers PF, ESI, gratuity, maternity, and gig worker protection",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-b, 2-a, 3-d, 4-c"
+        },
+        {
+          "id": "B",
+          "text": "1-b, 2-d, 3-a, 4-c"
+        },
+        {
+          "id": "C",
+          "text": "1-a, 2-b, 3-c, 4-d"
+        },
+        {
+          "id": "D",
+          "text": "1-c, 2-a, 3-d, 4-b"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The Code on Wages was the first to be enacted (2019), covering minimum wages, payment of wages, bonus, and equal remuneration. The remaining three codes were enacted in 2020: Industrial Relations Code (trade unions and disputes), Code on Social Security (PF, ESI, gratuity, maternity, and gig/platform workers), and OSH&WC Code (workplace safety, health, and welfare).",
+      "wrongOptionsNote": "B swaps IR and Social Security; C confuses Wages and IR; D swaps Wages and OSH&WC.",
+      "sourceCitation": "Ministry of Labour & Employment / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "labour-codes",
+        "legislation",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Only Code on Wages is 2019; IR, Social Security, and OSH&WC Codes are all 2020."
+    },
+    {
+      "id": "ca3y-9",
+      "number": 9,
+      "category": "gk-current",
+      "subtopic": "Disaster Management",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which new city-level institutional body was provided for under the Disaster Management (Amendment) Act, 2025 (Presidential assent: March 29, 2025)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Metropolitan Relief and Resilience Commission"
+        },
+        {
+          "id": "B",
+          "text": "National Flood Response Force"
+        },
+        {
+          "id": "C",
+          "text": "Municipal Civil Defence Directorate"
+        },
+        {
+          "id": "D",
+          "text": "Urban Disaster Management Authority (UDMA)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The Disaster Management (Amendment) Act, 2025 (Act No. 10 of 2025) amended the 2005 Act to strengthen preparedness for climate-induced and urban hazards. It provides for the statutory creation of an Urban Disaster Management Authority (UDMA) in state capitals and large cities with municipal corporations, along with national and state disaster databases.",
+      "wrongOptionsNote": "A, B, and C are fictitious or non-existent statutory bodies under the 2025 amendment.",
+      "sourceCitation": "PIB / PRS India",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "disaster-management",
+        "legislation",
+        "urban-governance",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "DM Amendment Act 2025 (29 Mar 2025): statutory UDMA for state capitals & municipal corporation cities."
+    },
+    {
+      "id": "ca3y-10",
+      "number": 10,
+      "category": "gk-current",
+      "subtopic": "Banking Reforms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under the Banking Laws (Amendment) Act, 2025 (nomination provisions effective November 1, 2025), a bank depositor may nominate up to how many persons simultaneously or successively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two nominees"
+        },
+        {
+          "id": "B",
+          "text": "Four nominees"
+        },
+        {
+          "id": "C",
+          "text": "Three nominees"
+        },
+        {
+          "id": "D",
+          "text": "Five nominees"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The Banking Laws (Amendment) Act, 2025 (Act No. 16 of 2025, Presidential assent April 15, 2025) amended statutes including the RBI Act, 1934 and Banking Regulation Act, 1949. Effective November 1, 2025, bank customers can designate up to four nominees—either simultaneously with defined percentage shares or successively—to simplify claim settlements.",
+      "wrongOptionsNote": "A (2), C (3), and D (5) do not match the statutory ceiling of four nominees introduced by the 2025 Act.",
+      "sourceCitation": "PIB / PRS India",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "banking",
+        "legislation",
+        "economy-law",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Banking Laws Amendment Act 2025: up to 4 nominees allowed (simultaneous or successive)."
+    },
+    {
+      "id": "ca3y-11",
+      "number": 11,
+      "category": "gk-current",
+      "subtopic": "Sports Legislation",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements about the National Sports Governance Act, 2025:\n1. It establishes a comprehensive statutory framework for recognising and regulating national sports federations and Olympic/Paralympic committees.\n2. It mandates the creation of a National Sports Board (NSB) and a National Sports Tribunal (NST).\n3. It restricts its jurisdiction strictly to cricket and leaves all Olympic sports outside statutory oversight.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Introduced in Parliament in July 2025 and enacted to align sports administration with global governance norms, the National Sports Governance Act, 2025 creates India’s first overarching statutory framework for national sports bodies, including Olympic and Paralympic committees. It sets up the National Sports Board (NSB) for oversight and the National Sports Tribunal (NST) for dispute adjudication.",
+      "wrongOptionsNote": "Statement 3 is incorrect because the Act covers recognised national sports bodies including Olympic and Paralympic committees rather than excluding them.",
+      "sourceCitation": "Sansad / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sports-governance",
+        "legislation",
+        "polity",
+        "2025"
+      ],
+      "highYield": false,
+      "revisionTip": "National Sports Governance Act 2025 creates statutory NSB (oversight) and NST (disputes)."
+    },
+    {
+      "id": "ca3y-12",
+      "number": 12,
+      "category": "gk-current",
+      "subtopic": "Constitutional Amendments",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): The one-third reservation for women mandated by the 106th Constitutional Amendment Act, 2023 (Nari Shakti Vandan Adhiniyam) did not apply to the 2024 Lok Sabha elections.\nReason (R): The Act stipulates that its reservation provisions take effect only after a delimitation exercise undertaken following the first census conducted after the Act’s commencement.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The 106th Constitutional Amendment Act, 2023 reserves one-third of seats for women in the Lok Sabha, State Legislative Assemblies, and the Delhi Legislative Assembly (with sub-reservation for SC/ST women). However, it explicitly links implementation to delimitation carried out after the first census held after commencement, which is why the 2024 General Elections proceeded without it.",
+      "wrongOptionsNote": "B fails because (R) directly causes (A); C and D wrongly label one of the two accurate constitutional facts as false.",
+      "sourceCitation": "PIB / Constitution of India (106th Amendment)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "constitution",
+        "women-reservation",
+        "lok-sabha",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "106th Amendment (Nari Shakti Vandan): 33% women quota triggers only after post-commencement census + delimitation."
+    },
+    {
+      "id": "ca3y-13",
+      "number": 13,
+      "category": "gk-current",
+      "subtopic": "18th Lok Sabha Elections",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the 2024 General Elections to the 18th Lok Sabha:\n1. Out of 543 elected seats, the BJP won 240 seats while the NDA coalition won 293 seats.\n2. A total of 74 women MPs were elected, representing about 13.6% of the House.\n3. Women’s representation in the 18th Lok Sabha rose compared with the 78 women MPs elected in the 17th Lok Sabha.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "In the 2024 elections to the 18th Lok Sabha, the BJP secured 240 seats and the NDA won 293 of the 543 elected seats, crossing the 272 majority mark as a coalition. Seventy-four women MPs (about 13.6%) were elected, which was a slight decrease from the 78 women MPs (14.4%) in the 17th Lok Sabha.",
+      "wrongOptionsNote": "Statement 3 is false because 74 women MPs is lower—not higher—than the 78 elected in the 17th Lok Sabha.",
+      "sourceCitation": "Election Commission of India / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "elections",
+        "lok-sabha",
+        "polity",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "18th Lok Sabha (2024): NDA 293, BJP 240; 74 women MPs (13.6%), down from 78 in 17th LS."
+    },
+    {
+      "id": "ca3y-14",
+      "number": 14,
+      "category": "gk-current",
+      "subtopic": "Election Commission of India",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Gyanesh Kumar, who took charge on February 19, 2025, became which numbered Chief Election Commissioner (CEC) of India?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24th"
+        },
+        {
+          "id": "B",
+          "text": "25th"
+        },
+        {
+          "id": "C",
+          "text": "26th"
+        },
+        {
+          "id": "D",
+          "text": "27th"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Gyanesh Kumar assumed office as India’s 26th Chief Election Commissioner on February 19, 2025, succeeding Rajiv Kumar (25th CEC). The CEC heads the Election Commission of India under Article 324 of the Constitution.",
+      "wrongOptionsNote": "A (24th) was Sushil Chandra, B (25th) was Rajiv Kumar, and D (27th) is premature.",
+      "sourceCitation": "Election Commission of India",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "eci",
+        "constitutional-bodies",
+        "appointments",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Gyanesh Kumar = 26th CEC of India (took charge 19 Feb 2025)."
+    },
+    {
+      "id": "ca3y-15",
+      "number": 15,
+      "category": "gk-current",
+      "subtopic": "Labour Law Reforms",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which of the following is NOT a reform introduced under India’s Four Labour Codes that took effect on November 21, 2025?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mandatory written appointment letters for all workers to promote formalisation"
+        },
+        {
+          "id": "B",
+          "text": "Extension of social security coverage to gig and platform workers"
+        },
+        {
+          "id": "C",
+          "text": "Abolition of statutory minimum wage provisions for unorganised-sector workers"
+        },
+        {
+          "id": "D",
+          "text": "Mandatory annual health check-ups for employees above 40 years of age"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The Four Labour Codes explicitly extended universal statutory minimum wages and timely wage payment guarantees to both organised and unorganised workers—the exact opposite of abolishing them. They also mandated written appointment letters, extended social security (PF/ESI) frameworks to gig and platform workers, and introduced annual health check-ups for employees aged 40 and above.",
+      "wrongOptionsNote": "A, B, and D are all genuine worker-welfare reforms confirmed under the Labour Codes implemented on November 21, 2025.",
+      "sourceCitation": "PIB / Ministry of Labour & Employment",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "labour-codes",
+        "welfare",
+        "governance",
+        "2025"
+      ],
+      "highYield": false,
+      "revisionTip": "Labour Codes universalise minimum wages—never abolish them—and cover gig workers + written appointment letters."
+    },
+    {
+      "id": "ca3y-16",
+      "number": 16,
+      "category": "gk-current",
+      "subtopic": "16th Finance Commission",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Who chaired the Sixteenth Finance Commission, whose recommendations cover the five-year award period from FY 2026–27 to FY 2030–31?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dr. N.K. Singh"
+        },
+        {
+          "id": "B",
+          "text": "Dr. Arvind Panagariya"
+        },
+        {
+          "id": "C",
+          "text": "Dr. Y.V. Reddy"
+        },
+        {
+          "id": "D",
+          "text": "Dr. Raghuram Rajan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The 16th Finance Commission was chaired by Dr. Arvind Panagariya (former Vice Chairman of NITI Aayog). Its report for the 2026–31 award period was tabled in Parliament in February 2026.",
+      "wrongOptionsNote": "A (Dr. N.K. Singh) chaired the 15th FC (2021–26); C (Dr. Y.V. Reddy) chaired the 14th FC; D (Dr. Raghuram Rajan) is a former RBI Governor, not an FC chair.",
+      "sourceCitation": "PRS India / Finance Commission of India",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "finance-commission",
+        "fiscal-federalism",
+        "economy",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "16th FC: Dr. Arvind Panagariya; award period 2026–27 to 2030–31."
+    },
+    {
+      "id": "ca3y-17",
+      "number": 17,
+      "category": "gk-current",
+      "subtopic": "16th Finance Commission",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements about the 16th Finance Commission report tabled in February 2026:\n1. It retained the states’ vertical share in the divisible tax pool at 41%.\n2. It introduced \"Contribution to GDP\" as a new horizontal devolution criterion with a 10% weight.\n3. It retained \"Tax and Fiscal Efforts\" at 5% weight alongside the new GDP criterion.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The 16th Finance Commission maintained vertical devolution at 41% of the divisible pool and introduced \"Contribution to GDP\" at 10% weight to reward economic output and efficiency. However, it removed the 15th FC’s \"Tax and Fiscal Efforts\" criterion (previously 2.5%), setting its weight to 0%.",
+      "wrongOptionsNote": "Statement 3 is false because Tax and Fiscal Efforts was completely dropped (0%), not raised to 5%.",
+      "sourceCitation": "PRS India / 16th Finance Commission Report",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "finance-commission",
+        "devolution",
+        "economy",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "16th FC: vertical 41% retained; Contribution to GDP 10% added; Tax & Fiscal Efforts dropped."
+    },
+    {
+      "id": "ca3y-18",
+      "number": 18,
+      "category": "gk-current",
+      "subtopic": "16th Finance Commission",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match List-I (16th Finance Commission Horizontal Devolution Criterion) with List-II (Assigned Weight):\nList-I:\n1. Income Distance\n2. Population (2011 Census)\n3. Demographic Performance\n4. Tax and Fiscal Efforts\n\nList-II:\na. 10.0%\nb. 42.5%\nc. 17.5%\nd. 0% (Removed)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-b, 3-a, 4-d"
+        },
+        {
+          "id": "B",
+          "text": "1-b, 2-c, 3-a, 4-d"
+        },
+        {
+          "id": "C",
+          "text": "1-b, 2-a, 3-c, 4-d"
+        },
+        {
+          "id": "D",
+          "text": "1-d, 2-c, 3-b, 4-a"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The 16th FC’s horizontal devolution weights sum to 100%: Income Distance 42.5% (down from 45%), Population (2011) 17.5% (up from 15%), Demographic Performance 10.0% (down from 12.5%), Area 10.0% (down from 15%), Forest & Ecology 10.0% (unchanged), and Contribution to GDP 10.0% (new). Tax and Fiscal Efforts (2.5% under the 15th FC) was dropped to 0%.",
+      "wrongOptionsNote": "A swaps Income Distance and Population; C assigns Demographic Performance 17.5% instead of Population; D assigns 0% to Income Distance.",
+      "sourceCitation": "Finance Commission of India / PRS India",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "finance-commission",
+        "horizontal-devolution",
+        "economy",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "16th FC weights: Income 42.5, Pop 17.5, Demo 10, Area 10, Forest 10, GDP 10 = 100%."
+    },
+    {
+      "id": "ca3y-19",
+      "number": 19,
+      "category": "gk-current",
+      "subtopic": "16th Finance Commission",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): Under the \"Contribution to GDP\" criterion, the 16th Finance Commission applied a square-root transformation to each state’s GSDP rather than using raw GSDP shares.\nReason (R): The Commission abolished the Income Distance parameter entirely to give maximum weight to raw state GDP output.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "To prevent extreme divergence between highly industrialised states and smaller or less-developed states, the 16th FC measured each state’s GDP contribution using the ratio of the square root of its GSDP to the sum of square roots of all states’ GSDPs. Income Distance was NOT abolished—it remains the single largest criterion at 42.5%.",
+      "wrongOptionsNote": "A, B, and D wrongly assume (R) is true; Income Distance was trimmed from 45% to 42.5%, not abolished.",
+      "sourceCitation": "Finance Commission of India / PRS India",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "finance-commission",
+        "gsdp",
+        "economy",
+        "2026"
+      ],
+      "highYield": false,
+      "revisionTip": "16th FC moderates GDP contribution using √GSDP ratio while keeping Income Distance at 42.5%."
+    },
+    {
+      "id": "ca3y-20",
+      "number": 20,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2025–26",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In the Union Budget 2025–26 (Budget Estimates), what were the targets for the Fiscal Deficit and Revenue Deficit as percentages of GDP?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4.8% and 1.9%"
+        },
+        {
+          "id": "B",
+          "text": "4.4% and 1.5%"
+        },
+        {
+          "id": "C",
+          "text": "4.3% and 1.5%"
+        },
+        {
+          "id": "D",
+          "text": "4.5% and 1.8%"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Union Budget 2025–26 targeted a fiscal deficit of 4.4% of GDP (down from 4.8% RE in FY 2024–25) and a revenue deficit of 1.5% of GDP (down from 1.9% RE in FY 2024–25). The subsequent Budget 2026–27 lowered the fiscal deficit target further to 4.3% of GDP.",
+      "wrongOptionsNote": "A reflects the FY 2024–25 Revised Estimates; C reflects FY 2026–27 Budget Estimates; D is an incorrect distractor pair.",
+      "sourceCitation": "PRS India / Union Budget 2025–26",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "union-budget",
+        "fiscal-deficit",
+        "economy",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Budget 2025–26 BE: Fiscal Deficit 4.4% GDP, Revenue Deficit 1.5% GDP."
+    },
+    {
+      "id": "ca3y-21",
+      "number": 21,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2025–26",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Approximately what were the total expenditure and capital expenditure budgeted in the Union Budget 2025–26?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹48.21 lakh crore total; ₹10.00 lakh crore capex"
+        },
+        {
+          "id": "B",
+          "text": "₹53.47 lakh crore total; ₹12.20 lakh crore capex"
+        },
+        {
+          "id": "C",
+          "text": "₹45.03 lakh crore total; ₹9.50 lakh crore capex"
+        },
+        {
+          "id": "D",
+          "text": "₹50.65 lakh crore total; ₹11.21 lakh crore capex"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The Union Budget 2025–26 projected total expenditure of ₹50,65,345 crore (about ₹50.65 lakh crore), up roughly 7.4% over FY 2024–25 RE. Capital expenditure was set at about ₹11.21 lakh crore (~3.1% of GDP) to sustain infrastructure-led growth.",
+      "wrongOptionsNote": "A reflects FY 2024–25 BE ballpark figures; B cites the FY 2026–27 total expenditure figure (₹53.47 lakh crore); C reflects FY 2023–24 BE.",
+      "sourceCitation": "Ministry of Finance / Union Budget 2025–26",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "union-budget",
+        "capex",
+        "economy",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Budget 2025–26: Total Exp ₹50.65 lakh cr; CapEx ₹11.21 lakh cr (~3.1% GDP)."
+    },
+    {
+      "id": "ca3y-22",
+      "number": 22,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2025–26",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding personal income tax reforms in the Union Budget 2025–26:\n1. Under the New Tax Regime, annual taxable income up to ₹12 lakh became eligible for a full tax rebate (nil tax).\n2. For salaried taxpayers, the effective zero-tax threshold reached ₹12.75 lakh after accounting for the ₹75,000 standard deduction.\n3. The Old Tax Regime slabs were simultaneously overhauled to match the ₹12 lakh threshold.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Union Budget 2025–26 raised the zero-tax rebate limit under the New Tax Regime so that normal taxable income up to ₹12 lakh attracts nil tax. With the ₹75,000 standard deduction, salaried individuals earning up to ₹12.75 lakh effectively pay zero income tax. The Old Tax Regime remained unchanged.",
+      "wrongOptionsNote": "Statement 3 is false because the Old Tax Regime saw no slab or rebate overhaul in Union Budget 2025–26.",
+      "sourceCitation": "PIB / PRS India",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "union-budget",
+        "income-tax",
+        "economy",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Budget 2025–26 New Regime: nil tax up to ₹12L (₹12.75L salaried with ₹75k std deduction); Old unchanged."
+    },
+    {
+      "id": "ca3y-23",
+      "number": 23,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2025–26",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "The \"PM Dhan-Dhaanya Krishi Yojana\", announced in the Union Budget 2025–26 and inspired by the Aspirational Districts Programme, targets how many low-productivity districts over a six-year period?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 districts"
+        },
+        {
+          "id": "B",
+          "text": "75 districts"
+        },
+        {
+          "id": "C",
+          "text": "100 districts"
+        },
+        {
+          "id": "D",
+          "text": "150 districts"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The PM Dhan-Dhaanya Krishi Yojana covers 100 districts with low crop productivity, moderate/low cropping intensity, and below-average credit parameters over a six-year period starting FY 2025–26. It converges 36 central schemes across 11 ministries/departments to boost productivity, irrigation, crop diversification, post-harvest storage, and credit access.",
+      "wrongOptionsNote": "A (50), B (75), and D (150) are incorrect district counts; NITI Aayog and PIB confirm 100 districts.",
+      "sourceCitation": "PIB / NITI Aayog",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "agriculture",
+        "schemes",
+        "union-budget",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "PM Dhan-Dhaanya Krishi Yojana: 100 districts, 6 years, convergence of 36 schemes (11 ministries)."
+    },
+    {
+      "id": "ca3y-24",
+      "number": 24,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2025–26",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In the Union Budget 2025–26, the credit guarantee cover for Micro and Small Enterprises (MSMEs) was enhanced from ₹5 crore to which limit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹7.5 crore"
+        },
+        {
+          "id": "B",
+          "text": "₹20 crore"
+        },
+        {
+          "id": "C",
+          "text": "₹15 crore"
+        },
+        {
+          "id": "D",
+          "text": "₹10 crore"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "To expand formal credit access, Budget 2025–26 doubled the credit guarantee cover for Micro and Small Enterprises from ₹5 crore to ₹10 crore. Separately, the cover for startups was enhanced from ₹10 crore to ₹20 crore, and term loans up to ₹20 crore were envisaged for well-run exporter MSMEs.",
+      "wrongOptionsNote": "A (₹7.5 cr) and C (₹15 cr) are inaccurate; B (₹20 cr) is the enhanced limit for startups (and exporter term loans), not general MSME credit guarantee cover.",
+      "sourceCitation": "PIB / Ministry of Finance",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "msme",
+        "union-budget",
+        "economy",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Budget 2025–26 credit guarantee: MSMEs ₹5 cr → ₹10 cr; Startups ₹10 cr → ₹20 cr."
+    },
+    {
+      "id": "ca3y-25",
+      "number": 25,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2025–26",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following initiatives announced in the Union Budget 2025–26:\n1. Registration of online platform/gig workers on the e-Shram portal with digital identity cards and healthcare coverage under PM-JAY, benefiting nearly 1 crore workers.\n2. Launch of a six-year \"Mission for Aatmanirbharta in Pulses\" to reduce import dependence.\n3. A Nuclear Energy Mission with ₹20,000 crore outlay targeting operationalisation of at least 5 indigenously developed Small Modular Reactors (SMRs) by 2033.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three initiatives were flagship announcements of Budget 2025–26: (1) e-Shram registration, ID cards, and AB-PMJAY ₹5 lakh/year health cover for ~1 crore gig workers; (2) the 6-year Mission for Aatmanirbharta in Pulses; and (3) a ₹20,000 crore Nuclear Energy Mission for R&D of SMRs aiming for at least 5 indigenous SMRs operational by 2033.",
+      "wrongOptionsNote": "Options A, B, and C each exclude one valid Budget 2025–26 announcement.",
+      "sourceCitation": "PIB / Union Budget 2025–26",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "union-budget",
+        "welfare",
+        "energy",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Budget 2025–26 trio: 1 cr gig workers (e-Shram/PM-JAY), 6-yr Pulses Mission, ₹20,000 cr SMR Nuclear Mission."
+    },
+    {
+      "id": "ca3y-26",
+      "number": 26,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2026–27",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In the Union Budget 2026–27, the Fiscal Deficit target, Revenue Deficit target, and total budgeted expenditure were set at:",
+      "options": [
+        {
+          "id": "A",
+          "text": "4.3% of GDP, 1.5% of GDP, and ₹53.47 lakh crore"
+        },
+        {
+          "id": "B",
+          "text": "4.4% of GDP, 1.5% of GDP, and ₹50.65 lakh crore"
+        },
+        {
+          "id": "C",
+          "text": "4.1% of GDP, 1.2% of GDP, and ₹55.10 lakh crore"
+        },
+        {
+          "id": "D",
+          "text": "4.6% of GDP, 1.8% of GDP, and ₹52.00 lakh crore"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The Union Budget 2026–27 targeted a fiscal deficit of 4.3% of GDP (down from 4.4% RE in FY 2025–26) and a revenue deficit of 1.5% of GDP, with total expenditure budgeted at ₹53,47,315 crore (approximately ₹53.47 lakh crore, up 7.7% over FY 2025–26 RE).",
+      "wrongOptionsNote": "B gives the FY 2025–26 BE numbers; C and D are incorrect projections.",
+      "sourceCitation": "PRS India / India Budget 2026–27",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "union-budget",
+        "fiscal-policy",
+        "economy",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Budget 2026–27 BE: FD 4.3% GDP, RD 1.5% GDP, Total Exp ₹53.47 lakh cr."
+    },
+    {
+      "id": "ca3y-27",
+      "number": 27,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2026–27",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding the Union Budget 2026–27:\n1. Central Government debt-to-GDP ratio is estimated at 55.6% for FY 2026–27, down from 56.1% in FY 2025–26 (RE).\n2. The medium-term fiscal anchor aims to steer the debt-to-GDP ratio toward roughly 50% by March 2031.\n3. Income tax slabs under the New Tax Regime were cut again to make income up to ₹15 lakh tax-free.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 2 only"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Union Budget 2026–27 projected the debt-to-GDP ratio at 55.6% (improving from 56.1% RE in FY 2025–26) as part of its multi-year path toward ~50% (±1%) by March 2031. Non-debt receipts were estimated at ₹36.5 lakh crore, while personal income tax slabs introduced in Budget 2025–26 were left unchanged.",
+      "wrongOptionsNote": "Statement 3 is false because no new ₹15 lakh zero-tax slab was announced in Budget 2026–27; the ₹12 lakh rebate structure continued unchanged.",
+      "sourceCitation": "India Budget 2026–27 / PRS India",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "union-budget",
+        "debt-to-gdp",
+        "economy",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Budget 2026–27: Debt-to-GDP 55.6% (target ~50% by 2031); tax slabs unchanged."
+    },
+    {
+      "id": "ca3y-28",
+      "number": 28,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2026–27",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What is the core objective and five-year outlay of \"Biopharma SHAKTI\" announced in the Union Budget 2026–27?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹5,000 crore to subsidise generic API exports to Africa and Latin America"
+        },
+        {
+          "id": "B",
+          "text": "₹20,000 crore to build vaccine cold-chain warehouses in rural districts"
+        },
+        {
+          "id": "C",
+          "text": "₹10,000 crore to build domestic biologics and biosimilars capacity, including 3 new NIPERs and 1,000+ clinical trial sites"
+        },
+        {
+          "id": "D",
+          "text": "₹15,000 crore exclusively to privatise existing central medical institutes"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Biopharma SHAKTI (Strategy for Healthcare Advancement through Knowledge, Technology and Innovation) carries a ₹10,000 crore outlay over five years. It aims to scale domestic production of biologics and biosimilars (for cancer, diabetes, and autoimmune disorders), set up 3 new NIPERs, upgrade 7 existing ones, accredit 1,000+ clinical trial sites, modernise CDSCO, and promote Non-Animal Methodologies (NAMs).",
+      "wrongOptionsNote": "A, B, and D misstate both the outlay and the programme scope.",
+      "sourceCitation": "PIB / Union Budget 2026–27",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "biopharma-shakti",
+        "healthcare",
+        "union-budget",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Biopharma SHAKTI (Budget 2026–27): ₹10,000 cr / 5 yrs; biologics & biosimilars + 3 new NIPERs + 1,000+ trial sites."
+    },
+    {
+      "id": "ca3y-29",
+      "number": 29,
+      "category": "gk-current",
+      "subtopic": "Economic Survey 2025–26",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements from the Economic Survey 2025–26, tabled in Parliament on January 29, 2026:\n1. Real GDP growth for FY 2026–27 is projected in the range of 6.8% to 7.2%, after an estimated 7.4% in FY 2025–26.\n2. Average retail (CPI) inflation between April and December 2025 declined to 1.7%.\n3. Gross NPAs of scheduled commercial banks fell to 2.2% as of September 2025, while forex reserves exceeded $701 billion in mid-January 2026.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "All three macroeconomic highlights appeared in the Economic Survey 2025–26: FY27 real GDP growth projected at 6.8%–7.2% (FY26 estimate: 7.4%), headline CPI averaging a historic low of 1.7% in April–December 2025 (down from 4.6% in FY25), bank GNPAs falling to a multi-decade low of 2.2% (Sept 2025), and forex reserves topping $701.4 billion (~11 months import cover) by mid-January 2026.",
+      "wrongOptionsNote": "A, C, and D each omit one verified data point from the Survey.",
+      "sourceCitation": "PIB / PRS India (Economic Survey 2025–26)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "economic-survey",
+        "macroeconomy",
+        "gdp",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Econ Survey 2025–26: FY27 GDP 6.8–7.2%, FY26 7.4%, Apr–Dec CPI 1.7%, GNPA 2.2%, Forex >$701B."
+    },
+    {
+      "id": "ca3y-30",
+      "number": 30,
+      "category": "gk-current",
+      "subtopic": "Monetary Policy (RBI)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "At the 64th meeting of the RBI Monetary Policy Committee (MPC) in December 2026, chaired by Governor Sanjay Malhotra, what policy repo rate decision was taken?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cut by 25 bps to 5.25% under an \"accommodative\" stance"
+        },
+        {
+          "id": "B",
+          "text": "Left unchanged at 5.50% under a \"neutral\" stance"
+        },
+        {
+          "id": "C",
+          "text": "Hiked by 25 bps to 5.75% unanimously"
+        },
+        {
+          "id": "D",
+          "text": "Hiked by 50 bps from 5.50% to 6.00% (5–1 vote) under \"calibrated tightening\""
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "At its December 2–4, 2026 meeting, the RBI MPC voted 5–1 (Dr. Nagesh Kumar dissenting in favour of a 25 bps hike) to raise the policy repo rate by 50 bps from 5.50% to 6.00% while retaining a \"calibrated tightening\" stance. Consequently, the SDF stood at 5.75% and the MSF/Bank Rate at 6.25%, amid October 2026 CPI inflation crossing 6.09% and strong Q2 GDP growth (7.9%).",
+      "wrongOptionsNote": "A, B, and C misstate the direction, magnitude, voting split, and policy stance of the December 2026 MPC decision.",
+      "sourceCitation": "Reserve Bank of India (MPC Statement, Dec 2026)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "rbi",
+        "monetary-policy",
+        "repo-rate",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Dec 2026 RBI MPC (64th): Repo +50 bps → 6.00% (5–1); SDF 5.75%, MSF 6.25%; \"calibrated tightening\"."
+    },
+    {
+      "id": "ca3y-31",
+      "number": 31,
+      "category": "gk-current",
+      "subtopic": "ISRO Missions (SpaDeX)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "ISRO’s SpaDeX (Space Docking Experiment), which achieved India’s first autonomous in-orbit satellite docking, was launched and successfully docked on which dates?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Launched December 30, 2024; docked January 16, 2025"
+        },
+        {
+          "id": "B",
+          "text": "Launched December 5, 2024; docked December 30, 2024"
+        },
+        {
+          "id": "C",
+          "text": "Launched January 16, 2025; docked January 29, 2025"
+        },
+        {
+          "id": "D",
+          "text": "Launched August 16, 2024; docked September 10, 2024"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "SpaDeX lifted off on December 30, 2024 aboard PSLV-C60 from Sriharikota carrying two small satellites (Chaser and Target). On January 16, 2025, ISRO completed its historic first autonomous orbital docking, placing India in a select group of nations mastering space docking technology.",
+      "wrongOptionsNote": "B mixes in the Proba-3 launch date (Dec 5, 2024); C mixes in the NVS-02 launch date (Jan 29, 2025); D mixes in the SSLV-D3/EOS-08 launch date (Aug 16, 2024).",
+      "sourceCitation": "ISRO / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "isro",
+        "spadex",
+        "space",
+        "2024",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "SpaDeX (PSLV-C60): Launched 30 Dec 2024 → Docked 16 Jan 2025."
+    },
+    {
+      "id": "ca3y-32",
+      "number": 32,
+      "category": "gk-current",
+      "subtopic": "ISRO Missions (SpaDeX)",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): ISRO’s SpaDeX mission is considered an essential technological precursor for Chandrayaan-4 and the Bharatiya Antariksha Station (BAS).\nReason (R): Both lunar sample-return missions and modular space stations require automated orbital rendezvous, docking, and multi-module assembly in space.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Demonstrating rendezvous, docking, and post-docking control via SpaDeX directly validates the critical technologies required for Chandrayaan-4’s multi-module lunar sample-return architecture and the modular assembly of India’s planned Bharatiya Antariksha Station (BAS).",
+      "wrongOptionsNote": "B fails because (R) explains why SpaDeX matters for those missions; C and D wrongly negate true technical facts.",
+      "sourceCitation": "ISRO",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "isro",
+        "spadex",
+        "chandrayaan-4",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "SpaDeX proves rendezvous + docking needed for both Chandrayaan-4 and BAS."
+    },
+    {
+      "id": "ca3y-33",
+      "number": 33,
+      "category": "gk-current",
+      "subtopic": "Human Spaceflight",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Group Captain Shubhanshu Shukla made history in June 2025 as the first Indian to visit the International Space Station (ISS) as Mission Pilot aboard which mission?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Polaris Dawn"
+        },
+        {
+          "id": "B",
+          "text": "Crew-10"
+        },
+        {
+          "id": "C",
+          "text": "Axiom-4"
+        },
+        {
+          "id": "D",
+          "text": "Gaganyaan G1"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Launched on June 25, 2025 from NASA’s Kennedy Space Center aboard a SpaceX Falcon 9 / Crew Dragon spacecraft, Axiom-4 docked with the ISS on June 26, 2025. Indian Air Force Group Captain Shubhanshu Shukla served as Mission Pilot, becoming the first Indian to visit the ISS.",
+      "wrongOptionsNote": "A and B are other private/NASA Crew Dragon flights not carrying Shubhanshu Shukla; D (Gaganyaan G1) is ISRO’s uncrewed test flight scheduled for 2027.",
+      "sourceCitation": "ISRO / PIB / NASA",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "axiom-4",
+        "space",
+        "iss",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Axiom-4 (launched 25 Jun 2025, docked 26 Jun): Gp Capt Shubhanshu Shukla = first Indian on ISS."
+    },
+    {
+      "id": "ca3y-34",
+      "number": 34,
+      "category": "gk-current",
+      "subtopic": "Earth Observation Satellites",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding NISAR (NASA-ISRO Synthetic Aperture Radar):\n1. It was launched on July 30, 2025 aboard ISRO’s GSLV-F16 from Sriharikota.\n2. It is a dual-frequency radar imaging satellite combining L-band and S-band radars.\n3. It is designed solely for deep-space asteroid reconnaissance beyond Mars.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Jointly developed by NASA and ISRO, NISAR lifted off on July 30, 2025 aboard GSLV-F16 from the Satish Dhawan Space Centre, Sriharikota. It carries both L-band (NASA) and S-band (ISRO) synthetic aperture radars to monitor Earth’s land ecosystems, deformation, glaciers, sea-level dynamics, and natural hazards—not deep-space asteroids.",
+      "wrongOptionsNote": "Statement 3 is false because NISAR is an Earth-observation satellite; hence C and D are incorrect.",
+      "sourceCitation": "ISRO / NASA",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "nisar",
+        "isro",
+        "nasa",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "NISAR (GSLV-F16, 30 Jul 2025): joint NASA-ISRO dual-frequency L-band + S-band Earth radar."
+    },
+    {
+      "id": "ca3y-35",
+      "number": 35,
+      "category": "gk-current",
+      "subtopic": "International Space Launches",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which ISRO launch vehicle successfully injected the European Space Agency’s precision formation-flying solar corona mission Proba-3 into orbit on December 5, 2024?",
+      "options": [
+        {
+          "id": "A",
+          "text": "LVM3-M4"
+        },
+        {
+          "id": "B",
+          "text": "SSLV-D3"
+        },
+        {
+          "id": "C",
+          "text": "GSLV-F15"
+        },
+        {
+          "id": "D",
+          "text": "PSLV-C59"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "On December 5, 2024, ISRO’s PSLV-C59 launched ESA’s Proba-3 twin-satellite mission designed to fly in precision formation to create artificial solar eclipses and study the Sun’s faint corona.",
+      "wrongOptionsNote": "A (LVM3-M4) launched Chandrayaan-3 in 2023; B (SSLV-D3) launched EOS-08 in August 2024; C (GSLV-F15) launched NVS-02 in January 2025.",
+      "sourceCitation": "ISRO",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "isro",
+        "esa",
+        "proba-3",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "PSLV-C59 (5 Dec 2024) launched ESA’s Proba-3 solar corona mission."
+    },
+    {
+      "id": "ca3y-36",
+      "number": 36,
+      "category": "gk-current",
+      "subtopic": "NavIC Navigation System",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Launched aboard GSLV-F15 on January 29, 2025, NVS-02 belongs to which Indian satellite series featuring indigenous Rubidium atomic clocks?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Oceansat marine monitoring satellites"
+        },
+        {
+          "id": "B",
+          "text": "Cartosat high-resolution imaging satellites"
+        },
+        {
+          "id": "C",
+          "text": "GSAT high-throughput broadband satellites"
+        },
+        {
+          "id": "D",
+          "text": "Second-generation NavIC (IRNSS) satellites"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "NVS-02 is part of India’s second-generation NavIC (Navigation with Indian Constellation / IRNSS) series, equipped with indigenous Rubidium atomic clocks to strengthen India’s regional positioning, navigation, and timing (PNT) constellation. It lifted off on GSLV-F15 on January 29, 2025.",
+      "wrongOptionsNote": "A, B, and C correspond to marine-observation, Earth-imaging, or communications fleets rather than India’s regional satellite navigation constellation.",
+      "sourceCitation": "ISRO",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "navic",
+        "isro",
+        "nvs-02",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "GSLV-F15 (29 Jan 2025) launched NVS-02, 2nd-gen NavIC with indigenous Rubidium atomic clock."
+    },
+    {
+      "id": "ca3y-37",
+      "number": 37,
+      "category": "gk-current",
+      "subtopic": "Launch Vehicle Development",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which flight on August 16, 2024 successfully concluded ISRO’s Small Satellite Launch Vehicle (SSLV) Development Project and placed EOS-08 into orbit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "SSLV-D1"
+        },
+        {
+          "id": "B",
+          "text": "SSLV-D2"
+        },
+        {
+          "id": "C",
+          "text": "SSLV-D3"
+        },
+        {
+          "id": "D",
+          "text": "PSLV-C60"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The SSLV-D3 / EOS-08 mission on August 16, 2024 successfully completed ISRO’s SSLV Development Project, enabling full operational transition of SSLV manufacturing and launches to Indian industry and NewSpace India Limited (NSIL).",
+      "wrongOptionsNote": "A (SSLV-D1) was the 2022 maiden flight (partial failure); B (SSLV-D2) flew in Feb 2023; D (PSLV-C60) launched SpaDeX in Dec 2024.",
+      "sourceCitation": "ISRO",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sslv",
+        "eos-08",
+        "isro",
+        "2024"
+      ],
+      "highYield": false,
+      "revisionTip": "SSLV-D3 / EOS-08 (16 Aug 2024) completed SSLV development → handover to industry/NSIL."
+    },
+    {
+      "id": "ca3y-38",
+      "number": 38,
+      "category": "gk-current",
+      "subtopic": "Earth Observation Satellites",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the payloads aboard ISRO’s EOS-08 microsatellite (~175.5 kg):\n1. The Electro-Optical Infrared (EOIR) payload supports disaster monitoring and fire detection.\n2. The GNSS-R payload observes ocean surface winds, soil moisture, and cryosphere parameters.\n3. The Silicon Carbide (SiC) UV Dosimeter monitors UV radiation and functions as a gamma radiation alarm for future Gaganyaan crew modules.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2 and 3"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Built on the IMS-1 satellite bus, EOS-08 carries all three listed payloads: EOIR (mid- and long-wave IR imaging for disasters, fire, and environmental monitoring), GNSS-R (reflectometry for ocean winds, soil moisture, and flooding/cryosphere), and a SiC UV Dosimeter designed to serve as a gamma-radiation alarm sensor for Gaganyaan.",
+      "wrongOptionsNote": "Options A, C, and D each omit one valid EOS-08 payload.",
+      "sourceCitation": "ISRO",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "eos-08",
+        "isro",
+        "payloads",
+        "2024"
+      ],
+      "highYield": false,
+      "revisionTip": "EOS-08 trio: EOIR (disasters/fires), GNSS-R (winds/moisture), SiC UV Dosimeter (Gaganyaan)."
+    },
+    {
+      "id": "ca3y-39",
+      "number": 39,
+      "category": "gk-current",
+      "subtopic": "Deep Space Exploration",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Approved by the Union Cabinet in September 2024, what is the primary scientific goal of India’s Chandrayaan-4 mission?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Placing a solar observatory at Lagrange Point L2"
+        },
+        {
+          "id": "B",
+          "text": "Deploying a rover on the Martian northern polar cap"
+        },
+        {
+          "id": "C",
+          "text": "Establishing a permanent human outpost on the Moon"
+        },
+        {
+          "id": "D",
+          "text": "Landing on the Moon, collecting regolith samples, and returning them safely to Earth"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Chandrayaan-4, formally approved in September 2024, is India’s lunar sample-return mission. Using a complex multi-module architecture requiring orbital rendezvous and docking, it aims to land on the Moon, collect lunar samples (regolith), and return them safely to Earth.",
+      "wrongOptionsNote": "A confuses Aditya-L1 (at L1, not L2); B confuses Mars exploration; C exaggerates a robotic sample-return mission into a permanent crewed outpost.",
+      "sourceCitation": "ISRO / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "chandrayaan-4",
+        "isro",
+        "moon",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "Chandrayaan-4 (approved Sep 2024): India’s robotic lunar sample-return mission."
+    },
+    {
+      "id": "ca3y-40",
+      "number": 40,
+      "category": "gk-current",
+      "subtopic": "Planetary Exploration",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "India’s Venus Orbiter Mission (VOM), informally known as Shukrayaan and approved by the Union Cabinet in 2024, is primarily designed to study:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jupiter’s Great Red Spot magnetosphere"
+        },
+        {
+          "id": "B",
+          "text": "Subsurface oceans beneath Europa’s icy crust"
+        },
+        {
+          "id": "C",
+          "text": "Venus’s dense atmosphere, surface features, and interaction with the solar wind"
+        },
+        {
+          "id": "D",
+          "text": "Ring dynamics of Saturn from polar orbit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Formally approved by the Indian government in late 2024, the Venus Orbiter Mission (VOM / Shukrayaan) will place a spacecraft in orbit around Venus to investigate its dense, super-rotating atmosphere, surface topography/volcanism, and solar-wind interactions.",
+      "wrongOptionsNote": "A and B describe missions to Jupiter/Europa (such as NASA’s Europa Clipper), and D describes Saturn rather than Venus.",
+      "sourceCitation": "ISRO / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "shukrayaan",
+        "venus",
+        "isro",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "VOM (Shukrayaan), approved late 2024: orbiter studying Venus’s atmosphere, surface & solar wind."
+    },
+    {
+      "id": "ca3y-41",
+      "number": 41,
+      "category": "gk-current",
+      "subtopic": "Space Vision 2047",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under India’s Space Vision 2047, what are the official target years for launching the first module of the Bharatiya Antariksha Station (BAS) and achieving an indigenous crewed lunar landing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2030 and 2035"
+        },
+        {
+          "id": "B",
+          "text": "2035 and 2040"
+        },
+        {
+          "id": "C",
+          "text": "2032 and 2045"
+        },
+        {
+          "id": "D",
+          "text": "2028 and 2038"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under Space Vision 2047, ISRO targets placing the first module (BAS-01) and advancing assembly of the Bharatiya Antariksha Station by 2035 and landing an Indian astronaut on the Moon indigenously by 2040.",
+      "wrongOptionsNote": "A, C, and D shift those official Vision 2047 milestones by 2–7 years.",
+      "sourceCitation": "ISRO / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "bas",
+        "vision-2047",
+        "isro",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "Space Vision 2047: Bharatiya Antariksha Station by 2035; Indian crewed Moon landing by 2040."
+    },
+    {
+      "id": "ca3y-42",
+      "number": 42,
+      "category": "gk-current",
+      "subtopic": "Human Spaceflight (Gaganyaan)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding India’s Gaganyaan programme updates through 2026:\n1. In September 2024, the Union Cabinet expanded the programme to eight missions including BAS-01 precursor work, raising the total outlay to ₹20,193 crore.\n2. It uses the Human-Rated Launch Vehicle Mark-3 (HLVM3) equipped with a Crew Escape System (CES).\n3. The first uncrewed flight (G1) is targeted for Q1 2027, with the crewed mission (H1) scheduled for 2028.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Following the September 2024 Cabinet expansion, the Gaganyaan programme covers eight missions (including foundational BAS-01 work) with a revised outlay of ₹20,193 crore. HLVM3 (HS200 boosters, L110 core, C32 stage, CES) has been integrated for the uncrewed G1 flight targeted for Q1 2027, preceding G2/G3 and the crewed H1 mission scheduled for 2028.",
+      "wrongOptionsNote": "A, B, and C each omit one verified programme parameter from PIB updates.",
+      "sourceCitation": "PIB / ISRO",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "gaganyaan",
+        "isro",
+        "human-spaceflight",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Gaganyaan: ₹20,193 cr (8 missions incl. BAS-01), HLVM3, G1 in Q1 2027, H1 crewed in 2028."
+    },
+    {
+      "id": "ca3y-43",
+      "number": 43,
+      "category": "gk-current",
+      "subtopic": "Artificial Intelligence",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What is the approved total budgetary outlay of the IndiaAI Mission aimed at building sovereign AI compute infrastructure (scaling past 38,000+ GPUs via PPP)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹6,003.65 crore"
+        },
+        {
+          "id": "B",
+          "text": "₹10,371.92 crore"
+        },
+        {
+          "id": "C",
+          "text": "₹15,000.00 crore"
+        },
+        {
+          "id": "D",
+          "text": "₹20,193.00 crore"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The IndiaAI Mission carries a total approved outlay of ₹10,371.92 crore (~₹10,372 crore) to democratise AI compute, datasets, foundation models, and safety. Through public-private partnerships, shared sovereign GPU capacity has scaled past 38,000–45,000+ GPUs on the national AI compute portal at subsidised rates for startups, researchers, and academia.",
+      "wrongOptionsNote": "A (₹6,003.65 cr) is the National Quantum Mission outlay; C is an incorrect round number; D (₹20,193 cr) is the revised Gaganyaan programme outlay.",
+      "sourceCitation": "PIB / IndiaAI Mission",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ai",
+        "indiaai-mission",
+        "technology",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "IndiaAI Mission = ₹10,371.92 cr (vs NQM ₹6,003.65 cr, Gaganyaan ₹20,193 cr)."
+    },
+    {
+      "id": "ca3y-44",
+      "number": 44,
+      "category": "gk-current",
+      "subtopic": "Quantum Technologies",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Under the National Quantum Mission (₹6,003.65 crore, FY 2023–24 to 2030–31), match List-I (Thematic Hub / T-Hub Institution) with List-II (Assigned Domain):\nList-I:\n1. IISc Bengaluru\n2. IIT Bombay\n3. IIT Delhi\n4. IIT Madras (with C-DOT)\n\nList-II:\na. Quantum Materials & Devices\nb. Quantum Communication\nc. Quantum Computing\nd. Quantum Sensing & Metrology",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-d, 3-a, 4-b"
+        },
+        {
+          "id": "B",
+          "text": "1-d, 2-c, 3-b, 4-a"
+        },
+        {
+          "id": "C",
+          "text": "1-c, 2-a, 3-d, 4-b"
+        },
+        {
+          "id": "D",
+          "text": "1-b, 2-d, 3-a, 4-c"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The National Quantum Mission established four Section-8 Thematic Hubs (T-Hubs): IISc Bengaluru leads Quantum Computing; IIT Bombay leads Quantum Sensing & Metrology; IIT Delhi leads Quantum Materials & Devices; and IIT Madras/C-DOT leads Quantum Communication.",
+      "wrongOptionsNote": "B swaps Computing/Sensing and Materials/Communication; C swaps Sensing and Materials; D places Computing at IIT Madras and Communication at IISc.",
+      "sourceCitation": "PIB / DST / PSA",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "quantum",
+        "nqm",
+        "science-policy",
+        "2024"
+      ],
+      "highYield": false,
+      "revisionTip": "NQM T-Hubs: IISc=Computing, IIT-B=Sensing, IIT-D=Materials, IIT-M/C-DOT=Communication."
+    },
+    {
+      "id": "ca3y-45",
+      "number": 45,
+      "category": "gk-current",
+      "subtopic": "Climate Change (UNFCCC)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "At COP29 in Baku, Azerbaijan (November 2024), the New Collective Quantified Goal (NCQG) set a core climate finance target of at least how much per year by 2035 for developing countries?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$100 billion annually"
+        },
+        {
+          "id": "B",
+          "text": "$200 billion annually"
+        },
+        {
+          "id": "C",
+          "text": "$300 billion annually"
+        },
+        {
+          "id": "D",
+          "text": "$1.3 trillion annually"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "COP29 in Baku adopted the New Collective Quantified Goal (NCQG) calling for developed countries to lead in mobilising at least $300 billion per year by 2035 for developing nations, tripling the earlier $100 billion pledge. Many developing countries criticised this core target as far below the estimated $1.3 trillion annual requirement.",
+      "wrongOptionsNote": "A ($100B) was the older 2009 Copenhagen/2020 pledge; B ($200B) is incorrect; D ($1.3T) represents the broader aspirational scaling target / developing-nation demand, not the core NCQG floor.",
+      "sourceCitation": "UNFCCC / World Resources Institute",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cop29",
+        "ncqg",
+        "climate-finance",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "COP29 Baku NCQG core target = $300B/yr by 2035 (broader call to $1.3T)."
+    },
+    {
+      "id": "ca3y-46",
+      "number": 46,
+      "category": "gk-current",
+      "subtopic": "Climate Change (UNFCCC)",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match List-I (UN Climate Change Conference) with List-II (Host City and Country):\nList-I:\n1. COP29 (2024)\n2. COP30 (2025)\n3. COP31 (2026)\n\nList-II:\na. Antalya, Türkiye\nb. Belém, Brazil\nc. Baku, Azerbaijan",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-b, 2-c, 3-a"
+        },
+        {
+          "id": "B",
+          "text": "1-c, 2-b, 3-a"
+        },
+        {
+          "id": "C",
+          "text": "1-c, 2-a, 3-b"
+        },
+        {
+          "id": "D",
+          "text": "1-a, 2-b, 3-c"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "COP29 (2024) was hosted by Baku, Azerbaijan; COP30 (2025) was hosted by Belém, Brazil (in the Amazon basin); and COP31 (November 9–20, 2026) was hosted by Antalya, Türkiye.",
+      "wrongOptionsNote": "A swaps Baku and Belém; C swaps Belém and Antalya; D reverses Baku and Antalya.",
+      "sourceCitation": "UNFCCC",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "unfccc",
+        "cop29",
+        "cop30",
+        "cop31",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "COP hosts: 29 Baku (2024) → 30 Belém (2025) → 31 Antalya (2026)."
+    },
+    {
+      "id": "ca3y-47",
+      "number": 47,
+      "category": "gk-current",
+      "subtopic": "Climate Change (UNFCCC)",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): COP30 held in Belém, Brazil (2025) centred heavily on implementation and the \"Baku to Belém Roadmap to $1.3T\".\nReason (R): COP31 in November 2026 was hosted by Antalya, Türkiye, following an arrangement that awarded Türkiye the summit presidency.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Both statements are factually correct: COP30 in Belém advanced the \"Baku to Belém Roadmap to $1.3T\" to scale finance beyond COP29’s $300 billion floor, and COP31 took place in Antalya, Türkiye (Nov 9–20, 2026). However, Türkiye’s hosting of COP31 does not explain why COP30 focused on the $1.3T roadmap.",
+      "wrongOptionsNote": "A is wrong because (R) is unrelated causally to (A); C and D falsely label an accurate statement as incorrect.",
+      "sourceCitation": "UNFCCC / WRI / CGIAR",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cop30",
+        "cop31",
+        "climate",
+        "2025",
+        "2026"
+      ],
+      "highYield": false,
+      "revisionTip": "COP30 Belém = Baku-to-Belém $1.3T Roadmap; COP31 = Antalya, Türkiye (Nov 2026)."
+    },
+    {
+      "id": "ca3y-48",
+      "number": 48,
+      "category": "gk-current",
+      "subtopic": "Classical Languages",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Following the Union Cabinet’s approval on October 3, 2024, what is the total number of recognised Classical Languages in India?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9"
+        },
+        {
+          "id": "B",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "text": "11"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "On October 3, 2024, the Union Cabinet granted Classical Language status to five more languages—Marathi, Pali, Prakrit, Assamese, and Bengali—raising India’s total from 6 to 11.",
+      "wrongOptionsNote": "A (9) and B (10) undercount the expansion; D (12) overcounts by one.",
+      "sourceCitation": "PIB / Ministry of Culture",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "classical-languages",
+        "culture",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "India now has 11 Classical Languages (6 old + 5 added on 3 Oct 2024)."
+    },
+    {
+      "id": "ca3y-49",
+      "number": 49,
+      "category": "gk-current",
+      "subtopic": "Classical Languages",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding India’s Classical Languages:\n1. The five languages accorded Classical Language status on October 3, 2024 are Marathi, Pali, Prakrit, Assamese, and Bengali.\n2. Tamil was the first language to be accorded Classical Language status (in 2004), followed by Sanskrit (2005).\n3. Odia received Classical Language status in 2014, while Telugu, Kannada, and Malayalam received it between 2008 and 2013.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three statements are accurate. The earlier six Classical Languages were Tamil (2004), Sanskrit (2005), Telugu (2008), Kannada (2008), Malayalam (2013), and Odia (2014). The October 3, 2024 Cabinet decision added Marathi, Pali, Prakrit, Assamese, and Bengali, bringing the total to 11.",
+      "wrongOptionsNote": "A, B, and C each omit one valid historical fact about India’s Classical Languages timeline.",
+      "sourceCitation": "PIB / Ministry of Culture",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "classical-languages",
+        "heritage",
+        "culture",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "New 5 (2024): Marathi, Pali, Prakrit, Assamese, Bengali. Old 6: Tamil 04, Sanskrit 05, Telugu/Kannada 08, Malayalam 13, Odia 14."
+    },
+    {
+      "id": "ca3y-50",
+      "number": 50,
+      "category": "gk-current",
+      "subtopic": "Wetlands & Ramsar Sites",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "As of late 2026, how many designated Ramsar wetlands of international importance does India have, and which state holds the highest count?",
+      "options": [
+        {
+          "id": "A",
+          "text": "85 sites; Uttar Pradesh (12 sites)"
+        },
+        {
+          "id": "B",
+          "text": "103 sites; Tamil Nadu (20 sites)"
+        },
+        {
+          "id": "C",
+          "text": "96 sites; Odisha (15 sites)"
+        },
+        {
+          "id": "D",
+          "text": "112 sites; Gujarat (18 sites)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "By 2026, India’s network of Ramsar wetlands of international importance had expanded to 103 designated sites—the largest in Asia. Tamil Nadu continues to hold the highest number among Indian states with 20 Ramsar sites.",
+      "wrongOptionsNote": "A cites an outdated 2024 count (85) and wrong top state; C and D list inaccurate totals and leading states.",
+      "sourceCitation": "MoEFCC / Ramsar Convention Updates",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ramsar",
+        "wetlands",
+        "environment",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Ramsar Sites (2026): India = 103 total; Tamil Nadu highest = 20."
+    },
+    {
+      "id": "ca3y-51",
+      "number": 51,
+      "category": "gk-current",
+      "subtopic": "UNESCO World Heritage Sites",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match India’s 43rd, 44th, and 45th UNESCO World Heritage Sites with their corresponding location and inscription year:\nList-I:\n1. 43rd — Moidams of Charaideo\n2. 44th — Maratha Military Landscapes\n3. 45th — Ancient Buddhist Site of Sarnath\n\nList-II:\na. Uttar Pradesh (2026)\nb. Assam (2024)\nc. Maharashtra & Tamil Nadu (2025)",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-b, 3-a"
+        },
+        {
+          "id": "B",
+          "text": "1-b, 2-a, 3-c"
+        },
+        {
+          "id": "C",
+          "text": "1-b, 2-c, 3-a"
+        },
+        {
+          "id": "D",
+          "text": "1-a, 2-c, 3-b"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "India’s tally reached 45 UNESCO World Heritage Sites: the 43rd is Moidams—the mound-burial system of the Ahom Dynasty in Charaideo, Assam (2024); the 44th is the Maratha Military Landscapes spanning forts across Maharashtra and Tamil Nadu (2025); and the 45th is the Ancient Buddhist Site of Sarnath in Uttar Pradesh (inscribed July 2026).",
+      "wrongOptionsNote": "A swaps Moidams and Maratha Military Landscapes; B swaps Maratha and Sarnath; D swaps Moidams and Sarnath.",
+      "sourceCitation": "UNESCO / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "unesco",
+        "heritage",
+        "culture",
+        "2024",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "WHS India (45): 43rd Moidams (Assam, 2024), 44th Maratha Forts (MH/TN, 2025), 45th Sarnath (UP, 2026)."
+    },
+    {
+      "id": "ca3y-52",
+      "number": 52,
+      "category": "gk-current",
+      "subtopic": "UNESCO World Heritage Committee",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which city hosted the 48th session of the UNESCO World Heritage Committee in July 2026, where the Ancient Buddhist Site of Sarnath was inscribed as India’s 45th World Heritage Site?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Busan, South Korea"
+        },
+        {
+          "id": "B",
+          "text": "New Delhi, India"
+        },
+        {
+          "id": "C",
+          "text": "Paris, France"
+        },
+        {
+          "id": "D",
+          "text": "Riyadh, Saudi Arabia"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The 48th session of the World Heritage Committee met in Busan, South Korea in July 2026, inscribing Sarnath (including Chaukhandi Stupa and the main archaeological area) as India’s 45th site. Earlier, New Delhi hosted the 46th session (July 2024) and Paris hosted the 47th session (2025).",
+      "wrongOptionsNote": "B (New Delhi) hosted the 46th session (2024); C (Paris) hosted the 47th session (2025); D (Riyadh) hosted the 45th session (2023).",
+      "sourceCitation": "PIB / UNESCO",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "unesco",
+        "sarnath",
+        "heritage",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "WHC hosts: 45th Riyadh (2023), 46th New Delhi (2024), 47th Paris (2025), 48th Busan (2026)."
+    },
+    {
+      "id": "ca3y-53",
+      "number": 53,
+      "category": "gk-current",
+      "subtopic": "Forests & Ecology",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following findings from the India State of Forest Report (ISFR) 2023, released by the Forest Survey of India (FSI) in December 2024:\n1. Total Forest and Tree Cover stands at 25.17% of India’s geographical area (8,27,357 sq km).\n2. Net Forest Cover alone accounts for 21.76% of the geographical area.\n3. Tree Cover alone accounts for 3.41% of the geographical area.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "According to ISFR 2023 released in December 2024, India’s combined forest and tree cover reached 8,27,357 sq km—25.17% of the country’s geographical area. This comprises 21.76% forest cover (7,15,343 sq km) and 3.41% tree cover (1,12,014 sq km).",
+      "wrongOptionsNote": "Options A, B, and C each omit one accurate share from ISFR 2023.",
+      "sourceCitation": "PIB / Forest Survey of India (ISFR 2023)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "isfr",
+        "forests",
+        "environment",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "ISFR 2023: Forest 21.76% + Tree 3.41% = Total 25.17% (8,27,357 sq km)."
+    },
+    {
+      "id": "ca3y-54",
+      "number": 54,
+      "category": "gk-current",
+      "subtopic": "Biodiversity & Wildlife",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements about India’s first-ever riverine dolphin estimation report, \"Population Status of River Dolphins in India (2021–23)\", released in 2025:\n1. The total estimated population is 6,327 river dolphins across 28 rivers in 8 states.\n2. It recorded 6,324 Ganges River dolphins and 3 Indus River dolphins (in the Beas River, Punjab).\n3. Assam recorded the highest dolphin population, followed by West Bengal.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "India’s first comprehensive river dolphin survey estimated 6,327 dolphins across 28 rivers in 8 states: 6,324 Ganges River dolphins and 3 Indus River dolphins in Punjab’s Beas River. Uttar Pradesh recorded the highest number of dolphins, followed by Bihar—not Assam and West Bengal.",
+      "wrongOptionsNote": "Statement 3 is false because Uttar Pradesh ranked first and Bihar second.",
+      "sourceCitation": "MoEFCC / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "biodiversity",
+        "dolphin-census",
+        "wildlife",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "River Dolphin Report: 6,327 total (6,324 Ganges + 3 Indus); UP 1st, Bihar 2nd."
+    },
+    {
+      "id": "ca3y-55",
+      "number": 55,
+      "category": "gk-current",
+      "subtopic": "Global Wildlife Initiatives",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Where is the headquarters of the International Big Cat Alliance (IBCA)—a treaty-based organisation covering seven major big cats—located?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nairobi, Kenya"
+        },
+        {
+          "id": "B",
+          "text": "Gland, Switzerland"
+        },
+        {
+          "id": "C",
+          "text": "New Delhi, India"
+        },
+        {
+          "id": "D",
+          "text": "Kuala Lumpur, Malaysia"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Launched by India to conserve seven major big cats (Tiger, Lion, Leopard, Snow Leopard, Cheetah, Jaguar, and Puma), the IBCA formally entered into force as an independent treaty-based international organisation headquartered in New Delhi, India, following the Headquarters Agreement signed with India.",
+      "wrongOptionsNote": "A hosts UNEP, B hosts IUCN/WWF, and D is unrelated to IBCA’s headquarters.",
+      "sourceCitation": "MEA / PIB / IBCA",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ibca",
+        "conservation",
+        "biodiversity",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "IBCA HQ = New Delhi, India; covers 7 big cats (Tiger, Lion, Leopard, Snow Leopard, Cheetah, Jaguar, Puma)."
+    },
+    {
+      "id": "ca3y-56",
+      "number": 56,
+      "category": "gk-current",
+      "subtopic": "Project Cheetah",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which wildlife sanctuary in Madhya Pradesh became India’s second home for cheetahs under Project Cheetah in April 2025, easing ecological pressure on Kuno National Park?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nauradehi Wildlife Sanctuary"
+        },
+        {
+          "id": "B",
+          "text": "Gandhi Sagar Wildlife Sanctuary"
+        },
+        {
+          "id": "C",
+          "text": "Bori Wildlife Sanctuary"
+        },
+        {
+          "id": "D",
+          "text": "Panna Tiger Reserve"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Gandhi Sagar Wildlife Sanctuary in Madhya Pradesh was developed as India’s second cheetah habitat under Project Cheetah, receiving its initial translocated male cheetahs from Kuno National Park in April 2025 to build a resilient metapopulation.",
+      "wrongOptionsNote": "A (Nauradehi) was earlier evaluated as a potential future site, while C and D were not the April 2025 second-home translocation site.",
+      "sourceCitation": "PIB / MoEFCC",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "project-cheetah",
+        "wildlife",
+        "madhya-pradesh",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Project Cheetah 2nd home (April 2025): Gandhi Sagar Wildlife Sanctuary, MP."
+    },
+    {
+      "id": "ca3y-57",
+      "number": 57,
+      "category": "gk-current",
+      "subtopic": "International Climate Law",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "On July 23, 2025, the International Court of Justice (ICJ) delivered a landmark unanimous Advisory Opinion affirming binding state obligations under international law to protect the climate system. The UN General Assembly resolution seeking this opinion was championed by which nation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vanuatu"
+        },
+        {
+          "id": "B",
+          "text": "Barbados"
+        },
+        {
+          "id": "C",
+          "text": "Maldives"
+        },
+        {
+          "id": "D",
+          "text": "Norway"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Following a campaign spearheaded by Vanuatu and fellow Small Island Developing States (SIDS) leading to a unanimous UNGA resolution in 2023, the ICJ delivered its unanimous Advisory Opinion on July 23, 2025. The Court affirmed that states bear binding obligations under treaties, customary law, and human rights law to curb greenhouse gas emissions and face legal responsibility for significant climate harm.",
+      "wrongOptionsNote": "B, C, and D support global climate action but did not initiate the Vanuatu-led UNGA advisory-opinion request.",
+      "sourceCitation": "ICJ / IISD / UN",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "icj",
+        "climate-law",
+        "international-law",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "ICJ Climate Advisory Opinion (23 Jul 2025): unanimous; initiated by Vanuatu-led UNGA resolution."
+    },
+    {
+      "id": "ca3y-58",
+      "number": 58,
+      "category": "gk-current",
+      "subtopic": "UNESCO World Heritage Sites",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): All 12 forts comprising the \"Maratha Military Landscapes of India\" UNESCO World Heritage Site are located exclusively within Maharashtra.\nReason (R): Along with 11 forts in Maharashtra such as Raigad, Shivneri, and Sindhudurg, the inscribed serial nomination also includes Gingee Fort in Tamil Nadu.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Assertion (A) is false because the Maratha Military Landscapes—inscribed as India’s 44th UNESCO World Heritage Site at the 47th WHC session in 2025—spans two states: 11 forts in Maharashtra plus Gingee Fort in Tamil Nadu (making 12 forts in total). Reason (R) is therefore true.",
+      "wrongOptionsNote": "A, B, and C wrongly treat (A) as true; Gingee Fort in Tamil Nadu makes the site multi-state.",
+      "sourceCitation": "UNESCO / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "unesco",
+        "maratha-forts",
+        "heritage",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Maratha Military Landscapes (44th WHS): 12 forts = 11 Maharashtra + Gingee Fort (Tamil Nadu)."
+    },
+    {
+      "id": "ca3y-59",
+      "number": 59,
+      "category": "gk-current",
+      "subtopic": "G20 Summits",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match List-I (G20 Summit Year) with List-II (Host City and Country):\nList-I:\n1. 2024\n2. 2025\n3. 2026\n\nList-II:\na. Johannesburg, South Africa\nb. Miami, United States\nc. Rio de Janeiro, Brazil",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-c, 2-a, 3-b"
+        },
+        {
+          "id": "B",
+          "text": "1-a, 2-c, 3-b"
+        },
+        {
+          "id": "C",
+          "text": "1-c, 2-b, 3-a"
+        },
+        {
+          "id": "D",
+          "text": "1-b, 2-a, 3-c"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Following India’s 2023 New Delhi presidency, the G20 rotated through Rio de Janeiro, Brazil (2024), Johannesburg, South Africa (2025—the first G20 Summit hosted in Africa), and Miami, United States (2026).",
+      "wrongOptionsNote": "B swaps Rio and Johannesburg; C swaps Johannesburg and Miami; D reverses Rio and Miami.",
+      "sourceCitation": "G20 / MEA",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "g20",
+        "summits",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "G20 sequence: 2023 New Delhi → 2024 Rio → 2025 Johannesburg → 2026 Miami."
+    },
+    {
+      "id": "ca3y-60",
+      "number": 60,
+      "category": "gk-current",
+      "subtopic": "G20 Rio Summit",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which flagship multilateral initiative was formally launched on November 18, 2024 under Brazil’s presidency at the G20 Rio de Janeiro Summit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Global Biofuels Alliance"
+        },
+        {
+          "id": "B",
+          "text": "Coalition for Disaster Resilient Infrastructure"
+        },
+        {
+          "id": "C",
+          "text": "Global Digital Public Infrastructure Compact"
+        },
+        {
+          "id": "D",
+          "text": "Global Alliance Against Hunger and Poverty"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Championed as the signature priority of Brazil’s G20 presidency, the Global Alliance Against Hunger and Poverty was officially launched on November 18, 2024 in Rio de Janeiro. It mobilises policy expertise and financing to accelerate SDG 1 (No Poverty) and SDG 2 (Zero Hunger) by 2030.",
+      "wrongOptionsNote": "A (Global Biofuels Alliance) was launched at the 2023 G20 New Delhi Summit; B (CDRI) was launched by India at the 2019 UN Climate Action Summit; C is not the flagship Rio launch.",
+      "sourceCitation": "G20 Brazil / MEA",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "g20",
+        "brazil",
+        "sdgs",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "G20 Rio 2024 flagship = Global Alliance Against Hunger and Poverty (SDG 1 & 2)."
+    },
+    {
+      "id": "ca3y-61",
+      "number": 61,
+      "category": "gk-current",
+      "subtopic": "BRICS Summits",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "What is the correct chronological sequence of host cities for the 16th (2024), 17th (2025), and 18th (2026) BRICS Summits?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Johannesburg → Kazan → Rio de Janeiro"
+        },
+        {
+          "id": "B",
+          "text": "Kazan → New Delhi → Rio de Janeiro"
+        },
+        {
+          "id": "C",
+          "text": "Rio de Janeiro → Kazan → New Delhi"
+        },
+        {
+          "id": "D",
+          "text": "Kazan → Rio de Janeiro → New Delhi"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "BRICS rotated from Russia’s 16th Summit in Kazan (2024) to Brazil’s 17th Summit in Rio de Janeiro (2025), and then to India’s 18th Summit at Bharat Mandapam, New Delhi (September 2026).",
+      "wrongOptionsNote": "A shifts back one year (Johannesburg hosted the 15th in 2023); B and C scramble the 2025 and 2026 hosts.",
+      "sourceCitation": "BRICS 2026 India / MEA",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "brics",
+        "summits",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "BRICS hosts: 16th Kazan (2024) → 17th Rio (2025) → 18th New Delhi (2026)."
+    },
+    {
+      "id": "ca3y-62",
+      "number": 62,
+      "category": "gk-current",
+      "subtopic": "BRICS Expansion",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which Southeast Asian country was officially announced by Brazil’s BRICS presidency on January 6, 2025 as having joined BRICS as a full member?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thailand"
+        },
+        {
+          "id": "B",
+          "text": "Malaysia"
+        },
+        {
+          "id": "C",
+          "text": "Indonesia"
+        },
+        {
+          "id": "D",
+          "text": "Vietnam"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "On January 6, 2025, Brazil (holding the 2025 BRICS presidency) officially announced that Indonesia had joined BRICS as a full member—becoming the first Southeast Asian full member—following earlier endorsement in 2023 and the assumption of office by President Prabowo Subianto.",
+      "wrongOptionsNote": "A, B, and D engaged with BRICS as partner or prospective nations rather than gaining full-member status on January 6, 2025.",
+      "sourceCitation": "DD News / Government of Brazil",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "brics",
+        "indonesia",
+        "geopolitics",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Indonesia joined BRICS as a full member on 6 Jan 2025 (announced by Brazil)."
+    },
+    {
+      "id": "ca3y-63",
+      "number": 63,
+      "category": "gk-current",
+      "subtopic": "18th BRICS Summit",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the 18th BRICS Summit held in September 2026:\n1. It was hosted at Bharat Mandapam in New Delhi on September 12–13, 2026, chaired by Prime Minister Narendra Modi.\n2. Its theme was \"Building for Resilience, Innovation, Cooperation and Sustainability\".\n3. Indonesia attended only as an uninvited non-member observer because its accession remained pending.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "India hosted the 18th BRICS Summit on September 12–13, 2026 at Bharat Mandapam, New Delhi, under the theme \"Building for Resilience, Innovation, Cooperation and Sustainability\". Expanded members—including Indonesia, which had become a full member in January 2025—participated as full members.",
+      "wrongOptionsNote": "Statement 3 is false because Indonesia was already a full BRICS member starting January 6, 2025.",
+      "sourceCitation": "BRICS 2026 India / MEA",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "brics",
+        "india",
+        "new-delhi",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "18th BRICS (12–13 Sep 2026): Bharat Mandapam, New Delhi; theme \"Resilience, Innovation, Cooperation & Sustainability\"."
+    },
+    {
+      "id": "ca3y-64",
+      "number": 64,
+      "category": "gk-current",
+      "subtopic": "SCO Expansion",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "At the 24th Summit of the Shanghai Cooperation Organisation (SCO) held in Astana, Kazakhstan on July 4, 2024, which country became its 10th permanent member state?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iran"
+        },
+        {
+          "id": "B",
+          "text": "Belarus"
+        },
+        {
+          "id": "C",
+          "text": "Mongolia"
+        },
+        {
+          "id": "D",
+          "text": "Azerbaijan"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Belarus was formally admitted as the 10th full member state of the SCO on July 4, 2024 during the Astana Summit in Kazakhstan. Iran had previously joined as the 9th member in 2023.",
+      "wrongOptionsNote": "A (Iran) became the 9th member in 2023; C (Mongolia) is an observer; D (Azerbaijan) is a dialogue partner.",
+      "sourceCitation": "SCO Secretariat / Astana Summit",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sco",
+        "belarus",
+        "geopolitics",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "SCO 9th = Iran (2023); 10th = Belarus (4 Jul 2024, Astana)."
+    },
+    {
+      "id": "ca3y-65",
+      "number": 65,
+      "category": "gk-current",
+      "subtopic": "SCO Summits",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which pair of cities hosted the 25th SCO Summit (2025) and the 26th SCO Summit (2026, marking the SCO’s 25th founding anniversary), respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Astana (Kazakhstan) and Samarkand (Uzbekistan)"
+        },
+        {
+          "id": "B",
+          "text": "Beijing (China) and Dushanbe (Tajikistan)"
+        },
+        {
+          "id": "C",
+          "text": "Tianjin (China) and Bishkek (Kyrgyzstan)"
+        },
+        {
+          "id": "D",
+          "text": "New Delhi (India) and Tashkent (Uzbekistan)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Following Astana (2024), the 25th SCO Summit was held in Tianjin, China (August 31–September 1, 2025), and the 26th SCO Summit—celebrating the organisation’s 25th anniversary—was held in Bishkek, Kyrgyzstan (August 31–September 1, 2026).",
+      "wrongOptionsNote": "A, B, and D pair cities that hosted earlier SCO summits or capitals that did not host the 2025–2026 editions.",
+      "sourceCitation": "MEA / SCO Secretariat",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sco",
+        "summits",
+        "central-asia",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "SCO hosts: 24th Astana (2024) → 25th Tianjin (2025) → 26th Bishkek (2026, 25th anniv.)."
+    },
+    {
+      "id": "ca3y-66",
+      "number": 66,
+      "category": "gk-current",
+      "subtopic": "Quad Leaders’ Summit",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): The Quad Leaders’ Summit held on November 17, 2026 in Manila, Philippines marked a notable diplomatic first for the grouping.\nReason (R): It was the first time a Quad Leaders’ Summit was hosted by a non-member country.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The Quad (Australia, India, Japan, United States) held its Leaders’ Summit in Manila, Philippines on November 17, 2026—marking the first time in the grouping’s history that a non-member state hosted a Quad Leaders’ Summit.",
+      "wrongOptionsNote": "B fails because (R) directly explains (A); C and D contradict verified MEA reporting.",
+      "sourceCitation": "Ministry of External Affairs (MEA)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "quad",
+        "indo-pacific",
+        "diplomacy",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Quad Summit 2026 (17 Nov 2026): Manila, Philippines — 1st hosted by a non-member."
+    },
+    {
+      "id": "ca3y-67",
+      "number": 67,
+      "category": "gk-current",
+      "subtopic": "Quad Leaders’ Summit",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Where was the 2024 Quad Leaders’ Summit hosted in September 2024 by the United States?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Honolulu, Hawaii"
+        },
+        {
+          "id": "B",
+          "text": "San Francisco, California"
+        },
+        {
+          "id": "C",
+          "text": "Washington, D.C."
+        },
+        {
+          "id": "D",
+          "text": "Wilmington, Delaware"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The 2024 Quad Leaders’ Summit was hosted by the United States in Wilmington, Delaware in September 2024, bringing together the leaders of Australia, India, Japan, and the US.",
+      "wrongOptionsNote": "A, B, and C are major US cities that did not host the September 2024 Quad Leaders’ Summit.",
+      "sourceCitation": "DD News / MEA",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "quad",
+        "usa",
+        "diplomacy",
+        "2024"
+      ],
+      "highYield": false,
+      "revisionTip": "Quad Leaders’ Summit 2024 = Wilmington, Delaware (Sep 2024)."
+    },
+    {
+      "id": "ca3y-68",
+      "number": 68,
+      "category": "gk-current",
+      "subtopic": "Trade Agreements",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the India–UK Comprehensive Economic and Trade Agreement (CETA):\n1. The agreement was officially signed on July 24, 2025.\n2. It entered into force on July 15, 2026.\n3. It covers only digital services and excludes tariff reductions on traded goods.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The landmark India–UK CETA (India–UK FTA) was signed on July 24, 2025 and officially entered into force on July 15, 2026. It delivers broad duty-free and preferential market access across both goods and services—not just digital services.",
+      "wrongOptionsNote": "Statement 3 is false because CETA explicitly encompasses extensive tariff liberalisation across goods as well as services.",
+      "sourceCitation": "PIB / Ministry of Commerce & Industry",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "trade",
+        "india-uk",
+        "ceta",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "India–UK CETA: signed 24 Jul 2025; entered into force 15 Jul 2026 (goods + services)."
+    },
+    {
+      "id": "ca3y-69",
+      "number": 69,
+      "category": "gk-current",
+      "subtopic": "United Nations",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "On which date was the landmark UN \"Pact for the Future\" (Resolution A/RES/79/1) adopted at the Summit of the Future in New York?",
+      "options": [
+        {
+          "id": "A",
+          "text": "June 5, 2024"
+        },
+        {
+          "id": "B",
+          "text": "September 22, 2024"
+        },
+        {
+          "id": "C",
+          "text": "November 18, 2024"
+        },
+        {
+          "id": "D",
+          "text": "December 10, 2024"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "World leaders adopted the UN Pact for the Future (A/RES/79/1) on September 22, 2024 at the Summit of the Future in New York, framing multilateral commitments on sustainable development, peace, digital governance, climate action, and UN reform.",
+      "wrongOptionsNote": "A is World Environment Day, C is the G20 Rio launch of the Hunger & Poverty Alliance, and D is Human Rights Day.",
+      "sourceCitation": "United Nations (A/RES/79/1)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "un",
+        "pact-for-the-future",
+        "multilateralism",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "UN Pact for the Future (A/RES/79/1) adopted 22 Sep 2024 at Summit of the Future."
+    },
+    {
+      "id": "ca3y-70",
+      "number": 70,
+      "category": "gk-current",
+      "subtopic": "Digital Public Infrastructure",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "By 2026, India’s Unified Payments Interface (UPI) had expanded official international acceptance to 11 countries. Which of the following sets consists entirely of countries with live/adopted UPI acceptance?",
+      "options": [
+        {
+          "id": "A",
+          "text": "France, Singapore, UAE, Greece, Maldives"
+        },
+        {
+          "id": "B",
+          "text": "France, Germany, United Kingdom, Japan, Brazil"
+        },
+        {
+          "id": "C",
+          "text": "Singapore, China, Canada, Australia, UAE"
+        },
+        {
+          "id": "D",
+          "text": "Nepal, Bhutan, Pakistan, Sri Lanka, Bangladesh"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "By 2026, official UPI international acceptance covered 11 countries including Bhutan, Nepal, UAE (via NeoPay), Singapore (via PayNow), Mauritius, Sri Lanka, France (via Lyra), Qatar, Greece, and the Maldives, expanding India’s cross-border digital payments footprint.",
+      "wrongOptionsNote": "B, C, and D include countries such as Germany, UK, Japan, China, Canada, Pakistan, or Bangladesh that are not part of the verified 11-country UPI live list.",
+      "sourceCitation": "PIB / NPCI",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "upi",
+        "dpi",
+        "fintech",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "UPI international (2026): 11 countries incl. France, Singapore, UAE, Greece, Maldives, Qatar, Mauritius, SL, Nepal, Bhutan."
+    },
+    {
+      "id": "ca3y-71",
+      "number": 71,
+      "category": "gk-current",
+      "subtopic": "Bharat Ratna",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In 2024, India conferred the Bharat Ratna on a record five recipients in a single year. Which option lists all five accurately?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Karpoori Thakur, L.K. Advani, P.V. Narasimha Rao, Chaudhary Charan Singh, M.S. Swaminathan"
+        },
+        {
+          "id": "B",
+          "text": "Karpoori Thakur, Atal Bihari Vajpayee, P.V. Narasimha Rao, Chaudhary Charan Singh, M.S. Swaminathan"
+        },
+        {
+          "id": "C",
+          "text": "Karpoori Thakur, L.K. Advani, Manmohan Singh, Chaudhary Charan Singh, M.S. Swaminathan"
+        },
+        {
+          "id": "D",
+          "text": "Karpoori Thakur, L.K. Advani, P.V. Narasimha Rao, Pranab Mukherjee, Verghese Kurien"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "In 2024, five Bharat Ratnas were announced—exceeding the usual informal cap of three: Karpoori Thakur (posthumous), Lal Krishna Advani, P.V. Narasimha Rao (posthumous), Chaudhary Charan Singh (posthumous), and M.S. Swaminathan (posthumous).",
+      "wrongOptionsNote": "B swaps Advani with Vajpayee (awarded 2015); C substitutes Manmohan Singh for Narasimha Rao; D substitutes Mukherjee (2019) and Verghese Kurien.",
+      "sourceCitation": "PIB / Rashtrapati Bhavan",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "bharat-ratna",
+        "awards",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "Bharat Ratna 2024 (5): Karpoori Thakur, L.K. Advani, P.V. Narasimha Rao, Charan Singh, M.S. Swaminathan."
+    },
+    {
+      "id": "ca3y-72",
+      "number": 72,
+      "category": "gk-current",
+      "subtopic": "Padma Awards",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which of the following correctly distinguishes the 2026 Padma Vibhushan list (5 recipients) from the 2025 Padma Vibhushan list (7 recipients)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2025 included Justice K.T. Thomas and Dharmendra Singh Deol; 2026 included Osamu Suzuki and Sharda Sinha"
+        },
+        {
+          "id": "B",
+          "text": "2026 included Dharmendra Singh Deol (posthumous), Justice K.T. Thomas, N. Rajam, P. Narayanan, and V.S. Achuthanandan (posthumous); 2025 included Dr. D. Nageshwar Reddy, Justice J.S. Khehar, Kumudini Lakhia, L. Subramaniam, M.T. Vasudevan Nair, Osamu Suzuki, and Sharda Sinha"
+        },
+        {
+          "id": "C",
+          "text": "2026 honoured 7 recipients all from Public Affairs; 2025 honoured 5 recipients posthumously"
+        },
+        {
+          "id": "D",
+          "text": "Both 2025 and 2026 lists had exactly 5 recipients each, excluding posthumous awards"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The 2026 Padma Vibhushan honoured 5 recipients: Dharmendra Singh Deol (posthumous), Justice (Retd.) K.T. Thomas, N. Rajam, P. Narayanan, and V.S. Achuthanandan (posthumous). The 2025 Padma Vibhushan honoured 7 recipients: Dr. Duvvur Nageshwar Reddy, Justice (Retd.) J.S. Khehar, Kumudini Rajnikant Lakhia, L. Subramaniam, M.T. Vasudevan Nair (posthumous), Osamu Suzuki (posthumous), and Sharda Sinha (posthumous).",
+      "wrongOptionsNote": "A swaps the 2025 and 2026 lists; C and D misstate both counts and posthumous inclusions.",
+      "sourceCitation": "Padma Awards Official Portal / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "padma-vibhushan",
+        "awards",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Padma Vibhushan: 2025 = 7 (incl. Osamu Suzuki, M.T. Vasudevan Nair, Sharda Sinha); 2026 = 5 (incl. Dharmendra, K.T. Thomas, N. Rajam, V.S. Achuthanandan)."
+    },
+    {
+      "id": "ca3y-73",
+      "number": 73,
+      "category": "gk-current",
+      "subtopic": "Nobel Prizes 2024",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following pairings of 2024 Nobel Prize laureates with their citations:\n1. Physics — John J. Hopfield and Geoffrey E. Hinton (foundational discoveries enabling machine learning with artificial neural networks)\n2. Chemistry — David Baker, Demis Hassabis, and John M. Jumper (computational protein design and protein structure prediction)\n3. Physiology or Medicine — Victor Ambros and Gary Ruvkun (discovery of microRNA and post-transcriptional gene regulation)\n4. Economic Sciences — Daron Acemoglu, Simon Johnson, and James A. Robinson (how institutions are formed and affect prosperity)\n\nHow many of the pairings given above are correctly matched?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only one"
+        },
+        {
+          "id": "B",
+          "text": "Only two"
+        },
+        {
+          "id": "C",
+          "text": "Only three"
+        },
+        {
+          "id": "D",
+          "text": "All four"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All four 2024 Nobel Prize pairings are accurately matched: Hopfield & Hinton (Physics, AI/neural networks), Baker/Hassabis/Jumper (Chemistry, proteins/AlphaFold), Ambros & Ruvkun (Medicine, microRNA), and Acemoglu/Johnson/Robinson (Economics, institutions and prosperity).",
+      "wrongOptionsNote": "A, B, and C undercount the number of verified correct matches; none of the four entries contains an error.",
+      "sourceCitation": "NobelPrize.org",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "nobel-prize",
+        "awards",
+        "science",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "2024 Nobels: AI neural nets (Physics), Proteins (Chem), microRNA (Med), Institutions (Econ)."
+    },
+    {
+      "id": "ca3y-74",
+      "number": 74,
+      "category": "gk-current",
+      "subtopic": "Nobel Prizes 2024",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Who won the 2024 Nobel Prize in Literature and the 2024 Nobel Peace Prize, respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Jon Fosse and Narges Mohammadi"
+        },
+        {
+          "id": "B",
+          "text": "László Krasznahorkai and María Corina Machado"
+        },
+        {
+          "id": "C",
+          "text": "Han Kang and Nihon Hidankyo"
+        },
+        {
+          "id": "D",
+          "text": "Anne Carson and Navi Pillay"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "South Korean author Han Kang received the 2024 Nobel Prize in Literature for her intense poetic prose confronting historical traumas, while Japan’s Nihon Hidankyo (atomic-bomb survivors’ organisation) received the 2024 Nobel Peace Prize for advancing a world free of nuclear weapons.",
+      "wrongOptionsNote": "A lists the 2023 laureates; B lists the 2025 laureates; D lists the 2026 laureates.",
+      "sourceCitation": "NobelPrize.org",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "nobel-prize",
+        "literature",
+        "peace",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "2024 Lit = Han Kang (S. Korea); 2024 Peace = Nihon Hidankyo (Japan)."
+    },
+    {
+      "id": "ca3y-75",
+      "number": 75,
+      "category": "gk-current",
+      "subtopic": "Nobel Prizes 2025",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements about the 2025 Nobel Prizes:\n1. Physics went to John Clarke, Michel H. Devoret, and John M. Martinis for macroscopic quantum mechanical tunnelling and energy quantisation in an electric circuit.\n2. Chemistry went to Susumu Kitagawa, Richard Robson, and Omar M. Yaghi for developing metal-organic frameworks (MOFs).\n3. Physiology or Medicine went to Mary E. Brunkow, Fred Ramsdell, and Shimon Sakaguchi for discoveries concerning peripheral immune tolerance.\n4. Economic Sciences went to Joel Mokyr, Philippe Aghion, and Peter Howitt for identifying prerequisites for sustained growth through technological progress and creative destruction.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2, 3 and 4"
+        },
+        {
+          "id": "C",
+          "text": "2 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "All four statements accurately reflect the 2025 Nobel Prize awards published on NobelPrize.org: macroscopic quantum tunnelling (Physics), MOFs (Chemistry), peripheral immune tolerance / regulatory T cells (Medicine), and technological progress / creative destruction (Economic Sciences).",
+      "wrongOptionsNote": "Options A, C, and D omit one or more valid 2025 Nobel laureate citations.",
+      "sourceCitation": "NobelPrize.org",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "nobel-prize",
+        "awards",
+        "science",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "2025 Nobels: Quantum circuit (Phys), MOFs (Chem), Regulatory T cells (Med), Creative destruction (Econ)."
+    },
+    {
+      "id": "ca3y-76",
+      "number": 76,
+      "category": "gk-current",
+      "subtopic": "Nobel Prizes 2025",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Who were awarded the 2025 Nobel Prize in Literature and the 2025 Nobel Peace Prize, respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "László Krasznahorkai and María Corina Machado"
+        },
+        {
+          "id": "B",
+          "text": "Han Kang and Nihon Hidankyo"
+        },
+        {
+          "id": "C",
+          "text": "Anne Carson and María Corina Machado"
+        },
+        {
+          "id": "D",
+          "text": "László Krasznahorkai and Navi Pillay"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Hungarian author László Krasznahorkai won the 2025 Nobel Prize in Literature, while Venezuelan democratic leader María Corina Machado received the 2025 Nobel Peace Prize for promoting democratic rights and peaceful democratic transition in Venezuela.",
+      "wrongOptionsNote": "B lists the 2024 winners; C and D mix 2025 and 2026 laureates.",
+      "sourceCitation": "NobelPrize.org",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "nobel-prize",
+        "literature",
+        "peace",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "2025 Lit = László Krasznahorkai (Hungary); 2025 Peace = María Corina Machado (Venezuela)."
+    },
+    {
+      "id": "ca3y-77",
+      "number": 77,
+      "category": "gk-current",
+      "subtopic": "Nobel Prizes 2026",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which trio of 2026 Nobel Prize laureates in Physiology or Medicine was honoured \"for their discoveries concerning light-gated ion channels and optogenetics\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Victor Ambros, Gary Ruvkun, and Katalin Karikó"
+        },
+        {
+          "id": "B",
+          "text": "Karl Deisseroth, Peter Hegemann, and Georg Nagel"
+        },
+        {
+          "id": "C",
+          "text": "Mary E. Brunkow, Fred Ramsdell, and Shimon Sakaguchi"
+        },
+        {
+          "id": "D",
+          "text": "Francis Halzen, Henri B. Kagan, and Kenso Soai"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The 2026 Nobel Prize in Physiology or Medicine went to Karl Deisseroth, Peter Hegemann, and Georg Nagel for light-gated ion channels and optogenetics. Meanwhile, Physics went to Francis Halzen (IceCube Neutrino Observatory) and Chemistry went to Henri B. Kagan and Kenso Soai (non-linear effects and autocatalysis in asymmetric organic synthesis).",
+      "wrongOptionsNote": "A mixes 2023/2024 Medicine laureates; C lists the 2025 Medicine winners; D lists the 2026 Physics and Chemistry laureates.",
+      "sourceCitation": "NobelPrize.org",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "nobel-prize",
+        "optogenetics",
+        "awards",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "2026 Science Nobels: Halzen (IceCube Phys), Kagan & Soai (Chem), Deisseroth/Hegemann/Nagel (Optogenetics Med)."
+    },
+    {
+      "id": "ca3y-78",
+      "number": 78,
+      "category": "gk-current",
+      "subtopic": "Nobel Prizes 2026",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which combination accurately matches the 2026 Nobel Prizes in Literature, Peace, and Economic Sciences?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Literature: Anne Carson; Peace: Navi Pillay; Economics: Robert E. Hall and Michael Woodford"
+        },
+        {
+          "id": "B",
+          "text": "Literature: László Krasznahorkai; Peace: Navi Pillay; Economics: Joel Mokyr and Philippe Aghion"
+        },
+        {
+          "id": "C",
+          "text": "Literature: Anne Carson; Peace: Nihon Hidankyo; Economics: Robert E. Hall and Daron Acemoglu"
+        },
+        {
+          "id": "D",
+          "text": "Literature: Han Kang; Peace: María Corina Machado; Economics: Michael Woodford and Peter Howitt"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "On NobelPrize.org, the 2026 non-science Nobel laureates are Anne Carson (Literature), Navi Pillay (Peace—promoting peace and international law), and Robert E. Hall & Michael Woodford (Economic Sciences—microeconomic foundations of macroeconomic stabilisation).",
+      "wrongOptionsNote": "B, C, and D scramble laureates across the 2024, 2025, and 2026 prize cycles.",
+      "sourceCitation": "NobelPrize.org",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "nobel-prize",
+        "literature",
+        "peace",
+        "economics",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "2026 Nobels: Anne Carson (Lit), Navi Pillay (Peace), Robert E. Hall & Michael Woodford (Econ)."
+    },
+    {
+      "id": "ca3y-79",
+      "number": 79,
+      "category": "gk-current",
+      "subtopic": "Jnanpith Award",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Who won the 59th Jnanpith Award (2024) and the 60th Jnanpith Award (2025), respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gulzar (Urdu) and Jagadguru Rambhadracharya (Sanskrit)"
+        },
+        {
+          "id": "B",
+          "text": "Damodar Mauzo (Konkani) and Vinod Kumar Shukla (Hindi)"
+        },
+        {
+          "id": "C",
+          "text": "Vinod Kumar Shukla (Hindi) and R. Vairamuthu (Tamil)"
+        },
+        {
+          "id": "D",
+          "text": "Nilmani Phookan (Assamese) and R. Vairamuthu (Tamil)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Eminent Hindi poet-novelist Vinod Kumar Shukla won the 59th Jnanpith Award (2024), and renowned Tamil poet-lyricist R. Vairamuthu won the 60th Jnanpith Award (2025).",
+      "wrongOptionsNote": "A lists the 58th Jnanpith (2023) joint winners; B and D mix earlier laureates (57th Damodar Mauzo, 56th Nilmani Phookan).",
+      "sourceCitation": "Bharatiya Jnanpith",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "jnanpith",
+        "literature",
+        "awards",
+        "2024",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Jnanpith: 58th Gulzar/Rambhadracharya → 59th Vinod Kumar Shukla (2024) → 60th R. Vairamuthu (2025)."
+    },
+    {
+      "id": "ca3y-80",
+      "number": 80,
+      "category": "gk-current",
+      "subtopic": "International Booker Prize",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which Kannada short story collection won the International Booker Prize 2025, authored by Banu Mushtaq and translated into English by Deepa Bhasthi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kairos"
+        },
+        {
+          "id": "B",
+          "text": "Heart Lamp"
+        },
+        {
+          "id": "C",
+          "text": "Tomb of Sand"
+        },
+        {
+          "id": "D",
+          "text": "Taiwan Travelogue"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Heart Lamp, written in Kannada by Banu Mushtaq and translated by Deepa Bhasthi, won the 2025 International Booker Prize. For comparison, Kairos (Jenny Erpenbeck, tr. Michael Hofmann) won in 2024, and Taiwan Travelogue (Yáng Shuāng-zǐ, tr. Lin King) won in 2026.",
+      "wrongOptionsNote": "A won the 2024 prize; C (Geetanjali Shree, tr. Daisy Rockwell) won the 2022 prize; D won the 2026 prize.",
+      "sourceCitation": "TheBookerPrizes.com",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "booker",
+        "literature",
+        "india",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Int’l Booker: 2024 Kairos → 2025 Heart Lamp (Banu Mushtaq/Deepa Bhasthi) → 2026 Taiwan Travelogue."
+    },
+    {
+      "id": "ca3y-81",
+      "number": 81,
+      "category": "gk-current",
+      "subtopic": "Booker Prize",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which sequence accurately lists the Booker Prize winners (for English-language fiction) for 2024, 2025, and 2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prophet Song (2024) → Orbital (2025) → Flesh (2026)"
+        },
+        {
+          "id": "B",
+          "text": "Flesh (2024) → The End of Everything (2025) → Orbital (2026)"
+        },
+        {
+          "id": "C",
+          "text": "Kairos (2024) → Heart Lamp (2025) → Taiwan Travelogue (2026)"
+        },
+        {
+          "id": "D",
+          "text": "Orbital (2024) → Flesh (2025) → The End of Everything (2026)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The Booker Prize went to Samantha Harvey’s Orbital in 2024, David Szalay’s Flesh in 2025, and M. John Harrison’s The End of Everything in 2026.",
+      "wrongOptionsNote": "A includes 2023 winner Prophet Song; B scrambles the years; C lists International Booker Prize winners rather than the main Booker Prize.",
+      "sourceCitation": "TheBookerPrizes.com",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "booker",
+        "literature",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Booker: 2024 Orbital (Harvey) → 2025 Flesh (Szalay) → 2026 The End of Everything (Harrison)."
+    },
+    {
+      "id": "ca3y-82",
+      "number": 82,
+      "category": "gk-current",
+      "subtopic": "Dadasaheb Phalke Award",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which veteran actor was presented the Dadasaheb Phalke Award (for the year 2024) at the 72nd National Film Awards held on September 22, 2026 in Ekta Nagar (Kevadia), Gujarat?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anant Nag"
+        },
+        {
+          "id": "B",
+          "text": "Mohanlal"
+        },
+        {
+          "id": "C",
+          "text": "Mithun Chakraborty"
+        },
+        {
+          "id": "D",
+          "text": "Waheeda Rehman"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Kannada and Hindi cinema veteran Anant Nag received the Dadasaheb Phalke Award (for 2024) at the 72nd National Film Awards on September 22, 2026 at Ekta Nagar, Gujarat. Mohanlal received the 2023 award at the 71st National Film Awards (September 23, 2025), following Mithun Chakraborty (2022 award) and Waheeda Rehman (2021 award).",
+      "wrongOptionsNote": "B (Mohanlal) received the preceding 2023 award in Sept 2025; C (Mithun) received the 2022 award in late 2024; D (Waheeda Rehman) received the 2021 award.",
+      "sourceCitation": "PIB / Rashtrapati Bhavan",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "dadasaheb-phalke",
+        "cinema",
+        "awards",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Dadasaheb Phalke: Mithun (2022) → Mohanlal (2023, 71st NFA 2025) → Anant Nag (2024, 72nd NFA Sep 2026)."
+    },
+    {
+      "id": "ca3y-83",
+      "number": 83,
+      "category": "gk-current",
+      "subtopic": "Ramon Magsaysay Award",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which Indian organisation won the 2025 Ramon Magsaysay Award for mobilising communities to champion girls’ public education and gender justice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pratham Education Foundation"
+        },
+        {
+          "id": "B",
+          "text": "Foundation to Educate Girls Globally"
+        },
+        {
+          "id": "C",
+          "text": "Akshaya Patra Foundation"
+        },
+        {
+          "id": "D",
+          "text": "Self Employed Women’s Association (SEWA)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "In 2025, India’s Foundation to Educate Girls Globally received the Ramon Magsaysay Award alongside regional laureates including Shaahina Ali (Maldives). In 2026, the award honoured Tommy Koh (Singapore), Runa Khan (Bangladesh), and Bo Kyi (Myanmar).",
+      "wrongOptionsNote": "A, C, and D are prominent Indian civil-society organisations, not the 2025 Ramon Magsaysay Award recipient.",
+      "sourceCitation": "Ramon Magsaysay Award Foundation",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "magsaysay",
+        "education",
+        "awards",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "Ramon Magsaysay 2025: Foundation to Educate Girls Globally (India); 2026: Tommy Koh, Runa Khan, Bo Kyi."
+    },
+    {
+      "id": "ca3y-84",
+      "number": 84,
+      "category": "gk-current",
+      "subtopic": "National Sports Awards",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which quartet received the Major Dhyan Chand Khel Ratna Award for 2024 (India’s highest sporting honour), prior to the rare non-conferment year in 2025?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neeraj Chopra, P.V. Sindhu, Manu Bhaker, and Rohit Sharma"
+        },
+        {
+          "id": "B",
+          "text": "D. Gukesh, R. Praggnanandhaa, Harmanpreet Singh, and Avani Lekhara"
+        },
+        {
+          "id": "C",
+          "text": "D. Gukesh, Harmanpreet Singh, Manu Bhaker, and Praveen Kumar"
+        },
+        {
+          "id": "D",
+          "text": "Swapnil Kusale, Aman Sehrawat, Sarabjot Singh, and Praveen Kumar"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The four recipients of the 2024 Major Dhyan Chand Khel Ratna Award were D. Gukesh (chess), Harmanpreet Singh (hockey captain), Manu Bhaker (shooting—2 Olympic bronzes), and Praveen Kumar (para-athletics T64 high jump gold). No Khel Ratna Award was conferred for the 2025 cycle.",
+      "wrongOptionsNote": "A, B, and D replace one or more of the actual four 2024 laureates with other accomplished athletes.",
+      "sourceCitation": "PIB / Ministry of Youth Affairs & Sports",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "khel-ratna",
+        "sports-awards",
+        "awards",
+        "2024",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Khel Ratna 2024 (4): Gukesh D, Harmanpreet Singh, Manu Bhaker, Praveen Kumar. None conferred for 2025."
+    },
+    {
+      "id": "ca3y-85",
+      "number": 85,
+      "category": "gk-current",
+      "subtopic": "UNDP Human Development Index",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In the UNDP Human Development Report 2026 (released December 1, 2026), titled \"Thriving Together\", what were India’s global rank and HDI value?",
+      "options": [
+        {
+          "id": "A",
+          "text": "134th out of 193; HDI value 0.644"
+        },
+        {
+          "id": "B",
+          "text": "130th out of 193; HDI value 0.685"
+        },
+        {
+          "id": "C",
+          "text": "120th out of 193; HDI value 0.725"
+        },
+        {
+          "id": "D",
+          "text": "127th out of 193; HDI value 0.700"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "In the 2026 UNDP Human Development Report (which also introduced the inaugural Nature Relationship Index), India ranked 127th out of 193 countries with an HDI value of 0.700—crossing into the \"High Human Development\" category for the first time.",
+      "wrongOptionsNote": "A reflects the older HDR 2023–24 figures; B and C do not match the official December 2026 UNDP release.",
+      "sourceCitation": "UNDP Human Development Report 2026 / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "hdi",
+        "undp",
+        "indices",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "UNDP HDI 2026: India 127/193, value 0.700 (1st time in High Human Development!)."
+    },
+    {
+      "id": "ca3y-86",
+      "number": 86,
+      "category": "gk-current",
+      "subtopic": "UNDP Human Development Index",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): In the 2026 UNDP Human Development Report, India entered the \"High Human Development\" category for the first time.\nReason (R): India’s HDI score reached 0.700, meeting the exact lower threshold of the UNDP’s High Human Development band (0.700–0.799).",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Under UNDP’s classification, Medium Human Development spans 0.550–0.699 and High Human Development spans 0.700–0.799. Reaching 0.700 in the December 2026 report directly placed India in the High Human Development tier for the first time.",
+      "wrongOptionsNote": "B fails because hitting the 0.700 cutoff is precisely why India moved up a tier; C and D contradict UNDP’s official thresholds.",
+      "sourceCitation": "UNDP / PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "hdi",
+        "undp",
+        "development",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "UNDP tiers: Medium 0.550–0.699; High 0.700–0.799 → India hit 0.700 in HDR 2026."
+    },
+    {
+      "id": "ca3y-87",
+      "number": 87,
+      "category": "gk-current",
+      "subtopic": "Global Hunger Index",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which statement accurately reflects India’s performance in the Global Hunger Index (GHI) 2025 and 2026 reports?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2025: 105th/127 (score 27.3); 2026: 105th/122 (score 27.0)"
+        },
+        {
+          "id": "B",
+          "text": "2025: 102nd/123 (score 25.8); 2026: 100th/122 (score 24.1) — both in the \"Serious\" category"
+        },
+        {
+          "id": "C",
+          "text": "2025: 90th/123 (score 18.2); 2026: 84th/122 (score 16.5) — both \"Moderate\""
+        },
+        {
+          "id": "D",
+          "text": "2025: 111th/125 (score 28.7); 2026: 109th/122 (score 28.1) — both \"Alarming\""
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "India ranked 102nd out of 123 countries (score 25.8) in GHI 2025 and improved slightly to 100th out of 122 countries (score 24.1) in GHI 2026. Both scores fall within the \"Serious\" hunger category (20.0–34.9).",
+      "wrongOptionsNote": "A blends the 2024 GHI figures (105th/127, 27.3); C places India in the Moderate band incorrectly; D cites the 2023 rank (111th/125) and wrongly labels it Alarming.",
+      "sourceCitation": "Global Hunger Index (2025 & 2026)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ghi",
+        "hunger",
+        "indices",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "GHI: 2025 = 102nd/123 (25.8); 2026 = 100th/122 (24.1) — Serious."
+    },
+    {
+      "id": "ca3y-88",
+      "number": 88,
+      "category": "gk-current",
+      "subtopic": "Press Freedom Index",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding India’s ranking among 180 countries in the Reporters Without Borders (RSF) World Press Freedom Index:\n1. In 2024, India ranked 159th (score 31.28).\n2. In 2025, India improved to 151st (score 32.96).\n3. In 2026, India slipped to 157th (score 31.96), categorised as \"Very Serious\".\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "India’s three-year trajectory in RSF’s 180-country World Press Freedom Index was 159th in 2024 (score 31.28), improving to 151st in 2025 (score 32.96), and slipping back to 157th in 2026 (score 31.96), remaining in the \"Very Serious\" category.",
+      "wrongOptionsNote": "A, B, and C each exclude one verified year from the 2024–2026 RSF dataset.",
+      "sourceCitation": "Reporters Without Borders (RSF)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "rsf",
+        "press-freedom",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "RSF Press Freedom (India/180): 2024 = 159th → 2025 = 151st → 2026 = 157th."
+    },
+    {
+      "id": "ca3y-89",
+      "number": 89,
+      "category": "gk-current",
+      "subtopic": "Press Freedom Index",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which two countries ranked first (top) and 180th (last) respectively in the 2026 RSF World Press Freedom Index?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Finland (1st) and North Korea (180th)"
+        },
+        {
+          "id": "B",
+          "text": "Sweden (1st) and China (180th)"
+        },
+        {
+          "id": "C",
+          "text": "Norway (1st) and Eritrea (180th)"
+        },
+        {
+          "id": "D",
+          "text": "Netherlands (1st) and Iran (180th)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Norway ranked 1st in the 2026 RSF World Press Freedom Index for the 10th consecutive year (followed by the Netherlands, Estonia, Denmark, and Sweden), while Eritrea placed last at 180th (ahead of North Korea, China, Iran, and Saudi Arabia near the bottom).",
+      "wrongOptionsNote": "A, B, and D name runner-up or bottom-five nations rather than the exact 1st and 180th positions.",
+      "sourceCitation": "Reporters Without Borders (RSF)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "rsf",
+        "press-freedom",
+        "indices",
+        "2026"
+      ],
+      "highYield": false,
+      "revisionTip": "RSF 2026 extremes: 1st Norway (10th straight yr); 180th Eritrea."
+    },
+    {
+      "id": "ca3y-90",
+      "number": 90,
+      "category": "gk-current",
+      "subtopic": "Global Innovation Index",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In the WIPO Global Innovation Index (GII) for both 2025 and 2026, what rank did India hold among 139 economies?",
+      "options": [
+        {
+          "id": "A",
+          "text": "38th"
+        },
+        {
+          "id": "B",
+          "text": "39th"
+        },
+        {
+          "id": "C",
+          "text": "40th"
+        },
+        {
+          "id": "D",
+          "text": "46th"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "India ranked 38th out of 139 economies in both GII 2025 and GII 2026, retaining the #1 rank in Central and Southern Asia and among lower-middle-income economies. (Earlier, India ranked 39th in GII 2024 and 40th in GII 2023.)",
+      "wrongOptionsNote": "B (39th) was India’s 2024 rank; C (40th) was 2022–2023; D (46th) was 2021.",
+      "sourceCitation": "WIPO Global Innovation Index 2025 & 2026",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "wipo",
+        "innovation",
+        "indices",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "WIPO GII: India ranked 38th/139 in both 2025 and 2026 (#1 Central & Southern Asia)."
+    },
+    {
+      "id": "ca3y-91",
+      "number": 91,
+      "category": "gk-current",
+      "subtopic": "Corruption Perceptions Index",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "According to Transparency International’s Corruption Perceptions Index (CPI), how did India’s rank and score shift between the 2024 report and the 2025 report (released early 2026)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "From 93rd/180 (score 39) to 96th/180 (score 38)"
+        },
+        {
+          "id": "B",
+          "text": "From 96th/180 (score 38) to 91st/182 (score 39)"
+        },
+        {
+          "id": "C",
+          "text": "From 85th/180 (score 40) to 91st/182 (score 39)"
+        },
+        {
+          "id": "D",
+          "text": "From 96th/180 (score 38) to 80th/182 (score 45)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "India moved from 96th out of 180 countries (score 38/100) in the 2024 CPI to 91st out of 182 countries (score 39/100) in the 2025 CPI released in early 2026.",
+      "wrongOptionsNote": "A cites the 2023→2024 decline instead of 2024→2025; C uses the older 2022 figure; D exaggerates the improvement to score 45.",
+      "sourceCitation": "Transparency International",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cpi",
+        "governance",
+        "indices",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "CPI India: 2024 = 96th/180 (38) → 2025 (rel. 2026) = 91st/182 (39)."
+    },
+    {
+      "id": "ca3y-92",
+      "number": 92,
+      "category": "gk-current",
+      "subtopic": "Global Gender Gap Index",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In the World Economic Forum’s Global Gender Gap Index (2025/2026), what was India’s rank among 145 economies and approximate overall parity score?",
+      "options": [
+        {
+          "id": "A",
+          "text": "127th; 64.3%"
+        },
+        {
+          "id": "B",
+          "text": "129th; 64.1%"
+        },
+        {
+          "id": "C",
+          "text": "131st; 64.5%"
+        },
+        {
+          "id": "D",
+          "text": "135th; 62.9%"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "In the WEF Global Gender Gap Index, India ranked 131st out of 145 economies with an overall parity score of 64.5% (retaining its 131st rank with a marginal score change from the prior edition).",
+      "wrongOptionsNote": "A reflects the 2023 rank (127th/146); B reflects the 2024 rank (129th/146); D reflects the 2022 rank (135th/146).",
+      "sourceCitation": "World Economic Forum (WEF)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "wef",
+        "gender-gap",
+        "indices",
+        "2025",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "WEF Gender Gap 2025/2026: India = 131st/145 economies (64.5% parity)."
+    },
+    {
+      "id": "ca3y-93",
+      "number": 93,
+      "category": "gk-current",
+      "subtopic": "Paris Olympics 2024",
+      "type": "statement",
+      "difficulty": "easy",
+      "stem": "Consider the following statements regarding India’s campaign at the Paris 2024 Summer Olympics:\n1. India finished 71st overall with 6 medals (1 Silver and 5 Bronze).\n2. Neeraj Chopra won Silver in Men’s Javelin Throw, while Manu Bhaker won two Bronze medals (Women’s 10m Air Pistol and 10m Air Pistol Mixed Team with Sarabjot Singh).\n3. The other Bronze medals were won by Swapnil Kusale (50m Rifle 3P), the Men’s Hockey team, and Aman Sehrawat (Men’s Freestyle 57 kg Wrestling).\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three statements accurately capture India’s 6-medal haul (1 Silver, 5 Bronze; rank 71st) at Paris 2024. Manu Bhaker became the first athlete from independent India to win two medals at a single Olympic Games.",
+      "wrongOptionsNote": "A, B, and C each exclude one accurate statement covering India’s Paris 2024 medallists.",
+      "sourceCitation": "PIB / Olympics.com",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "olympics",
+        "paris-2024",
+        "sports",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "Paris 2024: 6 medals (1S Neeraj; 5B Manu×2 w/ Sarabjot, Swapnil, Hockey, Aman); rank 71st."
+    },
+    {
+      "id": "ca3y-94",
+      "number": 94,
+      "category": "gk-current",
+      "subtopic": "Paris Paralympics 2024",
+      "type": "assertion-reason",
+      "difficulty": "easy",
+      "stem": "Assertion (A): India achieved its highest-ever medal tally in Paralympic history at the Paris 2024 Paralympics.\nReason (R): Indian para-athletes won 29 medals (7 Gold, 9 Silver, 13 Bronze) to finish 18th overall, surpassing the 19 medals won at Tokyo 2020.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)"
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)"
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false"
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "India’s 29-medal haul at the Paris 2024 Paralympics (7 Gold, 9 Silver, 13 Bronze; 18th place) comfortably eclipsed its previous record of 19 medals from Tokyo 2020, making it India’s best Paralympic campaign ever.",
+      "wrongOptionsNote": "B fails because (R) directly proves (A); C and D contradict the official Paralympic tally.",
+      "sourceCitation": "PIB / Paralympic.org",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "paralympics",
+        "paris-2024",
+        "sports",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "Paris Paralympics 2024: 29 medals (7G, 9S, 13B), rank 18th (record, vs 19 at Tokyo)."
+    },
+    {
+      "id": "ca3y-95",
+      "number": 95,
+      "category": "gk-current",
+      "subtopic": "ICC Tournaments",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Where did India defeat South Africa by 7 runs to win the ICC Men’s T20 World Cup 2024 final?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Melbourne Cricket Ground, Australia"
+        },
+        {
+          "id": "B",
+          "text": "Kensington Oval, Barbados"
+        },
+        {
+          "id": "C",
+          "text": "Dubai International Cricket Stadium, UAE"
+        },
+        {
+          "id": "D",
+          "text": "Narendra Modi Stadium, Ahmedabad"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "On June 29, 2024, India defeated South Africa by 7 runs at Kensington Oval in Bridgetown, Barbados to clinch their second ICC Men’s T20 World Cup title.",
+      "wrongOptionsNote": "A hosted the 2022 T20 WC final; C hosted the 2025 Champions Trophy final; D hosted the 2026 T20 WC final (and 2023 ODI WC final).",
+      "sourceCitation": "ICC",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cricket",
+        "t20-world-cup",
+        "sports",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "T20 WC 2024 Final: India beat SA by 7 runs at Kensington Oval, Barbados."
+    },
+    {
+      "id": "ca3y-96",
+      "number": 96,
+      "category": "gk-current",
+      "subtopic": "ICC Tournaments",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In the final of the ICC Men’s Champions Trophy 2025 held in Dubai, which team did India defeat—and by what margin—to lift their third Champions Trophy title?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Australia, by 6 wickets"
+        },
+        {
+          "id": "B",
+          "text": "South Africa, by 28 runs"
+        },
+        {
+          "id": "C",
+          "text": "New Zealand, by 4 wickets"
+        },
+        {
+          "id": "D",
+          "text": "Pakistan, by 7 wickets"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "India captured their third ICC Champions Trophy crown in Dubai by defeating New Zealand by 4 wickets in the final under captain Rohit Sharma.",
+      "wrongOptionsNote": "A, B, and D name the wrong opponent and winning margin.",
+      "sourceCitation": "ICC / BCCI",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cricket",
+        "champions-trophy",
+        "sports",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Champions Trophy 2025 (Dubai): India beat NZ by 4 wickets (3rd title)."
+    },
+    {
+      "id": "ca3y-97",
+      "number": 97,
+      "category": "gk-current",
+      "subtopic": "ICC Tournaments",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which milestone did the Indian Women’s Cricket Team achieve at Dr. DY Patil Stadium, Navi Mumbai in the ICC Women’s Cricket World Cup 2025 final?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Won their maiden Women’s ODI World Cup title by defeating South Africa by 52 runs"
+        },
+        {
+          "id": "B",
+          "text": "Retained their third consecutive ODI title by beating Australia by 3 wickets"
+        },
+        {
+          "id": "C",
+          "text": "Won their first title by defeating England in a Super Over"
+        },
+        {
+          "id": "D",
+          "text": "Finished as runners-up to Australia by 9 runs"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Hosting the tournament, India defeated South Africa by 52 runs at Dr. DY Patil Stadium in Navi Mumbai to lift their maiden ICC Women’s Cricket World Cup trophy.",
+      "wrongOptionsNote": "B, C, and D misstate the title count, opponent, margin, or outcome.",
+      "sourceCitation": "ICC / BCCI",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cricket",
+        "womens-world-cup",
+        "sports",
+        "2025"
+      ],
+      "highYield": true,
+      "revisionTip": "Women’s ODI WC 2025 (Navi Mumbai): India beat SA by 52 runs — maiden title!"
+    },
+    {
+      "id": "ca3y-98",
+      "number": 98,
+      "category": "gk-current",
+      "subtopic": "ICC Tournaments",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which team did India defeat in the ICC Men’s T20 World Cup 2026 final at Narendra Modi Stadium, Ahmedabad, to successfully defend their title and lift a third crown?",
+      "options": [
+        {
+          "id": "A",
+          "text": "England, by 15 runs"
+        },
+        {
+          "id": "B",
+          "text": "Australia, by 5 wickets"
+        },
+        {
+          "id": "C",
+          "text": "South Africa, by 7 runs"
+        },
+        {
+          "id": "D",
+          "text": "New Zealand, by 96 runs"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "India defeated New Zealand by 96 runs at the Narendra Modi Stadium in Ahmedabad to defend their T20 World Cup crown and capture a record third ICC Men’s T20 World Cup title.",
+      "wrongOptionsNote": "A and B list wrong finalists/margins; C repeats the 2024 T20 World Cup final result against South Africa.",
+      "sourceCitation": "ICC",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cricket",
+        "t20-world-cup",
+        "sports",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "T20 WC 2026 Final (Ahmedabad): India beat NZ by 96 runs (3rd title, defended)."
+    },
+    {
+      "id": "ca3y-99",
+      "number": 99,
+      "category": "gk-current",
+      "subtopic": "Chess Milestones",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements about India’s historic 2024 chess achievements:\n1. D. Gukesh defeated defending champion Ding Liren 7½–6½ in Singapore (December 2024) to become the youngest undisputed World Chess Champion at age 18.\n2. At the 45th FIDE Chess Olympiad in Budapest, Hungary (September 2024), India won gold in both the Open and Women’s sections for the first time.\n3. The World Chess Championship match was decided in rapid tiebreaks after ending 7–7 in classical games.\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "D. Gukesh defeated Ding Liren 7½–6½ in the 14th and final classical game in Singapore (December 2024)—winning with the black pieces without needing rapid tiebreaks—to become the youngest undisputed open-category World Chess Champion. Earlier in September 2024, India swept both Open and Women’s gold medals at the 45th FIDE Chess Olympiad in Budapest.",
+      "wrongOptionsNote": "Statement 3 is false because the match ended decisively in Game 14 (classical), not via rapid tiebreaks.",
+      "sourceCitation": "FIDE / New On Air",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "chess",
+        "gukesh",
+        "olympiad",
+        "2024"
+      ],
+      "highYield": true,
+      "revisionTip": "2024 Chess: Gukesh beat Ding 7½–6½ in classical Game 14 (Singapore); India double gold at Budapest Olympiad."
+    },
+    {
+      "id": "ca3y-100",
+      "number": 100,
+      "category": "gk-current",
+      "subtopic": "Multi-Sport Games 2026",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements about India’s performance at major 2026 multi-sport events:\n1. At the 20th Asian Games 2026 (Aichi-Nagoya, Japan), India finished 4th overall with 85 medals (21 Gold, 27 Silver, 37 Bronze).\n2. India swept both the Men’s (5–1 vs Malaysia) and Women’s (1–0 vs China, first gold since 1982) Hockey Gold medals at Aichi-Nagoya, earning direct LA 2028 Olympic qualification.\n3. At the scaled-down 2026 Commonwealth Games in Glasgow, Scotland, India finished 4th with 39 medals (13 Gold, 17 Silver, 9 Bronze).\n\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three statements are accurate: at the 20th Asian Games (Sept 19–Oct 4, 2026, Aichi-Nagoya), India claimed 85 medals (21G, 27S, 37B; 4th place)—its second-best Asian Games tally—highlighted by Men’s and Women’s Hockey golds securing direct LA 2028 berths. At the Glasgow Commonwealth Games (July 23–Aug 2, 2026), India also finished 4th with 39 medals (13G, 17S, 9B), led by 7 golds in boxing.",
+      "wrongOptionsNote": "A, B, and C each omit one verified 2026 multi-sport milestone.",
+      "sourceCitation": "Asian Games 2026 (AINAGOC) / Commonwealth Sport",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "asian-games",
+        "cwg-2026",
+        "hockey",
+        "sports",
+        "2026"
+      ],
+      "highYield": true,
+      "revisionTip": "2026 Games: Asian Games (Nagoya) 85 medals (21G, 27S, 37B, 4th, M&W Hockey Gold); CWG (Glasgow) 39 medals (4th)."
+    }
+  ]
+}

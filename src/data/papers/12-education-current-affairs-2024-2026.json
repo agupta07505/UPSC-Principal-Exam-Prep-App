@@ -1,0 +1,1764 @@
+{
+  "title": "Education Current Affairs (2024–2026)",
+  "subtitle": "50 Verified UPSC MCQs • Policies, Schemes & Rankings",
+  "sourceMaterialName": "UPSC Education Current Affairs (2024–2026)",
+  "coverStyle": "emerald-grid",
+  "examConfig": {
+    "durationMinutes": 50,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "educa-1",
+      "number": 1,
+      "category": "educational-policies",
+      "subtopic": "Viksit Bharat Shiksha Adhishthan Bill, 2025",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "The Viksit Bharat Shiksha Adhishthan (VBSA) Bill, 2025—introduced in the Lok Sabha on December 15, 2025 as the legislative successor to the proposed HECI—seeks to subsume which set of three legacy regulators?",
+      "options": [
+        {
+          "id": "A",
+          "text": "UGC, NMC, and NCTE"
+        },
+        {
+          "id": "B",
+          "text": "UGC, AICTE, and NCTE"
+        },
+        {
+          "id": "C",
+          "text": "AICTE, BCI, and PCI"
+        },
+        {
+          "id": "D",
+          "text": "UGC, AICTE, and NAAC only (excluding NCTE)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Introduced in the Lok Sabha on December 15, 2025, the VBSA Bill, 2025 repeals the UGC Act (1956), AICTE Act (1987), and NCTE Act (1993) to create a single umbrella commission for general, technical, and teacher education. Unlike the legacy UGC, the VBSA does not allocate financial grants; funding is separated and handled directly by the Ministry of Education.",
+      "wrongOptionsNote": "A wrongly includes the National Medical Commission (NMC), which remains outside VBSA. C names BCI (Law) and PCI (Pharmacy), both excluded from VBSA. D omits NCTE, which is specifically subsumed under the Bill.",
+      "sourceCitation": "PRS India; PIB Ministry of Education (Dec 15, 2025)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["vbsa-2025", "heci", "ugc", "regulatory-reform"],
+      "highYield": true,
+      "revisionTip": "VBSA Bill 2025 = UGC + AICTE + NCTE merged; funding stays directly with MoE."
+    },
+    {
+      "id": "educa-2",
+      "number": 2,
+      "category": "educational-policies",
+      "subtopic": "VBSA Bill, 2025 — Three Independent Councils",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the three independent functional councils proposed under the Viksit Bharat Shiksha Adhishthan (VBSA) Bill, 2025 with their primary mandate:\nList I (Council):\n1. Viniyaman Parishad\n2. Manak Parishad\n3. Gunvatta Parishad\nList II (Mandate):\nP. Institutional accreditation and quality assurance frameworks\nQ. Enforcement of minimum standards, compliance, and institutional autonomy\nR. Framing of academic standards, curriculum guidelines, and learning outcomes",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–P, 2–Q, 3–R"
+        },
+        {
+          "id": "B",
+          "text": "1–R, 2–Q, 3–P"
+        },
+        {
+          "id": "C",
+          "text": "1–Q, 2–R, 3–P"
+        },
+        {
+          "id": "D",
+          "text": "1–Q, 2–P, 3–R"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "To ensure structural separation of powers recommended by NEP 2020, the VBSA houses three independent councils: Viniyaman Parishad (Regulatory Council) enforces compliance and operational standards; Manak Parishad (Standards Council) frames academic standards and learning outcomes; and Gunvatta Parishad (Accreditation Council) oversees accreditation and quality assurance.",
+      "wrongOptionsNote": "A scrambles all three pairs. B swaps Regulation (Viniyaman) with Standards (Manak). D swaps Standards (Manak) with Accreditation (Gunvatta).",
+      "sourceCitation": "PRS India Summary of VBSA Bill, 2025; PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": ["vbsa-2025", "viniyaman", "manak", "gunvatta"],
+      "highYield": true,
+      "revisionTip": "Viniyaman = Regulation, Manak = Standards, Gunvatta = Accreditation (VMG)."
+    },
+    {
+      "id": "educa-3",
+      "number": 3,
+      "category": "educational-policies",
+      "subtopic": "VBSA Bill, 2025 — Exclusions, Penalties & JPC",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding the Viksit Bharat Shiksha Adhishthan (VBSA) Bill, 2025:\n1. Professional education governed by the Pharmacy Council of India, Bar Council of India, Veterinary Council of India, and medical, dental, and nursing frameworks is excluded from VBSA's direct regulatory purview.\n2. The Bill proposes graded monetary penalties ranging from ₹10 lakh to ₹75 lakh for repeated contraventions, and penalties of ₹2 crore or more for unauthorized universities.\n3. Following introduction, the Bill was referred to a Joint Parliamentary Committee (JPC) chaired by Daggubati Purandeswari.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three statements are correct. The VBSA Bill exempts medicine, dentistry, nursing, pharmacy (PCI), law (BCI), and veterinary sciences (VCI), while preserving the Council of Architecture's statutory role over professional architectural practice. It introduces graded penalties (₹10–75 lakh for contraventions; ₹2 crore+ for unauthorized institutions) and was referred to a JPC chaired by BJP MP Daggubati Purandeswari to address federalism and autonomy concerns.",
+      "wrongOptionsNote": "A omits the JPC referral (statement 3 is true). B omits the statutory exclusions (statement 1 is true). C omits the graded penalty structure (statement 2 is true).",
+      "sourceCitation": "PRS India; Lok Sabha JPC Records (2025–2026)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["vbsa-2025", "jpc", "penalties", "professional-councils"],
+      "highYield": true,
+      "revisionTip": "VBSA excludes Med/Dental/Nursing/Pharmacy/Law/Vet; JPC chair: Daggubati Purandeswari."
+    },
+    {
+      "id": "educa-4",
+      "number": 4,
+      "category": "educational-policies",
+      "subtopic": "Public Examinations Act, 2024",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "The Public Examinations (Prevention of Unfair Means) Act, 2024, which classifies all offences under it as cognizable, non-bailable, and non-compoundable, was brought into force across India on which date?",
+      "options": [
+        {
+          "id": "A",
+          "text": "June 21, 2024"
+        },
+        {
+          "id": "B",
+          "text": "February 12, 2024"
+        },
+        {
+          "id": "C",
+          "text": "April 1, 2024"
+        },
+        {
+          "id": "D",
+          "text": "August 15, 2024"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The Public Examinations (Prevention of Unfair Means) Act, 2024 received Presidential assent on February 12, 2024, and was officially enforced by Central Government notification on June 21, 2024. It covers examinations conducted by UPSC, SSC, RRBs, IBPS, NTA, and notified central ministries/departments to curb paper leaks and cheating syndicates.",
+      "wrongOptionsNote": "B (February 12, 2024) is the Presidential assent date, not the enforcement date. C (start of FY 2024–25) and D (Independence Day 2024) are distractors unrelated to its notification.",
+      "sourceCitation": "PIB; DoPT Gazette Notification (June 21, 2024)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["public-examinations-act", "anti-cheating", "2024", "nta"],
+      "highYield": true,
+      "revisionTip": "Assent: Feb 12, 2024; Enforcement: June 21, 2024; Cognizable, non-bailable, non-compoundable."
+    },
+    {
+      "id": "educa-5",
+      "number": 5,
+      "category": "educational-policies",
+      "subtopic": "Public Examinations Amendment Act, 2026",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding the Public Examinations (Prevention of Unfair Means) Amendment Act, 2026 passed by Parliament in July 2026:\n1. For individuals convicted of unfair means, imprisonment was raised from 3–5 years to 5–10 years, and the maximum fine from ₹10 lakh to ₹50 lakh.\n2. For service providers involved in unfair means, the maximum fine was raised to ₹5 crore and the debarment period doubled from 4 years to 8 years.\n3. For organized examination crime syndicates, the minimum punishment is 7 years' imprisonment (up to 10 years) and a minimum fine of ₹10 crore.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2, and 3"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "All three statements accurately reflect the 2026 Amendment Act (introduced July 27, 2026 and passed in the Monsoon Session). It sharply escalated deterrence across all three tiers—individuals (5–10 yrs / up to ₹50 lakh), service providers (up to ₹5 crore / 8-year debarment + cost recovery), and organized crime (7–10 yrs / min ₹10 crore)—while providing for Special Fast-Track Courts and time-bound probes.",
+      "wrongOptionsNote": "A misses statement 3 on organized crime syndicates (₹10 crore min fine). C misses statement 1 on individual penalties. D misses statement 2 on service provider penalties and doubled 8-year debarment.",
+      "sourceCitation": "PRS India; PIB (July 2026 Monsoon Session)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["public-examinations-act", "amendment-2026", "penalties", "paper-leak"],
+      "highYield": true,
+      "revisionTip": "2026 Amendment: Indiv 5–10y/₹50L; Provider ₹5cr/8y ban; Org crime 7–10y/min ₹10cr."
+    },
+    {
+      "id": "educa-6",
+      "number": 6,
+      "category": "educational-policies",
+      "subtopic": "NEP 2020 Quantitative Targets",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Marking its 5th anniversary in July 2025 and 6th anniversary in July 2026, which combination correctly states the core Gross Enrolment Ratio (GER) and public expenditure targets set by NEP 2020?",
+      "options": [
+        {
+          "id": "A",
+          "text": "100% school GER by 2025; 40% higher-education GER by 2030; 5% of GDP"
+        },
+        {
+          "id": "B",
+          "text": "100% school GER by 2035; 50% higher-education GER by 2030; 6% of GDP"
+        },
+        {
+          "id": "C",
+          "text": "100% school GER (preschool–secondary) by 2030; 50% higher-education GER by 2035; 6% of GDP"
+        },
+        {
+          "id": "D",
+          "text": "95% school GER by 2030; 50% higher-education GER by 2040; 4.5% of GDP"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "NEP 2020 sets three landmark macro targets: 100% GER from preschool to secondary level by 2030; 50% GER in higher education (including vocational education) by 2035 (up from a 26.3% 2018 baseline); and reaching public investment of 6% of GDP jointly by the Centre and States, reaffirming the Kothari Commission (1966) goal.",
+      "wrongOptionsNote": "A understates all three targets and moves deadlines too early. B swaps 2030 and 2035. D lowers school GER to 95% (confusing it with ULLAS) and delays higher-education GER to 2040.",
+      "sourceCitation": "Ministry of Education, NEP 2020 Document; PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": ["nep-2020", "ger-targets", "gdp", "school-education"],
+      "highYield": true,
+      "revisionTip": "NEP 2020 rule of thumb: 100% school by 2030, 50% HE by 2035, 6% GDP."
+    },
+    {
+      "id": "educa-7",
+      "number": 7,
+      "category": "educational-policies",
+      "subtopic": "NEP 2020 — NCF Suite & 5+3+3+4",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the four National Curriculum Frameworks mandated under NEP 2020 with their respective domains or release milestones:\nList I (Framework):\n1. NCF-FS (2022)\n2. NCF-SE (2023)\n3. NCF-TE\n4. NCFAE\nList II (Domain / Focus):\nP. Adult literacy, lifelong learning, and numeracy beyond schooling age\nQ. Foundational Stage (ages 3–8; 3 years ECCE + Grades 1–2)\nR. Full school education across the 5+3+3+4 structure (ages 3–18)\nS. Teacher preparation aligned with 4-year ITEP and NPST",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–Q, 2–R, 3–S, 4–P"
+        },
+        {
+          "id": "B",
+          "text": "1–R, 2–Q, 3–S, 4–P"
+        },
+        {
+          "id": "C",
+          "text": "1–Q, 2–R, 3–P, 4–S"
+        },
+        {
+          "id": "D",
+          "text": "1–Q, 2–S, 3–R, 4–P"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "NEP 2020 mandated four NCFs: NCF-FS (Oct 2022) covers the Foundational Stage (ages 3–8); NCF-SE (Aug 2023) covers the complete 5+3+3+4 school curriculum (ages 3–18); NCF-TE targets teacher education linked to the 4-year Integrated Teacher Education Programme (ITEP) and National Professional Standards for Teachers (NPST); and NCFAE covers Adult Education.",
+      "wrongOptionsNote": "B swaps Foundational Stage (FS) and School Education (SE). C swaps Teacher Education (TE) and Adult Education (AE). D swaps SE and TE.",
+      "sourceCitation": "NCERT; PIB (NCF-FS 2022 & NCF-SE 2023)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["ncf-fs", "ncf-se", "ncf-te", "nep-2020"],
+      "highYield": true,
+      "revisionTip": "4 NCFs: FS (2022, ages 3–8), SE (2023, ages 3–18), TE (teachers), AE (adults)."
+    },
+    {
+      "id": "educa-8",
+      "number": 8,
+      "category": "educational-policies",
+      "subtopic": "ANRF — PMECRG & MAHA Programs",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under the Anusandhan National Research Foundation (ANRF)—operationalized in February 2024—what is the maximum research grant support provided to an early-career researcher under the Prime Minister Early Career Research Grant (PMECRG)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Up to ₹25 lakh (plus overheads) for 2 years"
+        },
+        {
+          "id": "B",
+          "text": "Up to ₹40 lakh (plus overheads) for 5 years"
+        },
+        {
+          "id": "C",
+          "text": "Up to ₹1 crore (plus overheads) for 3 years"
+        },
+        {
+          "id": "D",
+          "text": "Up to ₹60 lakh (plus overheads) for 3 years"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Operationalized under the ANRF Act, 2023 (enforced February 2024), PMECRG supports young PhD/MD/MS researchers in their initial regular academic appointments with grants of up to ₹60 lakh (plus overheads) for 3 years, alongside flexible recurring budget norms. ANRF also runs the mission-mode MAHA programme (including MAHA-EV with mandatory industry co-funding).",
+      "wrongOptionsNote": "A and B understate the PMECRG grant cap and misstate the duration. C inflates the individual early-career grant to ₹1 crore; larger multi-institutional funding sits under MAHA and PAIR.",
+      "sourceCitation": "ANRF Official Portal (anrfonline.in); PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": ["anrf", "pmecrg", "maha-ev", "research"],
+      "highYield": true,
+      "revisionTip": "ANRF PMECRG = up to ₹60 lakh (+ overheads) for 3 years for young researchers."
+    },
+    {
+      "id": "educa-9",
+      "number": 9,
+      "category": "educational-policies",
+      "subtopic": "ANRF — PAIR Hub-and-Spoke Model",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding ANRF's Partnerships for Accelerated Innovation and Research (PAIR) programme:\n1. It operates on a mentorship-driven Hub-and-Spoke model, pairing one top-tier Hub institution with 3 to 7 emerging Spoke institutions (such as state public and central universities).\n2. Selected PAIR networks receive grants of up to ₹100 crore over 5 years.\n3. Within each network grant, 70% of the funds are allocated to the Hub institution and 30% to the Spoke institutions.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Statements 1 and 2 are correct: PAIR builds networks of 1 premier Hub (e.g., IISc, IIT Bombay, IIT Ropar, IIT Indore, JNU, NIT Rourkela, Univ of Hyderabad) with 3–7 emerging Spoke institutions, providing up to ₹100 crore per network over 5 years. Statement 3 is reversed: 70% of the grant goes directly to the Spoke institutions to build research capacity, while 30% goes to the Hub for coordination and shared resources.",
+      "wrongOptionsNote": "A and D wrongly accept statement 3 (the 70:30 split favors Spokes, not Hubs). C accepts statement 3 and drops the true Hub-and-Spoke structure in statement 1.",
+      "sourceCitation": "PIB; ANRF Official Guidelines (anrf.gov.in)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["anrf", "pair", "hub-and-spoke", "higher-education"],
+      "highYield": true,
+      "revisionTip": "PAIR: up to ₹100 cr/5 yrs; 70% to Spokes (capacity building), 30% to Hub."
+    },
+    {
+      "id": "educa-10",
+      "number": 10,
+      "category": "educational-policies",
+      "subtopic": "UGC Reforms & Draft Regulations 2024–2025",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding UGC reforms introduced in 2024–2025:\n1. From academic session 2024–25, Indian HEIs were permitted to conduct biannual admissions—typically in July/August and January/February.\n2. Under the Apprenticeship-Embedded Degree Programme (AEDP), credit-backed industry apprenticeships are integrated into formal degree curricula.\n3. The Draft UGC (Minimum Qualifications for Teachers and Academic Staff) Regulations, 2025 allow senior experts from industry, public administration, or PSUs with scholarly contributions to be eligible for Vice-Chancellor appointments, via a 3-member Search-cum-Selection Committee chaired by a Visitor/Chancellor nominee.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2, and 3"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "All three statements are correct. UGC approved biannual admissions from 2024–25 and formalized AEDP guidelines to boost employability via credit-bearing apprenticeships. The January 2025 Draft UGC Regulations also replace rigid API scoring with holistic metrics, remove strict UG–PG–PhD subject-matching, open VC eligibility to eminent non-academics/industry leaders, and mandate a 3-member Search-cum-Selection Committee chaired by the Visitor/Chancellor's nominee.",
+      "wrongOptionsNote": "B omits statement 3 on the 2025 Draft VC norms. C omits statement 1 on biannual admissions. D omits statement 2 on the Apprenticeship-Embedded Degree Programme (AEDP).",
+      "sourceCitation": "UGC; PIB (Draft Regulations Jan 2025 & AEDP)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["ugc", "biannual-admissions", "aedp", "draft-regulations-2025"],
+      "highYield": true,
+      "revisionTip": "UGC 2024–25: 2x admissions, AEDP credits, non-academic VC eligibility & no rigid API."
+    },
+    {
+      "id": "educa-11",
+      "number": 11,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2025–26 Education Outlay",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What was the total Budget Estimate (BE) allocated to the Ministry of Education in the Union Budget 2025–26, along with its split between School Education and Higher Education?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹1,21,118 crore (School ₹73,008 cr; Higher ₹48,110 cr)"
+        },
+        {
+          "id": "B",
+          "text": "₹1,39,289 crore (School ₹83,562 cr; Higher ₹55,727 cr)"
+        },
+        {
+          "id": "C",
+          "text": "₹1,28,650 crore (School ₹78,572 cr; Higher ₹50,078 cr)"
+        },
+        {
+          "id": "D",
+          "text": "₹1,32,400 crore (School ₹80,200 cr; Higher ₹52,200 cr)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Union Budget 2025–26 allocated ₹1,28,650 crore to the Ministry of Education—a 6.22% rise over BE 2024–25. The Department of School Education and Literacy received ₹78,572 crore (~61% share), while the Department of Higher Education received ₹50,078 crore (~39% share).",
+      "wrongOptionsNote": "A reflects approximate 2024–25 levels. B is the subsequent Union Budget 2026–27 allocation. D is a fabricated distractor figure.",
+      "sourceCitation": "PIB; Union Budget 2025–26 Documents",
+      "verifiedDate": "2026-12-30",
+      "tags": ["budget-2025-26", "education-outlay", "school-education", "higher-education"],
+      "highYield": true,
+      "revisionTip": "BE 2025–26: ₹1,28,650 cr = School ₹78,572 cr (61%) + Higher ₹50,078 cr (39%)."
+    },
+    {
+      "id": "educa-12",
+      "number": 12,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2025–26 Key Initiatives",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following education announcements made in the Union Budget 2025–26:\n1. Setting up 50,000 Atal Tinkering Labs in government schools over 5 years.\n2. Establishing a Centre of Excellence in Artificial Intelligence for Education with a total outlay of ₹500 crore.\n3. Launching the Bharatiya Bhasha Pustak Scheme to provide digital-form Indian-language books for school and higher education.\n4. Extending broadband connectivity to all government secondary schools in rural areas under BharatNet.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2, and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2, 3, and 4 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 4 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, 3, and 4"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All four were flagship announcements in Union Budget 2025–26: 50,000 Atal Tinkering Labs in govt schools over 5 years; a ₹500 crore AI Centre of Excellence for Education; the Bharatiya Bhasha Pustak Scheme for digital Indian-language textbooks; and rural govt secondary school broadband under BharatNet (alongside 10,000 PMRF fellowships and expansion of post-2014 IITs by 6,500 seats).",
+      "wrongOptionsNote": "A omits the BharatNet rural secondary school broadband rollout. B omits the 50,000 Atal Tinkering Labs. C omits both the ₹500 cr AI CoE and Bharatiya Bhasha Pustak Scheme.",
+      "sourceCitation": "PIB Union Budget 2025–26 Highlights",
+      "verifiedDate": "2026-12-30",
+      "tags": ["budget-2025-26", "atal-tinkering-labs", "ai-coe", "bharatiya-bhasha-pustak"],
+      "highYield": true,
+      "revisionTip": "Budget 25–26 quartet: 50k ATLs, ₹500cr AI CoE, Bharatiya Bhasha Pustak, BharatNet."
+    },
+    {
+      "id": "educa-13",
+      "number": 13,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2026–27 Education Outlay",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In the Union Budget 2026–27, the Ministry of Education received its highest-ever allocation of ₹1,39,289.48 crore (up 8.27% over BE 2025–26). How is this divided between School Education and Higher Education?",
+      "options": [
+        {
+          "id": "A",
+          "text": "School Education ₹83,562.26 crore; Higher Education ₹55,727.22 crore"
+        },
+        {
+          "id": "B",
+          "text": "School Education ₹78,572.00 crore; Higher Education ₹60,717.48 crore"
+        },
+        {
+          "id": "C",
+          "text": "School Education ₹88,100.00 crore; Higher Education ₹51,189.48 crore"
+        },
+        {
+          "id": "D",
+          "text": "School Education ₹80,500.20 crore; Higher Education ₹58,789.28 crore"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "In BE 2026–27, the Department of School Education & Literacy received ₹83,562.26 crore (~60% share, up 6.35%), and the Department of Higher Education received ₹55,727.22 crore (~40% share, up 11.28%), totalling ₹1,39,289.48 crore—an 8.27% increase over BE 2025–26.",
+      "wrongOptionsNote": "B retains the previous year's School Education figure and overstates Higher Education. C and D are incorrect splits that do not match Demand for Grants 2026–27.",
+      "sourceCitation": "PIB; PRS India; MoE Budget 2026–27 Brief",
+      "verifiedDate": "2026-12-30",
+      "tags": ["budget-2026-27", "education-outlay", "school-education", "higher-education"],
+      "highYield": true,
+      "revisionTip": "BE 2026–27: ₹1,39,289.48 cr (+8.27%) = School ₹83,562.26 + Higher ₹55,727.22."
+    },
+    {
+      "id": "educa-14",
+      "number": 14,
+      "category": "gk-current",
+      "subtopic": "Union Budget 2026–27 New Proposals",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following new education proposals announced in the Union Budget 2026–27:\n1. Setting up AVGC Content Creator Labs in 15,000 secondary schools and 500 colleges, supported via the Indian Institute of Creative Technologies (IICT), Mumbai.\n2. Establishing one Girls' Hostel in every district for female students in higher-education STEM institutions using capital support and Viability Gap Funding (VGF).\n3. Supporting states via a challenge route to develop 5 University Townships near major industrial and logistics corridors.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2, and 3"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "All three proposals are from Union Budget 2026–27: AVGC (Animation, Visual Effects, Gaming & Comics) Content Creator Labs across 15,000 secondary schools and 500 colleges with IICT Mumbai support; one STEM Girls' Hostel in every district backed by capital support/VGF; and 5 integrated University Townships near industrial/logistics corridors developed via a challenge route.",
+      "wrongOptionsNote": "A omits the 5 University Townships. C omits the AVGC Content Creator Labs. D omits the nationwide district-level STEM Girls' Hostels.",
+      "sourceCitation": "PIB; PRS India; Sansad Budget Speech 2026–27",
+      "verifiedDate": "2026-12-30",
+      "tags": ["budget-2026-27", "avgc-labs", "girls-hostel", "university-townships"],
+      "highYield": true,
+      "revisionTip": "Budget 26–27 trio: 15k+500 AVGC Labs, 1 STEM Girls' Hostel/district, 5 Univ Townships."
+    },
+    {
+      "id": "educa-15",
+      "number": 15,
+      "category": "gk-current",
+      "subtopic": "One Nation, One Subscription (ONOS)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Approved by the Union Cabinet on November 25, 2024 and operational from January 1, 2025, what is the total financial outlay and nodal coordinating agency for the 'One Nation, One Subscription' (ONOS) scheme?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹4,500 crore over 3 years; coordinated by AICTE"
+        },
+        {
+          "id": "B",
+          "text": "₹6,069 crore over 5 years; coordinated by NIScPR"
+        },
+        {
+          "id": "C",
+          "text": "₹6,000 crore over 3 calendar years (2025–2027); coordinated by INFLIBNET"
+        },
+        {
+          "id": "D",
+          "text": "₹8,000 crore over 4 years; coordinated by ANRF"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "ONOS was approved with a total outlay of ₹6,000 crore for 3 calendar years (2025, 2026, and 2027). Coordinated digitally by the Information and Library Network (INFLIBNET) Centre (an autonomous inter-university centre of the UGC), it gives students and researchers in 6,300+ government HEIs and central R&D institutes unified access to roughly 13,000 e-journals from ~30 international scholarly publishers.",
+      "wrongOptionsNote": "A understates the outlay and names the wrong agency (AICTE). B cites an inaccurate ₹6,069 crore figure, wrong duration (5 yrs), and wrong agency. D overstates both outlay and tenure and misattributes coordination to ANRF.",
+      "sourceCitation": "PIB Cabinet Release (Nov 25, 2024); onos.gov.in",
+      "verifiedDate": "2026-12-30",
+      "tags": ["onos", "inflibnet", "journals", "research-access"],
+      "highYield": true,
+      "revisionTip": "ONOS = ₹6,000 cr (2025–27), ~13,000 journals, 30 publishers, INFLIBNET nodal body."
+    },
+    {
+      "id": "educa-16",
+      "number": 16,
+      "category": "gk-current",
+      "subtopic": "PM-Vidyalaxmi Scheme (Nov 2024)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding the PM-Vidyalaxmi Central Sector Scheme approved by the Union Cabinet on November 6, 2024:\n1. Meritorious students admitted to listed Quality Higher Educational Institutions (QHEIs) are eligible for collateral-free and guarantor-free education loans.\n2. The Government provides a 75% credit guarantee on education loans up to ₹7.5 lakh.\n3. Students with annual family income up to ₹8 lakh receive a 3% interest subvention on loans up to ₹10 lakh during the moratorium period, disbursed digitally via e-Rupee (CBDC) wallets.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three features are core pillars of PM-Vidyalaxmi: collateral/guarantor-free loans for QHEIs via a unified portal; 75% credit guarantee for loans up to ₹7.5 lakh to de-risk bank lending; and 3% interest subvention during the moratorium for annual family income up to ₹8 lakh on loans up to ₹10 lakh (supplementing full subvention under CSIS for income up to ₹4.5 lakh), disbursed via e-Rupee (CBDC) vouchers/wallets.",
+      "wrongOptionsNote": "A omits the 3% interest subvention and e-Rupee mechanism. B omits the collateral-free and guarantor-free nature for QHEIs. C omits the 75% credit guarantee up to ₹7.5 lakh.",
+      "sourceCitation": "PIB Cabinet Release (Nov 6, 2024); myscheme.gov.in",
+      "verifiedDate": "2026-12-30",
+      "tags": ["pm-vidyalaxmi", "education-loan", "cbdc", "interest-subvention"],
+      "highYield": true,
+      "revisionTip": "PM-Vidyalaxmi: 75% guarantee ≤₹7.5L; 3% subvention ≤₹10L loan (income ≤₹8L); e-Rupee."
+    },
+    {
+      "id": "educa-17",
+      "number": 17,
+      "category": "gk-current",
+      "subtopic": "PM SHRI Schools Scheme",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under the PM SHRI (Pradhan Mantri Schools for Rising India) Centrally Sponsored Scheme (2022–23 to 2026–27), what is the target number of exemplar NEP 2020 schools and total approved project cost?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14,500+ schools; total cost ₹27,360 crore (central share ₹18,128 crore)"
+        },
+        {
+          "id": "B",
+          "text": "10,000 schools; total cost ₹18,128 crore (central share ₹12,500 crore)"
+        },
+        {
+          "id": "C",
+          "text": "25,000 schools; total cost ₹35,000 crore (100% centrally funded)"
+        },
+        {
+          "id": "D",
+          "text": "14,500+ schools; total cost ₹15,000 crore (50:50 sharing)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Launched on September 7, 2022, PM SHRI upgrades over 14,500 existing Central, State, UT, KVS, and NVS schools into exemplar NEP 2020 institutions via a 3-stage Challenge Mode. Its 5-year outlay (2022–23 to 2026–27) is ₹27,360 crore (₹18,128 crore central share), featuring 'Green School' benchmarks like solar panels, LED lighting, rainwater harvesting, nutrition gardens, and plastic-free campuses.",
+      "wrongOptionsNote": "B lowers the target to 10,000 and confuses central share with total cost. C overstates school count and mislabels it as 100% Central Sector. D understates total cost and misstates the funding split.",
+      "sourceCitation": "PIB; Ministry of Education (pmshrischools.education.gov.in)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["pm-shri", "green-schools", "challenge-mode", "nep-2020"],
+      "highYield": true,
+      "revisionTip": "PM SHRI: 14,500+ schools, ₹27,360 cr (₹18,128 cr Centre), 2022–27, Green Schools."
+    },
+    {
+      "id": "educa-18",
+      "number": 18,
+      "category": "gk-current",
+      "subtopic": "ULLAS — Full Literacy Declarations",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Arrange the following Union Territories and States in the correct chronological order in which they were declared 'fully literate' (95%+ benchmark) under the ULLAS – New India Literacy Programme during 2024–2025:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mizoram → Ladakh → Goa → Himachal Pradesh → Tripura"
+        },
+        {
+          "id": "B",
+          "text": "Ladakh → Mizoram & Goa → Tripura → Himachal Pradesh"
+        },
+        {
+          "id": "C",
+          "text": "Goa → Ladakh → Tripura → Mizoram → Himachal Pradesh"
+        },
+        {
+          "id": "D",
+          "text": "Ladakh → Tripura → Mizoram → Goa → Himachal Pradesh"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Ladakh became the first administrative unit/UT to achieve full functional literacy under ULLAS on June 24, 2024. In May 2025, Mizoram (recognized as the first fully literate State) and Goa crossed the milestone, followed by Tripura in June 2025 (95.6%) and Himachal Pradesh in September 2025 (around International Literacy Day).",
+      "wrongOptionsNote": "A wrongly places Mizoram before Ladakh. C places Goa first. D puts Tripura before Mizoram and Goa, inverting the May–June 2025 sequence.",
+      "sourceCitation": "PIB Ministry of Education (2024–2025 releases)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["ullas", "full-literacy", "ladakh", "mizoram"],
+      "highYield": true,
+      "revisionTip": "ULLAS order: Ladakh (Jun '24) → Mizoram/Goa (May '25) → Tripura (Jun '25) → HP (Sep '25)."
+    },
+    {
+      "id": "educa-19",
+      "number": 19,
+      "category": "gk-current",
+      "subtopic": "ULLAS 95% Full Literacy Benchmark",
+      "type": "assertion-reason",
+      "difficulty": "easy",
+      "stem": "Given below are two statements, labelled Assertion (A) and Reason (R):\nAssertion (A): Under the ULLAS – New India Literacy Programme (2022–27), a State or Union Territory achieving a 95% literacy rate among citizens aged 15 and above is officially deemed 'fully literate'.\nReason (R): The 95% threshold accounts for practical limitations to reaching 100%, such as advanced old age or intellectual disabilities among a small fraction of the population.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both Assertion and Reason are true, and (R) directly explains (A). Operating from FY 2022–23 to 2026–27 via volunteerism and the ULLAS app (with NIOS conducting the Foundational Literacy and Numeracy Assessment Test, FLNAT), the Ministry of Education sets 95% as the operational definition of full literacy because factors like extreme old age and severe intellectual disability preclude absolute 100% certification.",
+      "wrongOptionsNote": "B misses the direct causal link between the practical barrier and the 95% benchmark. C wrongly rejects the official MoE rationale. D wrongly denies the 95% threshold rule.",
+      "sourceCitation": "Ministry of Education; PIB (ULLAS Framework)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["ullas", "adult-literacy", "flnat", "nios"],
+      "highYield": false,
+      "revisionTip": "ULLAS: 15+ yrs, FLNAT by NIOS, 95% = full literacy (practical 5% buffer)."
+    },
+    {
+      "id": "educa-20",
+      "number": 20,
+      "category": "educational-policies",
+      "subtopic": "NIPUN Bharat Mission",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Launched on July 5, 2021 under Samagra Shiksha to achieve universal Foundational Literacy and Numeracy (FLN) by the end of Grade 3, the NIPUN Bharat Mission carries which target deadline?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2024–25"
+        },
+        {
+          "id": "B",
+          "text": "2025–26"
+        },
+        {
+          "id": "C",
+          "text": "2029–30"
+        },
+        {
+          "id": "D",
+          "text": "2026–27"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "NIPUN Bharat (National Initiative for Proficiency in Reading with Understanding and Numeracy) targets universal FLN—reading with comprehension, purposeful writing, and basic arithmetic—by the end of Grade 3 by 2026–27. Key tools include the 3-month play-based Grade 1 school-preparation module 'Vidya Pravesh', Jaadui Pitara, and DIKSHA-hosted teacher training.",
+      "wrongOptionsNote": "A and B pre-date the official mission deadline. C confuses NIPUN Bharat's FLN deadline with NEP 2020's 100% school GER target year (2030).",
+      "sourceCitation": "Ministry of Education, NIPUN Bharat Guidelines; PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": ["nipun-bharat", "fln", "vidya-pravesh", "samagra-shiksha"],
+      "highYield": true,
+      "revisionTip": "NIPUN Bharat: launched Jul 5, 2021; FLN by Grade 3; deadline 2026–27."
+    },
+    {
+      "id": "educa-21",
+      "number": 21,
+      "category": "gk-current",
+      "subtopic": "PM POSHAN Cooking Cost Revision",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Effective May 1, 2025, following a ~9.5% inflation-linked revision based on CPI-RL, what are the revised central cooking (material) cost rates per child per day under the PM POSHAN Scheme?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹4.97 (Balvatika/Primary) and ₹7.45 (Upper Primary)"
+        },
+        {
+          "id": "B",
+          "text": "₹6.19 (Balvatika/Primary) and ₹9.29 (Upper Primary)"
+        },
+        {
+          "id": "C",
+          "text": "₹6.78 (Balvatika/Primary) and ₹10.17 (Upper Primary)"
+        },
+        {
+          "id": "D",
+          "text": "₹7.50 (Balvatika/Primary) and ₹11.25 (Upper Primary)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Effective May 1, 2025, the Ministry of Education raised PM POSHAN material/cooking costs by 9.5% to ₹6.78 per child/day for Balvatika and Primary classes (I–V) and ₹10.17 per child/day for Upper Primary classes (VI–VIII). The costs follow standard sharing ratios: 60:40 for most states, 90:10 for NE & Himalayan states, and 100% central funding for UTs without legislature.",
+      "wrongOptionsNote": "A reflects older pre-December 2024 rates. B reflects the intermediate December 2024 rate prior to the May 1, 2025 hike. D is a fabricated higher figure.",
+      "sourceCitation": "PIB Ministry of Education (May 2025 PM POSHAN Revision)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["pm-poshan", "cooking-cost", "balvatika", "cpi-rl"],
+      "highYield": true,
+      "revisionTip": "PM POSHAN (May 1, 2025): ₹6.78 Primary/Balvatika, ₹10.17 Upper Primary (+9.5%)."
+    },
+    {
+      "id": "educa-22",
+      "number": 22,
+      "category": "gk-current",
+      "subtopic": "Samagra Shiksha, PM POSHAN & KGBV (2026–27)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In the Union Budget 2026–27, what are the Budget Estimates (BE) for Samagra Shiksha and PM POSHAN respectively, and up to which class have Kasturba Gandhi Balika Vidyalayas (KGBVs) been prioritized for upgradation under NEP 2020?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Samagra Shiksha ₹37,500 cr; PM POSHAN ₹10,600 cr; KGBV up to Class 10"
+        },
+        {
+          "id": "B",
+          "text": "Samagra Shiksha ₹42,100 cr; PM POSHAN ₹12,750 cr; KGBV up to Class 12"
+        },
+        {
+          "id": "C",
+          "text": "Samagra Shiksha ₹48,000 cr; PM POSHAN ₹15,000 cr; KGBV up to Class 12"
+        },
+        {
+          "id": "D",
+          "text": "Samagra Shiksha ₹42,100 cr; PM POSHAN ₹12,500 cr; KGBV up to Class 8 only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "BE 2026–27 allocated ₹42,100 crore to Samagra Shiksha (the overarching pre-school to Class 12 scheme) and ₹12,750 crore to PM POSHAN (up from ₹12,500 cr BE / ₹10,600 cr RE in 2025–26). Operating within Samagra Shiksha, KGBVs—residential schools for girls from SC, ST, OBC, minority, and BPL families—have been upgraded to Classes 6–12 to curb secondary-level dropouts.",
+      "wrongOptionsNote": "A uses the 2025–26 RE for PM POSHAN and understates Samagra Shiksha and KGBV level. C overstates both budget figures. D gives the 2025–26 BE for PM POSHAN and wrongly restricts KGBVs to Class 8.",
+      "sourceCitation": "Union Budget 2026–27; MoE DSEL; PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": ["samagra-shiksha", "pm-poshan", "kgbv", "budget-2026-27"],
+      "highYield": false,
+      "revisionTip": "BE 26–27: Samagra Shiksha ₹42,100 cr; PM POSHAN ₹12,750 cr; KGBV = Classes 6–12."
+    },
+    {
+      "id": "educa-23",
+      "number": 23,
+      "category": "pedagogy-evaluation",
+      "subtopic": "CBSE Two Board Exams — Class X (2026)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Under CBSE's two-board-exam reform implemented for Class X starting with the 2026 examination cycle, which statement accurately describes the structure of the two phases?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The first exam (beginning mid-February) is mandatory for all regular students, while the second exam (May) is optional for improvement/compartment; internal assessment carries forward."
+        },
+        {
+          "id": "B",
+          "text": "Both exams are strictly compulsory, and the final marksheet displays the average of the two scores."
+        },
+        {
+          "id": "C",
+          "text": "Students take half the syllabus in February and the remaining half in May as two independent semester exams."
+        },
+        {
+          "id": "D",
+          "text": "The two-exam format applies simultaneously to both Class X and Class XII from 2026."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Aligned with NEP 2020 to reduce high-stakes stress, CBSE launched the two-phase exam for Class X in 2026: Phase 1 (starting February 17) is mandatory for all regular students, while Phase 2 (May) offers an opportunity to improve scores or clear compartment subjects. Internal assessments are completed once prior to Phase 1 and carry forward to both attempts.",
+      "wrongOptionsNote": "B wrongly states both exams are mandatory and averaged. C describes a split-syllabus semester model, which CBSE did not adopt here. D wrongly extends the two-exam system to Class XII in 2026.",
+      "sourceCitation": "CBSE Circulars & Notification (2025–2026 Exam Cycle)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["cbse", "class-10", "two-board-exams", "nep-2020"],
+      "highYield": true,
+      "revisionTip": "CBSE Class X (2026): Feb mandatory + May optional improvement; internal marks carry over."
+    },
+    {
+      "id": "educa-24",
+      "number": 24,
+      "category": "digital-literacy",
+      "subtopic": "CBSE On-Screen Marking (OSM) — Class XII",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Given below are two statements, labelled Assertion (A) and Reason (R):\nAssertion (A): Starting with the 2026 board examinations, CBSE introduced On-Screen Marking (OSM) for evaluating Class XII answer books while keeping Class X in physical evaluation mode.\nReason (R): Digital scanning of scripts allows teachers to evaluate papers securely on school computers without travelling to centralized hubs, though manual totalling errors remain completely unchanged under OSM.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "(A) is true, but (R) is partially false because OSM specifically eliminates manual totalling errors."
+        },
+        {
+          "id": "C",
+          "text": "Both (A) and (R) are false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Assertion (A) is true: CBSE transitioned Class XII evaluation to On-Screen Marking (OSM) in 2026 while retaining physical checking for Class X. However, the closing clause of (R) is false because one of OSM's headline objectives—alongside faster processing, transparency, and remote school-lab evaluation—is specifically eliminating manual calculation and totalling errors.",
+      "wrongOptionsNote": "A overlooks the false clause about totalling errors remaining unchanged. C denies the genuine 2026 Class XII OSM rollout. D incorrectly labels (A) false.",
+      "sourceCitation": "CBSE Evaluation Reforms (2026 Board Cycle)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["cbse", "on-screen-marking", "class-12", "digital-evaluation"],
+      "highYield": true,
+      "revisionTip": "CBSE 2026: OSM for Class XII only; eliminates manual totalling errors."
+    },
+    {
+      "id": "educa-25",
+      "number": 25,
+      "category": "pedagogy-evaluation",
+      "subtopic": "PARAKH Rashtriya Sarvekshan 2024 — Scope",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "PARAKH Rashtriya Sarvekshan 2024 (the successor to the National Achievement Survey, NAS) evaluated competencies across which three grades and approximate national scale?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Grades 3, 5, and 8; ~15 lakh students across 50,000 schools"
+        },
+        {
+          "id": "B",
+          "text": "Grades 4, 7, and 10; ~30 lakh students across 1.1 lakh schools"
+        },
+        {
+          "id": "C",
+          "text": "Grades 1, 5, and 12; ~10 lakh students across 40,000 schools"
+        },
+        {
+          "id": "D",
+          "text": "Grades 3, 6, and 9; 21.15+ lakh students across 74,000+ schools in 781 districts"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Realigned with NEP 2020's developmental stages, PARAKH Rashtriya Sarvekshan 2024 assessed Grades 3 (end of Foundational), 6 (end of Preparatory), and 9 (middle of Secondary/post-Middle transition). It surveyed over 21.15 lakh students and 2.70 lakh teachers/school leaders across 74,000+ unique schools spanning 781 districts in all 36 States and UTs.",
+      "wrongOptionsNote": "A uses the older NAS grade pattern (3, 5, 8) and understates participation. B and C cite wrong grade combinations and invented sample counts.",
+      "sourceCitation": "PIB; NCERT PARAKH Rashtriya Sarvekshan 2024 Report",
+      "verifiedDate": "2026-12-30",
+      "tags": ["parakh", "rashtriya-sarvekshan", "nas", "ncert"],
+      "highYield": true,
+      "revisionTip": "PARAKH 2024 = Grades 3, 6, 9; 21.15L+ students, 74k+ schools, 781 districts."
+    },
+    {
+      "id": "educa-26",
+      "number": 26,
+      "category": "pedagogy-evaluation",
+      "subtopic": "PARAKH 2024 — Findings & Top States",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding the findings of PARAKH Rashtriya Sarvekshan 2024:\n1. Grade 3 showed a strong foundational rebound reflecting NIPUN Bharat's push, with girls slightly outperforming boys in Language (~65% vs 63%) and matching them evenly in Mathematics (~60%).\n2. Prominent learning deficits persisted in Grades 6 and 9, particularly in conceptual Mathematics and Science application questions.\n3. Punjab, Kerala, Himachal Pradesh, and Chandigarh consistently featured among the top-performing States/UTs.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1, 2, and 3"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All three findings are documented in the PARAKH 2024 report. Grade 3 demonstrated encouraging post-pandemic recovery—with rural and state government schools competing closely with urban peers and girls edging boys in Language (~65% vs 63%). Conversely, Grades 6 and 9 revealed gaps in fractions, percentages, and applied science. Punjab, Kerala, Himachal Pradesh, Chandigarh, and DNH & DD emerged among top performers.",
+      "wrongOptionsNote": "A drops the true top-performing states list. B drops the positive Grade 3 gender and NIPUN rebound findings. D omits the critical learning gaps identified in Grades 6 and 9.",
+      "sourceCitation": "NCERT PARAKH Rashtriya Sarvekshan 2024 National Report; PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": ["parakh-2024", "learning-outcomes", "grade-3", "top-states"],
+      "highYield": true,
+      "revisionTip": "PARAKH 2024: Grade 3 rebound (FLN), Grade 6/9 Math-Sci gaps; leaders PB, KL, HP, CHD."
+    },
+    {
+      "id": "educa-27",
+      "number": 27,
+      "category": "pedagogy-evaluation",
+      "subtopic": "Holistic Progress Card (HPC)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Developed by PARAKH–NCERT under NEP 2020, what is the defining hallmark of the Holistic Progress Card (HPC) across Foundational, Preparatory, Middle, and Secondary stages?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A 360-degree, multidimensional, competency-based assessment combining teacher, self, peer, and parent feedback via qualitative rubrics"
+        },
+        {
+          "id": "B",
+          "text": "A purely numerical percentile ranking card comparing every child strictly against district toppers"
+        },
+        {
+          "id": "C",
+          "text": "An automated multiple-choice term-end exam limited exclusively to Classes 9 to 12"
+        },
+        {
+          "id": "D",
+          "text": "A single-evaluator card prepared solely by the school Principal based on annual attendance"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The PARAKH Holistic Progress Card replaces rote, marks-centric report cards with a 360-degree multidimensional view spanning cognitive, socio-emotional, physical, creative, and ethical domains. It integrates four evaluator voices—teacher, student (self-assessment), peers, and parents/caregivers—across all four NEP stages (including 'Ambition Cards' in the Middle Stage).",
+      "wrongOptionsNote": "B contradicts HPC's explicit move away from punitive marks/rankings. C restricts it to Secondary classes and MCQs. D contradicts the multi-stakeholder 360-degree design.",
+      "sourceCitation": "NCERT PARAKH HPC Guidelines (2024)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["hpc", "parakh", "360-assessment", "ncert"],
+      "highYield": true,
+      "revisionTip": "HPC = 360° feedback (Teacher + Self + Peer + Parent) across all 4 NEP stages."
+    },
+    {
+      "id": "educa-28",
+      "number": 28,
+      "category": "pedagogy-evaluation",
+      "subtopic": "Jaadui Pitara & e-Jaadui Pitara",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "NCERT's play-based learning-teaching resource kit 'Jaadui Pitara' (and its digital twin 'e-Jaadui Pitara' hosted on DIKSHA) is specifically tailored for which age group / NEP stage?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ages 14–18 (Secondary Stage)"
+        },
+        {
+          "id": "B",
+          "text": "Ages 11–14 (Middle Stage)"
+        },
+        {
+          "id": "C",
+          "text": "Ages 8–11 (Preparatory Stage)"
+        },
+        {
+          "id": "D",
+          "text": "Ages 3–8 (Foundational Stage: Balvatika to Grade 2)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Aligned with NCF-FS 2022, Jaadui Pitara is a toy- and play-based teaching-learning box containing puzzles, toys, flashcards, posters, storybooks, and worksheets for children aged 3–8 years (Foundational Stage). Its digital counterpart, e-Jaadui Pitara, makes interactive games, audio-visual content, and stories freely available nationwide via DIKSHA.",
+      "wrongOptionsNote": "A, B, and C correspond to the older Secondary, Middle, and Preparatory stages, whereas Jaadui Pitara explicitly targets early childhood and Grades 1–2 (ages 3–8).",
+      "sourceCitation": "NCERT; Ministry of Education (DIKSHA)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["jaadui-pitara", "foundational-stage", "diksha", "toy-pedagogy"],
+      "highYield": false,
+      "revisionTip": "Jaadui Pitara / e-Jaadui Pitara = ages 3–8 (Foundational Stage) on DIKSHA."
+    },
+    {
+      "id": "educa-29",
+      "number": 29,
+      "category": "digital-literacy",
+      "subtopic": "Vidya Samiksha Kendra (VSK)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In India's school-governance Digital Public Infrastructure, what is the primary function of a Vidya Samiksha Kendra (VSK)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Conducting centralized entrance tests for central university admissions"
+        },
+        {
+          "id": "B",
+          "text": "Serving as a real-time data, AI, and analytics command centre integrating UDISE+, DIKSHA, and assessment data to monitor enrolment, attendance, dropouts, and learning outcomes"
+        },
+        {
+          "id": "C",
+          "text": "Issuing mandatory accreditation grades to private engineering colleges"
+        },
+        {
+          "id": "D",
+          "text": "Disbursing education loans directly through CBDC e-Rupee wallets"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Built on the NDEAR blueprint, Vidya Samiksha Kendras (national and state-level command centres) harness big data and AI to break administrative silos across platforms such as UDISE+, DIKSHA, and PARAKH assessments. They empower education leaders and school heads with live dashboards tracking attendance, textbook distribution, dropout risks, and learning gaps.",
+      "wrongOptionsNote": "A describes NTA's CUET role. C describes accreditation bodies like NAAC / Gunvatta Parishad. D describes the PM-Vidyalaxmi Scheme.",
+      "sourceCitation": "PIB; NCERT / Ministry of Education (VSK)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["vsk", "ndear", "ai-governance", "school-monitoring"],
+      "highYield": true,
+      "revisionTip": "VSK = AI/data command centre unifying UDISE+, DIKSHA & assessment tracking."
+    },
+    {
+      "id": "educa-30",
+      "number": 30,
+      "category": "digital-literacy",
+      "subtopic": "APAAR ID (One Nation, One Student ID)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the APAAR ID ('One Nation, One Student ID') initiative:\n1. APAAR stands for Automated Permanent Academic Account Registry and issues a unique 12-digit lifelong digital ID to students.\n2. It integrates with DigiLocker, the Academic Bank of Credits (ABC), and UDISE+ (mapped via each school student's Permanent Education Number, PEN).\n3. Generation of an APAAR ID is mandatory for all school students across India, even without parental consent for minors.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2, and 3"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1 only"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Statements 1 and 2 are correct: the 12-digit Automated Permanent Academic Account Registry acts as a lifelong academic passport linked to DigiLocker, ABC, and UDISE+ (via PEN). Statement 3 is incorrect: the Ministry of Education has explicitly clarified that APAAR ID creation is strictly voluntary and requires informed written consent from parents or legal guardians for minor students.",
+      "wrongOptionsNote": "A and B wrongly endorse statement 3 (claiming it is mandatory without consent). D wrongly excludes the verified DigiLocker, ABC, and UDISE+ ecosystem integration.",
+      "sourceCitation": "Ministry of Education (apaar.education.gov.in); PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": ["apaar-id", "digilocker", "abc", "udise-plus"],
+      "highYield": true,
+      "revisionTip": "APAAR = 12-digit ID, linked to DigiLocker/ABC/UDISE+, STRICTLY voluntary + parental consent."
+    },
+    {
+      "id": "educa-31",
+      "number": 31,
+      "category": "pedagogy-evaluation",
+      "subtopic": "NCERT New Textbooks Rollout (2024–2026)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under NCERT's phased textbook overhaul aligned to NCF-SE 2023, new textbooks were introduced in the 2024–25 session for which pair of classes (including titles like 'Santoor', 'Maths Mela', 'Curiosity', and 'Ganit Prakash'), before expanding to Classes 4, 5, 7, and 8 in 2025–26?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Classes 1 and 2"
+        },
+        {
+          "id": "B",
+          "text": "Classes 5 and 8"
+        },
+        {
+          "id": "C",
+          "text": "Classes 9 and 11"
+        },
+        {
+          "id": "D",
+          "text": "Classes 3 and 6"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Following Classes 1 and 2 earlier, NCERT rolled out brand-new NCF-aligned textbooks for Class 3 (e.g., 'Santoor' English, 'Veena' Hindi, 'Maths Mela', 'Our Wondrous World') and Class 6 (e.g., 'Curiosity' Science, 'Ganit Prakash' Mathematics) in the 2024–25 session, and then expanded the revision to intermediate grades (Classes 4, 5, 7, and 8) in 2025–26.",
+      "wrongOptionsNote": "A reflects the earlier foundational rollout preceding 2024–25. B and C are incorrect grade pairs for the 2024–25 textbook launch.",
+      "sourceCitation": "NCERT Official Releases (2024–2025)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["ncert", "textbooks", "ncf-se-2023", "curriculum"],
+      "highYield": false,
+      "revisionTip": "NCERT NCF-SE rollout: 2024–25 = Classes 3 & 6; 2025–26 = Classes 4, 5, 7 & 8."
+    },
+    {
+      "id": "educa-32",
+      "number": 32,
+      "category": "pedagogy-evaluation",
+      "subtopic": "NEP 2020 & NCF-SE School Innovations",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match the key school-level NEP 2020 / NCF-SE 2023 initiatives with their core purpose:\nList I (Initiative):\n1. Balvatika\n2. 10 Bagless Days\n3. Indian Knowledge Systems (IKS)\n4. Vidya Pravesh\nList II (Core Purpose):\nP. Hands-on exposure to local artisans, gardening, pottery, and vocational crafts\nQ. 3-month play-based readiness module bridging entry into Grade 1\nR. 3 years of pre-primary schooling (ages 3–6) inside the Foundational Stage\nS. Integration of indigenous mathematics, science, arts, and cultural heritage into curricula",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–R, 2–P, 3–S, 4–Q"
+        },
+        {
+          "id": "B",
+          "text": "1–Q, 2–P, 3–S, 4–R"
+        },
+        {
+          "id": "C",
+          "text": "1–R, 2–S, 3–P, 4–Q"
+        },
+        {
+          "id": "D",
+          "text": "1–P, 2–R, 3–Q, 4–S"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Balvatika establishes 3 pre-primary years (ages 3–6) before Class 1. '10 Bagless Days' immerses middle-stage learners in practical vocational and artisan interactions. IKS weaves India's classical and local knowledge traditions across subjects. Vidya Pravesh is NCERT's 3-month play-based Grade 1 school-preparation module.",
+      "wrongOptionsNote": "B swaps Balvatika and Vidya Pravesh. C swaps 10 Bagless Days and IKS. D scrambles all four pairs.",
+      "sourceCitation": "NCERT NCF-SE 2023; Ministry of Education",
+      "verifiedDate": "2026-12-30",
+      "tags": ["balvatika", "bagless-days", "iks", "vidya-pravesh"],
+      "highYield": true,
+      "revisionTip": "Balvatika = ages 3–6; Vidya Pravesh = 3-month Grade 1 bridge; 10 Bagless Days = crafts."
+    },
+    {
+      "id": "educa-33",
+      "number": 33,
+      "category": "educational-policies",
+      "subtopic": "Coaching Centre Guidelines, 2024",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the Ministry of Education's 'Guidelines for Regulation of Coaching Centres' issued in January 2024:\n1. Coaching centres are strictly prohibited from enrolling students below 16 years of age, and enrolment is permitted only after secondary school (Class 10) examinations.\n2. Centres cannot promise guaranteed ranks or good marks, nor make misleading advertising claims.\n3. If a student withdraws mid-course, a pro-rata refund (including hostel/mess fees, if applicable) must be paid within 10 days.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1, 2, and 3"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "All three provisions are core norms in the January 2024 model guidelines issued to States/UTs (since education is on the Concurrent List). They also mandate minimum graduation qualification for tutors (no moral-turpitude records), minimum 1 sq. metre classroom space per student, fire-safety compliance, and accessible psychological counselling.",
+      "wrongOptionsNote": "A omits the mandatory 10-day pro-rata refund rule. C omits the flagship under-16 / post-Class-10 age bar. D omits the ban on misleading rank guarantees.",
+      "sourceCitation": "Ministry of Education DoHE Guidelines (Jan 2024); PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": ["coaching-guidelines", "minimum-age-16", "refund-policy", "student-welfare"],
+      "highYield": true,
+      "revisionTip": "Coaching Guidelines Jan 2024: age ≥16 (post-Class 10), no rank guarantees, 10-day refund."
+    },
+    {
+      "id": "educa-34",
+      "number": 34,
+      "category": "educational-policies",
+      "subtopic": "Coaching Centre Guidelines — Tiered Penalties",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under the Ministry of Education's 2024 model Guidelines for Regulation of Coaching Centres, what is the prescribed tiered penalty for first offence, second offence, and subsequent/severe violations respectively?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹10,000 → ₹50,000 → 1-year suspension"
+        },
+        {
+          "id": "B",
+          "text": "₹50,000 → ₹2,00,000 → ₹5,00,000 fine"
+        },
+        {
+          "id": "C",
+          "text": "₹25,000 → ₹1,00,000 → Cancellation/revocation of registration"
+        },
+        {
+          "id": "D",
+          "text": "₹1,00,000 → ₹5,00,000 → Criminal imprisonment up to 3 years"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The 2024 model guidelines prescribe progressive enforcement: a ₹25,000 monetary penalty for the first contravention, ₹1,00,000 for the second contravention, and cancellation/revocation of registration (closure of operations) for subsequent or severe breaches—to be implemented via appropriate state/UT laws.",
+      "wrongOptionsNote": "A understates both monetary fines and misses revocation. B overstates the fine tiers and omits cancellation. D wrongly introduces criminal imprisonment, which belongs to the Public Examinations Act, not these model guidelines.",
+      "sourceCitation": "Ministry of Education DoHE Coaching Guidelines (Jan 2024)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["coaching-guidelines", "penalties", "registration", "regulation"],
+      "highYield": false,
+      "revisionTip": "Coaching breaches: 1st ₹25k → 2nd ₹1L → Subsequent: cancellation of registration."
+    },
+    {
+      "id": "educa-35",
+      "number": 35,
+      "category": "gk-current",
+      "subtopic": "ASER 2024 — Survey Scope & Digital Focus",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Released by Pratham, the Annual Status of Education Report (ASER) 2024 covered 605 rural districts and 6,49,491 children across India. Which adolescent age cohort received a special module assessing smartphone access, ownership, and digital literacy tasks?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14 to 16 years"
+        },
+        {
+          "id": "B",
+          "text": "10 to 12 years"
+        },
+        {
+          "id": "C",
+          "text": "15 to 18 years"
+        },
+        {
+          "id": "D",
+          "text": "12 to 14 years"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "ASER 2024 returned to its nationwide household survey format across 605 rural districts (17,997 villages; 6,49,491 children aged 3–16). Alongside reading and arithmetic assessments (ages 5–16) and pre-primary tracking (ages 3–5), it featured a dedicated digital literacy and smartphone-task module for adolescents aged 14–16 years.",
+      "wrongOptionsNote": "B and D cover younger elementary cohorts not tested on the smartphone task module. C shifts the upper bound to 18 (ASER's core household survey stops at 16).",
+      "sourceCitation": "Pratham ASER 2024 Report (asercentre.org)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["aser-2024", "pratham", "rural-education", "digital-literacy"],
+      "highYield": true,
+      "revisionTip": "ASER 2024: 605 districts, 6.49L children; digital/smartphone module = ages 14–16."
+    },
+    {
+      "id": "educa-36",
+      "number": 36,
+      "category": "gk-current",
+      "subtopic": "ASER 2024 — Foundational Recovery Metrics",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding foundational learning trends in ASER 2024:\n1. Among government school students in Std III, the share able to read a Std II-level text rose from 16.3% (2022) to 23.4% (2024)—surpassing the pre-pandemic 2018 level of 20.9%.\n2. Across all rural schools (government and private combined), 27.1% of Std III students could read a Std II-level text and 33.7% could solve a 2-digit subtraction problem.\n3. Across all rural schools, 48.8% of Std V students could read a Std II-level text.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2, and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "All three exact metrics are confirmed by ASER 2024. Government school Std III reading jumped +7.1 percentage points over 2022 (16.3% → 23.4%) and +2.5 pp above 2018 (20.9%), the highest recorded in ASER's history. Overall rural averages stood at 27.1% (Std III reading Std II text), 33.7% (Std III subtraction), and 48.8% (Std V reading Std II text).",
+      "wrongOptionsNote": "A omits the Std V reading statistic (48.8%). B omits the landmark government school Std III rebound above 2018. C omits the verified all-India Std III reading (27.1%) and subtraction (33.7%) rates.",
+      "sourceCitation": "Pratham ASER 2024 National Findings",
+      "verifiedDate": "2026-12-30",
+      "tags": ["aser-2024", "fln-recovery", "reading", "arithmetic"],
+      "highYield": true,
+      "revisionTip": "ASER '24 Govt Std III read: 20.9%('18)→16.3%('22)→23.4%('24); All-India Std V: 48.8%."
+    },
+    {
+      "id": "educa-37",
+      "number": 37,
+      "category": "digital-literacy",
+      "subtopic": "ASER 2024 — Smartphone Ownership Gender Gap",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In ASER 2024's special digital module for rural adolescents aged 14–16, nearly 89–90% reported access to a smartphone at home. Among those who know how to use a smartphone, what share owned their own phone—and what was the gender gap?",
+      "options": [
+        {
+          "id": "A",
+          "text": "52.0% overall (boys 55.1%, girls 48.9%)"
+        },
+        {
+          "id": "B",
+          "text": "31.4% overall (boys 36.2%, girls 26.9%)"
+        },
+        {
+          "id": "C",
+          "text": "18.5% overall (boys 24.0%, girls 13.0%)"
+        },
+        {
+          "id": "D",
+          "text": "67.8% overall (no statistically significant gender gap)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "While ~89–90% of rural 14–16-year-olds have a smartphone in the household, ASER 2024 found that only 31.4% of those who can use a smartphone own a personal device (27% of 14-year-olds vs 37.8% of 16-year-olds). A clear gender gap persisted, with 36.2% of boys owning a smartphone compared to 26.9% of girls.",
+      "wrongOptionsNote": "A and D heavily overstate personal ownership (confusing home access with individual ownership) and underplay the gender divide. C understates personal ownership among users.",
+      "sourceCitation": "Pratham ASER 2024 Digital Module Report",
+      "verifiedDate": "2026-12-30",
+      "tags": ["aser-2024", "smartphone", "gender-gap", "digital-divide"],
+      "highYield": true,
+      "revisionTip": "ASER '24 (14–16 yrs): ~90% home access; 31.4% own phone (boys 36.2% vs girls 26.9%)."
+    },
+    {
+      "id": "educa-38",
+      "number": 38,
+      "category": "gk-current",
+      "subtopic": "UDISE+ 2024–25 — Teachers & PTR Milestone",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which historic workforce milestone was recorded in the Ministry of Education's UDISE+ 2024–25 report for India's school education system?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Total schools surpassed 20 lakh for the first time"
+        },
+        {
+          "id": "B",
+          "text": "Total student enrolment crossed 30 crore for the first time"
+        },
+        {
+          "id": "C",
+          "text": "Total teachers crossed 1 crore for the first time (1,01,22,420), keeping stage-wise PTR well within NEP's 1:30 norm"
+        },
+        {
+          "id": "D",
+          "text": "National Pupil-Teacher Ratio (PTR) fell uniformly to 1:5 across all stages"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "UDISE+ 2024–25 recorded 1,01,22,420 teachers (~1.01 crore), crossing the 1-crore mark for the first time (up from 98.08 lakh in 2023–24). Stage-wise national PTRs stood at approximately 10:1 (Foundational), 13:1 (Preparatory), 17:1 (Middle), and 21:1 (Secondary)—all comfortably below the NEP 2020 benchmark of 30:1.",
+      "wrongOptionsNote": "A overstates operational schools (~14.7 lakh, not 20 lakh). B overstates enrolment (~24.7–24.8 crore after student-wise deduplication). D cites an unrealistic 1:5 uniform PTR.",
+      "sourceCitation": "PIB; Ministry of Education UDISE+ 2024–25 Report",
+      "verifiedDate": "2026-12-30",
+      "tags": ["udise-plus", "teachers", "ptr", "2024-25"],
+      "highYield": true,
+      "revisionTip": "UDISE+ 2024–25: Teachers >1 crore (1,01,22,420); PTR 10/13/17/21 (<30:1 NEP norm)."
+    },
+    {
+      "id": "educa-39",
+      "number": 39,
+      "category": "digital-literacy",
+      "subtopic": "UDISE+ 2024–25 — Dropouts & Digital Infra",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following comparisons between UDISE+ 2023–24 and UDISE+ 2024–25:\n1. In 2024–25, stage-wise dropout rates stood at 2.3% (Preparatory), 3.5% (Middle), and 8.2% (Secondary, down from 10.9%).\n2. The share of schools equipped with computers rose from 57.2% in 2023–24 to 64.7% in 2024–25.\n3. The share of schools with active internet connectivity rose from 53.9% in 2023–24 to 63.5% in 2024–25.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 2, and 3"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1 and 3 only"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "All three metrics are accurately reported by PIB / Ministry of Education for UDISE+ 2024–25. Student retention improved markedly—most notably cutting Secondary dropout to 8.2%—while school digital infrastructure expanded sharply in a single year (+7.5 pp for computers: 57.2% → 64.7%; +9.6 pp for internet: 53.9% → 63.5%).",
+      "wrongOptionsNote": "B omits the jump in internet connectivity (53.9% → 63.5%). C omits the official dropout rate reductions. D omits the rise in computer availability (57.2% → 64.7%).",
+      "sourceCitation": "PIB; Ministry of Education UDISE+ 2023–24 & 2024–25",
+      "verifiedDate": "2026-12-30",
+      "tags": ["udise-plus", "dropout-rate", "school-internet", "computers"],
+      "highYield": true,
+      "revisionTip": "UDISE+ '24–25: Dropout 2.3/3.5/8.2%; Computers 64.7%; Internet 63.5%."
+    },
+    {
+      "id": "educa-40",
+      "number": 40,
+      "category": "gk-current",
+      "subtopic": "AISHE 2023–24 — Enrolment, GER & GPI",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "According to the Ministry of Education's All India Survey on Higher Education (AISHE) 2023–24, which option correctly matches total enrolment, Gross Enrolment Ratio (GER), female STEM share, and Gender Parity Index (GPI)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4.33 crore; GER 28.4; female STEM 38.4%; GPI 1.01"
+        },
+        {
+          "id": "B",
+          "text": "4.46 crore; GER 29.5; female STEM 41.0%; GPI 1.04"
+        },
+        {
+          "id": "C",
+          "text": "4.85 crore; GER 32.5; female STEM 49.0%; GPI 1.15"
+        },
+        {
+          "id": "D",
+          "text": "4.50 crore; GER 30.0 (female 31.2); female STEM 44.0%; GPI 1.08"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "AISHE 2023–24 (released jointly with 2022–23) recorded an all-time high enrolment of 4.50 crore (up 31.5% from 3.42 cr in 2014–15), with 2.24 crore female students. Overall GER hit 30.0 (female GER 31.2), female share in STEM reached 44% (up from 38.4% in 2014–15), and GPI stood at 1.08—remaining above 1.0 for 7 consecutive years.",
+      "wrongOptionsNote": "A reflects older 2021–22/2014–15 baseline numbers. B mixes in the 2022–23 total (4.46 cr) and GER (29.5). C inflates all four metrics.",
+      "sourceCitation": "PIB; Ministry of Education AISHE 2022–23 & 2023–24",
+      "verifiedDate": "2026-12-30",
+      "tags": ["aishe-2023-24", "ger", "gpi", "female-stem"],
+      "highYield": true,
+      "revisionTip": "AISHE 2023–24: 4.50 cr, GER 30 (F 31.2), GPI 1.08 (7th yr >1.0), STEM F 44%."
+    },
+    {
+      "id": "educa-41",
+      "number": 41,
+      "category": "gk-current",
+      "subtopic": "NIRF India Rankings 2025 — 10th Edition",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Released on September 4, 2025, the 10th edition of the NIRF India Rankings evaluated institutions across 17 categories. Which new specialized category was introduced in 2025?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Open Universities"
+        },
+        {
+          "id": "B",
+          "text": "Sustainable Development Goals (SDGs)"
+        },
+        {
+          "id": "C",
+          "text": "Skill Universities"
+        },
+        {
+          "id": "D",
+          "text": "State Public Universities"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The milestone 10th edition of NIRF India Rankings (September 4, 2025) expanded from 16 to 17 categories by introducing the Sustainable Development Goals (SDGs) category. (State Public Universities, Open Universities, and Skill Universities had been introduced earlier in NIRF 2024; the 11th edition / 2026 release experienced litigation-linked delay over retracted-paper negative marking.)",
+      "wrongOptionsNote": "A, C, and D were all introduced previously in the 9th edition (NIRF 2024), not newly added in 2025.",
+      "sourceCitation": "NIRF Official Portal (nirfindia.org); PIB (Sep 4, 2025)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["nirf-2025", "sdg", "rankings", "higher-education"],
+      "highYield": true,
+      "revisionTip": "NIRF 2025 (10th ed., Sep 4, 2025): 17 categories; NEW = SDG Institutions."
+    },
+    {
+      "id": "educa-42",
+      "number": 42,
+      "category": "gk-current",
+      "subtopic": "NIRF 2025 — Top Ranked Institutions",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match the NIRF India Rankings 2025 categories with the institution ranked #1:\nList I (Category):\n1. Overall & Engineering\n2. Universities & Research Institutions\n3. Colleges\n4. State Public Universities\nList II (#1 Institution):\nP. Hindu College, Delhi\nQ. Jadavpur University, Kolkata\nR. IIT Madras\nS. IISc Bengaluru",
+      "options": [
+        {
+          "id": "A",
+          "text": "1–S, 2–R, 3–P, 4–Q"
+        },
+        {
+          "id": "B",
+          "text": "1–R, 2–S, 3–Q, 4–P"
+        },
+        {
+          "id": "C",
+          "text": "1–R, 2–S, 3–P, 4–Q"
+        },
+        {
+          "id": "D",
+          "text": "1–R, 2–P, 3–S, 4–Q"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "In NIRF 2025 (10th edition): IIT Madras retained #1 in Overall and Engineering; IISc Bengaluru topped Universities and Research Institutions; Hindu College (Delhi) stayed #1 among Colleges (2nd straight year); and Jadavpur University (Kolkata) topped State Public Universities. IGNOU and Symbiosis Skills and Professional University (Pune) led Open and Skill Universities respectively.",
+      "wrongOptionsNote": "A swaps IIT Madras and IISc Bengaluru. B swaps Hindu College and Jadavpur University. D swaps IISc Bengaluru and Hindu College.",
+      "sourceCitation": "PIB; NIRF India Rankings 2025 (nirfindia.org)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["nirf-2025", "iit-madras", "hindu-college", "jadavpur"],
+      "highYield": true,
+      "revisionTip": "NIRF '25 #1: Overall/Engg IITM; Univ/Res IISc; College Hindu; State Public Jadavpur."
+    },
+    {
+      "id": "educa-43",
+      "number": 43,
+      "category": "educational-policies",
+      "subtopic": "Performance Grading Index (PGI) 2.0",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under the Ministry of Education's Performance Grading Index (PGI) 2.0 framework (70 indicators across 6 domains), which Union Territory/State led the nation in recent cycles—and how many States/UTs have reached the highest 'Daksh' or 'Utkarsh' grades?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kerala; 5 States/UTs reached Daksh"
+        },
+        {
+          "id": "B",
+          "text": "Delhi; 3 States/UTs reached Utkarsh"
+        },
+        {
+          "id": "C",
+          "text": "Tamil Nadu; 1 State reached Daksh"
+        },
+        {
+          "id": "D",
+          "text": "Chandigarh topped (with Punjab leading among states in Prachesta-1); zero States/UTs reached Daksh or Utkarsh"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "PGI 2.0 evaluates States/UTs across 6 domains (Learning Outcomes & Quality, Access, Infrastructure & Facilities, Equity, Governance Processes, and Teacher Education & Training) using UDISE+, PARAKH, PM POSHAN, and PRABANDH data. Chandigarh led nationally (Prachesta-1 in 2023–24 with 703 points, advancing to Uttam-3 subsequently), with Punjab leading among states; no State or UT has yet attained the top Daksh or Utkarsh bands.",
+      "wrongOptionsNote": "A, B, and C incorrectly name other top leaders and falsely claim States/UTs have already achieved the pinnacle Daksh or Utkarsh bands.",
+      "sourceCitation": "PIB; Ministry of Education PGI 2.0 Reports",
+      "verifiedDate": "2026-12-30",
+      "tags": ["pgi-2", "chandigarh", "punjab", "school-governance"],
+      "highYield": false,
+      "revisionTip": "PGI 2.0 = 70 indicators, 6 domains; Chandigarh #1, Punjab top state; 0 in Daksh/Utkarsh."
+    },
+    {
+      "id": "educa-44",
+      "number": 44,
+      "category": "gk-current",
+      "subtopic": "QS World University Rankings 2026 & 2027",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In both the QS World University Rankings 2026 and 2027, which institution emerged as India's #1 ranked university globally—and what were its exact global ranks?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IIT Delhi — #123 in QS 2026 and #118 in QS 2027"
+        },
+        {
+          "id": "B",
+          "text": "IIT Bombay — #118 in QS 2026 and #112 in QS 2027"
+        },
+        {
+          "id": "C",
+          "text": "IISc Bengaluru — #123 in QS 2026 and #118 in QS 2027"
+        },
+        {
+          "id": "D",
+          "text": "IIT Madras — #129 in QS 2026 and #121 in QS 2027"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "IIT Delhi overtook IIT Bombay to become India's highest-ranked institution in QS World University Rankings 2026 (global rank #123, ahead of IIT Bombay at #129) and strengthened its lead in QS 2027 (global rank #118, ahead of IIT Bombay at =#134).",
+      "wrongOptionsNote": "B falsely gives IIT Bombay the #1 Indian position and IIT Delhi's 2027 rank. C and D substitute IISc Bengaluru and IIT Madras with incorrect ranks.",
+      "sourceCitation": "QS World University Rankings 2026 & 2027; IIT Delhi / Newsonair",
+      "verifiedDate": "2026-12-30",
+      "tags": ["qs-rankings", "iit-delhi", "iit-bombay", "global-rankings"],
+      "highYield": true,
+      "revisionTip": "QS WUR: IIT Delhi #1 India (#123 in 2026 → #118 in 2027), ahead of IIT Bombay."
+    },
+    {
+      "id": "educa-45",
+      "number": 45,
+      "category": "digital-literacy",
+      "subtopic": "SWAYAM Plus Platform",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Launched by the Ministry of Education on February 27, 2024 to offer industry-aligned, employability-focused skilling courses integrated with the National Credit Framework (NCrF), SWAYAM Plus is operated by which nodal institution?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IIT Bombay"
+        },
+        {
+          "id": "B",
+          "text": "IIT Madras"
+        },
+        {
+          "id": "C",
+          "text": "IISc Bengaluru"
+        },
+        {
+          "id": "D",
+          "text": "IGNOU"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "SWAYAM Plus extends the core SWAYAM MOOC ecosystem toward professional development and employability in collaboration with leading industry partners (such as Microsoft, L&T, and Cisco). IIT Madras acts as the nodal implementing agency, mapping eligible certifications into the National Credit Framework (NCrF).",
+      "wrongOptionsNote": "A, C, and D are prominent academic/open-learning bodies but do not serve as the nodal operator for SWAYAM Plus.",
+      "sourceCitation": "PIB; Ministry of Education (Feb 27, 2024); IIT Madras",
+      "verifiedDate": "2026-12-30",
+      "tags": ["swayam-plus", "iit-madras", "ncrf", "skilling"],
+      "highYield": true,
+      "revisionTip": "SWAYAM Plus (Feb 27, 2024) = employability/industry courses; nodal body: IIT Madras."
+    },
+    {
+      "id": "educa-46",
+      "number": 46,
+      "category": "digital-literacy",
+      "subtopic": "DPI for Education — NDEAR, DIKSHA & PM e-Vidya",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Given below are two statements, labelled Assertion (A) and Reason (R):\nAssertion (A): The National Digital Education Architecture (NDEAR) serves as an interoperable, federated blueprint uniting portals such as DIKSHA, VSK, and PM e-Vidya.\nReason (R): PM e-Vidya expanded from its initial 12 DTH TV channels to over 200 educational TV channels—including regional-language and Indian Sign Language (ISL) content—to reach learners even without internet access.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) illustrates how India's DPI scales multi-mode access alongside NDEAR, though (R) is not the technical definition/cause of (A)."
+        },
+        {
+          "id": "B",
+          "text": "(A) is true, but (R) is false because PM e-Vidya remains capped at 12 channels."
+        },
+        {
+          "id": "C",
+          "text": "(A) is false, but (R) is true."
+        },
+        {
+          "id": "D",
+          "text": "Both (A) and (R) are false."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Both statements are factually correct: NDEAR (launched July 2021) provides the open, interoperable standards architecture letting DIKSHA ('One Nation, One Digital Platform'), VSK, and other education apps seamlessly exchange data. Independently, PM e-Vidya scaled from its initial 12 'One Class, One Channel' feeds to 200+ DTH TV channels with multi-language and ISL coverage for offline/remote reach.",
+      "wrongOptionsNote": "B falsely caps PM e-Vidya at 12 channels. C wrongly denies NDEAR's federated DPI role. D rejects both verified facts.",
+      "sourceCitation": "PIB; Sansad / Ministry of Education DPI Brief",
+      "verifiedDate": "2026-12-30",
+      "tags": ["ndear", "pm-evidya", "diksha", "isl"],
+      "highYield": false,
+      "revisionTip": "NDEAR = interoperable blueprint; PM e-Vidya grew 12 → 200+ DTH TV channels (with ISL)."
+    },
+    {
+      "id": "educa-47",
+      "number": 47,
+      "category": "pedagogy-evaluation",
+      "subtopic": "National Credit Framework (NCrF)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under the National Credit Framework (NCrF) integrating school, higher, and vocational education, one standard academic year of learning corresponds to how many notional learning hours and credits (and hours per credit)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "900 notional hours = 30 credits (30 hours/credit)"
+        },
+        {
+          "id": "B",
+          "text": "1,000 notional hours = 40 credits (25 hours/credit)"
+        },
+        {
+          "id": "C",
+          "text": "1,200 notional hours = 40 credits (30 hours/credit)"
+        },
+        {
+          "id": "D",
+          "text": "1,600 notional hours = 40 credits (40 hours/credit)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "NCrF—jointly formulated by UGC, AICTE, NCVET, NCERT, and partners—equates 1 year of learning to 1,200 notional learning hours (spanning lectures, labs, self-study, sports, internships, and assessments), yielding 40 credits (20/semester), so 1 credit = 30 notional hours. Levels span school Levels 1–4 (Classes 5–12) and higher/vocational Levels 4.5–8 (up to PhD, 320 accumulated credits).",
+      "wrongOptionsNote": "A understates both annual hours and credits. B and D use incorrect hours-per-credit divisors (25 and 40 instead of 30).",
+      "sourceCitation": "UGC NCrF Notification; PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": ["ncrf", "credits", "abc", "notional-hours"],
+      "highYield": true,
+      "revisionTip": "NCrF: 1 yr = 1,200 notional hrs = 40 credits (1 credit = 30 hrs); Levels 1–8."
+    },
+    {
+      "id": "educa-48",
+      "number": 48,
+      "category": "educational-policies",
+      "subtopic": "Internationalization — Foreign & IIT Overseas Campuses",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which pairing accurately distinguishes India's two-way higher-education internationalization milestones under NEP 2020 during 2024–2026?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deakin University opened in Gurugram under UGC rules; IIT Bombay launched India's first overseas IIT campus in Abu Dhabi"
+        },
+        {
+          "id": "B",
+          "text": "University of Southampton opened in GIFT City under IFSCA; IIT Madras opened a campus in Dubai"
+        },
+        {
+          "id": "C",
+          "text": "UGC allows only top-100 QS universities to open campuses, with fees fixed directly by the Ministry of Education"
+        },
+        {
+          "id": "D",
+          "text": "Deakin & Wollongong launched in GIFT City (IFSCA route), University of Southampton launched in Gurugram as the first mainland campus (UGC 2023 rules); IIT Madras Zanzibar was the first overseas IIT, followed by IIT Delhi Abu Dhabi"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "India uses two foreign-campus routes: GIFT City (regulated by IFSCA, pioneered by Australia's Deakin and Wollongong universities) and the mainland (regulated by UGC's 2023 Regulations for global top-500 universities with autonomy over fees, admissions, curriculum, and faculty—pioneered by the UK's University of Southampton in Gurugram). Outbound, IIT Madras Zanzibar (Tanzania) became the first overseas IIT, joined by IIT Delhi Abu Dhabi (UAE).",
+      "wrongOptionsNote": "A swaps locations and wrongly attributes the first overseas IIT to IIT Bombay. B swaps GIFT City/IFSCA and Gurugram/UGC and names Dubai instead of Zanzibar. C misstates UGC's global ranking bar (top-500, not top-100) and denies fee autonomy.",
+      "sourceCitation": "UGC; IFSCA; PIB (Foreign University & IIT Global Campuses)",
+      "verifiedDate": "2026-12-30",
+      "tags": ["internationalization", "gift-city", "southampton", "iit-zanzibar"],
+      "highYield": true,
+      "revisionTip": "GIFT City(IFSCA): Deakin/Wollongong; Mainland(UGC): Southampton Gurugram; Outbound: IITM Zanzibar, IITD Abu Dhabi."
+    },
+    {
+      "id": "educa-49",
+      "number": 49,
+      "category": "educational-policies",
+      "subtopic": "RTE Amendment Rules, Dec 2024 — No-Detention Rollback",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Given below are two statements, labelled Assertion (A) and Reason (R):\nAssertion (A): In December 2024, the Central Government notified rules scrapping the 'No-Detention Policy' for Classes 5 and 8 in Central Government-run schools such as Kendriya Vidyalayas, Jawahar Navodaya Vidyalayas, and Sainik Schools.\nReason (R): Under the notified rules, a student failing the regular annual examination in Class 5 or Class 8 may be immediately expelled from school without any re-examination opportunity.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true, and (R) is the correct explanation of (A)."
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+        },
+        {
+          "id": "C",
+          "text": "(A) is true, but (R) is false."
+        },
+        {
+          "id": "D",
+          "text": "(A) is false, but (R) is true."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Assertion (A) is true: implementing the 2019 RTE Amendment Act, the Centre issued the RTE (Amendment) Rules in December 2024 ending automatic promotion in Classes 5 and 8 in Central schools (States retain autonomy). Reason (R) is false on two counts: students get additional instruction and a re-examination within 2 months before any detention decision, and NO child can be expelled from school until completing elementary education (Class 8).",
+      "wrongOptionsNote": "A and B mistakenly treat immediate expulsion without re-exam as true. D wrongly rejects the December 2024 rollback notification.",
+      "sourceCitation": "PIB; RTE (Amendment) Rules, December 2024",
+      "verifiedDate": "2026-12-30",
+      "tags": ["rte-act", "no-detention-policy", "class-5-8", "kv-jnv"],
+      "highYield": true,
+      "revisionTip": "RTE Rules Dec 2024: No-detention ended (Classes 5 & 8, Central schools); 2-mo re-exam; NO expulsion."
+    },
+    {
+      "id": "educa-50",
+      "number": 50,
+      "category": "educational-policies",
+      "subtopic": "SC National Task Force on Student Mental Health (2025)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "In March 2025, in Amit Kumar & Ors. v. Union of India (arising from student suicides including at IIT Delhi), the Supreme Court constituted a National Task Force on Student Mental Health and Suicide Prevention in Higher Educational Institutions. Who was appointed to chair this Task Force, and what core systemic perspective did it highlight?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Justice D.Y. Chandrachud; framed suicides solely as individual psychiatric disorders"
+        },
+        {
+          "id": "B",
+          "text": "Justice S. Ravindra Bhat; emphasized structural, social, and economic factors—including discrimination, academic burden, and financial stress—beyond individual mental health alone"
+        },
+        {
+          "id": "C",
+          "text": "Dr. K. Kasturirangan; restricted its mandate exclusively to private coaching hubs in Kota"
+        },
+        {
+          "id": "D",
+          "text": "Justice Rohinton Nariman; recommended scrapping all anti-discrimination cells on university campuses"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "In March 2025, the Supreme Court constituted the National Task Force chaired by former Supreme Court judge Justice S. Ravindra Bhat, bringing central, state, private, and technical HEIs under a unified review alongside psychology/disability/gender experts and ministry secretaries. Its interim perspective stressed that student suicides cannot be reduced solely to clinical psychiatric issues, but stem from structural pressures including academic overload, caste/gender/regional discrimination, and delayed financial aid.",
+      "wrongOptionsNote": "A names the wrong judge and misstates the Task Force's finding (it rejected the solely psychiatric framing). C names the NEP 2020 drafting committee chair and wrongly limits scope to Kota. D names the wrong judge and reverses the Task Force's focus on strengthening anti-discrimination accountability.",
+      "sourceCitation": "Supreme Court of India (March 2025); PIB; Ministry of Education",
+      "verifiedDate": "2026-12-30",
+      "tags": ["supreme-court", "student-mental-health", "ravindra-bhat", "hei-welfare"],
+      "highYield": true,
+      "revisionTip": "SC Task Force (Mar 2025): Chair Justice S. Ravindra Bhat; structural + social roots of HEI suicides."
+    }
+  ]
+}

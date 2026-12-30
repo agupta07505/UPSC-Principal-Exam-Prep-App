@@ -1,0 +1,4014 @@
+{
+  "title": "General English (UPSC)",
+  "subtitle": "100 High-Yield MCQs • Grammar, Vocab & Usage",
+  "sourceMaterialName": "UPSC General English Standard Practice Set",
+  "coverStyle": "academic-cream",
+  "examConfig": {
+    "durationMinutes": 100,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "geneng-1",
+      "number": 1,
+      "category": "languages",
+      "subtopic": "Subject-Verb Agreement",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"Neither the principal nor the teachers / was present at the emergency meeting / convened by the Directorate yesterday.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Neither the principal nor the teachers"
+        },
+        {
+          "id": "B",
+          "text": "was present at the emergency meeting"
+        },
+        {
+          "id": "C",
+          "text": "convened by the Directorate yesterday."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "When two subjects are joined by \"neither...nor\", the verb agrees with the subject nearer to it (the proximity rule). Because \"the teachers\" is plural, \"was present\" must be replaced with \"were present\".",
+      "wrongOptionsNote": "Segment A correctly pairs \"neither...nor\" with two noun phrases. Segment C uses the valid past participle modifier \"convened by the Directorate yesterday\". D is wrong because a clear agreement error exists in B.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "subject-verb-agreement",
+        "neither-nor",
+        "proximity-rule"
+      ],
+      "highYield": true,
+      "revisionTip": "With neither...nor / either...or, the verb agrees with the nearer subject."
+    },
+    {
+      "id": "geneng-2",
+      "number": 2,
+      "category": "languages",
+      "subtopic": "Spotting Errors",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"The new circular is not only aimed / at streamlining office procedures / but also at curbing wasteful expenditure.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The new circular is not only aimed"
+        },
+        {
+          "id": "B",
+          "text": "at streamlining office procedures"
+        },
+        {
+          "id": "C",
+          "text": "but also at curbing wasteful expenditure."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Correlative conjunctions (\"not only...but also\") must join grammatically parallel elements. Since \"but also\" precedes \"at curbing...\", \"not only\" must precede \"at streamlining...\": \"The new circular is aimed not only at streamlining office procedures but also at curbing wasteful expenditure.\"",
+      "wrongOptionsNote": "Segments B and C are parallel prepositional gerund phrases (\"at streamlining...\" and \"at curbing...\"). D is incorrect because \"not only\" is misplaced before \"aimed\" in A.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "parallel-structure",
+        "correlative-conjunctions",
+        "not-only-but-also"
+      ],
+      "highYield": true,
+      "revisionTip": "Place \"not only\" and \"but also\" directly before parallel grammatical units."
+    },
+    {
+      "id": "geneng-3",
+      "number": 3,
+      "category": "languages",
+      "subtopic": "Spotting Errors",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"Scarcely had the examiner / distributed the question booklets / than the power supply failed across the hall.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Scarcely had the examiner"
+        },
+        {
+          "id": "B",
+          "text": "distributed the question booklets"
+        },
+        {
+          "id": "C",
+          "text": "than the power supply failed across the hall."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The adverbs \"scarcely\" and \"hardly\" are followed by the conjunction \"when\" (or \"before\"), never \"than\". Therefore, \"than\" in segment C must be replaced with \"when\".",
+      "wrongOptionsNote": "Segment A correctly applies negative-adverb inversion (\"Scarcely had the examiner\"). Segment B correctly supplies the past participle \"distributed\" with its object. D is wrong due to \"than\" in C.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "correlative-conjunctions",
+        "scarcely-when",
+        "inversion"
+      ],
+      "highYield": true,
+      "revisionTip": "Scarcely / Hardly ... when (or before); No sooner ... than."
+    },
+    {
+      "id": "geneng-4",
+      "number": 4,
+      "category": "languages",
+      "subtopic": "Spotting Errors",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"No sooner did the committee submit / its inquiry report when the Minister / ordered an immediate departmental audit.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "No sooner did the committee submit"
+        },
+        {
+          "id": "B",
+          "text": "its inquiry report when the Minister"
+        },
+        {
+          "id": "C",
+          "text": "ordered an immediate departmental audit."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The comparative phrase \"no sooner\" must be paired with \"than\", not \"when\". The clause should read: \"...its inquiry report than the Minister ordered...\".",
+      "wrongOptionsNote": "Segment A correctly uses inverted word order with \"did + base verb\" (\"did the committee submit\"). Segment C uses the correct simple past \"ordered\". D is incorrect because \"when\" in B breaks the correlative pair.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "correlative-conjunctions",
+        "no-sooner-than",
+        "inversion"
+      ],
+      "highYield": true,
+      "revisionTip": "Always pair comparative \"no sooner\" with \"than\", never \"when\" or \"then\"."
+    },
+    {
+      "id": "geneng-5",
+      "number": 5,
+      "category": "languages",
+      "subtopic": "Spotting Errors",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"Check every voucher carefully / lest an audit objection / should not be raised during the inspection.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Check every voucher carefully"
+        },
+        {
+          "id": "B",
+          "text": "lest an audit objection"
+        },
+        {
+          "id": "C",
+          "text": "should not be raised during the inspection."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The conjunction \"lest\" already carries a negative meaning (\"for fear that / in order that...not\"). Adding \"not\" creates a double negative. It must read: \"...lest an audit objection should be raised during the inspection.\"",
+      "wrongOptionsNote": "Segment A is a correct imperative clause. Segment B correctly introduces \"lest\" and its subject. D is incorrect because \"not\" in C is redundant.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "lest-should",
+        "conjunctions",
+        "double-negative"
+      ],
+      "highYield": true,
+      "revisionTip": "Use \"lest + subject + should + base verb\" — never add \"not\" after \"lest\"."
+    },
+    {
+      "id": "geneng-6",
+      "number": 6,
+      "category": "languages",
+      "subtopic": "Spotting Errors",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"Although Mr. Verma is senior than / me in the administrative cadre, / he always values my views on policy matters.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Although Mr. Verma is senior than"
+        },
+        {
+          "id": "B",
+          "text": "me in the administrative cadre,"
+        },
+        {
+          "id": "C",
+          "text": "he always values my views on policy matters."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Latin comparative adjectives ending in \"-ior\" (senior, junior, superior, inferior, prior, anterior, posterior) take the preposition \"to\", not \"than\". It must be \"senior to\".",
+      "wrongOptionsNote": "Segment B correctly uses the objective pronoun \"me\" as the object of the preposition \"to\" (once corrected). Segment C is grammatically sound with correct agreement and preposition (\"views on\"). D is wrong because of \"than\" in A.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "latin-comparatives",
+        "senior-to",
+        "prepositions"
+      ],
+      "highYield": true,
+      "revisionTip": "Senior, junior, superior, inferior, prior, and prefer take \"to\", not \"than\"."
+    },
+    {
+      "id": "geneng-7",
+      "number": 7,
+      "category": "languages",
+      "subtopic": "Spotting Errors",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"There are less mistakes in this / revised draft than there were / in the first version submitted last week.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "There are less mistakes in this"
+        },
+        {
+          "id": "B",
+          "text": "revised draft than there were"
+        },
+        {
+          "id": "C",
+          "text": "in the first version submitted last week."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "In formal standard English, \"fewer\" modifies countable plural nouns (\"mistakes\"), whereas \"less\" modifies uncountable nouns (\"time\", \"ink\", \"sugar\"). It should read: \"There are fewer mistakes in this\".",
+      "wrongOptionsNote": "Segment B correctly forms the comparative clause \"than there were\". Segment C uses the valid reduced relative clause \"submitted last week\". D is incorrect due to \"less\" in A.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "fewer-vs-less",
+        "quantifiers",
+        "countable-nouns"
+      ],
+      "highYield": true,
+      "revisionTip": "Use \"fewer\" with countable plural nouns and \"less\" with uncountable nouns."
+    },
+    {
+      "id": "geneng-8",
+      "number": 8,
+      "category": "languages",
+      "subtopic": "Spotting Errors",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"The campus would not have faced / severe water scarcity if the school / would have installed rainwater harvesting earlier.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The campus would not have faced"
+        },
+        {
+          "id": "B",
+          "text": "severe water scarcity if the school"
+        },
+        {
+          "id": "C",
+          "text": "would have installed rainwater harvesting earlier."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "In a Type 3 (unreal past) conditional sentence, the \"if\"-clause takes the past perfect tense (\"had + V3\"), while the main clause takes \"would have + V3\". Replace \"would have installed\" with \"had installed\".",
+      "wrongOptionsNote": "Segment A correctly uses \"would not have faced\" in the main clause. Segment B accurately links the object and introduces the conditional clause. D is wrong because \"would have\" cannot appear in the if-clause.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "conditionals",
+        "type-3-conditional",
+        "tenses"
+      ],
+      "highYield": true,
+      "revisionTip": "Type 3 conditional: If + had + V3 ... would have + V3 (never \"would have\" in both)."
+    },
+    {
+      "id": "geneng-9",
+      "number": 9,
+      "category": "languages",
+      "subtopic": "Spotting Errors",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"In this zonal office, / the senior accountant is working / since April 2018 without a transfer.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "In this zonal office,"
+        },
+        {
+          "id": "B",
+          "text": "the senior accountant is working"
+        },
+        {
+          "id": "C",
+          "text": "since April 2018 without a transfer."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "When an action begins at a specified past point (\"since April 2018\") and continues up to the present, English requires the present perfect continuous tense (\"has been working\"), not the present continuous (\"is working\").",
+      "wrongOptionsNote": "Segment A is a correct introductory adverbial phrase. Segment C correctly pairs \"since\" with a definite starting point (\"April 2018\"). D is incorrect because of the wrong tense in B.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "tenses",
+        "since-for",
+        "present-perfect-continuous"
+      ],
+      "highYield": true,
+      "revisionTip": "Actions continuing from a past point (\"since...\") take present perfect continuous."
+    },
+    {
+      "id": "geneng-10",
+      "number": 10,
+      "category": "languages",
+      "subtopic": "Spotting Errors",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"The Director asked that this confidential report / remain strictly private / between you and I.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Director asked that this confidential report"
+        },
+        {
+          "id": "B",
+          "text": "remain strictly private"
+        },
+        {
+          "id": "C",
+          "text": "between you and I."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pronouns governed by a preposition (\"between\") must be in the objective (accusative) case. Therefore, \"between you and I\" is incorrect and must be \"between you and me\".",
+      "wrongOptionsNote": "Segment A correctly introduces a mandative clause. Segment B correctly uses the bare subjunctive \"remain\" after \"asked that\". D is incorrect because of the nominative pronoun \"I\" after \"between\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "pronoun-case",
+        "prepositions",
+        "objective-case"
+      ],
+      "highYield": true,
+      "revisionTip": "Always use objective pronouns (me, him, her, us, them) after \"between\" and \"let\"."
+    },
+    {
+      "id": "geneng-11",
+      "number": 11,
+      "category": "languages",
+      "subtopic": "Subject-Verb Agreement",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"Each of the newly appointed vice-principals / have submitted a detailed action plan / for improving foundational literacy.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Each of the newly appointed vice-principals"
+        },
+        {
+          "id": "B",
+          "text": "have submitted a detailed action plan"
+        },
+        {
+          "id": "C",
+          "text": "for improving foundational literacy."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The distributive pronoun \"each\" is always singular, even when followed by \"of + plural noun\". Therefore, the verb must be singular: \"has submitted\" instead of \"have submitted\".",
+      "wrongOptionsNote": "Segment A correctly follows \"Each of\" with the plural noun \"vice-principals\". Segment C is a valid prepositional gerund phrase. D is wrong because of the plural verb \"have\" in B.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "subject-verb-agreement",
+        "each-of",
+        "distributive-pronouns"
+      ],
+      "highYield": true,
+      "revisionTip": "Each / Every / Either / Neither + of + plural noun takes a singular verb."
+    },
+    {
+      "id": "geneng-12",
+      "number": 12,
+      "category": "languages",
+      "subtopic": "Subject-Verb Agreement",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"The committee were divided in / its views regarding the proposed / restructuring of the examination calendar.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The committee were divided in"
+        },
+        {
+          "id": "B",
+          "text": "its views regarding the proposed"
+        },
+        {
+          "id": "C",
+          "text": "restructuring of the examination calendar."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "In standard British/Indian exam grammar, a collective noun acting as divided individuals takes both a plural verb (\"were\") and a plural possessive pronoun (\"their\"). Since segment A already establishes \"were divided\", segment B must read \"their views\" to maintain pronoun-verb consistency.",
+      "wrongOptionsNote": "Segment A correctly uses \"were\" for a collective noun acting individually/in disagreement. Segment C is grammatically well-formed. D is wrong due to the singular pronoun \"its\" clashing with plural \"were\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "collective-nouns",
+        "pronoun-agreement",
+        "consistency"
+      ],
+      "highYield": true,
+      "revisionTip": "Collective noun as one unit → singular verb + its; divided members → plural verb + their."
+    },
+    {
+      "id": "geneng-13",
+      "number": 13,
+      "category": "languages",
+      "subtopic": "Spotting Errors",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"Being a rainy day, / the Vice-Principal cancelled the / morning assembly in the courtyard.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Being a rainy day,"
+        },
+        {
+          "id": "B",
+          "text": "the Vice-Principal cancelled the"
+        },
+        {
+          "id": "C",
+          "text": "morning assembly in the courtyard."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "This is a classic unrelated (dangling) participle. As written, \"Being a rainy day\" illogically modifies \"the Vice-Principal\". It requires the dummy subject \"It\": \"It being a rainy day, the Vice-Principal cancelled...\".",
+      "wrongOptionsNote": "Segment B has a clear subject and transitive verb. Segment C correctly states the object and location phrase. D is wrong because the introductory participial phrase lacks its own subject \"It\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "dangling-participle",
+        "modifiers",
+        "syntax"
+      ],
+      "highYield": true,
+      "revisionTip": "Weather/time participles need a dummy subject: \"It being a rainy day\", not \"Being a rainy day\"."
+    },
+    {
+      "id": "geneng-14",
+      "number": 14,
+      "category": "languages",
+      "subtopic": "Spotting Errors",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"If I was the Head of the institution, / I would immediately digitise all / attendance and leave registers.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "If I was the Head of the institution,"
+        },
+        {
+          "id": "B",
+          "text": "I would immediately digitise all"
+        },
+        {
+          "id": "C",
+          "text": "attendance and leave registers."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "For a hypothetical or contrary-to-fact condition in the present (Type 2 conditional / subjunctive mood), formal grammar requires \"were\" regardless of person or number: \"If I were the Head of the institution...\".",
+      "wrongOptionsNote": "Segment B correctly uses \"would + base verb\" (digitise) in the result clause. Segment C is grammatically sound compound noun phrasing. D is wrong because formal usage rejects \"If I was\" in unreal conditions.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "subjunctive-mood",
+        "conditionals",
+        "if-i-were"
+      ],
+      "highYield": true,
+      "revisionTip": "Unreal/hypothetical present conditions use \"If I/he/she were\", never \"was\"."
+    },
+    {
+      "id": "geneng-15",
+      "number": 15,
+      "category": "languages",
+      "subtopic": "Spotting Errors",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Identify the segment containing a grammatical error (select \"No error\" if the sentence is correct):\n\"The senior officers prefer / written briefings to oral presentations / during inter-departmental reviews.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The senior officers prefer"
+        },
+        {
+          "id": "B",
+          "text": "written briefings to oral presentations"
+        },
+        {
+          "id": "C",
+          "text": "during inter-departmental reviews."
+        },
+        {
+          "id": "D",
+          "text": "No error"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The sentence is completely error-free. Plural subject \"The senior officers\" agrees with \"prefer\"; the verb \"prefer\" correctly pairs two parallel noun phrases with \"to\" (\"written briefings to oral presentations\"); and \"during inter-departmental reviews\" is idiomatic.",
+      "wrongOptionsNote": "A has valid subject-verb agreement. B correctly uses \"prefer X to Y\" (not \"than\"). C correctly uses the preposition \"during\" and standard compound adjective hyphenation.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spotting-errors",
+        "no-error",
+        "prefer-to",
+        "parallel-structure"
+      ],
+      "highYield": true,
+      "revisionTip": "Use \"prefer [noun/gerund] to [noun/gerund]\" — do not wrongly flag correct sentences."
+    },
+    {
+      "id": "geneng-16",
+      "number": 16,
+      "category": "languages",
+      "subtopic": "Prepositions & Phrasal Verbs",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the most appropriate preposition to fill in the blank:\n\"Every government servant is duty-bound to abide ______ the rules of conduct laid down in the service manual.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "with"
+        },
+        {
+          "id": "B",
+          "text": "to"
+        },
+        {
+          "id": "C",
+          "text": "by"
+        },
+        {
+          "id": "D",
+          "text": "at"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The fixed phrasal verb \"abide by\" means to accept, obey, or act in accordance with a rule, agreement, or decision.",
+      "wrongOptionsNote": "\"Abide with\" (archaic, meaning stay with), \"abide to\", and \"abide at\" are incorrect collocations for obeying rules.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "prepositions",
+        "fixed-preposition",
+        "abide-by",
+        "fill-in-blanks"
+      ],
+      "highYield": true,
+      "revisionTip": "Abide BY rules/decisions; comply WITH orders/guidelines."
+    },
+    {
+      "id": "geneng-17",
+      "number": 17,
+      "category": "languages",
+      "subtopic": "Prepositions & Phrasal Verbs",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the most appropriate preposition to fill in the blank:\n\"Candidates are advised to abstain ______ making speculative remarks before the panel announces its decision.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "from"
+        },
+        {
+          "id": "B",
+          "text": "of"
+        },
+        {
+          "id": "C",
+          "text": "by"
+        },
+        {
+          "id": "D",
+          "text": "with"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The verb \"abstain\" always takes the preposition \"from\" (followed by a noun or gerund) to mean restraining oneself from doing something.",
+      "wrongOptionsNote": "\"Abstain of\", \"abstain by\", and \"abstain with\" are ungrammatical in standard English.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "prepositions",
+        "fixed-preposition",
+        "abstain-from",
+        "fill-in-blanks"
+      ],
+      "highYield": true,
+      "revisionTip": "Abstain FROM + gerund/noun (also: refrain FROM, desist FROM)."
+    },
+    {
+      "id": "geneng-18",
+      "number": 18,
+      "category": "languages",
+      "subtopic": "Prepositions & Phrasal Verbs",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the most appropriate preposition to fill in the blank:\n\"The contractor failed to comply ______ the safety stipulations specified in the tender document.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "to"
+        },
+        {
+          "id": "B",
+          "text": "by"
+        },
+        {
+          "id": "C",
+          "text": "for"
+        },
+        {
+          "id": "D",
+          "text": "with"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The verb \"comply\" strictly pairs with the preposition \"with\" (\"comply with rules/stipulations\").",
+      "wrongOptionsNote": "\"Comply to\" is a common error caused by confusion with \"adhere to\" or \"conform to\". \"Comply by\" confuses it with \"abide by\", and \"comply for\" is unidiomatic.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "prepositions",
+        "fixed-preposition",
+        "comply-with",
+        "fill-in-blanks"
+      ],
+      "highYield": true,
+      "revisionTip": "Comply WITH (vs adhere TO, conform TO, abide BY)."
+    },
+    {
+      "id": "geneng-19",
+      "number": 19,
+      "category": "languages",
+      "subtopic": "Prepositions & Phrasal Verbs",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the most appropriate preposition to fill in the blank:\n\"Apart from administrative skills, the newly posted officer is highly proficient ______ statistical analysis.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "on"
+        },
+        {
+          "id": "B",
+          "text": "in"
+        },
+        {
+          "id": "C",
+          "text": "of"
+        },
+        {
+          "id": "D",
+          "text": "for"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "The adjective \"proficient\" collocates with \"in\" when referring to a field, discipline, language, or skill (\"proficient in statistical analysis\").",
+      "wrongOptionsNote": "\"Proficient on\", \"proficient of\", and \"proficient for\" are incorrect prepositional pairings.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "prepositions",
+        "adjective-preposition",
+        "proficient-in",
+        "fill-in-blanks"
+      ],
+      "highYield": true,
+      "revisionTip": "Proficient IN a skill/subject; adept AT/IN; versed IN."
+    },
+    {
+      "id": "geneng-20",
+      "number": 20,
+      "category": "languages",
+      "subtopic": "Prepositions & Phrasal Verbs",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the most appropriate preposition to fill in the blank:\n\"No public leader can remain wholly immune ______ constructive criticism in a healthy democracy.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "against"
+        },
+        {
+          "id": "B",
+          "text": "by"
+        },
+        {
+          "id": "C",
+          "text": "with"
+        },
+        {
+          "id": "D",
+          "text": "to"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "In standard usage, \"immune to\" means unaffected by or protected from something such as criticism, infection, or pressure.",
+      "wrongOptionsNote": "\"Immune against\", \"immune by\", and \"immune with\" are not standard English collocations for resistance to criticism.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "prepositions",
+        "adjective-preposition",
+        "immune-to",
+        "fill-in-blanks"
+      ],
+      "highYield": true,
+      "revisionTip": "Immune TO disease/criticism; resistant TO; impervious TO."
+    },
+    {
+      "id": "geneng-21",
+      "number": 21,
+      "category": "languages",
+      "subtopic": "Prepositions & Phrasal Verbs",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the most appropriate preposition to fill in the blank:\n\"Because the scholarship circular arrived late, several meritorious students were deprived ______ an opportunity to apply.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "from"
+        },
+        {
+          "id": "B",
+          "text": "with"
+        },
+        {
+          "id": "C",
+          "text": "of"
+        },
+        {
+          "id": "D",
+          "text": "for"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The verb \"deprive\" always follows the pattern \"deprive someone of something\" (\"were deprived of an opportunity\").",
+      "wrongOptionsNote": "\"Deprived from\" is a frequent UPSC exam trap influenced by Hindi/regional translation. \"Deprived with\" and \"deprived for\" are ungrammatical.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "prepositions",
+        "fixed-preposition",
+        "deprive-of",
+        "fill-in-blanks"
+      ],
+      "highYield": true,
+      "revisionTip": "Deprive OF, devoid OF, bereft OF — all take \"of\", never \"from\"."
+    },
+    {
+      "id": "geneng-22",
+      "number": 22,
+      "category": "languages",
+      "subtopic": "Prepositions & Phrasal Verbs",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the most appropriate word to complete the phrasal verb:\n\"Due to heavy waterlogging across the city, the administration decided to call ______ the district sports meet.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "off"
+        },
+        {
+          "id": "B",
+          "text": "on"
+        },
+        {
+          "id": "C",
+          "text": "out"
+        },
+        {
+          "id": "D",
+          "text": "up"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "\"Call off\" means to cancel a scheduled event, meeting, or strike.",
+      "wrongOptionsNote": "\"Call on\" means to visit or formally appeal to; \"call out\" means to summon or criticise publicly; \"call up\" means to telephone or summon for military service.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "phrasal-verbs",
+        "call-off",
+        "fill-in-blanks",
+        "vocabulary"
+      ],
+      "highYield": true,
+      "revisionTip": "Call OFF = cancel; put OFF = postpone; call ON = visit/appeal."
+    },
+    {
+      "id": "geneng-23",
+      "number": 23,
+      "category": "languages",
+      "subtopic": "Prepositions & Phrasal Verbs",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the most appropriate word to complete the phrasal verb:\n\"It is difficult for disciplined staff members to put ______ with persistent absenteeism and missed deadlines.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "off"
+        },
+        {
+          "id": "B",
+          "text": "out"
+        },
+        {
+          "id": "C",
+          "text": "down"
+        },
+        {
+          "id": "D",
+          "text": "up"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Put up with\" is an idiomatic three-word phrasal verb meaning to tolerate or endure something unpleasant.",
+      "wrongOptionsNote": "\"Put off\" means postpone; \"put out\" means extinguish or inconvenience; \"put down\" means suppress or record in writing — none pairs with \"with\" to mean tolerate.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "phrasal-verbs",
+        "put-up-with",
+        "fill-in-blanks",
+        "idiomatic-usage"
+      ],
+      "highYield": true,
+      "revisionTip": "Put UP WITH = tolerate; put OFF = postpone; put OUT = extinguish."
+    },
+    {
+      "id": "geneng-24",
+      "number": 24,
+      "category": "languages",
+      "subtopic": "Prepositions & Phrasal Verbs",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the most appropriate preposition to complete the phrasal verb:\n\"A three-member committee has been constituted to look ______ the irregularities flagged in the audit report.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "after"
+        },
+        {
+          "id": "B",
+          "text": "into"
+        },
+        {
+          "id": "C",
+          "text": "for"
+        },
+        {
+          "id": "D",
+          "text": "over"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "\"Look into\" means to investigate or examine formally (an allegation, complaint, or irregularity).",
+      "wrongOptionsNote": "\"Look after\" means to take care of; \"look for\" means to search for; \"look over\" means to inspect briefly/casually rather than investigate formally.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "phrasal-verbs",
+        "look-into",
+        "fill-in-blanks",
+        "governance"
+      ],
+      "highYield": true,
+      "revisionTip": "Look INTO = investigate; look AFTER = care for; look DOWN UPON = despise."
+    },
+    {
+      "id": "geneng-25",
+      "number": 25,
+      "category": "languages",
+      "subtopic": "Prepositions & Phrasal Verbs",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the most appropriate particle to complete the phrasal verb:\n\"A sudden fire broke ______ in the record room late last night before the guard raised the alarm.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "into"
+        },
+        {
+          "id": "B",
+          "text": "down"
+        },
+        {
+          "id": "C",
+          "text": "out"
+        },
+        {
+          "id": "D",
+          "text": "off"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "\"Break out\" means to start suddenly and spread, used for fires, epidemics, riots, or wars.",
+      "wrongOptionsNote": "\"Break into\" means to enter forcibly (e.g., burglars); \"break down\" means to stop functioning or collapse emotionally; \"break off\" means to end abruptly (e.g., talks).",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "phrasal-verbs",
+        "break-out",
+        "fill-in-blanks",
+        "usage"
+      ],
+      "highYield": true,
+      "revisionTip": "Break OUT = erupt (fire/epidemic/war); break INTO = enter forcibly; break DOWN = fail/collapse."
+    },
+    {
+      "id": "geneng-26",
+      "number": 26,
+      "category": "languages",
+      "subtopic": "Prepositions & Phrasal Verbs",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the most appropriate particle to complete the phrasal verb:\n\"Despite sustained pressure from vested interests, the officer refused to give ______ and upheld the tender norms.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "in"
+        },
+        {
+          "id": "B",
+          "text": "up"
+        },
+        {
+          "id": "C",
+          "text": "away"
+        },
+        {
+          "id": "D",
+          "text": "off"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "\"Give in\" means to yield, surrender, or capitulate to pressure or opposition — matching \"Despite sustained pressure... refused to...\".",
+      "wrongOptionsNote": "\"Give up\" means to quit an attempt or habit (less precise against \"pressure\"); \"give away\" means to donate or reveal a secret; \"give off\" means to emit (smoke, odour, heat).",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "phrasal-verbs",
+        "give-in",
+        "fill-in-blanks",
+        "contrast"
+      ],
+      "highYield": true,
+      "revisionTip": "Give IN = yield to pressure; give UP = quit; give AWAY = donate/reveal; give OFF = emit."
+    },
+    {
+      "id": "geneng-27",
+      "number": 27,
+      "category": "languages",
+      "subtopic": "Prepositions & Phrasal Verbs",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the most appropriate phrase to fill in the blank:\n\"Please place the stationery requisition immediately before the examination cell runs ______ answer booklets.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "down on"
+        },
+        {
+          "id": "B",
+          "text": "over with"
+        },
+        {
+          "id": "C",
+          "text": "away from"
+        },
+        {
+          "id": "D",
+          "text": "out of"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Run out of\" means to exhaust one's supply of something (\"runs out of answer booklets\").",
+      "wrongOptionsNote": "\"Run down on\", \"run over with\", and \"run away from\" (meaning flee) do not fit the context of depleting inventory.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "phrasal-verbs",
+        "run-out-of",
+        "fill-in-blanks",
+        "office-context"
+      ],
+      "highYield": true,
+      "revisionTip": "Run OUT OF = exhaust supply; run ACROSS = meet by chance; run INTO = encounter."
+    },
+    {
+      "id": "geneng-28",
+      "number": 28,
+      "category": "languages",
+      "subtopic": "Sentence Improvement",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Select the option that best improves the bracketed part of the sentence:\n\"The board recommended that the revised syllabus [is implemented] from the upcoming academic session.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "was implemented"
+        },
+        {
+          "id": "B",
+          "text": "will be implemented"
+        },
+        {
+          "id": "C",
+          "text": "be implemented"
+        },
+        {
+          "id": "D",
+          "text": "No improvement"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Verbs of recommendation, demand, or necessity (recommend, insist, mandate, suggest) followed by \"that\" take the mandative subjunctive — the base form of the verb (\"be implemented\") in formal English.",
+      "wrongOptionsNote": "\"Was implemented\" contradicts the future session (\"upcoming\"). \"Will be implemented\" uses the indicative instead of the required subjunctive after \"recommended that\". \"No improvement\" leaves the non-subjunctive \"is implemented\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sentence-improvement",
+        "subjunctive-mood",
+        "formal-usage",
+        "verbs"
+      ],
+      "highYield": true,
+      "revisionTip": "Recommend/insist/demand/mandate + that + subject + bare verb (e.g., \"be done\")."
+    },
+    {
+      "id": "geneng-29",
+      "number": 29,
+      "category": "languages",
+      "subtopic": "Sentence Improvement",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Select the option that best improves the bracketed part of the sentence:\n\"[Seldom I have seen] such exemplary dedication from a first-year faculty member.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seldom I saw"
+        },
+        {
+          "id": "B",
+          "text": "Seldom have I seen"
+        },
+        {
+          "id": "C",
+          "text": "Seldom did I seen"
+        },
+        {
+          "id": "D",
+          "text": "No improvement"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "When a negative or restrictive adverb (seldom, never, rarely, hardly, scarcely) opens a clause, subject-auxiliary inversion is obligatory: \"Seldom have I seen\".",
+      "wrongOptionsNote": "\"Seldom I saw\" omits inversion altogether. \"Seldom did I seen\" wrongly pairs \"did\" with a past participle instead of base verb \"see\". \"No improvement\" preserves the uninverted error.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sentence-improvement",
+        "inversion",
+        "negative-adverbs",
+        "seldom"
+      ],
+      "highYield": true,
+      "revisionTip": "Sentence-initial Seldom/Never/Rarely/Hardly triggers auxiliary + subject inversion."
+    },
+    {
+      "id": "geneng-30",
+      "number": 30,
+      "category": "languages",
+      "subtopic": "Sentence Improvement",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Select the option that best improves the bracketed part of the sentence:\n\"[Not until the final audit was completed the discrepancy came] to light.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Not until the final audit was completed the discrepancy did come"
+        },
+        {
+          "id": "B",
+          "text": "Not until the final audit was completed did the discrepancy came"
+        },
+        {
+          "id": "C",
+          "text": "No improvement"
+        },
+        {
+          "id": "D",
+          "text": "Not until the final audit was completed did the discrepancy come"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "When a sentence opens with \"Not until + subordinate clause\", inversion occurs in the main clause, not the subordinate clause: \"did + subject + base verb\" (\"did the discrepancy come\").",
+      "wrongOptionsNote": "Option placing \"the discrepancy did come\" fails to invert auxiliary and subject. \"did the discrepancy came\" wrongly combines \"did\" with the past tense \"came\". \"No improvement\" omits inversion completely.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sentence-improvement",
+        "inversion",
+        "not-until",
+        "syntax"
+      ],
+      "highYield": true,
+      "revisionTip": "In \"Not until X...\", invert the MAIN clause (\"did + subject + V1\"), not clause X."
+    },
+    {
+      "id": "geneng-31",
+      "number": 31,
+      "category": "languages",
+      "subtopic": "Sentence Improvement",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Select the option that best improves the entire sentence:\n\"[Entering the auditorium, loud applause greeted the retiring Principal, Ms. Nair.]\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "As the retiring Principal, Ms. Nair, entered the auditorium, loud applause greeted her."
+        },
+        {
+          "id": "B",
+          "text": "Entering the auditorium, the retiring Principal, Ms. Nair, was greeted by herself with loud applause."
+        },
+        {
+          "id": "C",
+          "text": "Having entered into the auditorium, loud applause greeted the retiring Principal, Ms. Nair."
+        },
+        {
+          "id": "D",
+          "text": "No improvement"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The original sentence contains a dangling participle: \"Entering the auditorium\" wrongly attaches to \"loud applause\". Introducing an explicit subject (\"As the retiring Principal entered...\") eliminates the misplaced modifier.",
+      "wrongOptionsNote": "Option with \"greeted by herself\" is nonsensical. \"Having entered into... loud applause\" retains the dangling modifier and adds the redundant preposition \"into\" after \"enter\". \"No improvement\" leaves the grammatical flaw.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sentence-improvement",
+        "dangling-participle",
+        "modifiers",
+        "clarity"
+      ],
+      "highYield": true,
+      "revisionTip": "Ensure a participial opener logically shares the exact subject of the main clause."
+    },
+    {
+      "id": "geneng-32",
+      "number": 32,
+      "category": "languages",
+      "subtopic": "Sentence Improvement",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Select the option that best improves the bracketed part of the sentence:\n\"The harder the team prepares, [better are its chances] of success.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "the best are its chances"
+        },
+        {
+          "id": "B",
+          "text": "best are its chances"
+        },
+        {
+          "id": "C",
+          "text": "the better are its chances"
+        },
+        {
+          "id": "D",
+          "text": "No improvement"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Proportional comparison follows the parallel pattern \"the + comparative ..., the + comparative ...\". Thus \"The harder..., the better are its chances...\" is required.",
+      "wrongOptionsNote": "\"the best\" and \"best\" wrongly substitute the superlative for the comparative degree. \"No improvement\" omits the obligatory definite article \"the\" before \"better\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sentence-improvement",
+        "comparatives",
+        "parallel-comparison",
+        "articles"
+      ],
+      "highYield": true,
+      "revisionTip": "Parallel rise/fall structure: \"The + comparative ..., the + comparative ...\"."
+    },
+    {
+      "id": "geneng-33",
+      "number": 33,
+      "category": "languages",
+      "subtopic": "Sentence Improvement",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Select the option that best improves the bracketed part of the sentence:\n\"Of the two proposals submitted to the council, the second one is [the best].\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "the most better"
+        },
+        {
+          "id": "B",
+          "text": "the better"
+        },
+        {
+          "id": "C",
+          "text": "a best"
+        },
+        {
+          "id": "D",
+          "text": "No improvement"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "When comparing exactly two items (\"Of the two proposals\"), standard grammar uses the comparative degree preceded by \"the\" (\"the better\"), not the superlative (\"the best\").",
+      "wrongOptionsNote": "\"the most better\" is an illiterate double comparative. \"a best\" incorrectly uses an indefinite article and superlative for a pair. \"No improvement\" uses the superlative for two items.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sentence-improvement",
+        "comparative-vs-superlative",
+        "degree",
+        "articles"
+      ],
+      "highYield": true,
+      "revisionTip": "Use \"the + comparative\" when comparing two (\"of the two\"); superlative for three or more."
+    },
+    {
+      "id": "geneng-34",
+      "number": 34,
+      "category": "languages",
+      "subtopic": "Sentence Improvement",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Select the option that best improves the bracketed part of the sentence:\n\"It is universally acknowledged that [the wisdom is better than the wealth].\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "a wisdom is better than a wealth"
+        },
+        {
+          "id": "B",
+          "text": "the wisdom is better than wealth"
+        },
+        {
+          "id": "C",
+          "text": "No improvement"
+        },
+        {
+          "id": "D",
+          "text": "wisdom is better than wealth"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Abstract and uncountable nouns used in a general, universal sense (\"wisdom\", \"wealth\") do not take the definite article \"the\" or indefinite article \"a\".",
+      "wrongOptionsNote": "Using \"a\" before uncountable abstract nouns is ungrammatical. Keeping \"the\" before only \"wisdom\" creates asymmetry and remains wrong when speaking generally. \"No improvement\" retains both unnecessary articles.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sentence-improvement",
+        "articles",
+        "zero-article",
+        "abstract-nouns"
+      ],
+      "highYield": true,
+      "revisionTip": "Omit \"the\" before abstract/material nouns used in a general sense (e.g., honesty, wisdom)."
+    },
+    {
+      "id": "geneng-35",
+      "number": 35,
+      "category": "languages",
+      "subtopic": "Sentence Improvement",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Select the option that best improves the bracketed part of the sentence:\n\"The training module has been revised with a view to [enhance] classroom assessment skills.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "enhancing"
+        },
+        {
+          "id": "B",
+          "text": "enhanced"
+        },
+        {
+          "id": "C",
+          "text": "be enhanced"
+        },
+        {
+          "id": "D",
+          "text": "No improvement"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "In the fixed expression \"with a view to\", the word \"to\" is a preposition (not an infinitive marker), so it must be followed by a gerund (\"enhancing\").",
+      "wrongOptionsNote": "\"enhanced\" (past participle) and \"be enhanced\" (passive infinitive) do not fit after the preposition \"to\" with active object \"classroom assessment skills\". \"No improvement\" treats \"to\" as an infinitive marker.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sentence-improvement",
+        "gerund",
+        "with-a-view-to",
+        "prepositions"
+      ],
+      "highYield": true,
+      "revisionTip": "With a view to / look forward to / accustomed to / addicted to + V-ing (gerund)."
+    },
+    {
+      "id": "geneng-36",
+      "number": 36,
+      "category": "languages",
+      "subtopic": "Sentence Improvement",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Select the option that best improves the bracketed part of the sentence:\n\"The department instructed all clerks to avoid [to use] personal email accounts for official correspondence.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "use"
+        },
+        {
+          "id": "B",
+          "text": "to be using"
+        },
+        {
+          "id": "C",
+          "text": "using"
+        },
+        {
+          "id": "D",
+          "text": "No improvement"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "The verb \"avoid\" always takes a gerund (V-ing) as its object, never a to-infinitive. Hence \"avoid using\" is the only correct form.",
+      "wrongOptionsNote": "Bare infinitive \"use\", continuous infinitive \"to be using\", and to-infinitive \"to use\" are all ungrammatical after \"avoid\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sentence-improvement",
+        "gerund-vs-infinitive",
+        "avoid",
+        "verb-patterns"
+      ],
+      "highYield": true,
+      "revisionTip": "Avoid, enjoy, mind, postpone, admit, deny take a gerund (V-ing), never \"to + V1\"."
+    },
+    {
+      "id": "geneng-37",
+      "number": 37,
+      "category": "languages",
+      "subtopic": "Sentence Improvement",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Select the option that best improves the bracketed part of the sentence:\n\"It is high time the administration [revised] its outdated record-retention policy.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "revises"
+        },
+        {
+          "id": "B",
+          "text": "No improvement"
+        },
+        {
+          "id": "C",
+          "text": "has revised"
+        },
+        {
+          "id": "D",
+          "text": "will revise"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "After \"It is high time / It is about time + subject\", English requires the past simple verb (subjunctive past) to convey present urgency. Thus \"revised\" is completely correct as written.",
+      "wrongOptionsNote": "\"revises\" (present simple), \"has revised\" (present perfect), and \"will revise\" (future) all violate the standard idiomatic construction \"It is high time + subject + V2\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sentence-improvement",
+        "it-is-high-time",
+        "subjunctive-past",
+        "no-improvement"
+      ],
+      "highYield": true,
+      "revisionTip": "It is high time + subject + past simple (V2); e.g., \"It is high time we left.\""
+    },
+    {
+      "id": "geneng-38",
+      "number": 38,
+      "category": "languages",
+      "subtopic": "Active & Passive Voice",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the correct passive voice form of the following sentence:\n\"The Directorate is currently revising the transfer guidelines.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The transfer guidelines were currently being revised by the Directorate."
+        },
+        {
+          "id": "B",
+          "text": "The transfer guidelines are currently revised by the Directorate."
+        },
+        {
+          "id": "C",
+          "text": "The transfer guidelines have currently been revised by the Directorate."
+        },
+        {
+          "id": "D",
+          "text": "The transfer guidelines are currently being revised by the Directorate."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Present continuous active (\"is revising\") transforms into present continuous passive (\"is/are being + V3\"). Because \"guidelines\" is plural, \"are currently being revised\" is correct.",
+      "wrongOptionsNote": "\"were...being revised\" shifts to past continuous; \"are...revised\" drops the continuous aspect (\"being\"); \"have...been revised\" shifts to present perfect.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "active-passive",
+        "present-continuous",
+        "voice",
+        "transformation"
+      ],
+      "highYield": true,
+      "revisionTip": "Active \"is/are + V-ing\" → Passive \"is/are + being + V3\"."
+    },
+    {
+      "id": "geneng-39",
+      "number": 39,
+      "category": "languages",
+      "subtopic": "Active & Passive Voice",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the correct passive voice form of the following sentence:\n\"The auditor had already verified all vouchers before the inspection began.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "All vouchers had already been verified by the auditor before the inspection began."
+        },
+        {
+          "id": "B",
+          "text": "All vouchers have already been verified by the auditor before the inspection began."
+        },
+        {
+          "id": "C",
+          "text": "All vouchers were already verified by the auditor before the inspection began."
+        },
+        {
+          "id": "D",
+          "text": "All vouchers had already been verified by the auditor before the inspection was begun."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Past perfect active (\"had already verified\") changes to past perfect passive (\"had already been verified\"), while the intransitive time clause \"before the inspection began\" stays unchanged.",
+      "wrongOptionsNote": "\"have already been verified\" shifts tense to present perfect; \"were already verified\" loses the past perfect; \"was begun\" wrongly passivises the intransitive verb \"begin\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "active-passive",
+        "past-perfect",
+        "intransitive-clause",
+        "voice"
+      ],
+      "highYield": true,
+      "revisionTip": "Active \"had + V3\" → Passive \"had been + V3\"; never passivise an intransitive clause."
+    },
+    {
+      "id": "geneng-40",
+      "number": 40,
+      "category": "languages",
+      "subtopic": "Active & Passive Voice",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the correct passive voice form of the following sentence:\n\"Every candidate must follow the examination instructions strictly.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The examination instructions must have been followed strictly by every candidate."
+        },
+        {
+          "id": "B",
+          "text": "The examination instructions should be followed strictly by every candidate."
+        },
+        {
+          "id": "C",
+          "text": "The examination instructions must be followed strictly by every candidate."
+        },
+        {
+          "id": "D",
+          "text": "The examination instructions are followed strictly by every candidate."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A modal active sentence (\"must + V1\") becomes passive via \"modal + be + V3\" (\"must be followed\"), preserving the exact modal meaning (\"must\").",
+      "wrongOptionsNote": "\"must have been followed\" adds past speculation; \"should be followed\" weakens obligation from \"must\" to \"should\"; \"are followed\" drops the modal altogether.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "active-passive",
+        "modals",
+        "must-be",
+        "voice"
+      ],
+      "highYield": true,
+      "revisionTip": "Modal passive: retain the exact modal → \"modal + be + V3\"."
+    },
+    {
+      "id": "geneng-41",
+      "number": 41,
+      "category": "languages",
+      "subtopic": "Active & Passive Voice",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the correct passive voice form of the following imperative sentence:\n\"Submit the signed attendance sheet before five o'clock.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Let the signed attendance sheet submitted before five o'clock."
+        },
+        {
+          "id": "B",
+          "text": "Let the signed attendance sheet be submitted before five o'clock."
+        },
+        {
+          "id": "C",
+          "text": "The signed attendance sheet is submitted before five o'clock."
+        },
+        {
+          "id": "D",
+          "text": "Let before five o'clock be submitted the signed attendance sheet."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A direct imperative command with an object takes the standard passive pattern: \"Let + object + be + past participle (V3)\" (\"Let the signed attendance sheet be submitted...\").",
+      "wrongOptionsNote": "\"Let the signed attendance sheet submitted...\" omits \"be\". \"is submitted\" turns a command into a factual statement. \"Let before five o'clock be submitted...\" scrambles syntax around the time phrase.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "active-passive",
+        "imperative",
+        "let-be",
+        "voice"
+      ],
+      "highYield": true,
+      "revisionTip": "Imperative passive: \"Let + object + be + V3\" (don't omit \"be\")."
+    },
+    {
+      "id": "geneng-42",
+      "number": 42,
+      "category": "languages",
+      "subtopic": "Active & Passive Voice",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the correct passive voice form of the following sentence:\n\"The Governor awarded the dedicated teacher a state citation.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The dedicated teacher was awarded a state citation by the Governor."
+        },
+        {
+          "id": "B",
+          "text": "The dedicated teacher is awarded a state citation by the Governor."
+        },
+        {
+          "id": "C",
+          "text": "A state citation has been awarded to the dedicated teacher by the Governor."
+        },
+        {
+          "id": "D",
+          "text": "The Governor was awarded a state citation by the dedicated teacher."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "In a double-object past simple sentence (\"awarded\" + indirect object \"the dedicated teacher\" + direct object \"a state citation\"), promoting the indirect object to subject gives \"The dedicated teacher was awarded a state citation by the Governor.\"",
+      "wrongOptionsNote": "\"is awarded\" changes simple past to present; \"has been awarded\" shifts to present perfect; \"The Governor was awarded...\" reverses agent and recipient, inverting the meaning.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "active-passive",
+        "double-object",
+        "simple-past",
+        "voice"
+      ],
+      "highYield": true,
+      "revisionTip": "Keep the exact tense (awarded → was/were awarded) and preserve agent vs recipient."
+    },
+    {
+      "id": "geneng-43",
+      "number": 43,
+      "category": "languages",
+      "subtopic": "Active & Passive Voice",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the correct passive voice form of the following interrogative sentence:\n\"Who drafted the minutes of the emergency staff meeting?\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "By whom was the minutes of the emergency staff meeting drafted?"
+        },
+        {
+          "id": "B",
+          "text": "By who were the minutes of the emergency staff meeting drafted?"
+        },
+        {
+          "id": "C",
+          "text": "By whom had the minutes of the emergency staff meeting been drafted?"
+        },
+        {
+          "id": "D",
+          "text": "By whom were the minutes of the emergency staff meeting drafted?"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Interrogative \"Who + V2\" becomes \"By whom + was/were + object + V3?\". Because \"minutes\" (written record of a meeting) is plural, it requires \"were\", and after preposition \"by\", the objective pronoun \"whom\" is mandatory.",
+      "wrongOptionsNote": "\"was\" fails to agree with plural \"minutes\"; \"By who\" uses nominative case after a preposition; \"had...been drafted\" wrongly shifts simple past into past perfect.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "active-passive",
+        "interrogative",
+        "by-whom",
+        "minutes-plural"
+      ],
+      "highYield": true,
+      "revisionTip": "\"Who + V2...?\" → \"By whom + was/were + subject + V3?\" (\"minutes\" is plural!)."
+    },
+    {
+      "id": "geneng-44",
+      "number": 44,
+      "category": "languages",
+      "subtopic": "Active & Passive Voice",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the correct passive voice form of the following sentence:\n\"The senior mentor looks after the newly recruited teachers.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The newly recruited teachers are looked by the senior mentor."
+        },
+        {
+          "id": "B",
+          "text": "The newly recruited teachers were looked after by the senior mentor."
+        },
+        {
+          "id": "C",
+          "text": "The newly recruited teachers are looked after by the senior mentor."
+        },
+        {
+          "id": "D",
+          "text": "The newly recruited teachers are being looked after by the senior mentor."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "When a prepositional/phrasal verb (\"looks after\") is passivised, the attached preposition (\"after\") must be retained directly after the past participle: \"are looked after by\".",
+      "wrongOptionsNote": "\"are looked by\" wrongly drops the preposition \"after\", altering the verb. \"were looked after\" shifts to past tense; \"are being looked after\" shifts simple present to continuous.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "active-passive",
+        "prepositional-verbs",
+        "look-after",
+        "voice"
+      ],
+      "highYield": true,
+      "revisionTip": "Never drop the particle of a phrasal verb in passive voice (looked after by)."
+    },
+    {
+      "id": "geneng-45",
+      "number": 45,
+      "category": "languages",
+      "subtopic": "Active & Passive Voice",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the correct active voice form of the following passive sentence:\n\"A comprehensive grievance-redressal portal has been launched by the Ministry.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Ministry had launched a comprehensive grievance-redressal portal."
+        },
+        {
+          "id": "B",
+          "text": "The Ministry has launched a comprehensive grievance-redressal portal."
+        },
+        {
+          "id": "C",
+          "text": "The Ministry launched a comprehensive grievance-redressal portal."
+        },
+        {
+          "id": "D",
+          "text": "The Ministry is launching a comprehensive grievance-redressal portal."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Present perfect passive (\"has been + V3\") converts back directly to present perfect active (\"has/have + V3\"): \"The Ministry has launched...\".",
+      "wrongOptionsNote": "\"had launched\" (past perfect), \"launched\" (simple past), and \"is launching\" (present continuous) all distort the original tense.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "active-passive",
+        "passive-to-active",
+        "present-perfect",
+        "voice"
+      ],
+      "highYield": true,
+      "revisionTip": "Passive \"has/have been + V3\" ↔ Active \"has/have + V3\"."
+    },
+    {
+      "id": "geneng-46",
+      "number": 46,
+      "category": "languages",
+      "subtopic": "Direct & Indirect Speech",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Convert the following sentence into indirect (reported) speech:\nMr. Nair said to the clerks, \"I have dispatched the circulars this morning.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mr. Nair told the clerks that he has dispatched the circulars this morning."
+        },
+        {
+          "id": "B",
+          "text": "Mr. Nair said to the clerks that he dispatched the circulars this morning."
+        },
+        {
+          "id": "C",
+          "text": "Mr. Nair told the clerks that he had dispatched the circulars that morning."
+        },
+        {
+          "id": "D",
+          "text": "Mr. Nair told to the clerks that he had dispatched the circulars that morning."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "With a past reporting verb (\"said to\" → \"told\"), present perfect (\"have dispatched\") shifts back to past perfect (\"had dispatched\"), \"I\" becomes \"he\", and \"this morning\" shifts to \"that morning\".",
+      "wrongOptionsNote": "\"has dispatched... this morning\" skips both tense and adverb backshift; \"said to... dispatched... this morning\" uses the wrong reporting verb/tense and omits backshift; \"told to the clerks\" commits the classic error of placing \"to\" after \"told\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "direct-indirect",
+        "narration",
+        "backshift",
+        "reported-speech"
+      ],
+      "highYield": true,
+      "revisionTip": "\"said to\" → \"told\" (never \"told to\"); \"have + V3\" → \"had + V3\"; \"this\" → \"that\"."
+    },
+    {
+      "id": "geneng-47",
+      "number": 47,
+      "category": "languages",
+      "subtopic": "Direct & Indirect Speech",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Convert the following question into indirect speech:\nThe examiner asked Rohit, \"Did you bring your admit card today?\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The examiner asked Rohit whether he had brought his admit card that day."
+        },
+        {
+          "id": "B",
+          "text": "The examiner asked Rohit whether had he brought his admit card that day."
+        },
+        {
+          "id": "C",
+          "text": "The examiner asked Rohit that if he had brought his admit card that day."
+        },
+        {
+          "id": "D",
+          "text": "The examiner asked Rohit whether he brought his admit card today."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Yes/no questions in indirect speech use \"if\" or \"whether\" (never \"that\"), switch to assertive word order (\"subject + verb\"), backshift simple past (\"Did...bring\") to past perfect (\"had brought\"), and change \"today\" to \"that day\".",
+      "wrongOptionsNote": "\"whether had he brought\" keeps interrogative inversion. \"that if\" improperly combines two conjunctions. \"brought...today\" omits both tense backshift and adverb shift.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "direct-indirect",
+        "yes-no-question",
+        "word-order",
+        "narration"
+      ],
+      "highYield": true,
+      "revisionTip": "Reported questions: drop \"that\", use assertive order (S + V), backshift \"did + V1\" → \"had + V3\"."
+    },
+    {
+      "id": "geneng-48",
+      "number": 48,
+      "category": "languages",
+      "subtopic": "Direct & Indirect Speech",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Convert the following wh-question into indirect speech:\nThe inspector said to the receptionist, \"Where is the visitor register kept?\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The inspector asked the receptionist where was the visitor register kept."
+        },
+        {
+          "id": "B",
+          "text": "The inspector asked the receptionist that where the visitor register was kept."
+        },
+        {
+          "id": "C",
+          "text": "The inspector asked the receptionist where the visitor register is kept."
+        },
+        {
+          "id": "D",
+          "text": "The inspector asked the receptionist where the visitor register was kept."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "In reported wh-questions, retain the wh-word (\"where\") directly with no \"that\", convert to assertive statement order (\"the visitor register was kept\"), and backshift \"is\" to \"was\".",
+      "wrongOptionsNote": "\"where was the visitor register kept\" wrongly keeps interrogative inversion. \"that where\" adds an extraneous \"that\". \"is kept\" fails to backshift after \"asked\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "direct-indirect",
+        "wh-question",
+        "inversion",
+        "narration"
+      ],
+      "highYield": true,
+      "revisionTip": "Wh-questions in indirect speech: NO \"that\" + wh-word + Subject + backshifted Verb."
+    },
+    {
+      "id": "geneng-49",
+      "number": 49,
+      "category": "languages",
+      "subtopic": "Direct & Indirect Speech",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Convert the following request into indirect speech:\nMeera said to her colleague, \"Please lend me a copy of the service rules.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Meera requested her colleague please to lend her a copy of the service rules."
+        },
+        {
+          "id": "B",
+          "text": "Meera requested her colleague to lend her a copy of the service rules."
+        },
+        {
+          "id": "C",
+          "text": "Meera requested her colleague to lend me a copy of the service rules."
+        },
+        {
+          "id": "D",
+          "text": "Meera requested her colleague that he lend her a copy of the service rules."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Polite imperatives with \"please\" replace the reporting verb with \"requested\", omit the word \"please\", shift pronouns (\"me\" → \"her\"), and link the command with a to-infinitive (\"to lend\").",
+      "wrongOptionsNote": "Keeping \"please\" alongside \"requested\" is redundant. Retaining \"me\" fails to adjust the first-person pronoun to Meera. \"that he lend\" assumes gender unnecessarily and replaces the standard imperative infinitive.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "direct-indirect",
+        "imperative",
+        "request",
+        "narration"
+      ],
+      "highYield": true,
+      "revisionTip": "\"Please + V1\" → \"requested + object + to + V1\" (always drop \"please\")."
+    },
+    {
+      "id": "geneng-50",
+      "number": 50,
+      "category": "languages",
+      "subtopic": "Direct & Indirect Speech",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Convert the following negative imperative into indirect speech:\nThe coach said to the players, \"Do not neglect your warm-up exercises.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The coach advised the players do not neglect their warm-up exercises."
+        },
+        {
+          "id": "B",
+          "text": "The coach advised the players not neglect your warm-up exercises."
+        },
+        {
+          "id": "C",
+          "text": "The coach advised the players not to neglect their warm-up exercises."
+        },
+        {
+          "id": "D",
+          "text": "The coach advised the players that they do not neglect their warm-up exercises."
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Negative imperatives (\"Do not + V1\") convert to \"reporting verb + object + not to + V1\" (\"advised the players not to neglect\"), with \"your\" becoming \"their\".",
+      "wrongOptionsNote": "\"do not neglect\" retains direct speech syntax. \"not neglect your\" drops \"to\" and leaves the pronoun unshifted. \"that they do not neglect\" keeps present tense instead of the reported infinitive structure.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "direct-indirect",
+        "negative-imperative",
+        "not-to",
+        "narration"
+      ],
+      "highYield": true,
+      "revisionTip": "Negative command \"Do not + V1\" → \"advised/warned + object + not to + V1\"."
+    },
+    {
+      "id": "geneng-51",
+      "number": 51,
+      "category": "languages",
+      "subtopic": "Direct & Indirect Speech",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Convert the following exclamatory sentence into indirect speech:\nThe students said, \"Hurrah! Our school has won the inter-zonal debate.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The students exclaimed with joy that their school had won the inter-zonal debate."
+        },
+        {
+          "id": "B",
+          "text": "The students exclaimed with sorrow that their school had won the inter-zonal debate."
+        },
+        {
+          "id": "C",
+          "text": "The students exclaimed with joy that our school has won the inter-zonal debate."
+        },
+        {
+          "id": "D",
+          "text": "The students said Hurrah that their school had won the inter-zonal debate."
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "\"Hurrah!\" expresses joy, so it transforms into \"exclaimed with joy that...\"; \"Our\" shifts to \"their\", and \"has won\" backshifts to \"had won\".",
+      "wrongOptionsNote": "\"with sorrow\" contradicts \"Hurrah!\". \"our...has won\" omits both pronoun and tense shifts. Keeping \"Hurrah\" literally in indirect speech is incorrect.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "direct-indirect",
+        "exclamatory",
+        "hurrah",
+        "narration"
+      ],
+      "highYield": true,
+      "revisionTip": "Hurrah → exclaimed with joy; Alas → exclaimed with sorrow; drop the interjection."
+    },
+    {
+      "id": "geneng-52",
+      "number": 52,
+      "category": "languages",
+      "subtopic": "Direct & Indirect Speech",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Convert the following sentence into indirect speech:\nThe science teacher said to the class, \"Water boils at 100 degrees Celsius at sea level.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "The science teacher told the class that water boiled at 100 degrees Celsius at sea level."
+        },
+        {
+          "id": "B",
+          "text": "The science teacher told the class that water had boiled at 100 degrees Celsius at sea level."
+        },
+        {
+          "id": "C",
+          "text": "The science teacher told the class that water was boiling at 100 degrees Celsius at sea level."
+        },
+        {
+          "id": "D",
+          "text": "The science teacher told the class that water boils at 100 degrees Celsius at sea level."
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Universal truths, scientific laws, and habitual facts do NOT undergo tense backshift even when the reporting verb is in the past tense (\"said\"). Thus \"boils\" stays in the simple present.",
+      "wrongOptionsNote": "\"boiled\", \"had boiled\", and \"was boiling\" wrongly apply mechanical backshift, falsely implying the physical law was true only in the past.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "direct-indirect",
+        "universal-truth",
+        "no-backshift",
+        "narration"
+      ],
+      "highYield": true,
+      "revisionTip": "Universal truths and scientific facts NEVER backshift in indirect speech."
+    },
+    {
+      "id": "geneng-53",
+      "number": 53,
+      "category": "languages",
+      "subtopic": "Direct & Indirect Speech",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Convert the following sentence into indirect speech:\nRiya said, \"I will submit my leave application here tomorrow.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Riya said that she would submit her leave application here tomorrow."
+        },
+        {
+          "id": "B",
+          "text": "Riya said that she would submit her leave application there the next day."
+        },
+        {
+          "id": "C",
+          "text": "Riya said that she will submit her leave application there the next day."
+        },
+        {
+          "id": "D",
+          "text": "Riya said that she would submit her leave application there the previous day."
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under past reporting (\"said\"), \"will\" becomes \"would\", \"I/my\" become \"she/her\", \"here\" changes to \"there\", and \"tomorrow\" changes to \"the next day\" (or \"the following day\").",
+      "wrongOptionsNote": "\"would submit... here tomorrow\" leaves both place and time adverbs unshifted; \"will submit\" omits modal backshift; \"the previous day\" wrongly shifts \"tomorrow\" as if it were \"yesterday\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "direct-indirect",
+        "time-adverbs",
+        "place-adverbs",
+        "narration"
+      ],
+      "highYield": true,
+      "revisionTip": "here → there; now → then; yesterday → the previous day; tomorrow → the next day."
+    },
+    {
+      "id": "geneng-54",
+      "number": 54,
+      "category": "languages",
+      "subtopic": "Synonyms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the word closest in meaning to the word in single quotes:\n\"Social media fame often proves to be 'EPHEMERAL', fading away within a few weeks.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perpetual"
+        },
+        {
+          "id": "B",
+          "text": "Substantial"
+        },
+        {
+          "id": "C",
+          "text": "Transient"
+        },
+        {
+          "id": "D",
+          "text": "Deliberate"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "\"Ephemeral\" means lasting for a very short time; fleeting. Its exact synonym is \"Transient\".",
+      "wrongOptionsNote": "\"Perpetual\" is an antonym (lasting forever). \"Substantial\" means considerable or solid. \"Deliberate\" means intentional.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "synonyms",
+        "vocabulary",
+        "ephemeral",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Ephemeral = short-lived, transient, fleeting (from Greek \"lasting one day\")."
+    },
+    {
+      "id": "geneng-55",
+      "number": 55,
+      "category": "languages",
+      "subtopic": "Synonyms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the word closest in meaning to the word in single quotes:\n\"The Principal adopted a 'PRAGMATIC' approach to resolve the acute classroom shortage.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Practical"
+        },
+        {
+          "id": "B",
+          "text": "Idealistic"
+        },
+        {
+          "id": "C",
+          "text": "Dogmatic"
+        },
+        {
+          "id": "D",
+          "text": "Capricious"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "\"Pragmatic\" means dealing with problems sensibly and realistically based on practical considerations rather than abstract theory.",
+      "wrongOptionsNote": "\"Idealistic\" is nearly opposite (guided by ideals rather than reality). \"Dogmatic\" means rigidly asserting opinions. \"Capricious\" means unpredictable or impulsive.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "synonyms",
+        "vocabulary",
+        "pragmatic",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Pragmatic = practical, realistic, results-oriented (Greek \"pragma\" = deed)."
+    },
+    {
+      "id": "geneng-56",
+      "number": 56,
+      "category": "languages",
+      "subtopic": "Synonyms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the word closest in meaning to the word in single quotes:\n\"Smartphones have become 'UBIQUITOUS' in both urban classrooms and remote rural villages.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Scarce"
+        },
+        {
+          "id": "B",
+          "text": "Obscure"
+        },
+        {
+          "id": "C",
+          "text": "Provincial"
+        },
+        {
+          "id": "D",
+          "text": "Omnipresent"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Ubiquitous\" means present, appearing, or found everywhere at the same time — synonymous with \"Omnipresent\".",
+      "wrongOptionsNote": "\"Scarce\" is an antonym (rare). \"Obscure\" means little known or unclear. \"Provincial\" means narrow or confined to a local region.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "synonyms",
+        "vocabulary",
+        "ubiquitous",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Ubiquitous = omnipresent, pervasive (Latin \"ubique\" = everywhere)."
+    },
+    {
+      "id": "geneng-57",
+      "number": 57,
+      "category": "languages",
+      "subtopic": "Synonyms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the word closest in meaning to the word in single quotes:\n\"Targeted sanitation drives helped 'AMELIORATE' living conditions in the low-income settlement.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aggravate"
+        },
+        {
+          "id": "B",
+          "text": "Improve"
+        },
+        {
+          "id": "C",
+          "text": "Postpone"
+        },
+        {
+          "id": "D",
+          "text": "Abolish"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "\"Ameliorate\" means to make something bad or unsatisfactory better — synonymous with \"Improve\".",
+      "wrongOptionsNote": "\"Aggravate\" is an antonym (make worse). \"Postpone\" means delay. \"Abolish\" means formally put an end to.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "synonyms",
+        "vocabulary",
+        "ameliorate",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Ameliorate = improve / make better (Latin \"melior\" = better)."
+    },
+    {
+      "id": "geneng-58",
+      "number": 58,
+      "category": "languages",
+      "subtopic": "Synonyms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the word closest in meaning to the word in single quotes:\n\"Although sharp during inspections, the officer remained 'RETICENT' about his personal achievements.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Garrulous"
+        },
+        {
+          "id": "B",
+          "text": "Reckless"
+        },
+        {
+          "id": "C",
+          "text": "Reserved"
+        },
+        {
+          "id": "D",
+          "text": "Boastful"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "\"Reticent\" means not revealing one's thoughts or feelings readily; restrained in speech — synonymous with \"Reserved\".",
+      "wrongOptionsNote": "\"Garrulous\" (excessively talkative) and \"Boastful\" (bragging) are opposites in spirit. \"Reckless\" means heedless of danger.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "synonyms",
+        "vocabulary",
+        "reticent",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Reticent = reserved, reluctant to speak (Latin \"tacere\" = to be silent)."
+    },
+    {
+      "id": "geneng-59",
+      "number": 59,
+      "category": "languages",
+      "subtopic": "Synonyms",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the word closest in meaning to the word in single quotes:\n\"Her 'LACONIC' reply of just two words settled the prolonged debate immediately.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Concise"
+        },
+        {
+          "id": "B",
+          "text": "Wordy"
+        },
+        {
+          "id": "C",
+          "text": "Ambiguous"
+        },
+        {
+          "id": "D",
+          "text": "Melancholic"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "\"Laconic\" means using very few words; brief and pithy — synonymous with \"Concise\".",
+      "wrongOptionsNote": "\"Wordy\" is an antonym. \"Ambiguous\" means having multiple unclear meanings. \"Melancholic\" means deeply sad.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "synonyms",
+        "vocabulary",
+        "laconic",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Laconic = concise, terse, using very few words (from Spartans of Laconia)."
+    },
+    {
+      "id": "geneng-60",
+      "number": 60,
+      "category": "languages",
+      "subtopic": "Synonyms",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the word closest in meaning to the word in single quotes:\n\"Public institutions should avoid 'OSTENTATIOUS' expenditure during official celebrations.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Modest"
+        },
+        {
+          "id": "B",
+          "text": "Thrifty"
+        },
+        {
+          "id": "C",
+          "text": "Solitary"
+        },
+        {
+          "id": "D",
+          "text": "Showy"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Ostentatious\" means characterised by vulgar or pretentious display designed to impress — synonymous with \"Showy\".",
+      "wrongOptionsNote": "\"Modest\" and \"Thrifty\" are contrasting virtues (humble, economical). \"Solitary\" means alone.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "synonyms",
+        "vocabulary",
+        "ostentatious",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Ostentatious = showy, flamboyant, flashy (root: ostentation / display)."
+    },
+    {
+      "id": "geneng-61",
+      "number": 61,
+      "category": "languages",
+      "subtopic": "Synonyms",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the word closest in meaning to the word in single quotes:\n\"The finance officer was 'FASTIDIOUS' about reconciling every petty-cash voucher to the last rupee.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Careless"
+        },
+        {
+          "id": "B",
+          "text": "Meticulous"
+        },
+        {
+          "id": "C",
+          "text": "Indifferent"
+        },
+        {
+          "id": "D",
+          "text": "Hasty"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "\"Fastidious\" means very attentive to accuracy, detail, and exactness — synonymous with \"Meticulous\".",
+      "wrongOptionsNote": "\"Careless\", \"Indifferent\", and \"Hasty\" all convey lack of care or attention — opposite to \"fastidious\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "synonyms",
+        "vocabulary",
+        "fastidious",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Fastidious = meticulous, painstakingly careful about detail or cleanliness."
+    },
+    {
+      "id": "geneng-62",
+      "number": 62,
+      "category": "languages",
+      "subtopic": "Synonyms",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the word closest in meaning to the word in single quotes:\n\"Unchecked misinformation exerts a 'PERNICIOUS' influence on social harmony.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Beneficial"
+        },
+        {
+          "id": "B",
+          "text": "Trivial"
+        },
+        {
+          "id": "C",
+          "text": "Harmful"
+        },
+        {
+          "id": "D",
+          "text": "Temporary"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "\"Pernicious\" means having a seriously harmful, damaging, or destructive effect, often in a gradual or subtle way.",
+      "wrongOptionsNote": "\"Beneficial\" is an antonym. \"Trivial\" means insignificant. \"Temporary\" relates only to duration, not harm.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "synonyms",
+        "vocabulary",
+        "pernicious",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Pernicious = deeply harmful, destructive, baneful (Latin \"necare\" = to destroy)."
+    },
+    {
+      "id": "geneng-63",
+      "number": 63,
+      "category": "languages",
+      "subtopic": "Synonyms",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the word closest in meaning to the word in single quotes:\n\"The committee struggled to secure compliance from a few 'RECALCITRANT' vendors.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Defiant"
+        },
+        {
+          "id": "B",
+          "text": "Obedient"
+        },
+        {
+          "id": "C",
+          "text": "Pliable"
+        },
+        {
+          "id": "D",
+          "text": "Courteous"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "\"Recalcitrant\" means having an obstinately uncooperative attitude towards authority or discipline — synonymous with \"Defiant\".",
+      "wrongOptionsNote": "\"Obedient\" and \"Pliable\" (easily yielding) are antonyms. \"Courteous\" means polite.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "synonyms",
+        "vocabulary",
+        "recalcitrant",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Recalcitrant = stubbornly defiant, uncooperative (lit. \"kicking back with the heel\")."
+    },
+    {
+      "id": "geneng-64",
+      "number": 64,
+      "category": "languages",
+      "subtopic": "Antonyms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the word MOST OPPOSITE in meaning to the word in single quotes:\n\"The newly appointed head took an 'AUDACIOUS' decision to overhaul the entire grading system.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bold"
+        },
+        {
+          "id": "B",
+          "text": "Timid"
+        },
+        {
+          "id": "C",
+          "text": "Daring"
+        },
+        {
+          "id": "D",
+          "text": "Valiant"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "\"Audacious\" means showing a willingness to take surprisingly bold risks. Its exact antonym is \"Timid\" (lacking courage or confidence).",
+      "wrongOptionsNote": "\"Bold\", \"Daring\", and \"Valiant\" are all synonyms or near-synonyms of \"audacious\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "antonyms",
+        "vocabulary",
+        "audacious",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Audacious (bold/daring) ↔ Timid (fearful/hesitant)."
+    },
+    {
+      "id": "geneng-65",
+      "number": 65,
+      "category": "languages",
+      "subtopic": "Antonyms",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the word MOST OPPOSITE in meaning to the word in single quotes:\n\"The trust was remembered for its 'BENEVOLENT' support to rural girls' education.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Charitable"
+        },
+        {
+          "id": "B",
+          "text": "Kindhearted"
+        },
+        {
+          "id": "C",
+          "text": "Compassionate"
+        },
+        {
+          "id": "D",
+          "text": "Malevolent"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Benevolent\" means well-meaning and kindly (Latin \"bene\" = well + \"velle\" = wish). Its exact antonym is \"Malevolent\" (\"male\" = ill/bad + \"velle\" = wish).",
+      "wrongOptionsNote": "\"Charitable\", \"Kindhearted\", and \"Compassionate\" are all synonyms of \"benevolent\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "antonyms",
+        "vocabulary",
+        "benevolent",
+        "latin-roots"
+      ],
+      "highYield": true,
+      "revisionTip": "Latin prefix bene- (good) ↔ male- (evil): Benevolent ↔ Malevolent."
+    },
+    {
+      "id": "geneng-66",
+      "number": 66,
+      "category": "languages",
+      "subtopic": "Antonyms",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the word MOST OPPOSITE in meaning to the word in single quotes:\n\"The outgoing secretary gave a remarkably 'CANDID' assessment of the department's shortcomings.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Frank"
+        },
+        {
+          "id": "B",
+          "text": "Forthright"
+        },
+        {
+          "id": "C",
+          "text": "Disingenuous"
+        },
+        {
+          "id": "D",
+          "text": "Outspoken"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "\"Candid\" means truthful, open, and straightforward. Its antonym is \"Disingenuous\" (not candid or sincere; deliberately pretending to be less informed or deceptive).",
+      "wrongOptionsNote": "\"Frank\", \"Forthright\", and \"Outspoken\" are all synonyms of \"candid\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "antonyms",
+        "vocabulary",
+        "candid",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Candid (frank/honest) ↔ Disingenuous (insincere/devious)."
+    },
+    {
+      "id": "geneng-67",
+      "number": 67,
+      "category": "languages",
+      "subtopic": "Antonyms",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the word MOST OPPOSITE in meaning to the word in single quotes:\n\"Through 'FRUGAL' planning, the school built a science lab without exceeding its grant.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Extravagant"
+        },
+        {
+          "id": "B",
+          "text": "Thrifty"
+        },
+        {
+          "id": "C",
+          "text": "Economical"
+        },
+        {
+          "id": "D",
+          "text": "Sparing"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "\"Frugal\" means sparing or economical in the use of money and resources. Its exact antonym is \"Extravagant\" (spending excessively or wastefully).",
+      "wrongOptionsNote": "\"Thrifty\", \"Economical\", and \"Sparing\" are all synonyms of \"frugal\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "antonyms",
+        "vocabulary",
+        "frugal",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Frugal (thrifty/economical) ↔ Extravagant (profligate/wasteful)."
+    },
+    {
+      "id": "geneng-68",
+      "number": 68,
+      "category": "languages",
+      "subtopic": "Antonyms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the word MOST OPPOSITE in meaning to the word in single quotes:\n\"Mapping every rural habitation for the census was an 'ARDUOUS' undertaking.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Strenuous"
+        },
+        {
+          "id": "B",
+          "text": "Gruelling"
+        },
+        {
+          "id": "C",
+          "text": "Laborious"
+        },
+        {
+          "id": "D",
+          "text": "Effortless"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Arduous\" means involving or requiring strenuous effort; very difficult and tiring. Its exact antonym is \"Effortless\".",
+      "wrongOptionsNote": "\"Strenuous\", \"Gruelling\", and \"Laborious\" are all close synonyms of \"arduous\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "antonyms",
+        "vocabulary",
+        "arduous",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Arduous (strenuous/demanding) ↔ Effortless (easy/facile)."
+    },
+    {
+      "id": "geneng-69",
+      "number": 69,
+      "category": "languages",
+      "subtopic": "Antonyms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the word MOST OPPOSITE in meaning to the word in single quotes:\n\"No organisation can meet statutory deadlines if staffed by 'INDOLENT' employees.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lethargic"
+        },
+        {
+          "id": "B",
+          "text": "Industrious"
+        },
+        {
+          "id": "C",
+          "text": "Sluggish"
+        },
+        {
+          "id": "D",
+          "text": "Torpid"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "\"Indolent\" means wanting to avoid activity or exertion; habitually lazy. Its exact antonym is \"Industrious\" (diligent and hard-working).",
+      "wrongOptionsNote": "\"Lethargic\", \"Sluggish\", and \"Torpid\" are all synonyms describing laziness or inactivity.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "antonyms",
+        "vocabulary",
+        "indolent",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Indolent (lazy/slothful) ↔ Industrious (diligent/hard-working)."
+    },
+    {
+      "id": "geneng-70",
+      "number": 70,
+      "category": "languages",
+      "subtopic": "Antonyms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the word MOST OPPOSITE in meaning to the word in single quotes:\n\"The university reached the 'ZENITH' of its academic reputation during the late 1990s.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Apex"
+        },
+        {
+          "id": "B",
+          "text": "Pinnacle"
+        },
+        {
+          "id": "C",
+          "text": "Nadir"
+        },
+        {
+          "id": "D",
+          "text": "Summit"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "\"Zenith\" denotes the highest point or peak reached by a career, reputation, or celestial body. Its exact antonym is \"Nadir\" (the lowest point).",
+      "wrongOptionsNote": "\"Apex\", \"Pinnacle\", and \"Summit\" are all synonyms meaning peak or highest point.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "antonyms",
+        "vocabulary",
+        "zenith",
+        "nadir"
+      ],
+      "highYield": true,
+      "revisionTip": "Zenith (highest point / apex) ↔ Nadir (lowest point / trough)."
+    },
+    {
+      "id": "geneng-71",
+      "number": 71,
+      "category": "languages",
+      "subtopic": "Antonyms",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the word MOST OPPOSITE in meaning to the word in single quotes:\n\"Construction drills outside the exam hall produced an unbearable 'CACOPHONY'.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Euphony"
+        },
+        {
+          "id": "B",
+          "text": "Discord"
+        },
+        {
+          "id": "C",
+          "text": "Clamour"
+        },
+        {
+          "id": "D",
+          "text": "Uproar"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "\"Cacophony\" means a harsh, discordant mixture of sounds (Greek \"kakos\" = bad + \"phone\" = sound). Its exact antonym is \"Euphony\" (\"eu\" = good/pleasant + \"phone\" = sound).",
+      "wrongOptionsNote": "\"Discord\", \"Clamour\", and \"Uproar\" all describe harsh or noisy confusion.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "antonyms",
+        "vocabulary",
+        "cacophony",
+        "greek-roots"
+      ],
+      "highYield": true,
+      "revisionTip": "Greek kako- (bad) ↔ eu- (pleasant): Cacophony ↔ Euphony."
+    },
+    {
+      "id": "geneng-72",
+      "number": 72,
+      "category": "languages",
+      "subtopic": "Antonyms",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the word MOST OPPOSITE in meaning to the word in single quotes:\n\"The Chairperson appreciated the clerk's 'LUCID' summary of the sixty-page tender file.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Coherent"
+        },
+        {
+          "id": "B",
+          "text": "Transparent"
+        },
+        {
+          "id": "C",
+          "text": "Perspicuous"
+        },
+        {
+          "id": "D",
+          "text": "Obscure"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Lucid\" means expressed clearly and easy to understand. Its antonym is \"Obscure\" (unclear, hard to understand, or ambiguous).",
+      "wrongOptionsNote": "\"Coherent\", \"Transparent\", and \"Perspicuous\" are all synonyms of \"lucid\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "antonyms",
+        "vocabulary",
+        "lucid",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Lucid (clear/perspicuous) ↔ Obscure (unclear/opaque)."
+    },
+    {
+      "id": "geneng-73",
+      "number": 73,
+      "category": "languages",
+      "subtopic": "Antonyms",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the word MOST OPPOSITE in meaning to the word in single quotes:\n\"Verification immediately revealed that the experience certificate was 'SPURIOUS'.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Counterfeit"
+        },
+        {
+          "id": "B",
+          "text": "Genuine"
+        },
+        {
+          "id": "C",
+          "text": "Bogus"
+        },
+        {
+          "id": "D",
+          "text": "Fabricated"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "\"Spurious\" means not being what it purports to be; false, fake, or forged. Its exact antonym is \"Genuine\" (authentic and real).",
+      "wrongOptionsNote": "\"Counterfeit\", \"Bogus\", and \"Fabricated\" are all synonyms of \"spurious\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "antonyms",
+        "vocabulary",
+        "spurious",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Spurious (fake/bogus/forged) ↔ Genuine (authentic/bona fide)."
+    },
+    {
+      "id": "geneng-74",
+      "number": 74,
+      "category": "languages",
+      "subtopic": "Idioms & Phrases",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the option that best expresses the meaning of the idiom:\n\"Burn the midnight oil\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "To waste scarce resources on trivial luxuries"
+        },
+        {
+          "id": "B",
+          "text": "To trigger an unnecessary quarrel at the workplace"
+        },
+        {
+          "id": "C",
+          "text": "To ignore an approaching deadline carelessly"
+        },
+        {
+          "id": "D",
+          "text": "To work or study late into the night"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Burn the midnight oil\" originates from working by oil-lamp light after dark and means to read, study, or work diligently late into the night.",
+      "wrongOptionsNote": "The other options distort \"burn\" or \"oil\" literally (wasting resources, sparking conflict, or negligence) rather than capturing sustained late-night effort.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "idioms",
+        "phrases",
+        "midnight-oil",
+        "usage"
+      ],
+      "highYield": true,
+      "revisionTip": "Burn the midnight oil = toil/study late into the night."
+    },
+    {
+      "id": "geneng-75",
+      "number": 75,
+      "category": "languages",
+      "subtopic": "Idioms & Phrases",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the option that best expresses the meaning of the idiom:\n\"A bolt from the blue\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "A sudden and completely unexpected event or shock"
+        },
+        {
+          "id": "B",
+          "text": "A long-awaited promotion after years of service"
+        },
+        {
+          "id": "C",
+          "text": "A clever plan executed with secret assistance"
+        },
+        {
+          "id": "D",
+          "text": "A warning issued well in advance of an audit"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Likened to a lightning bolt striking out of a clear blue sky, \"a bolt from the blue\" refers to an abrupt, totally unexpected event or unpleasant surprise.",
+      "wrongOptionsNote": "Expected promotions, secret plans, and advance warnings all contradict the core sense of sudden, unforeseen shock.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "idioms",
+        "phrases",
+        "bolt-from-the-blue",
+        "usage"
+      ],
+      "highYield": true,
+      "revisionTip": "A bolt from the blue = sudden surprise/shock out of nowhere."
+    },
+    {
+      "id": "geneng-76",
+      "number": 76,
+      "category": "languages",
+      "subtopic": "Idioms & Phrases",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the option that best expresses the meaning of the idiom:\n\"Read between the lines\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "To proofread a manuscript solely for punctuation errors"
+        },
+        {
+          "id": "B",
+          "text": "To skip every alternate paragraph to save reading time"
+        },
+        {
+          "id": "C",
+          "text": "To perceive the hidden or implied meaning behind what is written or said"
+        },
+        {
+          "id": "D",
+          "text": "To quote official rules verbatim during a briefing"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "\"Read between the lines\" means to look beyond the literal wording to understand an implicit message, subtext, or unstated intention.",
+      "wrongOptionsNote": "Proofreading punctuation, skimming alternate lines, and literal quoting all misread the figurative sense of uncovering hidden meaning.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "idioms",
+        "phrases",
+        "read-between-lines",
+        "usage"
+      ],
+      "highYield": true,
+      "revisionTip": "Read between the lines = infer the unspoken or implied meaning."
+    },
+    {
+      "id": "geneng-77",
+      "number": 77,
+      "category": "languages",
+      "subtopic": "Idioms & Phrases",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the option that best expresses the meaning of the idiom:\n\"Turn a deaf ear to\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "To postpone a decision until further facts arrive"
+        },
+        {
+          "id": "B",
+          "text": "To deliberately ignore a request, warning, or complaint"
+        },
+        {
+          "id": "C",
+          "text": "To listen intently to both sides of a dispute"
+        },
+        {
+          "id": "D",
+          "text": "To struggle to hear because of background noise"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "\"Turn a deaf ear to\" means to refuse intentionally to listen to or heed advice, pleas, warnings, or grievances.",
+      "wrongOptionsNote": "Postponing neutrally, listening attentively, and literal hearing impairment all miss the wilful refusal implied by the idiom.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "idioms",
+        "phrases",
+        "deaf-ear",
+        "usage"
+      ],
+      "highYield": true,
+      "revisionTip": "Turn a deaf ear to = wilfully refuse to listen / pay no heed."
+    },
+    {
+      "id": "geneng-78",
+      "number": 78,
+      "category": "languages",
+      "subtopic": "Idioms & Phrases",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the option that best expresses the meaning of the idiom:\n\"A feather in one's cap\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "A minor ornament of no practical value"
+        },
+        {
+          "id": "B",
+          "text": "An embarrassing error committed in public"
+        },
+        {
+          "id": "C",
+          "text": "A temporary privilege granted on probation"
+        },
+        {
+          "id": "D",
+          "text": "A notable achievement one can be proud of"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Historically, warriors or hunters wore a feather in their headdress for each feat accomplished. Today \"a feather in one's cap\" denotes a prestigious achievement or distinction.",
+      "wrongOptionsNote": "Trivial decoration, embarrassment, and temporary privilege all contradict the positive, earned distinction signified by the idiom.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "idioms",
+        "phrases",
+        "feather-in-cap",
+        "usage"
+      ],
+      "highYield": true,
+      "revisionTip": "A feather in one's cap = an enviable accomplishment or honour."
+    },
+    {
+      "id": "geneng-79",
+      "number": 79,
+      "category": "languages",
+      "subtopic": "Idioms & Phrases",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the option that best expresses the meaning of the idiom:\n\"Cut the Gordian knot\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "To solve a highly complex problem swiftly through bold, decisive action"
+        },
+        {
+          "id": "B",
+          "text": "To sever formal diplomatic ties without negotiation"
+        },
+        {
+          "id": "C",
+          "text": "To entangle a simple issue in bureaucratic red tape"
+        },
+        {
+          "id": "D",
+          "text": "To refer a disputed policy matter to a standing committee"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Alluding to Alexander the Great slicing through the famously intricate Gordian knot with his sword, the idiom means solving a seemingly intractable problem decisively and boldly.",
+      "wrongOptionsNote": "Severing diplomatic ties, creating red tape, and referring endlessly to committees are either literal misreadings or the opposite of decisive resolution.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "idioms",
+        "phrases",
+        "gordian-knot",
+        "classical-allusion"
+      ],
+      "highYield": true,
+      "revisionTip": "Cut the Gordian knot = crack a daunting problem via bold, decisive action."
+    },
+    {
+      "id": "geneng-80",
+      "number": 80,
+      "category": "languages",
+      "subtopic": "Idioms & Phrases",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the option that best expresses the meaning of the idiom:\n\"Achilles' heel\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "An exceptional source of stamina under pressure"
+        },
+        {
+          "id": "B",
+          "text": "A long-standing rivalry between two former allies"
+        },
+        {
+          "id": "C",
+          "text": "A single fatal weakness or vulnerable spot in an otherwise strong person or system"
+        },
+        {
+          "id": "D",
+          "text": "A tactical retreat meant to lure an opponent forward"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "From Greek mythology — where the invulnerable warrior Achilles could be wounded only in his heel — the phrase signifies a person's or institution's solitary critical vulnerability.",
+      "wrongOptionsNote": "Endurance, rivalry, and tactical retreat do not reflect the mythological metaphor of one fatal flaw.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "idioms",
+        "phrases",
+        "achilles-heel",
+        "classical-allusion"
+      ],
+      "highYield": true,
+      "revisionTip": "Achilles' heel = the lone weak spot in an otherwise formidable entity."
+    },
+    {
+      "id": "geneng-81",
+      "number": 81,
+      "category": "languages",
+      "subtopic": "Idioms & Phrases",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the option that best expresses the meaning of the idiom:\n\"A Pyrrhic victory\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "An effortless triumph achieved without losing a single resource"
+        },
+        {
+          "id": "B",
+          "text": "A victory won at such a heavy cost that it is tantamount to defeat"
+        },
+        {
+          "id": "C",
+          "text": "A contested outcome overturned later by an appellate court"
+        },
+        {
+          "id": "D",
+          "text": "A temporary truce negotiated on strictly equal terms"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Named after King Pyrrhus of Epirus, whose army suffered devastating casualties while defeating the Romans, a \"Pyrrhic victory\" is a win obtained at ruinous cost.",
+      "wrongOptionsNote": "Effortless triumph is the exact opposite; overturned rulings and equal truces do not express the prohibitive cost of winning.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "idioms",
+        "phrases",
+        "pyrrhic-victory",
+        "classical-allusion"
+      ],
+      "highYield": true,
+      "revisionTip": "Pyrrhic victory = winning at a cost so ruinous it feels like losing."
+    },
+    {
+      "id": "geneng-82",
+      "number": 82,
+      "category": "languages",
+      "subtopic": "Idioms & Phrases",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the option that best expresses the meaning of the idiom:\n\"Hobson's choice\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "An enviable dilemma between two equally lucrative offers"
+        },
+        {
+          "id": "B",
+          "text": "A reckless gamble made without weighing consequences"
+        },
+        {
+          "id": "C",
+          "text": "A fair compromise accepted unanimously by stakeholders"
+        },
+        {
+          "id": "D",
+          "text": "No real choice at all — accept what is offered or take nothing"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Named after Thomas Hobson, a 17th-century Cambridge stable-keeper who offered customers only the horse nearest the door or none at all, it means an apparent choice that is actually \"take it or leave it\".",
+      "wrongOptionsNote": "Two lucrative offers, reckless gambling, and unanimous compromise all imply genuine agency or balance absent from Hobson's choice.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "idioms",
+        "phrases",
+        "hobsons-choice",
+        "historical-idiom"
+      ],
+      "highYield": true,
+      "revisionTip": "Hobson's choice = illusion of choice (\"take it or leave it\")."
+    },
+    {
+      "id": "geneng-83",
+      "number": 83,
+      "category": "languages",
+      "subtopic": "Idioms & Phrases",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the option that best expresses the meaning of the idiom:\n\"To cast pearls before swine\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "To offer something valuable to someone incapable of appreciating it"
+        },
+        {
+          "id": "B",
+          "text": "To invest public funds in high-yield infrastructure projects"
+        },
+        {
+          "id": "C",
+          "text": "To distribute scarce relief materials impartially to the needy"
+        },
+        {
+          "id": "D",
+          "text": "To conceal valuable evidence from an investigating officer"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "This biblical idiom means giving something precious, refined, or wise to people who lack the judgement or taste to recognise its worth.",
+      "wrongOptionsNote": "High-yield investment, impartial relief, and concealing evidence miss the idea of wasting excellence on unappreciative recipients.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "idioms",
+        "phrases",
+        "cast-pearls-before-swine",
+        "usage"
+      ],
+      "highYield": true,
+      "revisionTip": "Cast pearls before swine = offer excellence to those who cannot appreciate it."
+    },
+    {
+      "id": "geneng-84",
+      "number": 84,
+      "category": "languages",
+      "subtopic": "One-Word Substitution",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the single word that best substitutes the given description:\n\"A person who attacks cherished beliefs, traditions, or established institutions\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aesthetic"
+        },
+        {
+          "id": "B",
+          "text": "Conformist"
+        },
+        {
+          "id": "C",
+          "text": "Iconoclast"
+        },
+        {
+          "id": "D",
+          "text": "Heretic"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "An \"iconoclast\" is a challenger or destroyer of widely accepted beliefs, customs, or venerable institutions (historically a breaker of religious images).",
+      "wrongOptionsNote": "\"Aesthetic\" relates to beauty/art. \"Conformist\" is the opposite (one who complies with norms). \"Heretic\" applies narrowly to departure from religious orthodoxy rather than cherished traditions/institutions broadly.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "one-word-substitution",
+        "iconoclast",
+        "vocabulary",
+        "formal-english"
+      ],
+      "highYield": true,
+      "revisionTip": "Iconoclast = breaker/critic of cherished beliefs or established institutions."
+    },
+    {
+      "id": "geneng-85",
+      "number": 85,
+      "category": "languages",
+      "subtopic": "One-Word Substitution",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the single word that best substitutes the given description:\n\"A person who knows and can use several languages fluently\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Linguist"
+        },
+        {
+          "id": "B",
+          "text": "Polyglot"
+        },
+        {
+          "id": "C",
+          "text": "Calligrapher"
+        },
+        {
+          "id": "D",
+          "text": "Philatelist"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A \"polyglot\" is someone who speaks or writes several languages (\"poly\" = many + \"glotta\" = tongue).",
+      "wrongOptionsNote": "\"Linguist\" primarily denotes a scholar who studies the structure/science of language (not necessarily speaking many). \"Calligrapher\" practises decorative handwriting. \"Philatelist\" collects postage stamps.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "one-word-substitution",
+        "polyglot",
+        "greek-roots",
+        "vocabulary"
+      ],
+      "highYield": true,
+      "revisionTip": "Polyglot = speaker of many languages; philatelist = stamp collector."
+    },
+    {
+      "id": "geneng-86",
+      "number": 86,
+      "category": "languages",
+      "subtopic": "One-Word Substitution",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the single word that best substitutes the given description:\n\"A single remedy believed to cure all diseases or resolve all difficulties\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Placebo"
+        },
+        {
+          "id": "B",
+          "text": "Antidote"
+        },
+        {
+          "id": "C",
+          "text": "Elixir"
+        },
+        {
+          "id": "D",
+          "text": "Panacea"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Panacea\" (Greek \"pan\" = all + \"akos\" = remedy) means a universal cure-all for every illness or problem.",
+      "wrongOptionsNote": "\"Placebo\" is a harmless inactive substance used in trials. \"Antidote\" counters a specific poison. \"Elixir\" is a magical or medicinal potion, not specifically defined as solving all difficulties.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "one-word-substitution",
+        "panacea",
+        "greek-roots",
+        "vocabulary"
+      ],
+      "highYield": true,
+      "revisionTip": "Panacea = cure-all for every ailment or problem (Greek pan = all)."
+    },
+    {
+      "id": "geneng-87",
+      "number": 87,
+      "category": "languages",
+      "subtopic": "One-Word Substitution",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the single word that best substitutes the given description:\n\"Something belonging or attributed to a period other than that in which it exists (especially a chronological error)\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anachronism"
+        },
+        {
+          "id": "B",
+          "text": "Chronology"
+        },
+        {
+          "id": "C",
+          "text": "Epitaph"
+        },
+        {
+          "id": "D",
+          "text": "Etymology"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "An \"anachronism\" (Greek \"ana\" = against/back + \"chronos\" = time) is a person, object, or custom placed in the wrong historical era (e.g., a wristwatch in a medieval painting).",
+      "wrongOptionsNote": "\"Chronology\" is the proper sequence of events in time. \"Epitaph\" is an inscription on a tomb. \"Etymology\" is the study of word origins.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "one-word-substitution",
+        "anachronism",
+        "greek-roots",
+        "vocabulary"
+      ],
+      "highYield": true,
+      "revisionTip": "Anachronism = out of its proper historical time (ana + chronos)."
+    },
+    {
+      "id": "geneng-88",
+      "number": 88,
+      "category": "languages",
+      "subtopic": "One-Word Substitution",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the single word that best substitutes the given description:\n\"A person who holds that nothing can be known with certainty about the existence of God\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atheist"
+        },
+        {
+          "id": "B",
+          "text": "Theist"
+        },
+        {
+          "id": "C",
+          "text": "Agnostic"
+        },
+        {
+          "id": "D",
+          "text": "Ascetic"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "An \"agnostic\" maintains that God's existence is unknown or inherently unknowable (Greek \"a-\" = not + \"gnostos\" = known).",
+      "wrongOptionsNote": "\"Atheist\" positively disbelieves in the existence of God. \"Theist\" believes in God. \"Ascetic\" practises severe self-discipline and abstention from worldly pleasures.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "one-word-substitution",
+        "agnostic",
+        "philosophy",
+        "vocabulary"
+      ],
+      "highYield": true,
+      "revisionTip": "Agnostic = unsure/unknowable; Atheist = disbelieves in God; Theist = believes in God."
+    },
+    {
+      "id": "geneng-89",
+      "number": 89,
+      "category": "languages",
+      "subtopic": "One-Word Substitution",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the single word that best substitutes the given description:\n\"A person who endures pain or hardship quietly without displaying feelings or complaining\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cynic"
+        },
+        {
+          "id": "B",
+          "text": "Stoic"
+        },
+        {
+          "id": "C",
+          "text": "Epicure"
+        },
+        {
+          "id": "D",
+          "text": "Misanthrope"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A \"stoic\" shows calm fortitude and self-control in the face of pain, grief, or adversity without lamenting.",
+      "wrongOptionsNote": "\"Cynic\" distrusts human sincerity and expects self-interest. \"Epicure\" enjoys fine food and refined pleasures. \"Misanthrope\" dislikes humankind generally.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "one-word-substitution",
+        "stoic",
+        "philosophy",
+        "vocabulary"
+      ],
+      "highYield": true,
+      "revisionTip": "Stoic = indifferent to pleasure/pain, endures hardship without complaint."
+    },
+    {
+      "id": "geneng-90",
+      "number": 90,
+      "category": "languages",
+      "subtopic": "One-Word Substitution",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the single word that best substitutes the given description:\n\"The practice among those in authority of favouring relatives or close friends, especially in appointments\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Red tape"
+        },
+        {
+          "id": "B",
+          "text": "Plutocracy"
+        },
+        {
+          "id": "C",
+          "text": "Bilingualism"
+        },
+        {
+          "id": "D",
+          "text": "Nepotism"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Nepotism\" (from Italian \"nipote\" = nephew) denotes unfair patronage shown to relatives or personal favourites by persons holding power.",
+      "wrongOptionsNote": "\"Red tape\" means excessive bureaucratic paperwork causing delay. \"Plutocracy\" is government by the wealthy. \"Bilingualism\" is fluency in two languages.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "one-word-substitution",
+        "nepotism",
+        "governance",
+        "ethics"
+      ],
+      "highYield": true,
+      "revisionTip": "Nepotism = favouring relatives in power (Latin/Italian nepot- = nephew)."
+    },
+    {
+      "id": "geneng-91",
+      "number": 91,
+      "category": "languages",
+      "subtopic": "One-Word Substitution",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the single word that best substitutes the given description:\n\"An independent official appointed to investigate citizens' complaints against maladministration by public authorities\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ombudsman"
+        },
+        {
+          "id": "B",
+          "text": "Auditor"
+        },
+        {
+          "id": "C",
+          "text": "Notary"
+        },
+        {
+          "id": "D",
+          "text": "Proctor"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "An \"ombudsman\" (Swedish origin, corresponding to India's Lokpal/Lokayukta model) independently investigates public grievances alleging unfairness or maladministration.",
+      "wrongOptionsNote": "\"Auditor\" examines financial accounts. \"Notary\" certifies legal documents and administers oaths. \"Proctor\" supervises examinations or maintains discipline in a university.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "one-word-substitution",
+        "ombudsman",
+        "governance",
+        "public-administration"
+      ],
+      "highYield": true,
+      "revisionTip": "Ombudsman = independent grievance investigator (Indian equivalent: Lokpal/Lokayukta)."
+    },
+    {
+      "id": "geneng-92",
+      "number": 92,
+      "category": "languages",
+      "subtopic": "Para-Jumbles (Ordering)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Rearrange the sentences P, Q, R, and S to form a coherent and logical paragraph:\nP: Without this solid base, learners struggle to comprehend complex textbooks in later grades.\nQ: Early childhood education lays the cognitive foundation for lifelong learning.\nR: Consequently, NEP 2020 accords top priority to achieving universal foundational literacy and numeracy.\nS: It equips young children with essential reading, writing, and basic number skills.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Q-P-S-R"
+        },
+        {
+          "id": "B",
+          "text": "S-Q-R-P"
+        },
+        {
+          "id": "C",
+          "text": "Q-S-P-R"
+        },
+        {
+          "id": "D",
+          "text": "P-Q-S-R"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Q introduces the topic (\"Early childhood education\"). S uses the pronoun \"It\" to define that foundation (\"essential reading, writing, and basic number skills\"). P refers directly back to \"this solid base\" to state the consequence of lacking it. R closes with \"Consequently, NEP 2020 accords top priority...\".",
+      "wrongOptionsNote": "Q-P-S-R separates \"It\" (S) from its antecedent \"Early childhood education\" (Q). S-Q-R-P opens with an undefined pronoun \"It\". P-Q-S-R opens with \"this solid base\" before establishing what it refers to.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "para-jumbles",
+        "pqrs",
+        "education",
+        "cohesion"
+      ],
+      "highYield": true,
+      "revisionTip": "Track pronoun antecedents (It → ECE; this solid base → reading/writing/numeracy) and closers (Consequently)."
+    },
+    {
+      "id": "geneng-93",
+      "number": 93,
+      "category": "languages",
+      "subtopic": "Para-Jumbles (Ordering)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Rearrange the sentences P, Q, R, and S to form a coherent and logical paragraph:\nP: Over time, this civic scrutiny fosters a culture of integrity and responsive governance.\nQ: When such records are readily accessible, arbitrary use of discretionary power becomes far harder.\nR: Transparency in public offices begins with proactive disclosure of official decisions and budgets.\nS: Armed with this information, ordinary citizens can question delays and expose administrative lapses.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Q-R-S-P"
+        },
+        {
+          "id": "B",
+          "text": "R-Q-S-P"
+        },
+        {
+          "id": "C",
+          "text": "R-S-P-Q"
+        },
+        {
+          "id": "D",
+          "text": "R-Q-P-S"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "R sets the thesis (\"proactive disclosure of official decisions and budgets\"). Q follows directly via \"such records\". S refers to \"this information\" and describes \"citizens can question delays and expose administrative lapses\". P concludes with \"this civic scrutiny\" summarizing that citizen action.",
+      "wrongOptionsNote": "Q-R-S-P uses \"such records\" before R defines them. R-S-P-Q places \"this civic scrutiny\" (P) before the end and leaves Q dangling. R-Q-P-S places \"this civic scrutiny\" (P) before S actually introduces citizen questioning.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "para-jumbles",
+        "pqrs",
+        "governance",
+        "cohesion"
+      ],
+      "highYield": true,
+      "revisionTip": "Follow lexical chains: decisions & budgets (R) → such records (Q) → citizens expose (S) → civic scrutiny (P)."
+    },
+    {
+      "id": "geneng-94",
+      "number": 94,
+      "category": "languages",
+      "subtopic": "Para-Jumbles (Ordering)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Rearrange the sentences P, Q, R, and S to form a coherent and logical paragraph:\nP: Therefore, bridging this divide demands both affordable infrastructure and sustained digital-literacy training.\nQ: Yet millions of rural households still lack reliable broadband connectivity and suitable devices.\nR: As a result, they risk being excluded from essential online services in education, banking, and healthcare.\nS: Rapid digitalisation has transformed how governments deliver welfare and communicate with citizens.",
+      "options": [
+        {
+          "id": "A",
+          "text": "S-R-Q-P"
+        },
+        {
+          "id": "B",
+          "text": "Q-S-R-P"
+        },
+        {
+          "id": "C",
+          "text": "S-Q-P-R"
+        },
+        {
+          "id": "D",
+          "text": "S-Q-R-P"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "S establishes the broad trend (\"Rapid digitalisation\"). Q introduces the sharp contrast with \"Yet\" (\"millions of rural households still lack...\"). R states the consequence with \"As a result, they risk...\" (\"they\" = rural households). P provides the concluding prescription (\"Therefore, bridging this divide...\").",
+      "wrongOptionsNote": "S-R-Q-P leaves \"they\" in R with no plural rural-household referent. Q-S-R-P starts with the contrast word \"Yet\". S-Q-P-R inserts \"this divide\" and \"Therefore\" before R finishes explaining the exclusion.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "para-jumbles",
+        "pqrs",
+        "society",
+        "digital-divide"
+      ],
+      "highYield": true,
+      "revisionTip": "Map discourse markers: broad premise (S) → Yet (Q) → As a result (R) → Therefore (P)."
+    },
+    {
+      "id": "geneng-95",
+      "number": 95,
+      "category": "languages",
+      "subtopic": "Para-Jumbles (Ordering)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Rearrange the sentences P, Q, R, and S to form a coherent and logical paragraph:\nP: These workshops allow educators to exchange classroom strategies and adapt to evolving curricula.\nQ: To prevent stagnation, modern school systems invest heavily in continuous professional development workshops.\nR: Ultimately, the quality of any education system cannot rise above the competence of its teachers.\nS: A one-time pre-service degree is rarely sufficient for a teaching career spanning three decades.",
+      "options": [
+        {
+          "id": "A",
+          "text": "S-Q-P-R"
+        },
+        {
+          "id": "B",
+          "text": "Q-S-P-R"
+        },
+        {
+          "id": "C",
+          "text": "P-Q-S-R"
+        },
+        {
+          "id": "D",
+          "text": "R-S-Q-P"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "S diagnoses the problem (\"one-time pre-service degree is rarely sufficient for... three decades\"). Q gives the solution (\"To prevent stagnation... continuous professional development workshops\"). P links via \"These workshops\". R closes powerfully with the concluding maxim (\"Ultimately...\").",
+      "wrongOptionsNote": "Q-S-P-R mentions \"To prevent stagnation\" before S motivates why stagnation occurs, and separates Q from \"These workshops\" (P). P-Q-S-R starts with an undefined \"These workshops\". R-S-Q-P opens with the concluding marker \"Ultimately\".",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "para-jumbles",
+        "pqrs",
+        "education",
+        "teachers"
+      ],
+      "highYield": true,
+      "revisionTip": "Never begin with \"Ultimately\" or \"These [noun]\"; pair Q (\"workshops\") immediately with P (\"These workshops\")."
+    },
+    {
+      "id": "geneng-96",
+      "number": 96,
+      "category": "languages",
+      "subtopic": "Spelling & Usage",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the correct pair of words to fill in the blanks:\n\"The school spent a major share of its contingency grant on office ______, while the school bus remained ______ at the depot.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "stationary; stationery"
+        },
+        {
+          "id": "B",
+          "text": "stationery; stationary"
+        },
+        {
+          "id": "C",
+          "text": "stationary; stationary"
+        },
+        {
+          "id": "D",
+          "text": "stationery; stationery"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "\"Stationery\" (with \"-er-\", as in paper/pen) refers to writing and office materials. \"Stationary\" (with \"-ar-\", as in standing/parked) means not moving.",
+      "wrongOptionsNote": "Swapping the pair or repeating either word confuses writing supplies with immobility.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "confused-words",
+        "spelling",
+        "stationery-stationary",
+        "usage"
+      ],
+      "highYield": true,
+      "revisionTip": "Mnemonic: stationERy = papER & pEn; stationARy = cAR pARked (not moving)."
+    },
+    {
+      "id": "geneng-97",
+      "number": 97,
+      "category": "languages",
+      "subtopic": "Spelling & Usage",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Choose the correct pair of words to fill in the blanks:\n\"The inquiry officer made ______ enquiries to avoid public panic while organising the findings into three ______ sections.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "discrete; discreet"
+        },
+        {
+          "id": "B",
+          "text": "discrete; discrete"
+        },
+        {
+          "id": "C",
+          "text": "discreet; discreet"
+        },
+        {
+          "id": "D",
+          "text": "discreet; discrete"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Discreet\" means tactful, cautious, and careful not to attract unwelcome attention. \"Discrete\" means individually separate and distinct (notice the two \"e\"s separated by \"t\").",
+      "wrongOptionsNote": "Reversing or repeating either homophone produces the wrong meaning in context.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "confused-words",
+        "spelling",
+        "discreet-discrete",
+        "homophones"
+      ],
+      "highYield": true,
+      "revisionTip": "Mnemonic: discrEte has the two E's separated by T (= separate); discrEEt keeps E's together (tactful)."
+    },
+    {
+      "id": "geneng-98",
+      "number": 98,
+      "category": "languages",
+      "subtopic": "Spelling & Usage",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Choose the correct pair of words to fill in the blanks:\n\"The moderator's sharp question failed to ______ any response from the panel regarding the ______ trade in banned plastics.\"",
+      "options": [
+        {
+          "id": "A",
+          "text": "illicit; elicit"
+        },
+        {
+          "id": "B",
+          "text": "illicit; illicit"
+        },
+        {
+          "id": "C",
+          "text": "elicit; elicit"
+        },
+        {
+          "id": "D",
+          "text": "elicit; illicit"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Elicit\" (verb) means to draw out or evoke a reply, reaction, or truth. \"Illicit\" (adjective) means unlawful or forbidden by rules or custom.",
+      "wrongOptionsNote": "Using \"illicit\" as a verb or \"elicit\" before \"trade\" violates both part of speech and meaning.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "confused-words",
+        "spelling",
+        "elicit-illicit",
+        "homophones"
+      ],
+      "highYield": true,
+      "revisionTip": "Elicit (verb) = Evoke/Extract a response; Illicit (adj.) = Illegal/forbidden."
+    },
+    {
+      "id": "geneng-99",
+      "number": 99,
+      "category": "languages",
+      "subtopic": "Spelling & Usage",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Choose the word that is CORRECTLY spelt:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Accomodate"
+        },
+        {
+          "id": "B",
+          "text": "Acommodate"
+        },
+        {
+          "id": "C",
+          "text": "Accommodate"
+        },
+        {
+          "id": "D",
+          "text": "Acomodate"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "\"Accommodate\" is spelt with double \"c\" and double \"m\" (A-c-c-o-m-m-o-d-a-t-e).",
+      "wrongOptionsNote": "The other three spellings erroneously drop one \"c\", one \"m\", or both.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spelling",
+        "accommodate",
+        "high-frequency",
+        "usage"
+      ],
+      "highYield": true,
+      "revisionTip": "Accommodate is generous — it has room for TWO c's and TWO m's."
+    },
+    {
+      "id": "geneng-100",
+      "number": 100,
+      "category": "languages",
+      "subtopic": "Spelling & Usage",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Identify the word that is INCORRECTLY spelt:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bureaucracy"
+        },
+        {
+          "id": "B",
+          "text": "Privilege"
+        },
+        {
+          "id": "C",
+          "text": "Millennium"
+        },
+        {
+          "id": "D",
+          "text": "Supercede"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "\"Supercede\" is a frequent misspelling; the only standard English spelling is \"Supersede\" (with \"-sede\", not \"-cede\").",
+      "wrongOptionsNote": "\"Bureaucracy\" (b-u-r-e-a-u-c-r-a-c-y), \"Privilege\" (p-r-i-v-i-l-e-g-e, no \"d\"), and \"Millennium\" (m-i-l-l-e-n-n-i-u-m, double \"l\" and double \"n\") are all correctly spelt.",
+      "sourceCitation": "UPSC CDS / NDA / Principal Standard; Wren & Martin / Oxford Grammar",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "spelling",
+        "supersede",
+        "bureaucracy",
+        "privilege"
+      ],
+      "highYield": true,
+      "revisionTip": "\"Supersede\" is the ONLY common English word ending in -sede (not -cede)."
+    }
+  ]
+}

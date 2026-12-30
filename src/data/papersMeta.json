@@ -148,5 +148,69 @@
       "bilingual": false
     },
     "questionCount": 100
+  },
+  {
+    "id": "bundled-11-current-affairs-2024-2026",
+    "file": "11-current-affairs-2024-2026.json",
+    "title": "Current Affairs (2024–2026)",
+    "subtitle": "100 Verified UPSC MCQs • Last 3 Years",
+    "folderId": "folder-current-affairs-3y",
+    "sourceMaterialName": "UPSC Current Affairs Compendium (2024–2026)",
+    "coverStyle": "minimal-blue",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
+  },
+  {
+    "id": "bundled-12-education-current-affairs-2024-2026",
+    "file": "12-education-current-affairs-2024-2026.json",
+    "title": "Education Current Affairs (2024–2026)",
+    "subtitle": "50 Verified UPSC MCQs • Policies, Schemes & Rankings",
+    "folderId": "folder-current-affairs-3y",
+    "sourceMaterialName": "UPSC Education Current Affairs (2024–2026)",
+    "coverStyle": "emerald-grid",
+    "examConfig": {
+      "durationMinutes": 50,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 50
+  },
+  {
+    "id": "bundled-13-general-english-upsc",
+    "file": "13-general-english-upsc.json",
+    "title": "General English (UPSC)",
+    "subtitle": "100 High-Yield MCQs • Grammar, Vocab & Usage",
+    "folderId": "folder-general-eng-hindi",
+    "sourceMaterialName": "UPSC General English Standard Practice Set",
+    "coverStyle": "academic-cream",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
+  },
+  {
+    "id": "bundled-14-general-hindi-upsc",
+    "file": "14-general-hindi-upsc.json",
+    "title": "General Hindi (UPSC)",
+    "subtitle": "100 उच्च-उपयोगी प्रश्न • व्याकरण, शब्द-भंडार व राजभाषा",
+    "folderId": "folder-general-eng-hindi",
+    "sourceMaterialName": "UPSC General Hindi Standard Practice Set",
+    "coverStyle": "ruled-navy",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
   }
 ]

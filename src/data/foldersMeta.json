@@ -1,0 +1,20 @@
+[
+  {
+    "id": "folder-current-affairs-3y",
+    "name": "Current Affairs (Last 3 Years)",
+    "color": "blue",
+    "icon": "sparkles",
+    "parentId": null,
+    "starred": false,
+    "description": "UPSC Current Affairs (2024–2026) and Education Current Affairs"
+  },
+  {
+    "id": "folder-general-eng-hindi",
+    "name": "General English and Hindi",
+    "color": "yellow",
+    "icon": "book",
+    "parentId": null,
+    "starred": false,
+    "description": "UPSC standard General English & General Hindi practice sets"
+  }
+]

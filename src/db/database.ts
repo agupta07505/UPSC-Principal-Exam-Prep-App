@@ -11,21 +11,34 @@ import {
   type SavedQuestionRecord,
 } from '../types/schema';
 import { OFFICIAL_EXAM_INFO } from '../data/syllabus';
+import foldersMetaJson from '../data/foldersMeta.json';
 import papersMetaJson from '../data/papersMeta.json';
 import type { QuestionRef } from '../services/scoring';
 import { mongoSync } from './mongoSync';
+
+interface FolderMetaEntry {
+  id: string;
+  name: string;
+  color: Folder['color'];
+  icon: Folder['icon'];
+  parentId: string | null;
+  starred: boolean;
+  description?: string;
+}
 
 interface PaperMetaEntry {
   id: string;
   file: string;
   title: string;
   subtitle?: string;
+  folderId?: string | null;
   sourceMaterialName?: string;
   coverStyle: CoverStyle;
   examConfig: Notebook['examConfig'];
   questionCount: number;
 }
 
+const FOLDERS_META = foldersMetaJson as FolderMetaEntry[];
 const PAPERS_META = papersMetaJson as PaperMetaEntry[];
 
 const SAMPLE_NOTEBOOK_IDS = [
@@ -132,8 +145,25 @@ export async function initializeDatabase(): Promise<void> {
     }
   }
 
-  // Seed ONLY tiny metadata shells (0 question bytes loaded on startup!)
+  // Seed bundled folders if not already present locally
   const now = Date.now();
+  const foldersToPut: Folder[] = [];
+  for (let i = 0; i < FOLDERS_META.length; i++) {
+    const fMeta = FOLDERS_META[i];
+    const existingFolder = await db.folders.get(fMeta.id);
+    if (!existingFolder) {
+      foldersToPut.push({
+        ...fMeta,
+        createdAt: now + i,
+        updatedAt: now + i,
+      });
+    }
+  }
+  if (foldersToPut.length > 0) {
+    await db.folders.bulkPut(foldersToPut);
+  }
+
+  // Seed ONLY tiny metadata shells (0 question bytes loaded on startup!)
   const shellsToPut: Notebook[] = [];
   for (let i = 0; i < PAPERS_META.length; i++) {
     const meta = PAPERS_META[i];
@@ -143,7 +173,7 @@ export async function initializeDatabase(): Promise<void> {
         id: meta.id,
         title: meta.title,
         subtitle: meta.subtitle,
-        folderId: null,
+        folderId: meta.folderId ?? null,
         coverStyle: meta.coverStyle,
         starred: false,
         isSample: false,
@@ -201,7 +231,7 @@ export async function loadNotebookWithQuestions(
               id: meta.id,
               title: parsed.data.title,
               subtitle: parsed.data.subtitle,
-              folderId: null,
+              folderId: meta.folderId ?? null,
               coverStyle: parsed.data.coverStyle ?? meta.coverStyle,
               starred: false,
               isSample: false,
