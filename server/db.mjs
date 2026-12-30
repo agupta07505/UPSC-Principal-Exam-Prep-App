@@ -1,9 +1,13 @@
 import { MongoClient } from 'mongodb';
 
-let client = null;
-let dbInstance = null;
-let indexesReady = false;
-let lastError = null;
+const globalCache = globalThis;
+if (!globalCache.__prepnotesMongo) {
+  globalCache.__prepnotesMongo = {
+    clientPromise: null,
+    indexesPromise: null,
+    lastError: null,
+  };
+}
 
 export function getDbName() {
   const raw = process.env.MONGODB_DB_NAME?.trim() || 'upsc_exam_prep';
@@ -11,49 +15,57 @@ export function getDbName() {
 }
 
 export function getLastError() {
-  return lastError;
+  return globalCache.__prepnotesMongo.lastError;
 }
 
 export async function connectMongo() {
-  if (dbInstance) return dbInstance;
-
+  const cache = globalCache.__prepnotesMongo;
   const uri = process.env.MONGODB_URI?.trim();
   if (!uri) {
-    lastError = 'MONGODB_URI is not set in .env';
+    cache.lastError = 'MONGODB_URI is not set';
     return null;
   }
 
   try {
-    client = new MongoClient(uri, {
-      serverSelectionTimeoutMS: 5000,
-    });
-    await client.connect();
-    dbInstance = client.db(getDbName());
-    lastError = null;
-
-    if (!indexesReady) {
-      await Promise.all([
-        dbInstance.collection('notebooks').createIndex({ id: 1 }, { unique: true }),
-        dbInstance.collection('folders').createIndex({ id: 1 }, { unique: true }),
-        dbInstance.collection('saved_questions').createIndex({ key: 1 }, { unique: true }),
-        dbInstance.collection('mistakes').createIndex({ key: 1 }, { unique: true }),
-        dbInstance.collection('attempts').createIndex({ id: 1 }, { unique: true }),
-        dbInstance.collection('in_progress').createIndex({ id: 1 }, { unique: true }),
-        dbInstance.collection('settings').createIndex({ id: 1 }, { unique: true }),
-      ]);
-      indexesReady = true;
+    if (!cache.clientPromise) {
+      const client = new MongoClient(uri, {
+        maxPoolSize: 5,
+        serverSelectionTimeoutMS: 5000,
+        connectTimeoutMS: 5000,
+        socketTimeoutMS: 25000,
+      });
+      cache.clientPromise = client.connect();
     }
 
-    return dbInstance;
+    const client = await cache.clientPromise;
+    const db = client.db(getDbName());
+    cache.lastError = null;
+
+    if (!cache.indexesPromise) {
+      cache.indexesPromise = Promise.all([
+        db.collection('notebooks').createIndex({ id: 1 }, { unique: true }),
+        db.collection('folders').createIndex({ id: 1 }, { unique: true }),
+        db.collection('saved_questions').createIndex({ key: 1 }, { unique: true }),
+        db.collection('mistakes').createIndex({ key: 1 }, { unique: true }),
+        db.collection('attempts').createIndex({ id: 1 }, { unique: true }),
+        db.collection('in_progress').createIndex({ id: 1 }, { unique: true }),
+        db.collection('settings').createIndex({ id: 1 }, { unique: true }),
+      ]).catch(() => {
+        // Retry index creation on next request if transient
+        cache.indexesPromise = null;
+      });
+    }
+    await cache.indexesPromise;
+
+    return db;
   } catch (err) {
-    lastError = err instanceof Error ? err.message : String(err);
-    try {
-      await client?.close();
-    } catch {
-      // ignore close error
+    cache.lastError = err instanceof Error ? err.message : String(err);
+    // Reset cached promise so the next request retries cleanly
+    if (cache.clientPromise) {
+      cache.clientPromise.then((c) => c.close()).catch(() => {});
     }
-    client = null;
-    dbInstance = null;
+    cache.clientPromise = null;
+    cache.indexesPromise = null;
     return null;
   }
 }
@@ -65,10 +77,15 @@ export function stripMongoId(doc) {
 }
 
 export async function closeMongo() {
-  if (client) {
-    await client.close();
-    client = null;
-    dbInstance = null;
-    indexesReady = false;
+  const cache = globalCache.__prepnotesMongo;
+  if (cache.clientPromise) {
+    try {
+      const client = await cache.clientPromise;
+      await client.close();
+    } catch {
+      // ignore close errors
+    }
+    cache.clientPromise = null;
+    cache.indexesPromise = null;
   }
 }
