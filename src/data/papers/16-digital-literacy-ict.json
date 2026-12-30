@@ -1,0 +1,4019 @@
+{
+  "title": "Digital Literacy & ICT in Education",
+  "subtitle": "100 High-Yield MCQs • Computers, Cyber, DPI & EdTech",
+  "sourceMaterialName": "UPSC Principal Unit: Digital Literacy & ICT in Education (incl. DPDP Rules 2025)",
+  "coverStyle": "minimal-blue",
+  "examConfig": {
+    "durationMinutes": 100,
+    "marksPerQuestion": 3,
+    "negativeFraction": 0.333333,
+    "bilingual": false
+  },
+  "questions": [
+    {
+      "id": "diglit-1",
+      "number": 1,
+      "category": "digital-literacy",
+      "subtopic": "CPU Architecture (ALU, CU & Registers)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Inside a Central Processing Unit (CPU), which component generates timing and control signals to coordinate the fetch-decode-execute cycle across memory, input/output devices, and functional units?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Arithmetic Logic Unit (ALU)"
+        },
+        {
+          "id": "B",
+          "text": "Graphics Processing Unit (GPU)"
+        },
+        {
+          "id": "C",
+          "text": "Solid-State Drive (SSD) Controller"
+        },
+        {
+          "id": "D",
+          "text": "Control Unit (CU)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The Control Unit (CU) acts as the coordinator of the CPU, directing the flow of instructions and data by issuing timing and control signals throughout the fetch-decode-execute cycle. While the ALU executes arithmetic and logical operations and registers hold immediate operands, the CU sequences every step.",
+      "wrongOptionsNote": "The Arithmetic Logic Unit performs calculations and comparisons rather than sequencing instructions. The SSD controller manages flash storage reads and writes outside the CPU core. The Graphics Processing Unit specializes in parallel rendering and matrix workloads, not general CPU instruction sequencing.",
+      "sourceCitation": "NCERT Class XI Computer Science (Computer System)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cpu",
+        "control-unit",
+        "alu",
+        "hardware"
+      ],
+      "highYield": true,
+      "revisionTip": "CU = traffic controller of CPU; ALU = calculator; Registers = fastest scratchpad."
+    },
+    {
+      "id": "diglit-2",
+      "number": 2,
+      "category": "digital-literacy",
+      "subtopic": "Volatile vs Non-Volatile Memory",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which of the following memory types is strictly volatile and loses all stored data the moment electrical power is switched off?",
+      "options": [
+        {
+          "id": "A",
+          "text": "NVMe Solid-State Drive (SSD)"
+        },
+        {
+          "id": "B",
+          "text": "EEPROM (Electrically Erasable Programmable ROM)"
+        },
+        {
+          "id": "C",
+          "text": "DRAM (Dynamic Random Access Memory)"
+        },
+        {
+          "id": "D",
+          "text": "Hard Disk Drive (HDD)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "DRAM stores each bit as an electrical charge in a tiny capacitor that leaks charge continuously and must be refreshed thousands of times per second. Consequently, it is volatile primary memory whose contents vanish immediately upon power loss.",
+      "wrongOptionsNote": "EEPROM retains firmware and configuration data without power and can be erased electrically. NVMe SSDs store data persistently in NAND flash memory cells. HDDs store data persistently on magnetized spinning platters.",
+      "sourceCitation": "IEEE Computer Architecture Fundamentals; NCERT Class XI CS",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "memory",
+        "dram",
+        "volatile",
+        "storage"
+      ],
+      "highYield": true,
+      "revisionTip": "RAM (SRAM/DRAM) = volatile; ROM/EEPROM/Flash/SSD/HDD = non-volatile."
+    },
+    {
+      "id": "diglit-3",
+      "number": 3,
+      "category": "digital-literacy",
+      "subtopic": "Memory Hierarchy (Cache, RAM & Storage)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the standard computer memory hierarchy:\n1. L1 cache is typically smaller in capacity and faster in access latency than L2 and L3 caches.\n2. Cost per bit decreases as one moves from CPU registers toward secondary storage devices such as HDDs.\n3. L3 cache is usually larger than RAM because it is shared across multiple processor cores.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "In the memory hierarchy, proximity to the CPU core drives speed and cost: registers > L1 cache > L2 cache > L3 cache > RAM > SSD > HDD. L1 cache is smallest and fastest, and cost per bit drops sharply as capacity increases downward.",
+      "wrongOptionsNote": "The third statement is false because L3 cache is typically tens of megabytes—orders of magnitude smaller than main RAM, which is measured in gigabytes—even though L3 is commonly shared across processor cores. Including that statement makes the other combinations incorrect.",
+      "sourceCitation": "Patterson & Hennessy, Computer Organization and Design",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cache",
+        "memory-hierarchy",
+        "cpu",
+        "ram"
+      ],
+      "highYield": true,
+      "revisionTip": "Up the hierarchy (HDD to registers): faster, smaller, costlier per bit."
+    },
+    {
+      "id": "diglit-4",
+      "number": 4,
+      "category": "digital-literacy",
+      "subtopic": "SRAM vs DRAM Technology",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Static RAM (SRAM) is preferred over Dynamic RAM (DRAM) for CPU cache memory despite its higher cost per bit.\nReason (R): SRAM uses flip-flop transistor circuits that retain state without requiring periodic electrical refresh cycles, making it significantly faster than capacitor-based DRAM.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "SRAM builds each bit cell using multiple transistors arranged as a bistable latch (flip-flop), so it retains data continuously while powered without refresh overhead and responds far faster than DRAM. That speed directly explains why designers reserve SRAM for small, latency-critical L1/L2/L3 caches.",
+      "wrongOptionsNote": "Claiming the reason does not explain the assertion ignores the direct causal link between refresh-free flip-flop speed and cache placement. Treating the reason as false mischaracterizes SRAM architecture, while treating the assertion as false ignores standard CPU design.",
+      "sourceCitation": "NCERT Class XI Computer Science; Intel Architecture Manual",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sram",
+        "dram",
+        "cache",
+        "computer-architecture"
+      ],
+      "highYield": true,
+      "revisionTip": "SRAM = flip-flops, no refresh, fast, cache; DRAM = capacitors, refreshed, cheaper, main RAM."
+    },
+    {
+      "id": "diglit-5",
+      "number": 5,
+      "category": "digital-literacy",
+      "subtopic": "Data Representation Units (Bit, Nibble, Byte)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "How many nibbles are contained in 4 bytes of computer memory?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 nibbles"
+        },
+        {
+          "id": "B",
+          "text": "6 nibbles"
+        },
+        {
+          "id": "C",
+          "text": "8 nibbles"
+        },
+        {
+          "id": "D",
+          "text": "32 nibbles"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "One nibble equals 4 bits (one hexadecimal digit), and one byte equals 8 bits, meaning every byte contains exactly 2 nibbles. Therefore, 4 bytes hold 4 × 2 = 8 nibbles (32 bits).",
+      "wrongOptionsNote": "Four nibbles equal only 2 bytes (16 bits). Six nibbles equal 3 bytes (24 bits). Thirty-two is the total count of individual bits in 4 bytes, not nibbles.",
+      "sourceCitation": "NCERT Class XI Computer Science; ISO/IEC 80000-13",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "bit",
+        "nibble",
+        "byte",
+        "units"
+      ],
+      "highYield": false,
+      "revisionTip": "1 nibble = 4 bits (1 hex digit); 1 byte = 8 bits = 2 nibbles."
+    },
+    {
+      "id": "diglit-6",
+      "number": 6,
+      "category": "digital-literacy",
+      "subtopic": "SI Decimal vs IEC Binary Storage Units",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding digital storage capacity prefixes:\n1. Under the International System of Units (SI), 1 kilobyte (KB) equals 1,000 bytes, whereas under the IEC binary standard, 1 kibibyte (KiB) equals 1,024 bytes.\n2. Storage manufacturers typically advertise hard disk and SSD capacities using decimal SI units (powers of 1000), while Windows Explorer reports capacity in binary powers of 1024.\n3. A drive marketed as 1 TB (decimal) appears as approximately 931 GiB when measured using binary gigabytes (2^30 bytes).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "IEC 80000-13 defines decimal prefixes (KB = 10^3, MB = 10^6, GB = 10^9, TB = 10^12) separately from binary prefixes (KiB = 2^10, MiB = 2^20, GiB = 2^30, TiB = 2^40). Dividing 10^12 bytes by 2^30 (1,073,741,824) yields about 931.32 GiB, explaining why Windows shows less than 1,000 GB for a 1 TB drive.",
+      "wrongOptionsNote": "Every statement is mathematically and standards-wise accurate, so subsets omitting the manufacturer-versus-OS convention or the 931 GiB calculation miss true components of the decimal-versus-binary discrepancy.",
+      "sourceCitation": "IEC 80000-13 Standard; NIST Reference on Binary Prefixes",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "storage-units",
+        "si-vs-binary",
+        "kibibyte",
+        "tb"
+      ],
+      "highYield": true,
+      "revisionTip": "1 TB (10^12 B) ÷ 2^30 ≈ 931 GiB; SI = 1000, IEC binary (KiB/MiB/GiB) = 1024."
+    },
+    {
+      "id": "diglit-7",
+      "number": 7,
+      "category": "digital-literacy",
+      "subtopic": "Number Systems (Binary to Decimal)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What is the decimal (base-10) equivalent of the unsigned binary number 101101?",
+      "options": [
+        {
+          "id": "A",
+          "text": "41"
+        },
+        {
+          "id": "B",
+          "text": "43"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "53"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Evaluating positional weights from left to right gives 1×32 + 0×16 + 1×8 + 1×4 + 0×2 + 1×1 = 32 + 8 + 4 + 1 = 45. Positional base-2 weighting starts at 2^0 on the rightmost bit.",
+      "wrongOptionsNote": "Forty-one corresponds to 101001 (missing the 4 bit). Forty-three corresponds to 101011 (swapping the 2 and 4 weights). Fifty-three corresponds to 110101 (misplacing the 16 bit instead of 8).",
+      "sourceCitation": "NCERT Class XI Computer Science (Encoding Schemes & Number System)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "binary",
+        "decimal",
+        "number-system",
+        "conversion"
+      ],
+      "highYield": true,
+      "revisionTip": "Binary weights left-to-right for 6 bits: 32, 16, 8, 4, 2, 1."
+    },
+    {
+      "id": "diglit-8",
+      "number": 8,
+      "category": "digital-literacy",
+      "subtopic": "Character Encoding (ASCII & UTF-8)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which feature makes UTF-8 the dominant character encoding across modern web pages, Indian language portals, and cross-platform documents?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It uses a fixed 7-bit code for every writing system in the world"
+        },
+        {
+          "id": "B",
+          "text": "It assigns unique numeric codes exclusively to Latin and Cyrillic alphabets"
+        },
+        {
+          "id": "C",
+          "text": "It compresses images and audio streams inside plain-text files"
+        },
+        {
+          "id": "D",
+          "text": "It uses variable-length 1-to-4-byte encoding while staying backward-compatible with standard ASCII"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "UTF-8 encodes standard 7-bit ASCII characters (0–127) in a single identical byte and scales to 2, 3, or 4 bytes for scripts like Devanagari (3 bytes), Tamil, CJK characters, and emoji. This guarantees full backward compatibility with legacy ASCII while supporting the entire Unicode repertoire.",
+      "wrongOptionsNote": "Standard ASCII is 7-bit (128 characters) and cannot encode global scripts. UTF-8 encodes text characters only, not multimedia binary streams like images or audio. It covers all Unicode scripts worldwide, including Indic scripts, not just Latin and Cyrillic.",
+      "sourceCitation": "RFC 3629 (UTF-8); Unicode Consortium",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "utf-8",
+        "unicode",
+        "ascii",
+        "encoding"
+      ],
+      "highYield": true,
+      "revisionTip": "ASCII = 7-bit (128 chars); UTF-8 = 1–4 bytes, ASCII-compatible, supports all scripts."
+    },
+    {
+      "id": "diglit-9",
+      "number": 9,
+      "category": "digital-literacy",
+      "subtopic": "Input & Output Devices",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the specialized input/output devices in List I with their primary use in institutional operations in List II:\nList I:\n1. OMR (Optical Mark Reader)\n2. OCR (Optical Character Recognition)\n3. MICR (Magnetic Ink Character Recognition)\n4. Plotter\nList II:\nP. Reading cheque numbers printed with iron-oxide ink in banking\nQ. Producing high-precision large-format vector blueprints and maps\nR. Evaluating darkened bubbles on objective examination answer sheets\nS. Converting scanned images of printed pages into editable digital text",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-R, 2-P, 3-S, 4-Q"
+        },
+        {
+          "id": "B",
+          "text": "1-S, 2-R, 3-P, 4-Q"
+        },
+        {
+          "id": "C",
+          "text": "1-R, 2-S, 3-P, 4-Q"
+        },
+        {
+          "id": "D",
+          "text": "1-Q, 2-S, 3-P, 4-R"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "OMR detects darkened marks on pre-formatted bubble sheets used in UPSC/board exams; OCR converts scanned printed text images into searchable, editable text; MICR reads magnetic iron-oxide ink routing lines on bank cheques; and plotters render large vector line drawings such as architectural blueprints.",
+      "wrongOptionsNote": "Swapping OMR with OCR confuses mark detection with character extraction. Pairing OCR with iron-oxide cheque ink confuses optical text conversion with magnetic banking codes. Pairing a plotter with bubble sheets reverses output drawing hardware with optical exam input.",
+      "sourceCitation": "NCERT Class XI Computer Science; RBI Cheque Truncation Standards",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "omr",
+        "ocr",
+        "micr",
+        "plotter"
+      ],
+      "highYield": true,
+      "revisionTip": "OMR = bubbles; OCR = editable text; MICR = bank cheques; Plotter = vector blueprints."
+    },
+    {
+      "id": "diglit-10",
+      "number": 10,
+      "category": "digital-literacy",
+      "subtopic": "System Firmware (BIOS vs UEFI)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which advantage does modern UEFI (Unified Extensible Firmware Interface) provide over legacy BIOS firmware during system startup?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eliminating the need for an operating system kernel"
+        },
+        {
+          "id": "B",
+          "text": "Preventing any user from connecting USB peripherals"
+        },
+        {
+          "id": "C",
+          "text": "Replacing DRAM with non-volatile optical storage"
+        },
+        {
+          "id": "D",
+          "text": "Supporting GPT drives larger than 2 TB and enabling Secure Boot verification"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "UEFI modernizes legacy 16-bit BIOS by running in 32/64-bit mode with a modular interface, supporting GUID Partition Table (GPT) boot disks beyond the 2.2 TB MBR limit, faster boot times, and cryptographic Secure Boot checks against rootkits/bootkits.",
+      "wrongOptionsNote": "An operating system kernel is still required after firmware handoff. Firmware never replaces main system RAM with optical discs. UEFI fully supports USB keyboards, mice, and boot media rather than blocking them.",
+      "sourceCitation": "UEFI Forum Specification; Microsoft Windows Hardware Docs",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "bios",
+        "uefi",
+        "gpt",
+        "secure-boot"
+      ],
+      "highYield": false,
+      "revisionTip": "UEFI beats BIOS via GPT (>2 TB boot), Secure Boot, 64-bit mode, and mouse GUI."
+    },
+    {
+      "id": "diglit-11",
+      "number": 11,
+      "category": "digital-literacy",
+      "subtopic": "Operating System Architecture (Kernel vs Shell)",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): In an operating system like Linux, application programs normally request hardware access through system calls to the kernel rather than writing directly to device controllers.\nReason (R): The kernel operates in privileged mode to enforce memory isolation, process scheduling, and safe hardware sharing, whereas the shell serves as the user-facing command interface.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "The kernel sits at the core of the OS in privileged (supervisor) mode, mediating CPU scheduling, memory protection, and device drivers via controlled system calls so faulty user apps cannot crash the machine. The shell sits outside the kernel in user space, interpreting commands or graphical interactions.",
+      "wrongOptionsNote": "Saying the reason fails to explain the assertion misses why direct hardware writes by apps are blocked for stability and security. Marking the reason false contradicts basic kernel-shell separation, and marking the assertion false contradicts modern OS protection rings.",
+      "sourceCitation": "Silberschatz et al., Operating System Concepts",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "os",
+        "kernel",
+        "shell",
+        "system-calls"
+      ],
+      "highYield": true,
+      "revisionTip": "Kernel = privileged core talking to hardware; Shell = user interface layer."
+    },
+    {
+      "id": "diglit-12",
+      "number": 12,
+      "category": "digital-literacy",
+      "subtopic": "Open-Source OS & BOSS Linux",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which Indian organization developed BOSS (Bharat Operating System Solutions), the Debian-based open-source GNU/Linux distribution localized for Indian languages in e-governance and schools?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ISRO (Indian Space Research Organisation)"
+        },
+        {
+          "id": "B",
+          "text": "NPCI (National Payments Corporation of India)"
+        },
+        {
+          "id": "C",
+          "text": "UIDAI (Unique Identification Authority of India)"
+        },
+        {
+          "id": "D",
+          "text": "C-DAC (Centre for Development of Advanced Computing)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "BOSS Linux was developed by C-DAC (under MeitY) to promote free and open-source software (FOSS) adoption, Indian language support, and digital sovereignty across government offices and educational institutions. It is built on Debian GNU/Linux and maintained in desktop, server, and EduBOSS editions.",
+      "wrongOptionsNote": "ISRO handles space launch vehicles and satellites rather than desktop OS distributions. UIDAI operates the Aadhaar biometric identity system. NPCI operates retail payment rails such as UPI, RuPay, and IMPS.",
+      "sourceCitation": "MeitY; C-DAC BOSS Linux Official Documentation",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "boss-linux",
+        "c-dac",
+        "open-source",
+        "os"
+      ],
+      "highYield": true,
+      "revisionTip": "BOSS Linux = C-DAC (MeitY), Debian-based open-source OS with Indic support."
+    },
+    {
+      "id": "diglit-13",
+      "number": 13,
+      "category": "digital-literacy",
+      "subtopic": "Standard File Extensions (.csv, .svg, .png, .docx)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "A school principal wants a sharp school emblem logo that can be enlarged infinitely on stage banners, letterheads, and websites without pixelation or blur. Which file extension is best suited?",
+      "options": [
+        {
+          "id": "A",
+          "text": ".png"
+        },
+        {
+          "id": "B",
+          "text": ".csv"
+        },
+        {
+          "id": "C",
+          "text": ".svg"
+        },
+        {
+          "id": "D",
+          "text": ".xlsx"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Scalable Vector Graphics (.svg) describes shapes using XML mathematical paths rather than fixed pixel grids, enabling infinite lossless scaling at any resolution. By contrast, raster formats like .png and .jpg lose sharpness when stretched far beyond their original pixel dimensions.",
+      "wrongOptionsNote": "The .png format is lossless raster and supports transparency, yet it still pixelates when magnified excessively. The .csv format stores plain-text tabular records separated by commas. The .xlsx format stores structured Excel workbooks, not vector graphics.",
+      "sourceCitation": "W3C SVG 2 Recommendation; Microsoft Office File Formats",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "file-extensions",
+        "svg",
+        "png",
+        "vector-graphics"
+      ],
+      "highYield": true,
+      "revisionTip": ".svg = XML vector (infinite scaling); .png = lossless raster; .csv = plain tabular text."
+    },
+    {
+      "id": "diglit-14",
+      "number": 14,
+      "category": "digital-literacy",
+      "subtopic": "PDF/A Archival Standard",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Why do government departments and digital archives mandate the PDF/A format (ISO 19005) rather than ordinary PDF for long-term preservation of official circulars and service records?",
+      "options": [
+        {
+          "id": "A",
+          "text": "PDF/A automatically translates documents into 22 Indian languages"
+        },
+        {
+          "id": "B",
+          "text": "PDF/A compresses video lectures inside spreadsheets without loss"
+        },
+        {
+          "id": "C",
+          "text": "PDF/A allows password-protected encryption with self-destructing timers"
+        },
+        {
+          "id": "D",
+          "text": "PDF/A enforces self-contained embedding of fonts and color profiles while prohibiting external dependencies and active scripts"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "PDF/A (ISO 19005) is designed so a document renders identically decades in the future without relying on missing system fonts or broken internet links. It prohibits audio/video embedding, JavaScript, external font references, and encryption.",
+      "wrongOptionsNote": "PDF/A performs no automated language translation. It actually prohibits encryption because expired or lost keys impede long-term archival readability. It excludes embedded audio/video rather than packaging lectures inside spreadsheets.",
+      "sourceCitation": "ISO 19005 (PDF/A); National Archives of India Digital Preservation Norms",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "pdf-a",
+        "archival",
+        "iso-19005",
+        "e-governance"
+      ],
+      "highYield": true,
+      "revisionTip": "PDF/A = ISO 19005 archival PDF: embedded fonts, NO encryption, NO JS, NO external links."
+    },
+    {
+      "id": "diglit-15",
+      "number": 15,
+      "category": "digital-literacy",
+      "subtopic": "Barcodes vs QR Codes",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Compared with a conventional 1D linear barcode printed on library books, what distinguishes a 2D QR (Quick Response) code printed on DIKSHA textbooks?",
+      "options": [
+        {
+          "id": "A",
+          "text": "QR codes cannot encode hyperlinks or alphanumeric strings"
+        },
+        {
+          "id": "B",
+          "text": "QR codes can only be scanned using magnetic stripe readers"
+        },
+        {
+          "id": "C",
+          "text": "QR codes store data both horizontally and vertically and include Reed-Solomon error correction"
+        },
+        {
+          "id": "D",
+          "text": "QR codes require an active Bluetooth pairing before being decoded"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A QR code encodes information in two dimensions across black-and-white square modules, holding vastly more data (such as URLs and UTF-8 text) than a 1D barcode. Its built-in Reed-Solomon error correction lets scanners decode it even when up to 30% of the code surface is smudged or damaged.",
+      "wrongOptionsNote": "QR codes are optical matrix symbols read by cameras and optical scanners, not magnetic stripe hardware. They routinely encode URLs, IDs, and alphanumeric payloads. Decoding happens optically on-device without Bluetooth pairing.",
+      "sourceCitation": "ISO/IEC 18004 (QR Code Standard); NCERT DIKSHA Technical Note",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "qr-code",
+        "barcode",
+        "diksha",
+        "input-devices"
+      ],
+      "highYield": false,
+      "revisionTip": "QR = 2D matrix + URLs/Unicode + Reed-Solomon error correction (up to ~30% damage)."
+    },
+    {
+      "id": "diglit-16",
+      "number": 16,
+      "category": "digital-literacy",
+      "subtopic": "SSD vs HDD & Flash Wear-Leveling",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Which technical mechanism prevents specific NAND flash memory blocks inside a modern Solid-State Drive (SSD) from wearing out prematurely under repeated write and erase cycles?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mechanical disk defragmentation at 7,200 RPM"
+        },
+        {
+          "id": "B",
+          "text": "Periodic DRAM refresh capacitors on magnetic platters"
+        },
+        {
+          "id": "C",
+          "text": "Manual BIOS jumper resetting after every boot"
+        },
+        {
+          "id": "D",
+          "text": "Wear-leveling managed by the SSD controller"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "NAND flash cells endure a finite number of program-erase (P/E) cycles, so the SSD controller runs wear-leveling algorithms to spread writes evenly across available flash blocks. Unlike HDDs, SSDs have no moving platters and should not be traditionally defragmented because defragmentation wastes P/E cycles without speeding up random access.",
+      "wrongOptionsNote": "Spindle speeds like 7,200 RPM and defragmentation apply to mechanical HDDs, and defragmenting an SSD actually increases wear. BIOS jumpers do not manage flash block lifetimes. SSDs contain neither spinning magnetic platters nor DRAM-style platter capacitors.",
+      "sourceCitation": "IEEE Non-Volatile Memory Standards; JEDEC SSD Endurance Guide",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ssd",
+        "hdd",
+        "wear-leveling",
+        "flash-memory"
+      ],
+      "highYield": false,
+      "revisionTip": "SSD = NAND flash, no moving parts, wear-leveling controller; never routinely defragment."
+    },
+    {
+      "id": "diglit-17",
+      "number": 17,
+      "category": "digital-literacy",
+      "subtopic": "MS Word Mail Merge",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "A Vice-Principal needs to generate 600 personalized parent-teacher meeting letters from one common template using student names, roll numbers, and dates stored in an Excel sheet. Which MS Word feature automates this directly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Track Changes"
+        },
+        {
+          "id": "B",
+          "text": "SmartArt Graphics"
+        },
+        {
+          "id": "C",
+          "text": "Cross-Reference"
+        },
+        {
+          "id": "D",
+          "text": "Mail Merge"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Mail Merge links a Main Document (the standard letter template containing merge fields) to a Data Source (such as an Excel worksheet or CSV file) to generate individualized letters, labels, envelopes, or emails in bulk.",
+      "wrongOptionsNote": "Track Changes records editorial revisions and deletions during collaborative review. Cross-Reference links to numbered headings, tables, or captions inside the same document. SmartArt creates visual diagrams and organizational charts.",
+      "sourceCitation": "Microsoft Word Documentation (Mail Merge)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ms-word",
+        "mail-merge",
+        "productivity",
+        "school-admin"
+      ],
+      "highYield": true,
+      "revisionTip": "Mail Merge = Main Document + Data Source (Excel/CSV) -> personalized bulk outputs."
+    },
+    {
+      "id": "diglit-18",
+      "number": 18,
+      "category": "digital-literacy",
+      "subtopic": "MS Word Track Changes, Styles & TOC",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements about MS Word document governance features:\n1. Enabling Track Changes allows reviewers to suggest insertions and deletions without permanently altering the text until the author accepts or rejects them.\n2. Automatic Tables of Contents rely on consistent application of built-in Heading styles (such as Heading 1 and Heading 2) rather than manually bolded text.\n3. Turning off Track Changes automatically deletes all unresolved review comments and tracked markups from the file.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Track Changes preserves suggested edits transparently for Accept/Reject control, and automatic TOC generation maps directly to Heading styles (Heading 1/2/3) so page numbers update automatically. Turning Track Changes off merely stops tracking future edits; existing markups and comments stay in the document until explicitly accepted, rejected, or deleted.",
+      "wrongOptionsNote": "The third statement is incorrect because disabling Track Changes never purges prior tracked revisions or comments, making every combination that includes it inaccurate.",
+      "sourceCitation": "Microsoft Word Support Documentation",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ms-word",
+        "track-changes",
+        "styles",
+        "toc"
+      ],
+      "highYield": true,
+      "revisionTip": "Auto TOC requires Heading Styles; turning Track Changes off keeps old markups visible."
+    },
+    {
+      "id": "diglit-19",
+      "number": 19,
+      "category": "digital-literacy",
+      "subtopic": "MS Word Section Break vs Page Break",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Inside a single annual school report in MS Word, you want pages 1 to 10 in Portrait orientation and page 11 (a wide timetable) in Landscape orientation with a different header. Which break must you insert before page 11?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Manual Page Break (Ctrl+Enter)"
+        },
+        {
+          "id": "B",
+          "text": "Column Break"
+        },
+        {
+          "id": "C",
+          "text": "Section Break (Next Page)"
+        },
+        {
+          "id": "D",
+          "text": "Line Break (Shift+Enter)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A Section Break (Next Page) divides a document into independent layout sections so orientation (Portrait vs Landscape), margins, page numbering style, columns, and headers/footers (once unlinked from previous) can vary within one file.",
+      "wrongOptionsNote": "A Manual Page Break pushes content to a new page while sharing identical orientation, margins, and headers. A Column Break only moves text to the next newspaper-style column. A Line Break wraps to a new line inside the same paragraph without affecting page layout.",
+      "sourceCitation": "Microsoft Word Layout & Breaks Guide",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ms-word",
+        "section-break",
+        "page-break",
+        "formatting"
+      ],
+      "highYield": true,
+      "revisionTip": "Different orientation/margins/header in one Word doc = Section Break (Next Page)."
+    },
+    {
+      "id": "diglit-20",
+      "number": 20,
+      "category": "digital-literacy",
+      "subtopic": "MS Word Keyboard Shortcuts",
+      "type": "match",
+      "difficulty": "easy",
+      "stem": "Match the MS Word keyboard shortcuts in List I with their exact functions in List II:\nList I:\n1. Ctrl+Shift+C / Ctrl+Shift+V\n2. Ctrl+K\n3. Ctrl+H\n4. Ctrl+Y\nList II:\nP. Open the Find and Replace dialog box\nQ. Redo or repeat the last undone action\nR. Copy and paste formatting (keyboard Format Painter)\nS. Insert or edit a hyperlink",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-P, 2-S, 3-R, 4-Q"
+        },
+        {
+          "id": "B",
+          "text": "1-Q, 2-S, 3-P, 4-R"
+        },
+        {
+          "id": "C",
+          "text": "1-R, 2-P, 3-S, 4-Q"
+        },
+        {
+          "id": "D",
+          "text": "1-R, 2-S, 3-P, 4-Q"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Ctrl+Shift+C and Ctrl+Shift+V copy and apply text/paragraph formatting like the Format Painter brush. Ctrl+K inserts or edits hyperlinks, Ctrl+H opens Find and Replace, and Ctrl+Y redoes/repeats the previous action (complementing Ctrl+Z Undo).",
+      "wrongOptionsNote": "Swapping Ctrl+Shift+C/V with Find and Replace confuses formatting transfer with text substitution. Assigning Ctrl+K to Find and Replace mixes hyperlink insertion with search-replace. Mapping Ctrl+Y to formatting transfer ignores its standard Redo role.",
+      "sourceCitation": "Microsoft Word Keyboard Shortcuts Reference",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ms-word",
+        "shortcuts",
+        "format-painter",
+        "productivity"
+      ],
+      "highYield": true,
+      "revisionTip": "Ctrl+Shift+C/V = copy/paste format; Ctrl+K = link; Ctrl+H = replace; Ctrl+Z/Y = undo/redo."
+    },
+    {
+      "id": "diglit-21",
+      "number": 21,
+      "category": "digital-literacy",
+      "subtopic": "Excel Cell Referencing (Relative, Absolute, Mixed)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In MS Excel, cell C2 holds the formula =$A2*B$1. If this formula is copied one column to the right (to D2) and one row downward (to D3), what will the resulting formula in cell D3 become?",
+      "options": [
+        {
+          "id": "A",
+          "text": "=$A2*B$1"
+        },
+        {
+          "id": "B",
+          "text": "=$B3*C$2"
+        },
+        {
+          "id": "C",
+          "text": "=$A3*C$1"
+        },
+        {
+          "id": "D",
+          "text": "=$A3*B$2"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A dollar sign ($) locks the coordinate immediately following it. Moving down one row (+1) and right one column (+1) transforms $A2 (locked column A, relative row 2) into $A3, and transforms B$1 (relative column B, locked row 1) into C$1.",
+      "wrongOptionsNote": "Changing $A to $B or $1 to $2 violates the column and row locks marked by the dollar signs. Leaving the entire formula unchanged would only occur with fully absolute references ($A$2*$B$1). Keeping column B while shifting row $1 fails to apply the lock strictly to row 1.",
+      "sourceCitation": "Microsoft Excel Documentation (Cell References)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "excel",
+        "cell-reference",
+        "absolute",
+        "mixed"
+      ],
+      "highYield": true,
+      "revisionTip": "$ locks ONLY what directly follows it: $A2 locks col A; B$1 locks row 1; $A$1 locks both."
+    },
+    {
+      "id": "diglit-22",
+      "number": 22,
+      "category": "digital-literacy",
+      "subtopic": "Excel COUNT vs COUNTA",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Cells B1 through B5 in an attendance sheet contain the entries: 85, \"Absent\", 92, (blank), and 0. What values are returned respectively by =COUNT(B1:B5) and =COUNTA(B1:B5)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 and 5"
+        },
+        {
+          "id": "B",
+          "text": "2 and 4"
+        },
+        {
+          "id": "C",
+          "text": "3 and 4"
+        },
+        {
+          "id": "D",
+          "text": "3 and 5"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "COUNT tallies only cells containing numeric values (including zero): 85, 92, and 0 give 3. COUNTA tallies all non-empty cells regardless of data type (numbers plus text): 85, \"Absent\", 92, and 0 give 4, skipping only the truly blank cell.",
+      "wrongOptionsNote": "Returning 4 for COUNT wrongly includes the text string \"Absent\". Returning 2 for COUNT wrongly excludes the valid numeric value 0. Returning 5 for COUNTA wrongly counts the empty blank cell.",
+      "sourceCitation": "Microsoft Excel Function Reference (COUNT, COUNTA)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "excel",
+        "count",
+        "counta",
+        "formulas"
+      ],
+      "highYield": true,
+      "revisionTip": "COUNT = numbers only (incl. 0); COUNTA = all non-blank cells (numbers + text + errors)."
+    },
+    {
+      "id": "diglit-23",
+      "number": 23,
+      "category": "digital-literacy",
+      "subtopic": "Excel IF, COUNTIF & SUMIF",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In a class result spreadsheet, student houses (\"Red\", \"Blue\", \"Green\") appear in A2:A51 and total marks appear in C2:C51. Which formula calculates the total marks scored exclusively by students belonging to the \"Blue\" house?",
+      "options": [
+        {
+          "id": "A",
+          "text": "=COUNTIF(A2:A51,\"Blue\",C2:C51)"
+        },
+        {
+          "id": "B",
+          "text": "=SUMIF(A2:A51,\"Blue\",C2:C51)"
+        },
+        {
+          "id": "C",
+          "text": "=IF(A2:A51=\"Blue\",AVERAGE(C2:C51))"
+        },
+        {
+          "id": "D",
+          "text": "=SUM(A2:A51,\"Blue\",C2:C51)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "SUMIF uses the syntax =SUMIF(range, criteria, [sum_range]), checking A2:A51 against \"Blue\" and adding corresponding numeric values from C2:C51. It is the standard single-criterion conditional aggregation function in Excel.",
+      "wrongOptionsNote": "COUNTIF accepts only two arguments (range and criteria) and counts occurrences rather than summing marks. Combining IF with AVERAGE calculates a mean across the entire range rather than summing Blue house scores. SUM adds every passed value directly and does not evaluate text criteria across ranges.",
+      "sourceCitation": "Microsoft Excel Function Reference (SUMIF)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "excel",
+        "sumif",
+        "countif",
+        "if"
+      ],
+      "highYield": true,
+      "revisionTip": "SUMIF(criteria_range, criteria, sum_range); COUNTIF takes only 2 arguments."
+    },
+    {
+      "id": "diglit-24",
+      "number": 24,
+      "category": "digital-literacy",
+      "subtopic": "Excel VLOOKUP vs XLOOKUP vs INDEX-MATCH",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements comparing lookup functions in MS Excel:\n1. Standard VLOOKUP requires the lookup value to reside in the leftmost column of the specified table_array.\n2. XLOOKUP defaults to an exact match, whereas VLOOKUP defaults to an approximate match if its fourth argument is omitted.\n3. INDEX-MATCH breaks automatically whenever a new column is inserted between the lookup column and the return column.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "VLOOKUP can only search left-to-right from column 1 of table_array and defaults to approximate match (TRUE) unless FALSE/0 is specified. XLOOKUP (available in Excel 365/2021+) searches in any direction and defaults cleanly to exact match (0).",
+      "wrongOptionsNote": "The third statement is false because INDEX-MATCH references independent ranges that adjust dynamically when columns are inserted; it is VLOOKUP with a hardcoded numeric column index that breaks upon insertion. Options including the third statement are therefore wrong.",
+      "sourceCitation": "Microsoft Excel Documentation (VLOOKUP, XLOOKUP, INDEX-MATCH)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "excel",
+        "vlookup",
+        "xlookup",
+        "index-match"
+      ],
+      "highYield": true,
+      "revisionTip": "VLOOKUP: leftmost col + approx default + fragile index; XLOOKUP/INDEX-MATCH fix all three."
+    },
+    {
+      "id": "diglit-25",
+      "number": 25,
+      "category": "digital-literacy",
+      "subtopic": "Excel Pivot Tables",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What is the primary operational benefit of creating a Pivot Table from a 10,000-row school fee transaction ledger in MS Excel?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It permanently deletes duplicate transaction rows from the raw ledger"
+        },
+        {
+          "id": "B",
+          "text": "It dynamically summarizes, groups, and cross-tabulates data without modifying the underlying source table"
+        },
+        {
+          "id": "C",
+          "text": "It converts numeric fee amounts into non-editable vector images"
+        },
+        {
+          "id": "D",
+          "text": "It encrypts the workbook with AES-256 automatically"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A Pivot Table aggregates large tabular datasets interactively—allowing drag-and-drop grouping by class, month, category, or payment mode—while leaving the original source ledger untouched. Users must click Refresh after editing source rows to pull updates.",
+      "wrongOptionsNote": "Removing duplicates requires the dedicated Remove Duplicates tool rather than a Pivot Table. Pivot Tables produce live interactive summaries, not static images. Workbook encryption is configured separately under File Info Protect Workbook.",
+      "sourceCitation": "Microsoft Excel Documentation (PivotTables)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "excel",
+        "pivot-table",
+        "data-analysis",
+        "reporting"
+      ],
+      "highYield": true,
+      "revisionTip": "Pivot Table = drag-and-drop summary & cross-tab without altering raw source data."
+    },
+    {
+      "id": "diglit-26",
+      "number": 26,
+      "category": "digital-literacy",
+      "subtopic": "Conditional Formatting vs Data Validation",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "A teacher wants MS Excel to prevent anyone from accidentally typing marks above 100 or below 0 in a marks column and to display a dropdown menu for attendance codes (\"P\", \"A\", \"L\"). Which Excel feature should be applied?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Conditional Formatting"
+        },
+        {
+          "id": "B",
+          "text": "Data Validation"
+        },
+        {
+          "id": "C",
+          "text": "Freeze Panes"
+        },
+        {
+          "id": "D",
+          "text": "Goal Seek"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Data Validation restricts what values may be entered into cells (such as whole numbers between 0 and 100 or curated List dropdowns) and shows custom error alerts when invalid input is attempted. Conditional Formatting only alters visual appearance after data is present.",
+      "wrongOptionsNote": "Conditional Formatting highlights cells visually based on rules (such as shading failing marks red) but does not block bad entries. Freeze Panes locks header rows/columns on screen while scrolling. Goal Seek performs single-variable what-if back-solving.",
+      "sourceCitation": "Microsoft Excel Data Tab Documentation",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "excel",
+        "data-validation",
+        "conditional-formatting",
+        "dropdown"
+      ],
+      "highYield": true,
+      "revisionTip": "Prevent/restrict entry + dropdown = Data Validation; color/highlight = Conditional Formatting."
+    },
+    {
+      "id": "diglit-27",
+      "number": 27,
+      "category": "digital-literacy",
+      "subtopic": "Excel Formula Error Codes",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the MS Excel display indicators/error codes in List I with their exact cause in List II:\nList I:\n1. ###\n2. #REF!\n3. #DIV/0!\n4. #N/A\nList II:\nP. A formula attempts to divide a number by zero or an empty cell\nQ. A lookup function cannot find the searched value\nR. The column is too narrow to display a numeric value or contains a negative date/time\nS. A formula points to a cell or range that has been deleted or is invalid",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-R, 2-P, 3-S, 4-Q"
+        },
+        {
+          "id": "B",
+          "text": "1-S, 2-R, 3-P, 4-Q"
+        },
+        {
+          "id": "C",
+          "text": "1-R, 2-S, 3-P, 4-Q"
+        },
+        {
+          "id": "D",
+          "text": "1-R, 2-S, 3-Q, 4-P"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Hash marks (###) indicate insufficient column width for numbers/dates (or a negative time value). #REF! signals a broken/deleted cell reference; #DIV/0! flags division by zero or blank cells; and #N/A reports that a lookup value was not found.",
+      "wrongOptionsNote": "Swapping #REF! with #DIV/0! confuses deleted references with arithmetic zero division. Pairing ### with deleted references overlooks that widening the column typically clears ###. Swapping #DIV/0! with #N/A equates arithmetic impossibility with a missing lookup match.",
+      "sourceCitation": "Microsoft Excel Formula Errors Reference",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "excel",
+        "error-codes",
+        "ref",
+        "na"
+      ],
+      "highYield": true,
+      "revisionTip": "### = narrow col; #REF! = deleted ref; #DIV/0! = ÷0; #N/A = lookup not found."
+    },
+    {
+      "id": "diglit-28",
+      "number": 28,
+      "category": "digital-literacy",
+      "subtopic": "Excel #VALUE! vs #NAME? vs #NUM!",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "In MS Excel, cell A1 contains the text string \"Pending\" and cell B1 contains 100. Which error code appears in cell C1 if you enter the arithmetic formula =A1*B1?",
+      "options": [
+        {
+          "id": "A",
+          "text": "#NAME?"
+        },
+        {
+          "id": "B",
+          "text": "#NUM!"
+        },
+        {
+          "id": "C",
+          "text": "#VALUE!"
+        },
+        {
+          "id": "D",
+          "text": "#N/A"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "#VALUE! occurs when a formula or operator receives an operand of the wrong data type—here, multiplying a non-numeric text string (\"Pending\") by a number (100). Notice that arithmetic operators trigger #VALUE!, whereas functions like SUM ignore text cells silently.",
+      "wrongOptionsNote": "#NAME? appears when Excel does not recognize text in a formula, such as a misspelled function name (e.g., =AVRG). #NUM! flags invalid numeric values such as the square root of a negative number. #N/A signifies a missing value in a lookup.",
+      "sourceCitation": "Microsoft Excel Support (#VALUE! error)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "excel",
+        "value-error",
+        "name-error",
+        "troubleshooting"
+      ],
+      "highYield": true,
+      "revisionTip": "#VALUE! = wrong data type; #NAME? = typo in function/range name; #NUM! = bad math domain."
+    },
+    {
+      "id": "diglit-29",
+      "number": 29,
+      "category": "digital-literacy",
+      "subtopic": "PowerPoint Slide Master",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "To ensure every slide in a 45-slide Annual Day presentation shares the exact same school emblem, font family, and footer placement without pasting them 45 separate times, which PowerPoint tool should you edit?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Slide Sorter"
+        },
+        {
+          "id": "B",
+          "text": "Slide Master"
+        },
+        {
+          "id": "C",
+          "text": "Rehearse Timings"
+        },
+        {
+          "id": "D",
+          "text": "Animation Painter"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Slide Master (under the View tab) controls the global hierarchy of themes, fonts, placeholders, logos, and background elements across all slide layouts. Editing the top master slide propagates visual updates uniformly throughout the entire deck.",
+      "wrongOptionsNote": "Slide Sorter displays thumbnail grids for reordering or deleting slides, not editing shared template styling. Rehearse Timings records automated slide advance durations. Animation Painter copies motion effects between individual objects.",
+      "sourceCitation": "Microsoft PowerPoint Documentation (Slide Master)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "powerpoint",
+        "slide-master",
+        "presentation",
+        "templates"
+      ],
+      "highYield": true,
+      "revisionTip": "One logo/font/footer on every slide = edit Slide Master (View tab)."
+    },
+    {
+      "id": "diglit-30",
+      "number": 30,
+      "category": "digital-literacy",
+      "subtopic": "PowerPoint Views & Shortcuts (F5 / Shift+F5)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding Microsoft PowerPoint presentation controls:\n1. Pressing F5 starts the slide show from the first slide, whereas Shift+F5 starts it from the currently selected slide.\n2. Slide Sorter view displays miniature thumbnails of all slides, making it easy to rearrange sequence and inspect section timings.\n3. Presenter View displays speaker notes and the upcoming slide preview exclusively to the audience on the external projector.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "F5 launches the presentation from Slide 1, Shift+F5 launches from the active slide, and Slide Sorter provides a bird’s-eye thumbnail layout for reordering slides and checking transitions/timings. Presenter View keeps notes, timer, and next-slide preview strictly on the speaker’s private monitor, never on the audience projector.",
+      "wrongOptionsNote": "The third statement reverses the purpose of Presenter View by claiming the audience sees private speaker notes; any option containing that statement is therefore incorrect.",
+      "sourceCitation": "Microsoft PowerPoint Shortcuts & Presenter View Docs",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "powerpoint",
+        "f5",
+        "presenter-view",
+        "slide-sorter"
+      ],
+      "highYield": true,
+      "revisionTip": "F5 = from Slide 1; Shift+F5 = current slide; Presenter View = notes for speaker ONLY."
+    },
+    {
+      "id": "diglit-31",
+      "number": 31,
+      "category": "digital-literacy",
+      "subtopic": "PowerPoint Transitions vs Animations",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In MS PowerPoint, what is the precise distinction between a Transition and an Animation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A Transition applies only to Slide 1; an Animation applies only to the final slide"
+        },
+        {
+          "id": "B",
+          "text": "A Transition plays only embedded videos; an Animation plays only audio narration"
+        },
+        {
+          "id": "C",
+          "text": "A Transition controls visual movement between consecutive slides; an Animation controls effects on individual objects within a slide"
+        },
+        {
+          "id": "D",
+          "text": "Both terms refer exclusively to exporting presentations as PDFs"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Transitions govern how one slide gives way to the next (e.g., Fade, Push, Morph), whereas Animations act on individual slide elements such as bullet points, shapes, or charts using Entrance, Emphasis, Exit, or Motion Path effects.",
+      "wrongOptionsNote": "Neither feature is restricted to video or audio playback, nor limited to the opening or closing slide of a deck. Exporting to PDF actually flattens both transitions and animations into static pages.",
+      "sourceCitation": "Microsoft PowerPoint Documentation (Transitions & Animations)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "powerpoint",
+        "transitions",
+        "animations",
+        "slides"
+      ],
+      "highYield": false,
+      "revisionTip": "Transition = slide-to-slide change; Animation = object-level motion on a slide."
+    },
+    {
+      "id": "diglit-32",
+      "number": 32,
+      "category": "digital-literacy",
+      "subtopic": "Email Addressing (To/CC/BCC), MIME & Spam vs Phishing",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding electronic mail standards and institutional email hygiene:\n1. Placing 300 parents’ email addresses in the BCC (Blind Carbon Copy) field hides recipients’ addresses from one another and prevents accidental \"Reply All\" exposure.\n2. MIME (Multipurpose Internet Mail Extensions) extends basic SMTP email to support non-ASCII characters (like Devanagari) and binary file attachments such as PDFs and images.\n3. Every spam message is technically identical to a phishing email because spam exclusively steals banking OTPs.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "BCC protects recipient privacy in mass school circulars by concealing the recipient list and curbing Reply-All storms. MIME (RFC 2045) allows SMTP—originally built for 7-bit ASCII text—to encode non-ASCII scripts and multimedia/binary attachments safely.",
+      "wrongOptionsNote": "The third statement is false because spam refers broadly to unsolicited bulk email (often promotional ads), whereas phishing is specifically deceptive social engineering aimed at stealing credentials, money, or sensitive data. Every choice containing that claim is wrong.",
+      "sourceCitation": "RFC 2045 (MIME); RFC 5322; CERT-In Email Hygiene Guidelines",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "email",
+        "bcc",
+        "mime",
+        "phishing"
+      ],
+      "highYield": true,
+      "revisionTip": "Bulk circulars = BCC; MIME = non-ASCII + attachments; Spam = junk, Phishing = credential trap."
+    },
+    {
+      "id": "diglit-33",
+      "number": 33,
+      "category": "digital-literacy",
+      "subtopic": "Network Topologies (Star, Bus, Ring, Mesh)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In a school computer lab wired in a Star topology, what happens if a single workstation’s patch cable snaps versus if the central network switch loses power?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A single cable snap brings down the whole lab, while switch failure affects only one computer"
+        },
+        {
+          "id": "B",
+          "text": "A single cable snap isolates only that workstation, while switch failure disconnects the entire lab"
+        },
+        {
+          "id": "C",
+          "text": "Both failures automatically reroute traffic through neighboring PCs as in a full Mesh"
+        },
+        {
+          "id": "D",
+          "text": "Neither failure interrupts connectivity because Star uses a shared coaxial terminator bus"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "In a Star topology, every node connects via a dedicated point-to-point link to a central switch/hub. Therefore, one broken link affects only that device, making troubleshooting easy, whereas the central switch represents a single point of failure.",
+      "wrongOptionsNote": "Reversing local versus lab-wide failure contradicts the dedicated radial cabling of Star networks. Automatic multi-path rerouting characterizes Mesh topologies rather than Star. Coaxial terminated backbones belong to legacy Bus topology.",
+      "sourceCitation": "NCERT Class XII Computer Science (Computer Networks)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "networking",
+        "topology",
+        "star",
+        "mesh"
+      ],
+      "highYield": true,
+      "revisionTip": "Star = 1 cable cut affects 1 PC; central switch dead = whole LAN down. Mesh = redundant."
+    },
+    {
+      "id": "diglit-34",
+      "number": 34,
+      "category": "digital-literacy",
+      "subtopic": "Network Types (PAN, LAN, MAN, WAN)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Connecting a teacher’s smartphone to a wireless earpiece via Bluetooth inside a classroom exemplifies which category of computer network?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MAN (Metropolitan Area Network)"
+        },
+        {
+          "id": "B",
+          "text": "LAN (Local Area Network)"
+        },
+        {
+          "id": "C",
+          "text": "PAN (Personal Area Network)"
+        },
+        {
+          "id": "D",
+          "text": "WAN (Wide Area Network)"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A Personal Area Network (PAN) spans a few metres around an individual—typically up to ~10 metres—connecting devices like phones, wireless earbuds, smartwatches, or laptops over Bluetooth, NFC, or USB.",
+      "wrongOptionsNote": "A LAN covers a building or campus such as a school computer lab or Ethernet office floor. A MAN spans a city or town (such as metropolitan fiber/cable networks). A WAN spans states, countries, or the globe (such as the Internet or NICNET).",
+      "sourceCitation": "NCERT Class XII Computer Science; IEEE 802.15",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "pan",
+        "lan",
+        "man",
+        "wan"
+      ],
+      "highYield": true,
+      "revisionTip": "Scale ascending: PAN (meters) < LAN (building/campus) < MAN (city) < WAN (country/global)."
+    },
+    {
+      "id": "diglit-35",
+      "number": 35,
+      "category": "digital-literacy",
+      "subtopic": "Networking Devices (Hub, Switch, Router)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Why do modern school Ethernet LANs deploy a Layer-2 Switch instead of a legacy Hub, and when is a Router added on top?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A Switch broadcasts every frame to all ports, whereas a Hub reads IP addresses to link to the Internet"
+        },
+        {
+          "id": "B",
+          "text": "A Switch forwards frames selectively using a MAC address table to avoid collisions, whereas a Router forwards packets between different IP networks"
+        },
+        {
+          "id": "C",
+          "text": "A Switch converts analog telephone signals to digital, whereas a Router only amplifies optical cable length"
+        },
+        {
+          "id": "D",
+          "text": "A Switch replaces the need for network cables, whereas a Router blocks all outgoing HTTP traffic by default"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A Hub blindly repeats incoming bits out of every other port (shared collision domain). A Switch operates at OSI Layer 2, learning MAC addresses to send frames only to the target port, while a Router operates at Layer 3 to forward packets between distinct IP networks such as the LAN and ISP.",
+      "wrongOptionsNote": "Broadcasting frames to every port describes a Hub, not a Switch, and Hubs cannot inspect IP headers. Converting analog-to-digital signals is the role of a Modem, not a Switch, while simple amplification is a Repeater. A Switch uses wired ports (unlike a Wireless Access Point) and Routers allow normal outbound traffic unless firewalled.",
+      "sourceCitation": "Tanenbaum & Wetherall, Computer Networks; NCERT Class XII CS",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "switch",
+        "hub",
+        "router",
+        "osi-model"
+      ],
+      "highYield": true,
+      "revisionTip": "Hub = dumb broadcast; Switch = Layer-2 MAC forwarding; Router = Layer-3 IP routing."
+    },
+    {
+      "id": "diglit-36",
+      "number": 36,
+      "category": "digital-literacy",
+      "subtopic": "Modem, Firewall & Gateway",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which networking device or component specifically monitors and filters incoming and outgoing traffic based on predefined security rules to isolate a school’s internal LAN from untrusted external networks?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repeater"
+        },
+        {
+          "id": "B",
+          "text": "Modem"
+        },
+        {
+          "id": "C",
+          "text": "Firewall"
+        },
+        {
+          "id": "D",
+          "text": "Patch Panel"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A Firewall acts as a security barrier (hardware appliance, software, or cloud service) enforcing packet-filtering and stateful inspection policies to allow authorized traffic and block unauthorized access. By comparison, a Modem handles modulation/demodulation and a Gateway translates between dissimilar network architectures/protocols.",
+      "wrongOptionsNote": "A Repeater merely regenerates weakened signals over long cable runs without inspecting security rules. A Modem translates digital signals into analog/carrier formats for transmission lines. A Patch Panel is a passive physical cabling rack with zero filtering intelligence.",
+      "sourceCitation": "NIST SP 800-41 (Firewalls); NCERT Class XII CS",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "firewall",
+        "modem",
+        "gateway",
+        "network-security"
+      ],
+      "highYield": true,
+      "revisionTip": "Modem = signal conversion; Firewall = traffic security rules; Gateway = protocol bridge."
+    },
+    {
+      "id": "diglit-37",
+      "number": 37,
+      "category": "digital-literacy",
+      "subtopic": "IPv4 vs IPv6 & MAC Address",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding network addressing:\n1. IPv4 uses 32-bit addresses expressed in dotted-decimal notation, providing roughly 4.3 billion unique addresses.\n2. IPv6 uses 128-bit addresses written in colon-separated hexadecimal notation, vastly expanding address space.\n3. A MAC (Media Access Control) address is a 48-bit hardware identifier normally burned into a network interface card.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "IPv4 (RFC 791) provides 2^32 ≈ 4.29 billion addresses (e.g., 192.0.2.1). IPv6 (RFC 8200) expands to 2^128 addresses using eight 16-bit hexadecimal groups, eliminating address exhaustion, while IEEE 802 MAC addresses identify network adapters using 48 bits (six hex octets).",
+      "wrongOptionsNote": "All three addressing specifications are accurate under IETF and IEEE standards, so any combination omitting one of IPv4, IPv6, or MAC address length is incomplete.",
+      "sourceCitation": "RFC 791 (IPv4); RFC 8200 (IPv6); IEEE 802",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ipv4",
+        "ipv6",
+        "mac-address",
+        "networking"
+      ],
+      "highYield": true,
+      "revisionTip": "IPv4 = 32-bit decimal; IPv6 = 128-bit hex; MAC = 48-bit physical NIC address."
+    },
+    {
+      "id": "diglit-38",
+      "number": 38,
+      "category": "digital-literacy",
+      "subtopic": "DNS, DHCP & NAT",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "When a user types \"education.gov.in\" into a browser, which Internet service resolves that human-readable domain name into the destination server’s numeric IP address?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DHCP (Dynamic Host Configuration Protocol)"
+        },
+        {
+          "id": "B",
+          "text": "DNS (Domain Name System)"
+        },
+        {
+          "id": "C",
+          "text": "NAT (Network Address Translation)"
+        },
+        {
+          "id": "D",
+          "text": "ARP (Address Resolution Protocol)"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "DNS functions as the distributed phonebook of the Internet, translating human-friendly domain names like education.gov.in into routable IPv4/IPv6 addresses. This decouples web addresses from underlying server IP changes.",
+      "wrongOptionsNote": "DHCP automatically leases dynamic IP configuration (IP, subnet mask, gateway, DNS) to LAN clients. NAT maps multiple private LAN IP addresses onto a shared public IP address. ARP resolves a local IPv4 address into its Layer-2 MAC address.",
+      "sourceCitation": "RFC 1035 (DNS); RFC 2131 (DHCP)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "dns",
+        "dhcp",
+        "nat",
+        "protocols"
+      ],
+      "highYield": true,
+      "revisionTip": "DNS = name->IP; DHCP = auto-assign IP; NAT = private<->public IP mapping."
+    },
+    {
+      "id": "diglit-39",
+      "number": 39,
+      "category": "digital-literacy",
+      "subtopic": "Internet Protocols & Standard TCP Ports",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the application-layer protocols in List I with their default TCP port numbers in List II:\nList I:\n1. HTTPS\n2. SSH / SFTP\n3. SMTP (mail submission)\n4. IMAPS (encrypted IMAP)\nList II:\nP. Port 22\nQ. Port 443\nR. Port 993\nS. Port 587",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-Q, 2-S, 3-P, 4-R"
+        },
+        {
+          "id": "B",
+          "text": "1-P, 2-Q, 3-S, 4-R"
+        },
+        {
+          "id": "C",
+          "text": "1-Q, 2-P, 3-S, 4-R"
+        },
+        {
+          "id": "D",
+          "text": "1-Q, 2-P, 3-R, 4-S"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "HTTPS runs over TLS on TCP port 443 (vs plain HTTP on 80); SSH and SFTP share encrypted port 22 (vs legacy FTP on 20/21); authenticated SMTP mail submission uses port 587 (relay uses 25); and encrypted IMAPS uses port 993 (unencrypted IMAP uses 143; POP3 uses 110/995).",
+      "wrongOptionsNote": "Swapping port 443 with port 22 reverses web TLS traffic and secure shell access. Assigning 587 to SSH confuses mail submission with remote shell login. Swapping 587 and 993 confuses outbound mail sending with encrypted mailbox retrieval.",
+      "sourceCitation": "IANA Service Name and Transport Protocol Port Number Registry",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ports",
+        "https",
+        "ssh",
+        "smtp",
+        "imap"
+      ],
+      "highYield": true,
+      "revisionTip": "HTTP 80, HTTPS 443, FTP 20/21, SSH/SFTP 22, SMTP 25/587, POP3 110/995, IMAP 143/993."
+    },
+    {
+      "id": "diglit-40",
+      "number": 40,
+      "category": "digital-literacy",
+      "subtopic": "IMAP vs POP3 Email Retrieval",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "A Principal accesses her official mailbox from a desktop PC at school, a tablet, and a smartphone. Why is configuring IMAP strictly superior to default POP3 for this workflow?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IMAP encrypts outgoing attachments without needing SMTP"
+        },
+        {
+          "id": "B",
+          "text": "IMAP keeps emails, folders, and read/sent states synchronized on the mail server across all devices"
+        },
+        {
+          "id": "C",
+          "text": "IMAP allows downloading messages without any Internet connection even on first setup"
+        },
+        {
+          "id": "D",
+          "text": "POP3 blocks all emails larger than 10 kilobytes automatically"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "IMAP (Internet Message Access Protocol) leaves mail stored centrally on the server and mirrors folders, read flags, drafts, and deletions identically across every connected client. Default POP3 downloads messages locally to a single device and removes them from the server, fragmenting access.",
+      "wrongOptionsNote": "SMTP handles outbound sending regardless of whether IMAP or POP3 retrieves incoming mail. Initial synchronization on any mail client requires connectivity to reach the server. POP3 imposes no universal 10 KB cap on email size.",
+      "sourceCitation": "RFC 9051 (IMAP4rev2); RFC 1939 (POP3)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "imap",
+        "pop3",
+        "email-protocols",
+        "networking"
+      ],
+      "highYield": true,
+      "revisionTip": "IMAP = stays on server & syncs all devices; POP3 = downloads to 1 device (default removes)."
+    },
+    {
+      "id": "diglit-41",
+      "number": 41,
+      "category": "digital-literacy",
+      "subtopic": "URL Anatomy (Scheme, Domain, Path, Query, Fragment)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "In the URL https://diksha.gov.in:443/explore?board=cbse&grade=10#science, which component identifies the fragment (anchor) that browsers process locally without sending it in the HTTP request to the server?",
+      "options": [
+        {
+          "id": "A",
+          "text": "https://"
+        },
+        {
+          "id": "B",
+          "text": "/explore"
+        },
+        {
+          "id": "C",
+          "text": "?board=cbse&grade=10"
+        },
+        {
+          "id": "D",
+          "text": "#science"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under RFC 3986, the fragment identifier begins with # and tells the browser which section or anchor within the retrieved page to scroll to. Crucially, the browser strips the fragment before issuing the HTTP request to the remote web server.",
+      "wrongOptionsNote": "The scheme prefix specifies the protocol (HTTPS) used to connect. The path locates the requested resource on the server and is transmitted in the request. The query string carries key-value parameters that are transmitted to the server for filtering or lookup.",
+      "sourceCitation": "RFC 3986 (Uniform Resource Identifier Generic Syntax)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "url",
+        "http",
+        "fragment",
+        "web-basics"
+      ],
+      "highYield": false,
+      "revisionTip": "URL parts: scheme://host:port/path?query#fragment (# stays client-side!)."
+    },
+    {
+      "id": "diglit-42",
+      "number": 42,
+      "category": "digital-literacy",
+      "subtopic": "Cookies, Cache & Incognito Mode",
+      "type": "statement",
+      "difficulty": "easy",
+      "stem": "Consider the following statements about web browser privacy and storage:\n1. Browser cache stores static copies of assets like images and stylesheets locally to speed up repeat page loads.\n2. HTTP cookies store small key-value data items such as session identifiers and user preferences.\n3. Opening an Incognito or Private browsing window hides a user’s visited websites from the school’s Wi-Fi network administrator and the Internet Service Provider (ISP).\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Cache accelerates browsing by reusing static resources locally, and cookies maintain stateful logins and preferences across requests. Incognito/Private mode only prevents the local device from saving browsing history, cookies, and form entries after the session closes.",
+      "wrongOptionsNote": "The third statement is a widespread myth: ISPs, institutional firewalls, DNS servers, and destination websites can still observe visited domains and IP traffic during Incognito browsing. Combinations including that statement are therefore incorrect.",
+      "sourceCitation": "RFC 6265 (Cookies); Mozilla & Google Chrome Privacy Documentation",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cookies",
+        "cache",
+        "incognito",
+        "privacy"
+      ],
+      "highYield": true,
+      "revisionTip": "Incognito hides activity from THIS device only—NOT from ISP, Wi-Fi admin, or websites."
+    },
+    {
+      "id": "diglit-43",
+      "number": 43,
+      "category": "digital-literacy",
+      "subtopic": "Cloud Computing Service Models (IaaS, PaaS, SaaS)",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the cloud computing service models in List I with the corresponding operational example in List II:\nList I:\n1. IaaS (Infrastructure as a Service)\n2. PaaS (Platform as a Service)\n3. SaaS (Software as a Service)\nList II:\nP. A teacher using browser-based webmail and collaborative spreadsheets without installing or patching servers\nQ. A NIC team renting virtual machines, virtual networks, and block storage via hypervisors\nR. Developers deploying custom Python code onto a managed runtime and database without managing OS patches",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-P, 2-R, 3-Q"
+        },
+        {
+          "id": "B",
+          "text": "1-R, 2-Q, 3-P"
+        },
+        {
+          "id": "C",
+          "text": "1-Q, 2-P, 3-R"
+        },
+        {
+          "id": "D",
+          "text": "1-Q, 2-R, 3-P"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Under NIST SP 800-145, IaaS provides raw virtualized compute/storage/networking (leaving OS and apps to the user); PaaS manages OS, middleware, and runtime so developers focus on code; and SaaS delivers ready-to-use end-user applications directly over the web.",
+      "wrongOptionsNote": "Mapping webmail and spreadsheets to IaaS reverses user responsibility from highest abstraction to lowest. Assigning developer managed runtimes to IaaS omits that PaaS removes OS administration. Treating rented virtual machines as SaaS confuses raw infrastructure with finished software.",
+      "sourceCitation": "NIST SP 800-145 (Definition of Cloud Computing)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cloud",
+        "iaas",
+        "paas",
+        "saas"
+      ],
+      "highYield": true,
+      "revisionTip": "IaaS = VMs/storage; PaaS = managed runtime for devs; SaaS = ready web app for end-users."
+    },
+    {
+      "id": "diglit-44",
+      "number": 44,
+      "category": "digital-literacy",
+      "subtopic": "Cloud Deployment Models",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A cluster of central universities and state education boards sharing a dedicated cloud environment governed exclusively by their common academic security and compliance policies represents which cloud deployment model?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Public Cloud"
+        },
+        {
+          "id": "B",
+          "text": "Community Cloud"
+        },
+        {
+          "id": "C",
+          "text": "Edge Fog Node"
+        },
+        {
+          "id": "D",
+          "text": "Single-tenant Bare-Metal Desktop"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Under NIST SP 800-145, a Community Cloud provisions exclusive infrastructure for a specific group of organizations sharing common mission, security, or regulatory requirements—such as universities, hospitals, or ministries. Public cloud serves the open market, Private cloud serves a single organization, and Hybrid combines two or more models.",
+      "wrongOptionsNote": "A Public Cloud is open to the general public on shared commercial infrastructure. An edge fog node describes decentralized local compute proximity rather than an inter-institutional governance model. A bare-metal desktop is local client hardware, not cloud deployment.",
+      "sourceCitation": "NIST SP 800-145 (Cloud Deployment Models)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cloud",
+        "community-cloud",
+        "hybrid",
+        "nist"
+      ],
+      "highYield": false,
+      "revisionTip": "4 Cloud models: Public (everyone), Private (1 org), Community (shared mission group), Hybrid (mix)."
+    },
+    {
+      "id": "diglit-45",
+      "number": 45,
+      "category": "digital-literacy",
+      "subtopic": "MeghRaj (GI Cloud of India)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "What is the core mandate of the \"MeghRaj\" (GI Cloud) initiative spearheaded by MeitY and implemented with NIC?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Providing free commercial social media storage for private entertainment startups"
+        },
+        {
+          "id": "B",
+          "text": "Delivering a secure, scalable national government cloud framework and e-Gov AppStore to accelerate e-service delivery and optimize public ICT spending"
+        },
+        {
+          "id": "C",
+          "text": "Operating India’s geostationary educational television broadcast satellites"
+        },
+        {
+          "id": "D",
+          "text": "Manufacturing 5G smartphone chipsets inside PSU fabrication plants"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "MeghRaj (Government of India Cloud, GI Cloud) accelerates the deployment of e-Governance applications across central and state departments via standardized, elastic cloud infrastructure, MeitY-empanelled Cloud Service Providers, and an e-Gov AppStore that promotes reuse instead of siloed data centres.",
+      "wrongOptionsNote": "MeghRaj serves government agencies and public service workloads, not private entertainment storage. DTH educational satellites like GSAT-15 fall under ISRO and the Ministry of Education. Semiconductor fabrication is supported under the India Semiconductor Mission, not MeghRaj.",
+      "sourceCitation": "MeitY GI Cloud (MeghRaj) Framework; PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "meghraj",
+        "gi-cloud",
+        "meity",
+        "e-governance"
+      ],
+      "highYield": true,
+      "revisionTip": "MeghRaj = India’s GI Cloud (MeitY/NIC) + e-Gov AppStore + empanelled CSPs."
+    },
+    {
+      "id": "diglit-46",
+      "number": 46,
+      "category": "digital-literacy",
+      "subtopic": "VPN & Virtualization Security",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): Connecting to a trusted institutional VPN encrypts network traffic across public Wi-Fi, yet it does not make a user immune to phishing attacks or malware downloads.\nReason (R): A VPN builds an encrypted tunnel protecting data in transit and masking the client’s IP from local eavesdroppers, but it still delivers whatever content or malicious payload the user requests or clicks.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "A Virtual Private Network (VPN) secures confidentiality and integrity of packets between the device and VPN gateway over untrusted networks like café/airport Wi-Fi. However, endpoint hygiene, browser phishing links, and malicious attachments execute at the application layer and pass right through the encrypted tunnel.",
+      "wrongOptionsNote": "Declaring the reason non-explanatory ignores that transit-only tunneling is precisely why application-layer threats remain dangerous. Treating the reason as false misstates how VPN encapsulation operates, and treating the assertion as false exaggerates VPN protection dangerously.",
+      "sourceCitation": "NIST SP 800-77 (IPsec VPNs); CERT-In Security Advisory",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "vpn",
+        "encryption",
+        "cyber-hygiene",
+        "networking"
+      ],
+      "highYield": true,
+      "revisionTip": "VPN = encrypted transit tunnel over public Wi-Fi; does NOT stop phishing or downloaded malware."
+    },
+    {
+      "id": "diglit-47",
+      "number": 47,
+      "category": "digital-literacy",
+      "subtopic": "Malware Types (Virus, Worm, Trojan)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which type of malware propagates autonomously across networked computers by exploiting software vulnerabilities without needing to attach itself to a host file or wait for human execution?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Computer Virus"
+        },
+        {
+          "id": "B",
+          "text": "Worm"
+        },
+        {
+          "id": "C",
+          "text": "Trojan Horse"
+        },
+        {
+          "id": "D",
+          "text": "Adware"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "A Worm is standalone self-replicating malware that scans networks for vulnerabilities and spreads automatically without attaching to host executables or requiring a user to click a file. By contrast, a Virus attaches to host files/macros and spreads when executed, while a Trojan disguises itself as legitimate software without self-replicating.",
+      "wrongOptionsNote": "A Computer Virus depends on a host file or document and user execution to spread. A Trojan Horse tricks users into installing it under a benign disguise and does not self-replicate. Adware displays unwanted advertisements and may track browsing, rather than autonomously propagating across network vulnerabilities.",
+      "sourceCitation": "NIST SP 800-83 (Malware Incident Prevention)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "malware",
+        "worm",
+        "virus",
+        "trojan"
+      ],
+      "highYield": true,
+      "revisionTip": "Worm = standalone auto-spreader; Virus = needs host file; Trojan = fake disguise, no self-replication."
+    },
+    {
+      "id": "diglit-48",
+      "number": 48,
+      "category": "digital-literacy",
+      "subtopic": "Ransomware, Rootkit, Keylogger & Zero-Day",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "An attacker exploits a newly discovered vulnerability in school admission software before the vendor knows it exists or has released any security patch. What is this threat called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Adware"
+        },
+        {
+          "id": "B",
+          "text": "Ransomware"
+        },
+        {
+          "id": "C",
+          "text": "Zero-day exploit"
+        },
+        {
+          "id": "D",
+          "text": "Keylogger"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "A zero-day vulnerability is unknown to the software vendor (leaving \"zero days\" to prepare a fix), and an attack leveraging it before a patch exists is a zero-day exploit. Defenses rely on defense-in-depth, behavioral monitoring, and least privilege.",
+      "wrongOptionsNote": "Ransomware encrypts victim files and demands payment for decryption keys (though it may occasionally leverage a zero-day to enter). Adware pushes intrusive ads rather than exploiting unpatched flaws by definition. A Keylogger covertly records keystrokes to capture passwords.",
+      "sourceCitation": "CERT-In Glossary; NIST Cybersecurity Framework",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "zero-day",
+        "ransomware",
+        "keylogger",
+        "rootkit"
+      ],
+      "highYield": true,
+      "revisionTip": "Zero-day = unknown/unpatched flaw; Rootkit = hides stealth persistence; Ransomware = encrypts for ransom."
+    },
+    {
+      "id": "diglit-49",
+      "number": 49,
+      "category": "digital-literacy",
+      "subtopic": "Social Engineering (Phishing, Whaling, Smishing, Vishing)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A carefully researched fraudulent email posing as the Education Secretary is sent specifically to a School Principal to authorize an urgent fake vendor transfer. This highly targeted form of phishing is best termed:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Smishing"
+        },
+        {
+          "id": "B",
+          "text": "Vishing"
+        },
+        {
+          "id": "C",
+          "text": "Whaling"
+        },
+        {
+          "id": "D",
+          "text": "Shoulder surfing"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Whaling (a specialized subset of spear-phishing) specifically targets high-profile senior executives, directors, or institutional heads (\"big fish\") using credible, researched impersonation to approve large transfers or disclose privileged records.",
+      "wrongOptionsNote": "Smishing conducts phishing lures through SMS/text messages. Vishing uses deceptive voice phone calls (often spoofing banks or officials). Shoulder surfing physically observes a PIN or password over someone’s shoulder.",
+      "sourceCitation": "CERT-In Cyber Safety Advisories; CISA Phishing Guide",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "whaling",
+        "spear-phishing",
+        "smishing",
+        "vishing"
+      ],
+      "highYield": true,
+      "revisionTip": "Spear-phishing = targeted; Whaling = senior execs; Smishing = SMS; Vishing = voice call."
+    },
+    {
+      "id": "diglit-50",
+      "number": 50,
+      "category": "digital-literacy",
+      "subtopic": "Pharming & Man-in-the-Middle (MitM)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "Even after a user carefully types the exact, correctly spelled URL of an official portal into the browser, DNS cache poisoning silently redirects them to a visually identical fake server. What is this attack called?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Credential stuffing"
+        },
+        {
+          "id": "B",
+          "text": "Brute-force attack"
+        },
+        {
+          "id": "C",
+          "text": "Pharming"
+        },
+        {
+          "id": "D",
+          "text": "Bluejacking"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "Pharming tampers with local hosts files or DNS resolution (cache poisoning) so legitimate domain names map silently to an attacker’s IP address—no deceptive email link click is required. Strict HTTPS/TLS certificate checks and DNSSEC help detect the impersonated server.",
+      "wrongOptionsNote": "A brute-force attack repeatedly guesses passwords or encryption keys programmatically. Credential stuffing replays leaked username-password pairs from one breach onto other sites. Bluejacking sends unsolicited messages over Bluetooth proximity links.",
+      "sourceCitation": "OWASP Threat Taxonomy; CERT-In Advisories",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "pharming",
+        "dns-poisoning",
+        "mitm",
+        "cyber-attacks"
+      ],
+      "highYield": true,
+      "revisionTip": "Phishing = lures you to click fake link; Pharming = poisons DNS/hosts despite right URL."
+    },
+    {
+      "id": "diglit-51",
+      "number": 51,
+      "category": "digital-literacy",
+      "subtopic": "DDoS, SQL Injection & Brute-Force Attacks",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements describing common cyber attacks:\n1. A Distributed Denial-of-Service (DDoS) attack overwhelms a server or portal using traffic from a botnet of compromised devices, targeting system Availability.\n2. SQL Injection arises when an application concatenates unsanitized user input directly into database queries, allowing attackers to bypass login or extract records.\n3. Brute-force attacks defend web servers by automatically rotating cryptographic salts every second.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "DDoS floods bandwidth or compute using coordinated botnets to disrupt Availability (part of the CIA triad). SQL Injection exploits unvalidated input to inject SQL logic, mitigated cleanly via parameterized queries (prepared statements).",
+      "wrongOptionsNote": "The third statement is completely false: brute-force is an offensive password/key-guessing attack, not a defensive salt-rotation mechanism. Every option incorporating it is incorrect.",
+      "sourceCitation": "OWASP Top 10; CERT-In Web Application Guidelines",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ddos",
+        "sql-injection",
+        "brute-force",
+        "cia-triad"
+      ],
+      "highYield": true,
+      "revisionTip": "DDoS hits Availability; SQLi hits unsanitized DB queries (fix: prepared statements)."
+    },
+    {
+      "id": "diglit-52",
+      "number": 52,
+      "category": "digital-literacy",
+      "subtopic": "Cyber Hygiene, MFA, Least Privilege & 3-2-1 Backup",
+      "type": "statement",
+      "difficulty": "easy",
+      "stem": "Consider the following statements regarding core institutional cyber hygiene:\n1. Multi-Factor Authentication (MFA) combines at least two independent factors—such as something you know (password), something you have (hardware token/OTP app), or something you are (biometric).\n2. The Principle of Least Privilege grants each clerk or teacher only the minimum system permissions strictly necessary for their assigned duties.\n3. Under the 3-2-1 backup rule, critical school records should have 3 copies on 2 different storage media types, with at least 1 copy kept off-site or offline/immutable.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Strong MFA defeats stolen passwords alone; Least Privilege limits blast radius if an account is compromised; and the 3-2-1 backup strategy (including an offline/immutable off-site copy) ensures rapid recovery from ransomware, fire, or hardware failure.",
+      "wrongOptionsNote": "All three practices reflect universally endorsed NIST and CERT-In cyber-hygiene baselines, making any subset leaving out MFA, least privilege, or 3-2-1 backups incomplete.",
+      "sourceCitation": "NIST SP 800-63B; CISA & CERT-In Ransomware Playbook",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "mfa",
+        "least-privilege",
+        "backup-3-2-1",
+        "cyber-hygiene"
+      ],
+      "highYield": true,
+      "revisionTip": "3-2-1 Backup = 3 copies, 2 media types, 1 off-site/offline (ransomware shield)."
+    },
+    {
+      "id": "diglit-53",
+      "number": 53,
+      "category": "digital-literacy",
+      "subtopic": "Symmetric (AES) vs Asymmetric (RSA/ECC) Encryption",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Why do secure HTTPS/TLS connections use asymmetric encryption (RSA or ECDHE) during the initial handshake and then switch to symmetric encryption (AES) for bulk data transfer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Symmetric encryption never provides confidentiality against eavesdroppers"
+        },
+        {
+          "id": "B",
+          "text": "Symmetric AES requires two separate keys, making handshakes impossible"
+        },
+        {
+          "id": "C",
+          "text": "Asymmetric RSA cannot encrypt more than 1 bit per hour even on modern CPUs"
+        },
+        {
+          "id": "D",
+          "text": "Asymmetric cryptography solves secure key exchange without a pre-shared secret, while symmetric AES is far faster for encrypting large payloads"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Hybrid cryptography combines the strengths of both schemes: public/private key pairs allow two strangers to securely agree on a fresh session key over an untrusted network, and AES then encrypts bulk web traffic at high hardware-accelerated speeds using that single shared session key.",
+      "wrongOptionsNote": "Symmetric encryption uses a single shared secret key, not two keys. While asymmetric encryption is orders of magnitude slower than AES, the claim of 1 bit per hour is absurdly exaggerated. AES-128/256 provides very strong confidentiality when properly implemented.",
+      "sourceCitation": "RFC 8446 (TLS 1.3); NIST FIPS 197 (AES)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "aes",
+        "rsa",
+        "encryption",
+        "cryptography"
+      ],
+      "highYield": true,
+      "revisionTip": "AES = symmetric (1 key, fast bulk); RSA/ECC = asymmetric (key pair, handshake/signing)."
+    },
+    {
+      "id": "diglit-54",
+      "number": 54,
+      "category": "digital-literacy",
+      "subtopic": "Digital Signatures & DSC Cryptography",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): A valid Digital Signature Certificate (DSC) provides authentication, message integrity, and non-repudiation for an official e-Office file or tender bid.\nReason (R): When digitally signing a document, the sender encrypts the document’s cryptographic hash using the sender’s own private key, and anyone can verify it using the sender’s corresponding public key.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Only the holder possesses the private key, so signing a hash with it proves sender authenticity and prevents later denial (non-repudiation), while any single-bit modification changes the computed hash and fails verification (integrity). Note the contrast with confidentiality encryption, which uses the recipient’s public key.",
+      "wrongOptionsNote": "Claiming the reason fails to explain the assertion ignores how private-key signing directly guarantees authenticity and non-repudiation. Marking the reason false confuses signing with recipient-public-key encryption, and marking the assertion false contradicts Section 3 of the IT Act, 2000.",
+      "sourceCitation": "IT Act, 2000 Section 3; CCA India PKI Framework",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "digital-signature",
+        "dsc",
+        "pki",
+        "non-repudiation"
+      ],
+      "highYield": true,
+      "revisionTip": "Sign = sender’s PRIVATE key; Verify = sender’s PUBLIC key (Auth + Integrity + Non-repudiation)."
+    },
+    {
+      "id": "diglit-55",
+      "number": 55,
+      "category": "digital-literacy",
+      "subtopic": "Cryptographic Hashing (SHA-256)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "How does a cryptographic hash function such as SHA-256 fundamentally differ from symmetric encryption like AES?",
+      "options": [
+        {
+          "id": "A",
+          "text": "SHA-256 depends solely on a secret key shared by both sender and receiver"
+        },
+        {
+          "id": "B",
+          "text": "SHA-256 compresses huge video files to 1% of their size and restores them identically"
+        },
+        {
+          "id": "C",
+          "text": "SHA-256 outputs a variable-length ciphertext that grows longer as the input file grows"
+        },
+        {
+          "id": "D",
+          "text": "SHA-256 is a one-way mathematical function producing a fixed-length 256-bit digest with no decryption key"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "SHA-256 maps an input of arbitrary size to a deterministic, fixed 256-bit (64 hex character) fingerprint irreversibly; changing even one comma alters roughly half the output bits (avalanche effect). It is therefore used for file integrity checks, digital signatures, and password verification (with salt).",
+      "wrongOptionsNote": "Hashes are irreversible and cannot decompress or restore original files like lossless compression. Hash output length is strictly fixed at 256 bits regardless of input size. Plain cryptographic hashing requires no shared secret key (unlike HMAC or AES).",
+      "sourceCitation": "NIST FIPS 180-4 (Secure Hash Standard)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "sha-256",
+        "hashing",
+        "integrity",
+        "cryptography"
+      ],
+      "highYield": true,
+      "revisionTip": "Hash (SHA-256) = one-way, fixed 256-bit digest, no decrypt key, integrity check."
+    },
+    {
+      "id": "diglit-56",
+      "number": 56,
+      "category": "digital-literacy",
+      "subtopic": "SSL/TLS Padlock Misconceptions",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding the HTTPS padlock icon displayed in web browsers:\n1. HTTPS with a valid TLS certificate encrypts data exchanged in transit between the user’s browser and the server.\n2. The presence of a padlock icon guarantees that the website is operated by a legitimate government entity and is free from phishing scams.\n3. Domain-validated (DV) TLS certificates can be obtained automatically at no cost by operators of fraudulent look-alike domains.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "TLS protects confidentiality and integrity in transit, yet attackers routinely obtain free automated Domain-Validated (DV) certificates for look-alike phishing sites (e.g., fake-cbse-exam.example). Users must still inspect the exact domain name (e.g., genuine .gov.in/.nic.in) rather than blindly trusting the padlock.",
+      "wrongOptionsNote": "The second statement is dangerously false because a padlock proves only encrypted connection to the domain shown—never business legitimacy or absence of scams. Any combination containing it is incorrect.",
+      "sourceCitation": "CERT-In Phishing Awareness Bulletin; Google Chrome HTTPS UI Update",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "https",
+        "tls",
+        "padlock",
+        "phishing"
+      ],
+      "highYield": true,
+      "revisionTip": "Padlock = encrypted transit ONLY; phishing sites also use free HTTPS/TLS certs!"
+    },
+    {
+      "id": "diglit-57",
+      "number": 57,
+      "category": "digital-literacy",
+      "subtopic": "IT Act, 2000 — Key Sections (43, 65, 66C, 66D)",
+      "type": "match",
+      "difficulty": "medium",
+      "stem": "Match the provisions of the Information Technology Act, 2000 (as amended) in List I with the corresponding contravention or offence in List II:\nList I:\n1. Section 43\n2. Section 65\n3. Section 66C\n4. Section 66D\nList II:\nP. Identity theft (fraudulent use of another person’s password, electronic signature, or unique ID feature)\nQ. Civil penalty/compensation for unauthorized access, data theft, or introducing contaminants\nR. Cheating by personation using any communication device or computer resource\nS. Tampering with computer source documents required by law to be maintained",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-P, 2-S, 3-Q, 4-R"
+        },
+        {
+          "id": "B",
+          "text": "1-Q, 2-R, 3-P, 4-S"
+        },
+        {
+          "id": "C",
+          "text": "1-Q, 2-S, 3-R, 4-P"
+        },
+        {
+          "id": "D",
+          "text": "1-Q, 2-S, 3-P, 4-R"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 43 creates civil liability/compensation for damaging computers, copying data, or spreading viruses; Section 65 criminalizes tampering with legally maintained source code/documents; Section 66C punishes identity theft (up to 3 yrs + ₹1 lakh); and Section 66D punishes cheating by personation online (up to 3 yrs + ₹1 lakh).",
+      "wrongOptionsNote": "Mapping Section 43 to identity theft confuses civil damage liability with criminal impersonation. Swapping 66C and 66D reverses fraudulent credential misuse with deceptive online personation. Assigning Section 65 to cheating overlooks its narrow focus on computer source code/documents.",
+      "sourceCitation": "Information Technology Act, 2000 (MeitY Bare Act)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "it-act-2000",
+        "sec-43",
+        "sec-65",
+        "sec-66c",
+        "sec-66d"
+      ],
+      "highYield": true,
+      "revisionTip": "IT Act: 43 civil damage; 65 source code; 66C identity theft; 66D personation cheating."
+    },
+    {
+      "id": "diglit-58",
+      "number": 58,
+      "category": "digital-literacy",
+      "subtopic": "IT Act, 2000 — Sections 66 & 66F (Cyber Terrorism)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under Section 66F of the Information Technology Act, 2000, what is the maximum imprisonment prescribed for committing or conspiring to commit an act of cyber terrorism?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Up to 3 years"
+        },
+        {
+          "id": "B",
+          "text": "Up to 5 years"
+        },
+        {
+          "id": "C",
+          "text": "Up to 7 years"
+        },
+        {
+          "id": "D",
+          "text": "Imprisonment extending to life"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Section 66F (inserted by the 2008 Amendment) addresses acts intended to threaten India’s unity, integrity, security, or sovereignty—or strike terror—via attacks on critical computer resources, carrying punishment extendable to imprisonment for life. Ordinary dishonest Section 66 hacking carries up to 3 years and/or ₹5 lakh fine.",
+      "wrongOptionsNote": "Three years applies to general Section 66 computer-related offences (and 66C/66D). Five years applies to first convictions under Sections 67A and 67B (and subsequent convictions under Section 67). Seven years applies to subsequent convictions under Sections 67A and 67B, not cyber terrorism.",
+      "sourceCitation": "Information Technology Act, 2000, Section 66F (India Code)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "it-act-2000",
+        "sec-66f",
+        "cyber-terrorism",
+        "penalties"
+      ],
+      "highYield": true,
+      "revisionTip": "Sec 66 hacking = 3 yrs / ₹5L; Sec 66F cyber terrorism = up to life imprisonment."
+    },
+    {
+      "id": "diglit-59",
+      "number": 59,
+      "category": "digital-literacy",
+      "subtopic": "IT Act, 2000 — Sections 67, 67A & 67B",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding Sections 67, 67A, and 67B of the Information Technology Act, 2000:\n1. Section 67 penalizes publishing or transmitting obscene electronic material, carrying up to 3 years imprisonment and ₹5 lakh fine on first conviction.\n2. Section 67B specifically criminalizes online child sexual abuse material (CSAM), including creating, browsing, downloading, or facilitating abuse involving children.\n3. Both Section 67A and Section 67B prescribe up to 5 years imprisonment and ₹10 lakh fine on first conviction, rising to 7 years and ₹10 lakh on subsequent conviction.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The IT (Amendment) Act, 2008 established graduated penalties: Section 67 (obscene material: 3 yrs/₹5L first, 5 yrs/₹10L subsequent); Section 67A (sexually explicit acts: 5 yrs/₹10L first, 7 yrs/₹10L subsequent); and Section 67B (children in sexually explicit acts/CSAM/grooming: matching 5/7-year ladder, often applied alongside POCSO).",
+      "wrongOptionsNote": "All three statutory statements accurately reflect the amended text of Sections 67, 67A, and 67B, so any choice omitting one of the three understates the statutory framework.",
+      "sourceCitation": "Information Technology Act, 2000 (Amended 2008), Sec 67–67B",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "it-act-2000",
+        "sec-67",
+        "sec-67b",
+        "child-safety"
+      ],
+      "highYield": true,
+      "revisionTip": "67 (obscene): 3/5 yrs; 67A (explicit) & 67B (CSAM): 5/7 yrs + ₹10L fine."
+    },
+    {
+      "id": "diglit-60",
+      "number": 60,
+      "category": "digital-literacy",
+      "subtopic": "IT Act Section 70B & CERT-In 6-Hour Reporting",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under the CERT-In Cyber Security Directions issued in April 2022 under Section 70B(6) of the IT Act, 2000, within how many hours must covered entities mandatorily report specified cyber incidents to CERT-In after noticing them?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 hours"
+        },
+        {
+          "id": "B",
+          "text": "24 hours"
+        },
+        {
+          "id": "C",
+          "text": "48 hours"
+        },
+        {
+          "id": "D",
+          "text": "72 hours"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "CERT-In’s April 28, 2022 Directions mandate reporting 20 specified categories of cyber incidents (such as ransomware, data breaches, targeted scanning, and website defacement) within 6 hours of noticing them or being brought to notice. Section 70B designates CERT-In as India’s national nodal agency for cyber incident response.",
+      "wrongOptionsNote": "Twenty-four and forty-eight hours are longer windows not permitted under the 2022 CERT-In Directions. Seventy-two hours is the detailed update window for personal data breaches under DPDP Rules, 2025 Rule 7 (and EU GDPR), distinct from CERT-In’s 6-hour cybersecurity incident clock.",
+      "sourceCitation": "CERT-In Directions dated 28 April 2022; IT Act Sec 70B(6)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cert-in",
+        "sec-70b",
+        "6-hours",
+        "incident-reporting"
+      ],
+      "highYield": true,
+      "revisionTip": "CERT-In (Sec 70B) = 6 hours incident report; DPDP Rule 7 = 72-hour detailed breach update."
+    },
+    {
+      "id": "diglit-61",
+      "number": 61,
+      "category": "digital-literacy",
+      "subtopic": "CERT-In 2022 Directions (NTP Sync, Log Retention, KYC)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following compliance requirements under the CERT-In Directions of April 2022:\n1. ICT system clocks must be synchronized with Network Time Protocol (NTP) servers of the National Informatics Centre (NIC) or National Physical Laboratory (NPL).\n2. ICT system logs must be retained securely for a rolling period of 180 days and maintained within Indian jurisdiction.\n3. Cloud, VPS, VPN, and virtual asset service providers must maintain subscriber KYC records for 5 years or longer even after account cancellation.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Alongside 6-hour incident reporting, CERT-In requires NIC/NPL NTP time synchronization (or traceable equivalent) so forensic timelines align, rolling 180-day log retention inside India, and 5-year post-cancellation KYC/transaction record maintenance for VPN, VPS, cloud, data-centre, and virtual asset providers.",
+      "wrongOptionsNote": "All three operational obligations appear directly in the April 28, 2022 CERT-In Directions, so any subset discarding NTP synchronization, 180-day Indian log retention, or 5-year KYC retention is incomplete.",
+      "sourceCitation": "CERT-In Directions (28 April 2022) & FAQs (MeitY)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cert-in",
+        "180-days",
+        "ntp",
+        "log-retention"
+      ],
+      "highYield": true,
+      "revisionTip": "CERT-In 2022 = 6 hr report + NIC/NPL NTP sync + 180-day logs in India + 5-yr VPN/Cloud KYC."
+    },
+    {
+      "id": "diglit-62",
+      "number": 62,
+      "category": "digital-literacy",
+      "subtopic": "Helpline 1930, cybercrime.gov.in & Cyber Swachhta Kendra",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "A staff member loses ₹40,000 to an instant UPI fraud scam during the critical \"Golden Hour\". Which national toll-free helpline and portal combination should they contact immediately to try freezing the fraudulent funds?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Helpline 1075 and cpgrams.gov.in (under DARPG)"
+        },
+        {
+          "id": "B",
+          "text": "Helpline 1098 and diksha.gov.in (under Ministry of Education)"
+        },
+        {
+          "id": "C",
+          "text": "Helpline 1800-11-4000 and gem.gov.in (under Ministry of Commerce)"
+        },
+        {
+          "id": "D",
+          "text": "Helpline 1930 and cybercrime.gov.in (under I4C / Ministry of Home Affairs)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Calling 1930 (National Cyber Crime Helpline) or filing at cybercrime.gov.in—operated by the Indian Cyber Crime Coordination Centre (I4C) under MHA—routes rapid alerts to banks and payment intermediaries to freeze siphoned funds. Separately, Cyber Swachhta Kendra (CERT-In/MeitY) provides free botnet cleaning and malware removal tools.",
+      "wrongOptionsNote": "1098 is Childline for child protection/emergencies, and DIKSHA is an education platform. GeM handles government procurement, not cyber-fraud recovery. 1075 is the health helpline, and CPGRAMS handles public service grievances rather than real-time bank freezes.",
+      "sourceCitation": "MHA I4C (cybercrime.gov.in); MeitY Cyber Swachhta Kendra",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "1930",
+        "cybercrime",
+        "i4c",
+        "cyber-swachhta-kendra"
+      ],
+      "highYield": true,
+      "revisionTip": "Financial fraud Golden Hour = 1930 & cybercrime.gov.in (I4C/MHA); Botnet tools = Cyber Swachhta Kendra."
+    },
+    {
+      "id": "diglit-63",
+      "number": 63,
+      "category": "digital-literacy",
+      "subtopic": "DPDP Rules, 2025 — Phased Timeline & Breach Notice",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding the Digital Personal Data Protection (DPDP) Rules, 2025 notified on November 13, 2025 (G.S.R. 846(E)):\n1. Provisions establishing the Data Protection Board of India (DPBI) took effect immediately on November 13, 2025.\n2. The registration framework and operational obligations for Consent Managers took effect on November 13, 2026 (one year from notification).\n3. Core Data Fiduciary duties—including notice, reasonable security safeguards, children’s data consent, and monetary penalties—take effect 18 months from notification on May 13, 2027, with Rule 7 requiring a detailed breach report to the DPBI within 72 hours.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "The DPDP Rules, 2025 roll out in three clear milestones from November 13, 2025: immediate Phase 1 for DPBI setup; Phase 2 (12 months, Nov 13, 2026) for Consent Manager registration under Rule 4; and Phase 3 (18 months, May 13, 2027) for notices, Rule 6 security safeguards, Rule 7 immediate intimation + 72-hour detailed breach report, Rule 10 children’s data, and penalties.",
+      "wrongOptionsNote": "Each milestone date—Nov 13, 2025, Nov 13, 2026, and May 13, 2027—and the 72-hour detailed breach report under Rule 7 match the notified Gazette text, so omitting any single phase makes the answer incomplete.",
+      "sourceCitation": "DPDP Rules, 2025 (G.S.R. 846(E), MeitY, 13 Nov 2025)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "dpdp-rules-2025",
+        "dpbi",
+        "consent-manager",
+        "rule-7"
+      ],
+      "highYield": true,
+      "revisionTip": "DPDP 2025 timeline: 13 Nov 2025 (DPBI) -> 13 Nov 2026 (Consent Mgr) -> 13 May 2027 (Full + Penalties)."
+    },
+    {
+      "id": "diglit-64",
+      "number": 64,
+      "category": "digital-literacy",
+      "subtopic": "DPDP Act Sec 9, Rule 10 (Children) & Penalty Schedule",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): Under Section 9 of the DPDP Act, 2023 and Rule 10 of the DPDP Rules, 2025, schools and EdTech apps must obtain verifiable parental consent before processing personal data of students below 18 years of age and may not conduct behavioural tracking or targeted advertising directed at them.\nReason (R): Breach of obligations relating to children’s data attracts a maximum penalty of up to ₹200 crore, while failure to implement reasonable security safeguards causing a personal data breach carries the Act’s highest ceiling of up to ₹250 crore.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false but R is true"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Both statements are factually correct: Section 9 and Rule 10 protect children (<18 years) via verifiable parental/guardian consent and ban detrimental processing, tracking, and targeted ads (with targeted statutory/Rule 12 exemptions for educational/safety contexts). However, the Schedule’s monetary penalties (₹200 cr children’s data/breach-notice, ₹250 cr security safeguards, ₹150 cr SDF, ₹50 cr residual, ₹10,000 Data Principal duties) enforce compliance rather than explaining why children’s privacy warrants heightened consent protections.",
+      "wrongOptionsNote": "Treating the penalty ceiling as the substantive reason for enacting child-data consent confuses enforcement deterrence with the protective policy rationale. Marking either statement false contradicts Section 9, Rule 10, or the Schedule of the DPDP Act, 2023.",
+      "sourceCitation": "DPDP Act, 2023 (Sec 9 & Schedule); DPDP Rules, 2025 (Rule 10 & 12)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "dpdp-2023",
+        "sec-9",
+        "rule-10",
+        "penalties"
+      ],
+      "highYield": true,
+      "revisionTip": "DPDP penalties: ₹250cr security | ₹200cr breach-notice/children (<18) | ₹150cr SDF | ₹50cr other | ₹10k Principal."
+    },
+    {
+      "id": "diglit-65",
+      "number": 65,
+      "category": "digital-literacy",
+      "subtopic": "India Stack Layers (Identity, Payments, Data)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "In India’s Digital Public Infrastructure architecture known as \"India Stack\", which trio accurately represents its three foundational open-API layers?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Social Media, Private Cryptocurrency, and Proprietary Search Engines"
+        },
+        {
+          "id": "B",
+          "text": "Hardware (BOSS Linux), Satellite (GSAT-15), and Retail (GeM)"
+        },
+        {
+          "id": "C",
+          "text": "Taxation (GSTN), Highways (FASTag), and Banking (SWIFT)"
+        },
+        {
+          "id": "D",
+          "text": "Identity (Aadhaar/e-KYC), Payments (UPI/AePS), and Data Empowerment (DigiLocker/Account Aggregator/Consent)"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "India Stack is a set of interoperable, paperless, presence-less, and consent-based digital layers: Identity (Aadhaar, e-KYC, e-Sign), Payments (UPI, AePS, IMPS), and Data Empowerment & Protection Architecture (DigiLocker, Account Aggregator, consent layer).",
+      "wrongOptionsNote": "Operating systems, satellites, and procurement portals are separate government ICT assets, not the three core India Stack API layers. SWIFT is a Belgian cross-border banking messaging cooperative, not India Stack. Social media and private crypto fall outside sovereign DPI.",
+      "sourceCitation": "MeitY DPI Framework; Ministry of Finance Economic Survey",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "india-stack",
+        "dpi",
+        "aadhaar",
+        "upi",
+        "digilocker"
+      ],
+      "highYield": true,
+      "revisionTip": "India Stack = Identity (Aadhaar) + Payments (UPI) + Data/Consent (DigiLocker/AA)."
+    },
+    {
+      "id": "diglit-66",
+      "number": 66,
+      "category": "digital-literacy",
+      "subtopic": "e-Office (NIC)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Developed by the National Informatics Centre (NIC), what is the primary operational transformation delivered by the \"e-Office\" Mission Mode Project in government departments and schools?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Broadcasting recorded classroom lectures over Ku-band DTH channels"
+        },
+        {
+          "id": "B",
+          "text": "Issuing biometric Aadhaar cards directly inside school computer labs"
+        },
+        {
+          "id": "C",
+          "text": "Processing international air-ticket bookings through commercial travel portals"
+        },
+        {
+          "id": "D",
+          "text": "Replacing physical green-sheet paper files with electronic noting, drafting, routing, and DSC/e-Sign audit trails"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "NIC’s e-Office suite digitizes internal government file movement via e-File (electronic noting and drafting), Knowledge Management System (KMS), and digital/e-Sign authentication. It accelerates disposal, cuts paper consumption, and preserves an immutable timestamped audit trail of every officer’s action.",
+      "wrongOptionsNote": "Aadhaar enrolment is restricted to UIDAI-authorized enrolment agencies and registrars. Travel ticketing is handled through authorized government travel agents rather than e-Office. DTH educational broadcasting is delivered by SWAYAM Prabha and PM e-Vidya.",
+      "sourceCitation": "NIC e-Office Official Portal; DARPG",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "e-office",
+        "nic",
+        "paperless",
+        "e-governance"
+      ],
+      "highYield": true,
+      "revisionTip": "e-Office (NIC) = paperless e-File, noting/drafting, DSC/e-Sign, immutable audit trail."
+    },
+    {
+      "id": "diglit-67",
+      "number": 67,
+      "category": "digital-literacy",
+      "subtopic": "e-HRMS 2.0 (DoPT)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the revamped e-HRMS 2.0 portal of the Government of India:\n1. It was launched by the Department of Personnel and Training (DoPT) on December 25, 2022 (Good Governance Day).\n2. It digitizes end-to-end HR services for central government employees—including e-Service Book, leave, transfers, APAR, and reimbursement workflows—with mobile app access.\n3. It is designed exclusively for private-sector IT startups and excludes Central Secretariat Service officers.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "C",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Launched on Good Governance Day (25 Dec 2022), DoPT’s e-HRMS 2.0 acts as a unified single-window employee portal offering digitized e-Service Books, leave, training, transfer, APAR, and integrated portal links (including CGHS/iGOT) with reduced manual paperwork.",
+      "wrongOptionsNote": "The third statement is wrong because e-HRMS 2.0 explicitly serves central government employees (including Central Secretariat Services and participating ministries), not private startups. Choices containing that claim are therefore incorrect.",
+      "sourceCitation": "PIB & DoPT (e-HRMS 2.0 Launch, 25 Dec 2022)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "e-hrms-2",
+        "dopt",
+        "e-service-book",
+        "cghs"
+      ],
+      "highYield": true,
+      "revisionTip": "e-HRMS 2.0 = DoPT, 25 Dec 2022, paperless e-Service Book + leave/APAR/transfer + mobile app."
+    },
+    {
+      "id": "diglit-68",
+      "number": 68,
+      "category": "digital-literacy",
+      "subtopic": "PFMS (Public Financial Management System)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which authority develops and administers PFMS (Public Financial Management System) for real-time tracking of centrally sponsored scheme funds, Direct Benefit Transfers (DBT), and Single Nodal Agency (SNA) accounts?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Controller General of Accounts (CGA), Ministry of Finance"
+        },
+        {
+          "id": "B",
+          "text": "University Grants Commission (UGC)"
+        },
+        {
+          "id": "C",
+          "text": "National Payments Corporation of India (NPCI)"
+        },
+        {
+          "id": "D",
+          "text": "Telecom Regulatory Authority of India (TRAI)"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "PFMS is implemented by the Controller General of Accounts (CGA) in the Department of Expenditure, Ministry of Finance. It integrates with Core Banking Systems and state treasuries to enable just-in-time releases, DBT verification, and SNA/CNA monitoring of idle scheme balances.",
+      "wrongOptionsNote": "UGC regulates higher education standards and grants rather than treasury fund-tracking rails. NPCI operates retail payment switches such as UPI and NACH (which PFMS uses for settlement), not the accounting platform itself. TRAI regulates telecom and broadcasting tariffs.",
+      "sourceCitation": "CGA, Ministry of Finance (pfms.nic.in)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "pfms",
+        "cga",
+        "dbt",
+        "sna"
+      ],
+      "highYield": true,
+      "revisionTip": "PFMS = CGA (Dept of Expenditure, MoF) -> real-time scheme tracking, DBT, SNA/CNA."
+    },
+    {
+      "id": "diglit-69",
+      "number": 69,
+      "category": "digital-literacy",
+      "subtopic": "GeM & GFR 2017 Rule 149",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under which rule of the General Financial Rules (GFR), 2017 is online procurement through the Government e-Marketplace (GeM) made mandatory for central government ministries and departments whenever goods or services are available on the portal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rule 21"
+        },
+        {
+          "id": "B",
+          "text": "Rule 149"
+        },
+        {
+          "id": "C",
+          "text": "Rule 228"
+        },
+        {
+          "id": "D",
+          "text": "Rule 302"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Rule 149 of GFR 2017 mandates procurement of common-use goods and services available on GeM by central ministries/departments, using tiered modes (direct purchase, L1 comparison, or online bidding/reverse auction) for transparency and competitive pricing.",
+      "wrongOptionsNote": "Rule 21 lays down general Standards of Financial Propriety rather than GeM mandates. Rule 228 governs Grants-in-Aid provisions rather than portal procurement. Rule 302 addresses miscellaneous/general procedures outside Chapter 6 procurement of goods.",
+      "sourceCitation": "General Financial Rules (GFR), 2017, Rule 149 (MoF)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "gem",
+        "gfr-149",
+        "procurement",
+        "e-governance"
+      ],
+      "highYield": true,
+      "revisionTip": "GeM mandatory procurement = GFR 2017 Rule 149 (direct / L1 / bidding / reverse auction)."
+    },
+    {
+      "id": "diglit-70",
+      "number": 70,
+      "category": "digital-literacy",
+      "subtopic": "DigiLocker & Rule 9A Equivalence",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): A board marksheet or driving licence issued directly into a citizen’s DigiLocker account must be legally accepted at par with the original physical document.\nReason (R): Rule 9A of the Information Technology (Preservation and Retention of Information by Intermediaries Providing Digital Locker Facilities) Rules, 2016 deems issuer-pushed electronic documents in DigiLocker legally equivalent to physical originals.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Rule 9A of the 2016 DigiLocker Rules grants statutory parity to electronic certificates fetched/issued by registered Issuers (such as CBSE, MoRTH, or UIDAI) into DigiLocker, distinguishing them from self-uploaded scanned photos. Institutions must accept them without insisting on hard copies.",
+      "wrongOptionsNote": "Saying the reason fails to explain the assertion ignores that Rule 9A is the exact legal mandate establishing parity. Treating the reason as false misstates the 2016 Rules, and treating the assertion as false wrongly denies DigiLocker documents legal validity.",
+      "sourceCitation": "IT (Digital Locker Facilities) Rules, 2016, Rule 9A (MeitY)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "digilocker",
+        "rule-9a",
+        "it-rules-2016",
+        "dpi"
+      ],
+      "highYield": true,
+      "revisionTip": "DigiLocker Rule 9A (2016) = Issuer-fetched docs legally equal to physical originals."
+    },
+    {
+      "id": "diglit-71",
+      "number": 71,
+      "category": "digital-literacy",
+      "subtopic": "UMANG Portal & App",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "What does the acronym UMANG stand for under MeitY and NeGD’s mobile e-governance initiative?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unified Mobile Application for New-age Governance"
+        },
+        {
+          "id": "B",
+          "text": "Universal Management Archive for National Grants"
+        },
+        {
+          "id": "C",
+          "text": "Urban Mobility and Automated Network Gateway"
+        },
+        {
+          "id": "D",
+          "text": "Unified Monitoring App for National Grading"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "UMANG (Unified Mobile Application for New-age Governance), developed by MeitY and the National e-Governance Division (NeGD), aggregates hundreds of central, state, and local government services—such as EPFO, DigiLocker, passport status, and CBSE results—into one multilingual mobile app.",
+      "wrongOptionsNote": "UMANG does not serve as a national grants archive, an urban transit network gateway, or a school grading dashboard; it is a unified citizen-facing mobile service delivery gateway.",
+      "sourceCitation": "MeitY / NeGD UMANG Official Portal",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "umang",
+        "negd",
+        "meity",
+        "mobile-gov"
+      ],
+      "highYield": true,
+      "revisionTip": "UMANG = Unified Mobile Application for New-age Governance (single app for central + state services)."
+    },
+    {
+      "id": "diglit-72",
+      "number": 72,
+      "category": "digital-literacy",
+      "subtopic": "e-Sign, API Setu & OpenForge",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which Digital India platform functions as the Government of India’s centralized API directory enabling fast, standardized, and consent-based integration across government applications?",
+      "options": [
+        {
+          "id": "A",
+          "text": "API Setu"
+        },
+        {
+          "id": "B",
+          "text": "OpenForge"
+        },
+        {
+          "id": "C",
+          "text": "SWAYAM Prabha"
+        },
+        {
+          "id": "D",
+          "text": "ShodhShuddhi"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "API Setu (by MeitY/NeGD) serves as an open API marketplace allowing departments and authorized agencies to publish and consume real-time verification APIs seamlessly. By contrast, OpenForge is GoI’s collaborative Git-based source-code platform for open-source e-governance development, while e-Sign enables Aadhaar/online electronic signing via licensed Certifying Authorities.",
+      "wrongOptionsNote": "OpenForge hosts collaborative open-source software repositories rather than live verification API catalogs. SWAYAM Prabha broadcasts educational DTH channels. ShodhShuddhi supplies plagiarism detection software to universities.",
+      "sourceCitation": "MeitY API Setu; OpenForge; CCA e-Sign Framework",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "api-setu",
+        "openforge",
+        "e-sign",
+        "digital-india"
+      ],
+      "highYield": false,
+      "revisionTip": "API Setu = API directory; OpenForge = GoI open-source code hub; e-Sign = online e-signature."
+    },
+    {
+      "id": "diglit-73",
+      "number": 73,
+      "category": "digital-literacy",
+      "subtopic": "Bhashini (National Language Translation Mission)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "India’s open-source AI platform \"Bhashini\", launched under MeitY’s National Language Translation Mission, is primarily built to provide which capability?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Real-time voice and text translation, ASR, and TTS across 22 Scheduled Indian languages"
+        },
+        {
+          "id": "B",
+          "text": "Satellite imagery mapping of district school boundaries"
+        },
+        {
+          "id": "C",
+          "text": "Automated payroll disbursement for central universities"
+        },
+        {
+          "id": "D",
+          "text": "Hardware firewall protection for municipal Wi-Fi networks"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Bhashini democratizes Internet and public-service access by building open datasets and AI models for speech-to-text (ASR), machine translation, optical character recognition, and text-to-speech (TTS) across India’s 22 Eighth-Schedule languages—integrated with platforms like CPGRAMS and educational portals.",
+      "wrongOptionsNote": "GIS satellite mapping is handled by platforms such as Bhuvan/Vidya Samiksha Kendra rather than Bhashini. Payroll disbursement is processed through PFMS/Treasury systems. Firewall security appliances lie outside Bhashini’s language-AI mandate.",
+      "sourceCitation": "MeitY Bhashini (bhashini.gov.in); PIB",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "bhashini",
+        "nltm",
+        "ai",
+        "multilingual"
+      ],
+      "highYield": true,
+      "revisionTip": "Bhashini (MeitY) = AI translation, ASR, OCR, TTS across 22 Scheduled Indian languages."
+    },
+    {
+      "id": "diglit-74",
+      "number": 74,
+      "category": "digital-literacy",
+      "subtopic": "CPGRAMS Grievance Redressal Timeline (Aug 2024 OM)",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding the revised CPGRAMS guidelines issued by DARPG on August 23, 2024:\n1. The maximum advised timeline for disposal of public grievances on CPGRAMS was reduced from 30 days to 21 days.\n2. Citizens dissatisfied with disposal who provide \"Poor\" feedback can file an appeal within 30 days.\n3. CPGRAMS accepts grievances only via registered physical post to Parliament Street and prohibits online portal submission.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "DARPG’s August 23, 2024 Office Memorandum tightened the maximum CPGRAMS redressal deadline to 21 days (requiring an interim reply if complex cases need longer) and kept a 30-day window for filing an appeal after a \"Poor\" rating. CPGRAMS is fundamentally an online portal (pgportal.gov.in), also accessible via UMANG, CSCs, and multilingual voice/AI helpers.",
+      "wrongOptionsNote": "The third statement contradicts the entire design of CPGRAMS as a digital centralized portal available 24×7 online, making any option including that statement incorrect.",
+      "sourceCitation": "DARPG OM dated 23 August 2024 (CPGRAMS Guidelines)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cpgrams",
+        "darpg",
+        "21-days",
+        "grievance-redressal"
+      ],
+      "highYield": true,
+      "revisionTip": "CPGRAMS Aug 2024 OM: 21-day max disposal (down from 30) + 30-day appeal window."
+    },
+    {
+      "id": "diglit-75",
+      "number": 75,
+      "category": "digital-literacy",
+      "subtopic": "MyGov Citizen Engagement Platform",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which Government of India digital platform enables citizens to crowdsource policy suggestions, participate in thematic discussions, and enter national quizzes such as Pariksha Pe Charcha?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ShodhShuddhi"
+        },
+        {
+          "id": "B",
+          "text": "MyGov"
+        },
+        {
+          "id": "C",
+          "text": "IRINS"
+        },
+        {
+          "id": "D",
+          "text": "e-Pathshala"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "MyGov (launched July 26, 2014 under MeitY) is the government’s flagship participatory governance platform for crowdsourcing public inputs on draft policies, hosting awareness pledges, logo contests, and campaigns like Pariksha Pe Charcha.",
+      "wrongOptionsNote": "ShodhShuddhi detects plagiarism in academic research. IRINS builds scholarly profile networks for faculty researchers. e-Pathshala hosts NCERT digital textbooks and supplementary learning resources.",
+      "sourceCitation": "MyGov Official Portal (mygov.in); MeitY",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "mygov",
+        "citizen-engagement",
+        "digital-india",
+        "pariksha-pe-charcha"
+      ],
+      "highYield": false,
+      "revisionTip": "MyGov (July 2014) = participatory citizen engagement (draft policy inputs, quizzes, PPC)."
+    },
+    {
+      "id": "diglit-76",
+      "number": 76,
+      "category": "digital-literacy",
+      "subtopic": "Aadhaar Virtual ID (VID) & Masked Aadhaar",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "To protect privacy during routine verification, which pair accurately describes the Aadhaar Virtual ID (VID) and Masked Aadhaar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "VID is a permanent 10-digit code; Masked Aadhaar hides all 12 digits completely"
+        },
+        {
+          "id": "B",
+          "text": "VID is a temporary, revocable 16-digit random number mapped to Aadhaar; Masked Aadhaar hides the first 8 digits and displays only the last 4"
+        },
+        {
+          "id": "C",
+          "text": "VID is stored inside a physical SIM card; Masked Aadhaar is valid only outside India"
+        },
+        {
+          "id": "D",
+          "text": "VID replaces a PAN card for income-tax filing; Masked Aadhaar hides the holder’s photograph"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "UIDAI’s Virtual ID (VID) is a temporary, revocable 16-digit number mapped to the 12-digit Aadhaar number so authenticating agencies need not store the permanent Aadhaar number. Masked Aadhaar conceals the first 8 digits (displayed as XXXX-XXXX) while leaving the last 4 digits visible, remaining legally valid for KYC.",
+      "wrongOptionsNote": "VID is 16 digits and revocable, not a permanent 10-digit number, and Masked Aadhaar leaves the final 4 digits visible. It is an online UIDAI-generated number usable domestically, not a SIM chip or passport substitute. VID does not replace PAN, and Masked Aadhaar keeps the photograph visible for identity verification.",
+      "sourceCitation": "UIDAI Official Privacy Guidelines (uidai.gov.in)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "aadhaar",
+        "vid",
+        "masked-aadhaar",
+        "uidai"
+      ],
+      "highYield": true,
+      "revisionTip": "Aadhaar = 12 digits; VID = 16-digit revocable; Masked Aadhaar = first 8 hidden (XXXX-XXXX), last 4 shown."
+    },
+    {
+      "id": "diglit-77",
+      "number": 77,
+      "category": "digital-literacy",
+      "subtopic": "UPI Lite, AePS, BharatQR & RuPay",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Following the Reserve Bank of India’s October 2024 monetary policy enhancement, what are the revised maximum per-transaction limit and total on-device wallet balance limit for PIN-less UPI Lite payments?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹500 per transaction and ₹2,000 wallet balance"
+        },
+        {
+          "id": "B",
+          "text": "₹1,000 per transaction and ₹5,000 wallet balance"
+        },
+        {
+          "id": "C",
+          "text": "₹2,000 per transaction and ₹10,000 wallet balance"
+        },
+        {
+          "id": "D",
+          "text": "₹5,000 per transaction and ₹25,000 wallet balance"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "In its October 9, 2024 Statement on Developmental and Regulatory Policies, the RBI doubled the UPI Lite per-transaction cap from ₹500 to ₹1,000 and increased the total wallet balance limit from ₹2,000 to ₹5,000 to facilitate fast, PIN-less small-value retail payments without cluttering core bank statements.",
+      "wrongOptionsNote": "₹500 per transaction and ₹2,000 total were the earlier limits superseded by RBI’s October 2024 revision. ₹2,000/₹10,000 and ₹5,000/₹25,000 exceed the notified regulatory ceilings for UPI Lite on-device wallets.",
+      "sourceCitation": "RBI Monetary Policy Statement (9 October 2024) & Circular",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "upi-lite",
+        "rbi",
+        "npci",
+        "digital-payments"
+      ],
+      "highYield": true,
+      "revisionTip": "UPI Lite (Oct 2024 RBI): ₹1,000 per txn / ₹5,000 wallet (up from ₹500 / ₹2,000)."
+    },
+    {
+      "id": "diglit-78",
+      "number": 78,
+      "category": "digital-literacy",
+      "subtopic": "IMPS vs NEFT vs RTGS",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements comparing India’s interbank electronic fund transfer systems:\n1. RTGS requires a minimum transfer value of ₹2 lakh (with no upper ceiling) and has operated 24×7×365 since December 2020.\n2. NEFT carries no minimum transfer limit, settles in half-hourly deferred net settlement batches, and operates 24×7.\n3. IMPS (operated by NPCI) operates strictly between 9:00 AM and 4:30 PM on banking working days only.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "RTGS (minimum ₹2 lakh, real-time gross settlement) went 24×7 on December 14, 2020, and NEFT (no minimum, 48 half-hourly batches daily) went 24×7 in December 2019. IMPS (NPCI) also runs instantaneously 24×7×365 (including bank holidays) for transfers up to ₹5 lakh.",
+      "wrongOptionsNote": "The third statement is incorrect because IMPS was built specifically as a round-the-clock, real-time 24×7 service even on Sundays and holidays, so options incorporating it are wrong.",
+      "sourceCitation": "RBI Payment Systems Overview (RTGS/NEFT); NPCI IMPS",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "rtgs",
+        "neft",
+        "imps",
+        "rbi"
+      ],
+      "highYield": true,
+      "revisionTip": "RTGS = min ₹2L, 24×7 (Dec 2020); NEFT = no min, 48 half-hr batches, 24×7; IMPS = instant 24×7."
+    },
+    {
+      "id": "diglit-79",
+      "number": 79,
+      "category": "digital-literacy",
+      "subtopic": "CBDC — Digital Rupee (e-Rupee)",
+      "type": "single",
+      "difficulty": "hard",
+      "stem": "How does India’s Central Bank Digital Currency (CBDC), the Digital Rupee (e₹), fundamentally differ from funds transferred via a regular UPI bank-account payment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "e₹ is a direct sovereign liability of the RBI (digital legal tender), whereas a UPI balance represents a commercial bank deposit liability"
+        },
+        {
+          "id": "B",
+          "text": "e₹ is a decentralized private cryptocurrency mined using GPUs"
+        },
+        {
+          "id": "C",
+          "text": "e₹ earns mandatory 8% annual fixed interest paid by NPCI"
+        },
+        {
+          "id": "D",
+          "text": "e₹ can be used only for purchasing foreign equity shares"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Issued by the Reserve Bank of India in wholesale (e₹-W) and retail (e₹-R) pilots, the Digital Rupee is electronic legal tender appearing directly on the RBI’s balance sheet—identical to physical banknotes—whereas UPI moves commercial-bank deposit money between accounts. It also supports programmable purpose-bound subsidies.",
+      "wrongOptionsNote": "e₹ is sovereign fiat currency issued by the central bank, completely distinct from unbacked decentralized crypto. Like cash, e₹ bears zero interest (preventing rapid bank disintermediation). It targets domestic retail and interbank settlement, not exclusively foreign equities.",
+      "sourceCitation": "RBI Concept Note on Central Bank Digital Currency (CBDC)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "cbdc",
+        "e-rupee",
+        "rbi",
+        "digital-currency"
+      ],
+      "highYield": true,
+      "revisionTip": "e₹ (CBDC) = digital cash, direct RBI liability, 0% interest, programmable; UPI = commercial bank deposit rail."
+    },
+    {
+      "id": "diglit-80",
+      "number": 80,
+      "category": "digital-literacy",
+      "subtopic": "Digital India (9 Pillars) & IndiaAI Mission",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding flagship national technology missions:\n1. The Digital India programme, launched on July 1, 2015, rests on nine pillars including Broadband Highways, e-Kranti, Information for All, and Early Harvest Programmes.\n2. The IndiaAI Mission, approved by the Union Cabinet in March 2024 with a five-year outlay of ₹10,371.92 crore, is structured around seven pillars including Compute Capacity, AIKosh Datasets, FutureSkills, and Safe & Trusted AI.\n3. Both Digital India and IndiaAI Mission are administered by the Ministry of Defence.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Digital India (launched 1 July 2015) integrates nine pillars to build a digitally empowered knowledge economy, while IndiaAI Mission (March 2024, ₹10,371.92 crore) drives compute (GPUs), indigenous foundational models, datasets, FutureSkills, application development, startup financing, and Safe & Trusted AI.",
+      "wrongOptionsNote": "The third statement is false because both flagship initiatives are anchored by the Ministry of Electronics and Information Technology (MeitY), not the Ministry of Defence. Choices containing it are therefore incorrect.",
+      "sourceCitation": "PIB; MeitY Digital India & IndiaAI Mission Releases",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "digital-india",
+        "indiaai-mission",
+        "meity",
+        "9-pillars"
+      ],
+      "highYield": true,
+      "revisionTip": "Digital India = 1 July 2015, 9 pillars; IndiaAI = Mar 2024, ₹10,371.92 cr, 7 pillars (both MeitY)."
+    },
+    {
+      "id": "diglit-81",
+      "number": 81,
+      "category": "digital-literacy",
+      "subtopic": "DIKSHA & NISHTHA",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which platform, launched on September 5, 2017 (Teachers’ Day) and adopted as \"One Nation, One Digital Platform\", hosts QR-coded Energized Textbooks as well as national NISHTHA teacher training courses?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DIKSHA (Digital Infrastructure for Knowledge Sharing)"
+        },
+        {
+          "id": "B",
+          "text": "GeM (Government e-Marketplace)"
+        },
+        {
+          "id": "C",
+          "text": "Shodhganga"
+        },
+        {
+          "id": "D",
+          "text": "IRINS"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Built on open-source Sunbird infrastructure by NCERT/MoE, DIKSHA connects teachers, students, and parents with curriculum-aligned QR-coded Energized Textbooks across Indian languages and serves as the digital delivery backbone for NISHTHA integrated teacher training modules.",
+      "wrongOptionsNote": "GeM is a public procurement portal. Shodhganga archives doctoral theses and dissertations. IRINS hosts research profiles for university faculty.",
+      "sourceCitation": "Ministry of Education & NCERT (diksha.gov.in)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "diksha",
+        "nishtha",
+        "ncert",
+        "energized-textbooks"
+      ],
+      "highYield": true,
+      "revisionTip": "DIKSHA (5 Sep 2017) = One Nation One Digital Platform + QR textbooks + NISHTHA training."
+    },
+    {
+      "id": "diglit-82",
+      "number": 82,
+      "category": "digital-literacy",
+      "subtopic": "SWAYAM Four Quadrants",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Every MOOC hosted on India’s national SWAYAM platform follows a standardized Four-Quadrant pedagogical design. Which set accurately names all four quadrants?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Video lectures (e-Tutorial), downloadable reading material (e-Content), Self-Assessment/quizzes, and Online Discussion Forum"
+        },
+        {
+          "id": "B",
+          "text": "Live TV broadcast, postal assignments, campus attendance, and thesis viva"
+        },
+        {
+          "id": "C",
+          "text": "Audio podcasts, paid textbooks, hackathon mentoring, and placement drives"
+        },
+        {
+          "id": "D",
+          "text": "Virtual Reality labs, biometric attendance, Aadhaar KYC, and scholarship DBT"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "SWAYAM’s Four Quadrants ensure holistic active learning: (1) e-Tutorial (audio-video lectures/animations), (2) e-Content (downloadable PDFs, texts, slides), (3) Assessment (self-assessment tests, MCQs, assignments), and (4) Discussion Forum (peer/mentor doubt-clearing).",
+      "wrongOptionsNote": "Postal correspondence and physical campus attendance describe traditional distance/on-campus modes rather than SWAYAM’s MOOC quadrants. Paid textbooks and corporate placement drives contradict SWAYAM’s free open-access design. Biometric KYC and DBT pertain to governance infrastructure, not instructional quadrants.",
+      "sourceCitation": "SWAYAM Official Guidelines (swayam.gov.in, MoE)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "swayam",
+        "four-quadrants",
+        "mooc",
+        "edtech"
+      ],
+      "highYield": true,
+      "revisionTip": "SWAYAM 4 Quadrants: e-Tutorial + e-Content + Assessment + Discussion Forum."
+    },
+    {
+      "id": "diglit-83",
+      "number": 83,
+      "category": "digital-literacy",
+      "subtopic": "SWAYAM UGC Credit Transfer Limit",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Under UGC’s Credit Framework for Online Learning Courses through SWAYAM Regulations, up to what maximum percentage of total courses/credits in a particular programme or semester may an institution allow students to transfer from SWAYAM?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10%"
+        },
+        {
+          "id": "B",
+          "text": "20%"
+        },
+        {
+          "id": "C",
+          "text": "40%"
+        },
+        {
+          "id": "D",
+          "text": "75%"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "UGC revised its earlier 20% cap upward to allow higher education institutions to transfer up to 40% of total credits in a semester/programme via courses successfully completed through the SWAYAM platform, advancing NEP 2020 flexibility.",
+      "wrongOptionsNote": "Ten percent falls short of the permitted national ceiling. Twenty percent was the older legacy limit under the 2016 regulations before UGC expanded it to 40%. Seventy-five percent exceeds the maximum credit transfer permissible under regular on-campus SWAYAM regulations.",
+      "sourceCitation": "UGC (Credit Framework for Online Learning Courses through SWAYAM) Regulations",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "swayam",
+        "ugc",
+        "credit-transfer",
+        "40-percent"
+      ],
+      "highYield": true,
+      "revisionTip": "SWAYAM credit transfer limit = up to 40% (raised from older 20% cap)."
+    },
+    {
+      "id": "diglit-84",
+      "number": 84,
+      "category": "digital-literacy",
+      "subtopic": "SWAYAM Plus (Feb 2024)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which premier institute serves as the nodal implementing agency for \"SWAYAM Plus\", launched in February 2024 to offer industry-integrated, employability-focused courses aligned with the National Credit Framework (NCrF)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IIT Kharagpur"
+        },
+        {
+          "id": "B",
+          "text": "IIT Madras"
+        },
+        {
+          "id": "C",
+          "text": "IISc Bengaluru"
+        },
+        {
+          "id": "D",
+          "text": "IIM Ahmedabad"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Launched by the Ministry of Education in February 2024, SWAYAM Plus is operated by IIT Madras as the nodal agency. It partners with leading industry bodies to offer job-oriented, multilingual, credit-eligible skill courses in domains such as manufacturing, energy, IT, and healthcare.",
+      "wrongOptionsNote": "IIT Kharagpur develops and operates the National Digital Library of India (NDLI), not SWAYAM Plus. IISc Bengaluru and IIM Ahmedabad serve academic/consortium roles in other initiatives rather than acting as the nodal agency for SWAYAM Plus.",
+      "sourceCitation": "PIB Ministry of Education (SWAYAM Plus Launch, Feb 2024)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "swayam-plus",
+        "iit-madras",
+        "ncrf",
+        "employability"
+      ],
+      "highYield": true,
+      "revisionTip": "SWAYAM Plus (Feb 2024) = IIT Madras nodal agency (industry & employability focus)."
+    },
+    {
+      "id": "diglit-85",
+      "number": 85,
+      "category": "digital-literacy",
+      "subtopic": "SWAYAM Prabha DTH Channels",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding SWAYAM Prabha:\n1. It is a bouquet of free-to-air 24×7 DTH educational channels (expanded to 80 higher-education channels within the broader national bouquet) uplinked via the GSAT-15 satellite.\n2. Every day features at least 4 hours of fresh curriculum-based content, repeated 5 more times across the remaining hours so learners can watch at convenience.\n3. Viewing SWAYAM Prabha requires a high-speed fiber-optic broadband connection and paid monthly cable subscription.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "SWAYAM Prabha broadcasts 24×7 free DTH educational programming through GSAT-15 Ku-band transponders (accessible via DD Free Dish/compatible set-top boxes), delivering 4 hours of new content repeated 5 additional times (6 telecasts/day). It bridges last-mile digital divides precisely where broadband is absent.",
+      "wrongOptionsNote": "The third statement is false because SWAYAM Prabha is free-to-air satellite TV designed for low-connectivity areas, requiring neither broadband nor paid subscriptions. Choices including it are therefore wrong.",
+      "sourceCitation": "SWAYAM Prabha Portal (swayamprabha.gov.in); MoE",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "swayam-prabha",
+        "gsat-15",
+        "dth",
+        "80-channels"
+      ],
+      "highYield": true,
+      "revisionTip": "SWAYAM Prabha = 80+ DTH channels, GSAT-15 satellite, 4 hrs fresh × 6 runs/day, free DD Free Dish."
+    },
+    {
+      "id": "diglit-86",
+      "number": 86,
+      "category": "digital-literacy",
+      "subtopic": "PM e-Vidya (200+ Channels, ISL, DAISY)",
+      "type": "statement",
+      "difficulty": "medium",
+      "stem": "Consider the following statements regarding the PM e-Vidya initiative launched on May 17, 2020:\n1. Under its \"One Class, One Channel\" component, dedicated school-education DTH TV channels were expanded to 200+ channels covering regional languages and Classes 1 to 12.\n2. It integrates radio, community radio, and NCERT’s Shiksha Vani podcast alongside television and DIKSHA.\n3. For children with visual and hearing impairments, PM e-Vidya incorporates DAISY talking books and Indian Sign Language (ISL) content.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Announced on May 17, 2020 as an umbrella multi-mode access programme, PM e-Vidya unifies DIKSHA, 200+ DTH school channels (One Class, One Channel), radio/Shiksha Vani podcasts, and inclusive e-content—including DAISY (Digital Accessible Information System) audio textbooks for visually impaired learners and ISL-interpreted broadcasts.",
+      "wrongOptionsNote": "All three components—200+ expanded channels, audio/Shiksha Vani integration, and DAISY/ISL accessibility—are official pillars of PM e-Vidya, making any partial subset incomplete.",
+      "sourceCitation": "PIB Ministry of Education (PM e-Vidya); NCERT",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "pm-evidya",
+        "daisy",
+        "isl",
+        "shiksha-vani"
+      ],
+      "highYield": true,
+      "revisionTip": "PM e-Vidya (17 May 2020) = DIKSHA + 200+ DTH + Shiksha Vani + DAISY (blind) + ISL (deaf)."
+    },
+    {
+      "id": "diglit-87",
+      "number": 87,
+      "category": "digital-literacy",
+      "subtopic": "UDISE+ School Management Data System",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "What is the core function of UDISE+ (Unified District Information System for Education Plus) maintained by the Department of School Education & Literacy?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Collecting real-time school, teacher, infrastructure, and individual student data across India’s recognized schools"
+        },
+        {
+          "id": "B",
+          "text": "Hosting open-source doctoral theses submitted by PhD scholars"
+        },
+        {
+          "id": "C",
+          "text": "Conducting online competitive entrance tests for medical colleges"
+        },
+        {
+          "id": "D",
+          "text": "Issuing digital signatures for corporate tax returns"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "UDISE+ is one of the world’s largest education management information systems, tracking unique school codes, infrastructure (toilets, labs, Internet, devices), teacher profiles, and student progression modules (enrolment, promotion, dropout monitoring) across over 14 lakh Indian schools.",
+      "wrongOptionsNote": "Doctoral theses are archived on Shodhganga. Medical entrance testing is run by NTA (NEET-UG). Digital signature certificates are issued by CCA-licensed Certifying Authorities.",
+      "sourceCitation": "Ministry of Education (udiseplus.gov.in)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "udise-plus",
+        "emis",
+        "school-data",
+        "moe"
+      ],
+      "highYield": true,
+      "revisionTip": "UDISE+ = national school/teacher/student data backbone (enrolment, infra, dropout tracking)."
+    },
+    {
+      "id": "diglit-88",
+      "number": 88,
+      "category": "digital-literacy",
+      "subtopic": "APAAR ID & Academic Bank of Credits (ABC)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which combination accurately describes India’s APAAR ID (Automated Permanent Academic Account Registry)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A temporary 8-digit annual exam roll number deleted after every academic year"
+        },
+        {
+          "id": "B",
+          "text": "A lifetime 12-digit \"One Nation, One Student ID\" linked to DigiLocker and the Academic Bank of Credits (ABC)"
+        },
+        {
+          "id": "C",
+          "text": "A 16-digit employee payroll code assigned exclusively to central university teachers"
+        },
+        {
+          "id": "D",
+          "text": "A mandatory credit-card number used for school tuition auto-debit"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Envisioned under NEP 2020, APAAR assigns each student (with parental consent for minors) a permanent, unique 12-digit academic ID that consolidates degrees, report cards, co-curricular achievements, and transferable credits seamlessly through DigiLocker and the Academic Bank of Credits (ABC).",
+      "wrongOptionsNote": "APAAR is permanent across lifelong learning rather than an ephemeral annual roll number. It identifies students, not employee payroll accounts. It is an academic credential registry, never a payment or credit-card instrument.",
+      "sourceCitation": "Ministry of Education (apaar.education.gov.in); NEP 2020",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "apaar",
+        "12-digit",
+        "abc",
+        "digilocker"
+      ],
+      "highYield": true,
+      "revisionTip": "APAAR ID = 12-digit permanent student ID linked to DigiLocker + Academic Bank of Credits."
+    },
+    {
+      "id": "diglit-89",
+      "number": 89,
+      "category": "digital-literacy",
+      "subtopic": "NDEAR & Vidya Samiksha Kendra (VSK)",
+      "type": "assertion-reason",
+      "difficulty": "hard",
+      "stem": "Assertion (A): Vidya Samiksha Kendras (VSKs) enable education administrators to track attendance, learning outcomes, and dropout risks in near real time for data-driven interventions.\nReason (R): The National Digital Education Architecture (NDEAR) provides the federated, interoperable building-block blueprint allowing registries like UDISE+, DIKSHA, and attendance systems to exchange data cleanly across states and boards.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "VSKs act as analytics and command-and-control dashboards (powered by AI/GIS/big data) that draw meaningful real-time insights specifically because NDEAR establishes open, interoperable standards and federated registries linking disparate state and national EdTech databases without silo lock-in.",
+      "wrongOptionsNote": "Denying the explanatory connection misses how NDEAR’s interoperability enables VSK’s unified multi-source analytics. Calling NDEAR non-interoperable misstates its core architectural design, and denying VSK’s real-time monitoring role ignores its national rollout under Samagra Shiksha.",
+      "sourceCitation": "Ministry of Education (NDEAR Blueprint & VSK Framework)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ndear",
+        "vsk",
+        "analytics",
+        "dpi-education"
+      ],
+      "highYield": true,
+      "revisionTip": "NDEAR = interoperable architecture blueprint; VSK = real-time AI/GIS monitoring command centre."
+    },
+    {
+      "id": "diglit-90",
+      "number": 90,
+      "category": "digital-literacy",
+      "subtopic": "e-Pathshala, NROER, Shagun & Virtual Labs",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "Which Ministry of Education initiative specifically provides remote, simulated science and engineering laboratory experiments online so schools and colleges with limited lab equipment can run practical exercises safely?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Virtual Labs"
+        },
+        {
+          "id": "B",
+          "text": "NROER"
+        },
+        {
+          "id": "C",
+          "text": "Shagun"
+        },
+        {
+          "id": "D",
+          "text": "e-Pathshala"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Virtual Labs (coordinated by IITs and partner institutes under MoE) offers web-based interactive simulations of physics, chemistry, biology, and engineering lab experiments with no special hardware requirements. By comparison, e-Pathshala hosts NCERT e-textbooks/periodicals, NROER stores open educational resources (OERs), and Shagun showcases school-education schemes and monitoring.",
+      "wrongOptionsNote": "NROER (National Repository of Open Educational Resources) focuses on curated OER content like lesson videos and maps rather than interactive remote lab simulation suites. Shagun is a junction/repository portal for school education monitoring and best practices. e-Pathshala delivers NCERT textbooks and audio-video books.",
+      "sourceCitation": "Ministry of Education (vlab.co.in; ncert.nic.in)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "virtual-labs",
+        "e-pathshala",
+        "nroer",
+        "shagun"
+      ],
+      "highYield": false,
+      "revisionTip": "Virtual Labs = remote simulations; e-Pathshala = NCERT e-books; NROER = OER hub; Shagun = school portal."
+    },
+    {
+      "id": "diglit-91",
+      "number": 91,
+      "category": "digital-literacy",
+      "subtopic": "Samarth e-Gov Suite for Higher Education",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "What is the \"Samarth\" e-Governance suite implemented under the Ministry of Education (developed at University of Delhi)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An open-source ERP and digital automation suite covering admissions, HR, finance, and exams for Higher Education Institutions"
+        },
+        {
+          "id": "B",
+          "text": "A satellite-based earthquake early warning network"
+        },
+        {
+          "id": "C",
+          "text": "A GST e-invoicing portal for private logistics firms"
+        },
+        {
+          "id": "D",
+          "text": "A biometric passport verification kiosk at airports"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Samarth is a scalable, open-source cloud-ready ERP suite providing 40+ integrated modules—including admissions, academic management, examinations, HRMS, payroll, finance, and fleet/estate tracking—to central/state universities and colleges across India at zero licensing cost.",
+      "wrongOptionsNote": "Seismic alert systems are operated by the National Center for Seismology, not Samarth. GST e-invoicing falls under GSTN/NIC. Airport biometric gates operate under Digi Yatra (Ministry of Civil Aviation).",
+      "sourceCitation": "Samarth eGov Suite (samarth.edu.in, MoE)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "samarth",
+        "erp",
+        "higher-education",
+        "moe"
+      ],
+      "highYield": false,
+      "revisionTip": "Samarth = open-source ERP suite for Indian HEIs (admissions, HR, finance, exams)."
+    },
+    {
+      "id": "diglit-92",
+      "number": 92,
+      "category": "digital-literacy",
+      "subtopic": "National Digital Library of India (NDLI)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "Which institution developed and maintains the National Digital Library of India (NDLI), a single-window virtual repository aggregating millions of books, articles, theses, and learning resources?",
+      "options": [
+        {
+          "id": "A",
+          "text": "IIT Delhi"
+        },
+        {
+          "id": "B",
+          "text": "IIT Bombay"
+        },
+        {
+          "id": "C",
+          "text": "IIT Kharagpur"
+        },
+        {
+          "id": "D",
+          "text": "IIT Kanpur"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "NDLI is developed, operated, and maintained by IIT Kharagpur under the Ministry of Education, providing single-window search and filtered access to multilingual educational materials from primary school through doctoral research.",
+      "wrongOptionsNote": "IIT Delhi, IIT Bombay, and IIT Kanpur participate in Virtual Labs, Spoken Tutorial, and SWAYAM coordination, yet NDLI itself is hosted and anchored by IIT Kharagpur.",
+      "sourceCitation": "NDLI Official Portal (ndl.gov.in, IIT Kharagpur)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "ndli",
+        "iit-kharagpur",
+        "digital-library",
+        "moe"
+      ],
+      "highYield": true,
+      "revisionTip": "NDLI = IIT Kharagpur; SWAYAM Plus = IIT Madras; INFLIBNET = Gandhinagar."
+    },
+    {
+      "id": "diglit-93",
+      "number": 93,
+      "category": "digital-literacy",
+      "subtopic": "INFLIBNET Research Suite & ONOS (2025)",
+      "type": "match",
+      "difficulty": "hard",
+      "stem": "Match the INFLIBNET-managed national research initiatives in List I with their core mandate in List II:\nList I:\n1. Shodhganga\n2. ShodhShuddhi\n3. One Nation, One Subscription (ONOS)\n4. IRINS\nList II:\nP. Providing centralized national access to 13,000+ international e-journals across 6,300+ government HEIs & R&D institutions (₹6,000 cr outlay, 2025–2027)\nQ. Open-access digital repository of Indian doctoral Electronic Theses and Dissertations (ETDs)\nR. Web-based Research Information Management System showcasing faculty and institutional scholarly profiles\nS. Centralized plagiarism detection software service for Indian universities to uphold academic integrity",
+      "options": [
+        {
+          "id": "A",
+          "text": "1-S, 2-Q, 3-P, 4-R"
+        },
+        {
+          "id": "B",
+          "text": "1-Q, 2-S, 3-R, 4-P"
+        },
+        {
+          "id": "C",
+          "text": "1-Q, 2-S, 3-P, 4-R"
+        },
+        {
+          "id": "D",
+          "text": "1-Q, 2-P, 3-S, 4-R"
+        }
+      ],
+      "correctOptionId": "C",
+      "explanation": "All four are implemented by UGC’s INFLIBNET Centre (Gandhinagar): Shodhganga archives PhD theses/ETDs; ShodhShuddhi supplies plagiarism-detection tools; ONOS (operational from January 1, 2025, ₹6,000 cr for 2025–2027, 30 major publishers, 13,000+ journals, building on e-ShodhSindhu) democratizes global journals; and IRINS showcases faculty research networks.",
+      "wrongOptionsNote": "Swapping Shodhganga with ShodhShuddhi confuses thesis archiving with plagiarism checking. Swapping ONOS with IRINS mixes national e-journal licensing with faculty profile directories. Pairing ShodhShuddhi with ONOS misplaces the ₹6,000 crore publisher-access scheme.",
+      "sourceCitation": "INFLIBNET Centre; PIB & onos.gov.in (Effective 1 Jan 2025)",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "onos",
+        "shodhganga",
+        "shodhshuddhi",
+        "irins",
+        "inflibnet"
+      ],
+      "highYield": true,
+      "revisionTip": "ONOS (1 Jan 2025): ₹6,000 cr, 30 publishers, 13k+ journals, 6.3k+ govt HEIs/R&D via INFLIBNET."
+    },
+    {
+      "id": "diglit-94",
+      "number": 94,
+      "category": "digital-literacy",
+      "subtopic": "Machine Learning Types (Supervised, Unsupervised, RL)",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A computer science lab trains an AI model to group 1,000 students into distinct study-habit clusters purely from library check-out timestamps without supplying any pre-assigned labels. Which machine learning paradigm is this?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Supervised Learning"
+        },
+        {
+          "id": "B",
+          "text": "Unsupervised Learning"
+        },
+        {
+          "id": "C",
+          "text": "Reinforcement Learning"
+        },
+        {
+          "id": "D",
+          "text": "Hard-coded Rule Engine"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Unsupervised learning discovers hidden structures, groupings (clustering), or anomalies inside unlabelled data. Supervised learning trains on labelled input-output pairs (e.g., spam vs non-spam), while Reinforcement Learning learns sequential policies via trial-and-error rewards and penalties.",
+      "wrongOptionsNote": "Supervised learning requires explicitly labelled ground-truth examples during training. Reinforcement learning optimizes actions through cumulative environmental reward feedback rather than unlabelled clustering. Hard-coded rule engines execute fixed if-then heuristics without learning from data.",
+      "sourceCitation": "CBSE AI Curriculum Handbook; NCERT ICT/AI Module",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "machine-learning",
+        "unsupervised",
+        "supervised",
+        "ai-literacy"
+      ],
+      "highYield": true,
+      "revisionTip": "Labelled data = Supervised; Unlabelled clusters = Unsupervised; Rewards/penalties = Reinforcement."
+    },
+    {
+      "id": "diglit-95",
+      "number": 95,
+      "category": "digital-literacy",
+      "subtopic": "Generative AI & Large Language Models (LLMs)",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "At its core, how does a modern Generative AI Large Language Model (LLM) produce fluent paragraph-length answers to a teacher’s prompt?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It searches a live human-curated encyclopedia and copies verbatim entries without computation"
+        },
+        {
+          "id": "B",
+          "text": "It probabilistically predicts the next most likely token in sequence using transformer neural networks trained on vast text corpora"
+        },
+        {
+          "id": "C",
+          "text": "It executes a static lookup table containing every possible question and exact answer ever written"
+        },
+        {
+          "id": "D",
+          "text": "It secretly forwards every prompt to human tutors working inside a call centre"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Transformer-based LLMs encode statistical and semantic relationships learned during large-scale pretraining and generate text autoregressively—predicting one token (word piece) at a time using self-attention weights and probability distributions rather than retrieving immutable factual records.",
+      "wrongOptionsNote": "Plain LLMs do not copy verified encyclopedia entries verbatim (unless augmented with external search/RAG). A fixed lookup table cannot answer novel unseen prompts. Output generation is automated neural inference, not human call-centre forwarding.",
+      "sourceCitation": "NIST AI Risk Management Framework; UNESCO AI Guidance for Education",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "generative-ai",
+        "llm",
+        "transformer",
+        "ai-literacy"
+      ],
+      "highYield": true,
+      "revisionTip": "LLMs = transformer probabilistic next-token predictors (not deterministic fact databases)."
+    },
+    {
+      "id": "diglit-96",
+      "number": 96,
+      "category": "digital-literacy",
+      "subtopic": "LLM Hallucination & Algorithmic Bias",
+      "type": "assertion-reason",
+      "difficulty": "medium",
+      "stem": "Assertion (A): School administrators should never rely blindly on an LLM’s unverified output for high-stakes grading, legal notices, or statutory citations.\nReason (R): Because LLMs predict plausible token sequences from statistical patterns—and inherit biases present in historical training data—they can fabricate confident-sounding false citations (\"hallucinations\") and amplify algorithmic bias.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true and R is the correct explanation of A"
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true but R is not the correct explanation of A"
+        },
+        {
+          "id": "C",
+          "text": "A is true but R is false"
+        },
+        {
+          "id": "D",
+          "text": "A is false but R is true"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Hallucinations (fluent yet fabricated facts, dates, or court judgments) and inherited societal biases make unreviewed LLM outputs unsafe for high-stakes educational or administrative decisions. UNESCO and IndiaAI Safe & Trusted AI guidelines emphasize human-in-the-loop verification against authoritative primary sources.",
+      "wrongOptionsNote": "Saying the reason fails to explain the assertion breaks the direct cause between probabilistic fabrication/bias and mandatory human oversight. Denying hallucinations or bias contradicts documented LLM failure modes, and endorsing blind high-stakes reliance violates responsible AI governance.",
+      "sourceCitation": "UNESCO Guidance for Generative AI in Education (2023); IndiaAI Safe & Trusted AI",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "hallucination",
+        "algorithmic-bias",
+        "human-in-the-loop",
+        "ai-ethics"
+      ],
+      "highYield": true,
+      "revisionTip": "Hallucination = plausible fabricated fact; Bias = skewed training data -> keep human-in-the-loop."
+    },
+    {
+      "id": "diglit-97",
+      "number": 97,
+      "category": "digital-literacy",
+      "subtopic": "Deepfakes & Synthetic Media Literacy",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "A viral WhatsApp video falsely depicts a school principal announcing an unscheduled holiday with realistic cloned voice and lip-sync. Which AI technologies typically create such deepfakes, and what is the soundest institutional response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Generative models (GANs / diffusion / voice cloning); verify via official signed school channels and educate staff/students on media provenance"
+        },
+        {
+          "id": "B",
+          "text": "Simple PDF compression; delete all school computers permanently"
+        },
+        {
+          "id": "C",
+          "text": "Spreadsheet Pivot Tables; announce holidays solely through unverified forward chains"
+        },
+        {
+          "id": "D",
+          "text": "ASCII character encoding; ban internet access across the district indefinitely"
+        }
+      ],
+      "correctOptionId": "A",
+      "explanation": "Deepfakes combine deep learning models—such as Generative Adversarial Networks (GANs), diffusion models, and neural voice synthesis—to fabricate convincing synthetic video/audio. Countermeasures require official single-source verification channels (website/signed circular), digital literacy, provenance/watermarking awareness, and rapid rebuttal.",
+      "wrongOptionsNote": "PDF compression, Pivot Tables, and ASCII encoding cannot synthesize cloned faces or voices. Destroying hardware or imposing permanent bans disrupts education disproportionately instead of building verification resilience.",
+      "sourceCitation": "MeitY Deepfake Advisory; NCERT Cyber Safety & Media Literacy",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "deepfake",
+        "synthetic-media",
+        "media-literacy",
+        "gan"
+      ],
+      "highYield": true,
+      "revisionTip": "Deepfakes = GAN/diffusion + voice cloning; verify via official signed channels, not forwards."
+    },
+    {
+      "id": "diglit-98",
+      "number": 98,
+      "category": "digital-literacy",
+      "subtopic": "Prompt Engineering Basics for Educators",
+      "type": "single",
+      "difficulty": "easy",
+      "stem": "When drafting a prompt for a Generative AI assistant to create a Class 9 science formative quiz, which prompt structure yields the most accurate, usable classroom output?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Entering a single vague word: \"Science\""
+        },
+        {
+          "id": "B",
+          "text": "Specifying Role, Context/Grade, exact Task, Constraints (difficulty/Bloom level), Output Format, and optionally an example (few-shot)"
+        },
+        {
+          "id": "C",
+          "text": "Typing private student Aadhaar numbers inside the prompt to personalize scores"
+        },
+        {
+          "id": "D",
+          "text": "Using ALL CAPS repeatedly without explaining the topic or target class"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "Structured prompt engineering narrows ambiguity by defining persona, curriculum context, explicit constraints (number of items, Bloom’s level, distractors), and structured output format, optionally paired with a worked sample (few-shot prompting)—followed by teacher review before classroom use.",
+      "wrongOptionsNote": "A vague single word forces generic guesses far from syllabus goals. Entering student Aadhaar numbers violates data privacy and minimization principles (and DPDP Act norms). Capitalization alone carries no instructional clarity or rubric specification.",
+      "sourceCitation": "UNESCO AI Competency Framework for Teachers; OpenAI/Google Prompting Guides",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "prompt-engineering",
+        "few-shot",
+        "ai-literacy",
+        "edtech"
+      ],
+      "highYield": true,
+      "revisionTip": "Good prompt = Role + Context + Task + Constraints + Format (+ few-shot); NEVER paste PII/Aadhaar."
+    },
+    {
+      "id": "diglit-99",
+      "number": 99,
+      "category": "digital-literacy",
+      "subtopic": "Creative Commons & Copyright Act Section 52",
+      "type": "statement",
+      "difficulty": "hard",
+      "stem": "Consider the following statements regarding open licensing, plagiarism, and Indian copyright law in education:\n1. A Creative Commons CC-BY licence allows others to copy, adapt, and even use the work commercially provided appropriate credit (attribution) is given, whereas CC-BY-NC restricts commercial use.\n2. CC0 enables creators to waive copyright claims to dedicate a work as near as legally possible to the public domain.\n3. Under Section 52(1)(i) of the Indian Copyright Act, 1957, reproduction of a copyrighted work by a teacher or pupil in the course of instruction or as part of examination questions/answers is protected from infringement.\nWhich of the statements given above are correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 and 2 only"
+        },
+        {
+          "id": "B",
+          "text": "2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "1 and 3 only"
+        },
+        {
+          "id": "D",
+          "text": "1, 2 and 3"
+        }
+      ],
+      "correctOptionId": "D",
+      "explanation": "Creative Commons standardizes open sharing: CC-BY mandates attribution only, CC-BY-NC adds a Non-Commercial clause, and CC0 places works into the public domain without mandatory attribution. Meanwhile, Section 52 of the Indian Copyright Act, 1957 creates explicit fair-dealing exceptions for classroom instruction, exam questions/answers, and private research—though unattributed passing off as one’s own still constitutes academic plagiarism.",
+      "wrongOptionsNote": "All three legal and licensing principles are accurately stated under Creative Commons 4.0 and India’s Copyright Act, 1957, so choices leaving out CC0 or Section 52(1)(i) are incomplete.",
+      "sourceCitation": "Indian Copyright Act, 1957 (Sec 52); Creative Commons 4.0 Licences",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "creative-commons",
+        "copyright-sec-52",
+        "oer",
+        "plagiarism"
+      ],
+      "highYield": true,
+      "revisionTip": "CC-BY = credit; CC-BY-NC = non-commercial; CC0 = public domain; Copyright Act Sec 52 = teaching/exam fair dealing."
+    },
+    {
+      "id": "diglit-100",
+      "number": 100,
+      "category": "digital-literacy",
+      "subtopic": "Assistive Technology, WCAG & Digital Citizenship",
+      "type": "single",
+      "difficulty": "medium",
+      "stem": "To ensure a government school website and digital circulars comply with WCAG 2.1 accessibility principles (aligned with India’s RPwD Act, 2016 and GIGW), which practice BEST supports visually impaired learners using screen readers such as NVDA or JAWS?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uploading important circulars exclusively as flattened scanned JPG images with no text layer"
+        },
+        {
+          "id": "B",
+          "text": "Providing descriptive alt-text for images, proper heading structure, keyboard navigation, and accessible tagged PDFs/HTML"
+        },
+        {
+          "id": "C",
+          "text": "Conveying pass/fail status exclusively through red and green cell colors without text labels"
+        },
+        {
+          "id": "D",
+          "text": "Disabling screen-zoom shortcuts and locking font sizes to 9 pixels"
+        }
+      ],
+      "correctOptionId": "B",
+      "explanation": "WCAG rests on four POUR principles—Perceivable, Operable, Understandable, and Robust. Screen readers like NVDA (free open-source) and JAWS, as well as refreshable Braille displays, depend on structured HTML headings, descriptive image alt-text, keyboard focusability, closed captions for video, and tagged text-searchable documents.",
+      "wrongOptionsNote": "Flattened image-only scans are unreadable to screen readers unless OCR-tagged. Color-only cues fail learners with color-vision deficiency and screen-reader users alike. Blocking zoom and using tiny fixed fonts breaks Perceivability for low-vision users.",
+      "sourceCitation": "W3C WCAG 2.1; GIGW 3.0 (MeitY/NIC); RPwD Act, 2016",
+      "verifiedDate": "2026-12-30",
+      "tags": [
+        "wcag",
+        "assistive-tech",
+        "nvda",
+        "rpwd-act",
+        "accessibility"
+      ],
+      "highYield": true,
+      "revisionTip": "WCAG POUR = Perceivable, Operable, Understandable, Robust; NVDA/JAWS + Braille + captions + alt-text."
+    }
+  ]
+}

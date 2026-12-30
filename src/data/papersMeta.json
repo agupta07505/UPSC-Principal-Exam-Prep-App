@@ -228,5 +228,21 @@
       "bilingual": false
     },
     "questionCount": 100
+  },
+  {
+    "id": "bundled-16-digital-literacy-ict",
+    "file": "16-digital-literacy-ict.json",
+    "title": "Digital Literacy & ICT in Education",
+    "subtitle": "100 High-Yield MCQs • Computers, Cyber, DPI & EdTech",
+    "folderId": null,
+    "sourceMaterialName": "UPSC Principal Unit: Digital Literacy & ICT in Education (incl. DPDP Rules 2025)",
+    "coverStyle": "minimal-blue",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
   }
 ]
