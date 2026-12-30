@@ -212,5 +212,21 @@
       "bilingual": false
     },
     "questionCount": 100
+  },
+  {
+    "id": "bundled-15-cghs-and-csma-rules",
+    "file": "15-cghs-and-csma-rules.json",
+    "title": "CGHS & CS(MA) Rules (Latest OMs)",
+    "subtitle": "100 Cross-Verified MCQs • Incl. Oct 2025 & 2026 OMs",
+    "folderId": null,
+    "sourceMaterialName": "MoHFW CGHS & CS(MA) Rules, 1944 (Latest OMs up to Dec 2026)",
+    "coverStyle": "slate-lines",
+    "examConfig": {
+      "durationMinutes": 100,
+      "marksPerQuestion": 3,
+      "negativeFraction": 0.333333,
+      "bilingual": false
+    },
+    "questionCount": 100
   }
 ]
