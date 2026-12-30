@@ -21,6 +21,10 @@ import {
   recordSingleMistakeOrCorrect,
 } from './db/database';
 import {
+  checkAuthSession,
+  configureSyncCallbacks,
+  loginWithCredentials,
+  logoutSession,
   mongoSync,
   pushAllLocalToMongo,
   syncStartupWithMongo,
@@ -36,6 +40,7 @@ import { extractAndValidatePaperJson } from './services/gemini';
 import type { CommandTemplate } from './data/commands';
 
 import { Sidebar } from './components/Sidebar';
+import { LoginPage } from './components/LoginPage';
 import { HomeDocuments } from './components/HomeDocuments';
 import { ExamSetupModal } from './components/ExamSetupModal';
 import { ExamRunner } from './components/ExamRunner';
@@ -66,6 +71,8 @@ function downloadJsonFile(fileName: string, content: string) {
 
 export default function App() {
   const [ready, setReady] = useState(false);
+  const [authChecked, setAuthChecked] = useState(false);
+  const [authenticated, setAuthenticated] = useState(false);
   const [nav, setNav] = useState<NavSection>('documents');
   const [currentFolderId, setCurrentFolderId] = useState<string | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -135,14 +142,46 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    configureSyncCallbacks({
+      onUnauthorized: () => setAuthenticated(false),
+      onSynced: () => {
+        void refreshAll();
+      },
+    });
     void (async () => {
       await initializeDatabase();
-      const health = await syncStartupWithMongo();
-      setMongoHealth(health);
-      await refreshAll();
+      const auth = await checkAuthSession();
+      setAuthenticated(auth.authenticated);
+      setAuthChecked(true);
+      if (auth.authenticated) {
+        const health = await syncStartupWithMongo();
+        setMongoHealth(health);
+        await refreshAll();
+      } else {
+        await refreshAll();
+      }
       setReady(true);
     })();
   }, [refreshAll]);
+
+  const handleLogin = async (userId: string, password: string) => {
+    const res = await loginWithCredentials(userId, password);
+    if (!res.ok) return res;
+    setAuthenticated(true);
+    const health = await syncStartupWithMongo();
+    setMongoHealth(health);
+    await refreshAll();
+    showToast('Signed in.');
+    return { ok: true };
+  };
+
+  const handleLogout = async () => {
+    await logoutSession();
+    setAuthenticated(false);
+    setActiveSession(null);
+    setActiveResult(null);
+    setSettingsOpen(false);
+  };
 
   const savedMap = useMemo(() => {
     const map: Record<string, SavedQuestionRecord> = {};
@@ -168,9 +207,10 @@ export default function App() {
 
   // Settings save
   const handleSaveSettings = async (updated: AppSettings) => {
-    await db.settings.put(updated);
-    mongoSync.putSettings(updated);
-    setSettings(updated);
+    const withTs: AppSettings = { ...updated, updatedAt: Date.now() };
+    await db.settings.put(withTs);
+    mongoSync.putSettings(withTs);
+    setSettings(withTs);
     showToast('Settings saved.');
   };
 
@@ -376,7 +416,11 @@ export default function App() {
 
   // Mistakes management
   const handleToggleMastered = async (mistake: MistakeRecord) => {
-    const updated = { ...mistake, mastered: !mistake.mastered };
+    const updated = {
+      ...mistake,
+      mastered: !mistake.mastered,
+      lastAttemptAt: Date.now(),
+    };
     await db.mistakes.put(updated);
     mongoSync.putMistake(updated);
     await refreshAll();
@@ -624,14 +668,26 @@ export default function App() {
     }
   };
 
-  if (!ready) {
+  // Pull latest deletions/updates from MongoDB when switching to Mistakes/Saved/Reports
+  useEffect(() => {
+    if (!ready || !authenticated) return;
+    if (nav === 'mistakes' || nav === 'saved' || nav === 'reports' || nav === 'documents') {
+      void syncStartupWithMongo().then((h) => setMongoHealth(h));
+    }
+  }, [nav, ready, authenticated]);
+
+  if (!ready || !authChecked) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-white">
+      <div className="flex min-h-screen items-center justify-center bg-[#f5f6f8]">
         <div className="text-[14px] font-medium text-slate-500">
           Loading PrepNotes...
         </div>
       </div>
     );
+  }
+
+  if (!authenticated) {
+    return <LoginPage onLogin={handleLogin} />;
   }
 
   // Fullscreen Exam / Practice runner
@@ -691,7 +747,11 @@ export default function App() {
         studentName={settings.studentName}
         daysLeft={daysLeft}
         hasApiKey={Boolean(settings.geminiApiKey)}
-        onOpenSettings={() => setSettingsOpen(true)}
+        onOpenSettings={() => {
+          setSettingsOpen(true);
+          void syncStartupWithMongo().then((h) => setMongoHealth(h));
+        }}
+        onLogout={() => void handleLogout()}
         mobileOpen={mobileMenuOpen}
         onCloseMobile={() => setMobileMenuOpen(false)}
       />
@@ -799,12 +859,18 @@ export default function App() {
 
       {settingsOpen && (
         <SettingsModal
+          key={settings.updatedAt ?? 0}
           settings={settings}
           mongoHealth={mongoHealth}
           onSyncMongo={async () => {
+            const syncHealth = await syncStartupWithMongo();
+            setMongoHealth(syncHealth);
+            if (!syncHealth.connected) {
+              const msg = syncHealth.reason || 'MongoDB not connected.';
+              showToast(msg);
+              return { ok: false, message: msg };
+            }
             const result = await pushAllLocalToMongo();
-            const health = await syncStartupWithMongo();
-            setMongoHealth(health);
             await refreshAll();
             showToast(result.message);
             return result;

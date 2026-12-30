@@ -211,6 +211,7 @@ export interface AppSettings {
   defaultLanguage: LanguageView;
   defaultBatchSize: number;
   hasOnboardedName: boolean;
+  updatedAt?: number;
 }
 
 export interface InProgressSession {

@@ -94,6 +94,7 @@ export function SettingsModal({
       defaultLanguage: 'en',
       defaultBatchSize: Math.max(5, Math.min(25, defaultBatchSize || 20)),
       hasOnboardedName: true,
+      updatedAt: Date.now(),
     });
     onClose();
   };
@@ -206,7 +207,7 @@ export function SettingsModal({
               </p>
             )}
             <p className="text-[11.5px] text-slate-500">
-              Saved only on this device. Tries Pro first, then falls back to standard mode automatically.
+              Synced with MongoDB. Tries Pro first, then falls back to standard mode automatically.
             </p>
 
             <div className="grid gap-3 sm:grid-cols-2">

@@ -31,7 +31,7 @@ Or build and serve everything from the Express server:
 ```bash
 npm start
 ```
-On first connection, your local notebooks automatically sync into MongoDB. Check status or click **Sync Now** under **Settings & API** in the sidebar. Raw Gemini API keys remain local to each device and are never stored in MongoDB.
+On first connection, your local notebooks automatically sync into MongoDB. All data (notebooks, folders, saved questions, mistakes, attempts, paused progress, deletions, and Gemini API settings) syncs two-way across devices behind login authentication (`AUTH_USER` / `AUTH_PASS`).
 
 ## Build & Lint
 ```bash

@@ -50,6 +50,10 @@ export async function connectMongo() {
         db.collection('attempts').createIndex({ id: 1 }, { unique: true }),
         db.collection('in_progress').createIndex({ id: 1 }, { unique: true }),
         db.collection('settings').createIndex({ id: 1 }, { unique: true }),
+        db.collection('sync_deletions').createIndex(
+          { collection: 1, id: 1 },
+          { unique: true }
+        ),
       ]).catch(() => {
         // Retry index creation on next request if transient
         cache.indexesPromise = null;

@@ -16,6 +16,18 @@ export interface MongoHealth {
   reason?: string;
 }
 
+interface SyncDeletion {
+  collection:
+    | 'notebooks'
+    | 'folders'
+    | 'saved_questions'
+    | 'mistakes'
+    | 'attempts'
+    | 'in_progress';
+  id: string;
+  deletedAt: number;
+}
+
 interface RemoteStatePayload {
   notebooks: Notebook[];
   folders: Folder[];
@@ -24,17 +36,31 @@ interface RemoteStatePayload {
   attempts: ExamAttempt[];
   inProgress: InProgressSession[];
   settings: AppSettings | null;
+  deletions?: SyncDeletion[];
 }
 
 const DIRTY_KEY = 'prepnotes_mongo_dirty';
+const PENDING_DELETES_KEY = 'prepnotes_pending_deletes';
+
 let cachedConnected = false;
+let onUnauthorizedCb: (() => void) | null = null;
+let onSyncedCb: (() => void) | null = null;
+let syncInFlight: Promise<MongoHealth> | null = null;
+
+export function configureSyncCallbacks(opts: {
+  onUnauthorized?: () => void;
+  onSynced?: () => void;
+}) {
+  onUnauthorizedCb = opts.onUnauthorized ?? null;
+  onSyncedCb = opts.onSynced ?? null;
+}
 
 function markDirty(val: boolean) {
   try {
     if (val) localStorage.setItem(DIRTY_KEY, '1');
     else localStorage.removeItem(DIRTY_KEY);
   } catch {
-    // ignore storage quota errors
+    // ignore storage errors
   }
 }
 
@@ -46,9 +72,131 @@ function isDirty(): boolean {
   }
 }
 
+function loadPendingDeletes(): SyncDeletion[] {
+  try {
+    const raw = localStorage.getItem(PENDING_DELETES_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+function savePendingDeletes(list: SyncDeletion[]) {
+  try {
+    if (list.length === 0) localStorage.removeItem(PENDING_DELETES_KEY);
+    else localStorage.setItem(PENDING_DELETES_KEY, JSON.stringify(list));
+  } catch {
+    // ignore
+  }
+}
+
+function queuePendingDelete(collection: SyncDeletion['collection'], id: string) {
+  const list = loadPendingDeletes().filter(
+    (d) => !(d.collection === collection && d.id === id)
+  );
+  list.push({ collection, id, deletedAt: Date.now() });
+  savePendingDeletes(list);
+}
+
+function removePendingDelete(collection: SyncDeletion['collection'], id: string) {
+  const list = loadPendingDeletes().filter(
+    (d) => !(d.collection === collection && d.id === id)
+  );
+  savePendingDeletes(list);
+}
+
+function deleteEndpoint(d: SyncDeletion): string {
+  const enc = encodeURIComponent(d.id);
+  switch (d.collection) {
+    case 'notebooks':
+      return `/api/notebooks/${enc}`;
+    case 'folders':
+      return `/api/folders/${enc}`;
+    case 'saved_questions':
+      return `/api/saved/${enc}`;
+    case 'mistakes':
+      return `/api/mistakes/${enc}`;
+    case 'attempts':
+      return `/api/attempts/${enc}`;
+    case 'in_progress':
+      return `/api/in-progress/${enc}`;
+  }
+}
+
+async function apiFetch(url: string, init: RequestInit = {}): Promise<Response> {
+  const res = await fetch(url, {
+    ...init,
+    credentials: 'include',
+    cache: 'no-store',
+  });
+  if (res.status === 401 && !url.startsWith('/api/auth/')) {
+    onUnauthorizedCb?.();
+  }
+  return res;
+}
+
+// ---------- Auth Helpers ----------
+
+export async function checkAuthSession(): Promise<{
+  authenticated: boolean;
+  userId?: string;
+  apiAvailable: boolean;
+}> {
+  try {
+    const res = await apiFetch('/api/auth/me');
+    const ct = res.headers.get('content-type') || '';
+    if (!res.ok || !ct.includes('application/json')) {
+      return { authenticated: false, apiAvailable: false };
+    }
+    const data = (await res.json()) as { authenticated?: boolean; userId?: string };
+    return {
+      authenticated: Boolean(data.authenticated),
+      userId: data.userId,
+      apiAvailable: true,
+    };
+  } catch {
+    return { authenticated: false, apiAvailable: false };
+  }
+}
+
+export async function loginWithCredentials(
+  userId: string,
+  password: string
+): Promise<{ ok: boolean; error?: string }> {
+  try {
+    const res = await apiFetch('/api/auth/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ userId, password }),
+    });
+    const data = (await res.json().catch(() => ({}))) as {
+      ok?: boolean;
+      error?: string;
+    };
+    if (!res.ok || !data.ok) {
+      return { ok: false, error: data.error || 'Invalid user ID or password.' };
+    }
+    return { ok: true };
+  } catch {
+    return { ok: false, error: 'Could not reach server. Please try again.' };
+  }
+}
+
+export async function logoutSession(): Promise<void> {
+  try {
+    await apiFetch('/api/auth/logout', { method: 'POST' });
+  } catch {
+    // ignore network error on logout
+  }
+}
+
+// ---------- MongoDB Health & Sync ----------
+
 export async function checkMongoHealth(): Promise<MongoHealth> {
   try {
-    const res = await fetch('/api/health', { cache: 'no-store' });
+    const res = await apiFetch('/api/health');
     if (!res.ok) {
       cachedConnected = false;
       return { reachable: true, connected: false, reason: `HTTP ${res.status}` };
@@ -80,9 +228,27 @@ export async function checkMongoHealth(): Promise<MongoHealth> {
   }
 }
 
+async function flushPendingDeletes(): Promise<void> {
+  const pending = loadPendingDeletes();
+  if (pending.length === 0) return;
+
+  const remaining: SyncDeletion[] = [];
+  for (const d of pending) {
+    try {
+      const r = await apiFetch(deleteEndpoint(d), { method: 'DELETE' });
+      if (!r.ok && r.status !== 404) {
+        remaining.push(d);
+      }
+    } catch {
+      remaining.push(d);
+    }
+  }
+  savePendingDeletes(remaining);
+}
+
 /**
- * Push all local Dexie records to MongoDB in safe chunked requests
- * (avoids Vercel's 4.5 MB serverless request body cap!).
+ * Push all local Dexie records to MongoDB (respecting pending deletes and
+ * uploading notebooks/attempts/sessions individually to stay < 4.5 MB).
  */
 export async function pushAllLocalToMongo(): Promise<{
   ok: boolean;
@@ -98,6 +264,8 @@ export async function pushAllLocalToMongo(): Promise<{
   }
 
   try {
+    await flushPendingDeletes();
+
     const [notebooks, folders, savedQuestions, mistakes, attempts, inProgress, settings] =
       await Promise.all([
         db.notebooks.toArray(),
@@ -109,9 +277,8 @@ export async function pushAllLocalToMongo(): Promise<{
         db.settings.get('default'),
       ]);
 
-    // Upload each notebook individually so payload stays far below 4.5 MB
     for (const nb of notebooks) {
-      const r = await fetch(`/api/notebooks/${encodeURIComponent(nb.id)}`, {
+      const r = await apiFetch(`/api/notebooks/${encodeURIComponent(nb.id)}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(nb),
@@ -123,15 +290,16 @@ export async function pushAllLocalToMongo(): Promise<{
       }
     }
 
-    // Upload user progress collections together (and inProgress individually to stay tiny)
-    const metaRes = await fetch('/api/sync/state', {
+    const metaRes = await apiFetch('/api/sync/state', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         folders,
         savedQuestions,
         mistakes,
-        settings: settings ? { ...settings, geminiApiKey: '' } : undefined,
+        settings: settings
+          ? { ...settings, updatedAt: settings.updatedAt ?? Date.now() }
+          : undefined,
       }),
     });
     if (!metaRes.ok) {
@@ -141,7 +309,7 @@ export async function pushAllLocalToMongo(): Promise<{
     }
 
     for (const att of attempts) {
-      const r = await fetch(`/api/attempts/${encodeURIComponent(att.id)}`, {
+      const r = await apiFetch(`/api/attempts/${encodeURIComponent(att.id)}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(att),
@@ -150,7 +318,7 @@ export async function pushAllLocalToMongo(): Promise<{
     }
 
     for (const sess of inProgress) {
-      const r = await fetch(`/api/in-progress/${encodeURIComponent(sess.id)}`, {
+      const r = await apiFetch(`/api/in-progress/${encodeURIComponent(sess.id)}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(sess),
@@ -159,10 +327,10 @@ export async function pushAllLocalToMongo(): Promise<{
     }
 
     cachedConnected = true;
-    markDirty(false);
+    markDirty(loadPendingDeletes().length > 0);
     return {
       ok: true,
-      message: `Synced ${notebooks.length} papers, ${savedQuestions.length} saved & ${mistakes.length} mistakes to MongoDB.`,
+      message: `Synced ${notebooks.length} papers, ${savedQuestions.length} saved & ${mistakes.length} mistakes.`,
     };
   } catch (err) {
     markDirty(true);
@@ -173,230 +341,360 @@ export async function pushAllLocalToMongo(): Promise<{
   }
 }
 
-/**
- * True two-way timestamp-aware merge between local Dexie and MongoDB Atlas:
- * - Newer record wins on both sides
- * - Missing records on either side are copied to the other side
- * - Local Gemini API key is ALWAYS preserved per device
- */
-export async function syncStartupWithMongo(): Promise<MongoHealth> {
-  const health = await checkMongoHealth();
-  if (!health.connected) return health;
-
-  try {
-    const res = await fetch('/api/sync/state', { cache: 'no-store' });
-    if (!res.ok) return health;
-    const remote = (await res.json()) as RemoteStatePayload;
-
-    const [
-      localNotebooks,
-      localFolders,
-      localSaved,
-      localMistakes,
-      localAttempts,
-      localInProgress,
-      localSettings,
-    ] = await Promise.all([
-      db.notebooks.toArray(),
-      db.folders.toArray(),
-      db.savedQuestions.toArray(),
-      db.mistakes.toArray(),
-      db.attempts.toArray(),
-      db.inProgress.toArray(),
-      db.settings.get('default'),
-    ]);
-
-    // First-time seed if Atlas is completely empty
-    if (
-      remote.notebooks.length === 0 &&
-      remote.folders.length === 0 &&
-      remote.savedQuestions.length === 0 &&
-      remote.mistakes.length === 0 &&
-      remote.attempts.length === 0
-    ) {
-      await pushAllLocalToMongo();
-      return health;
-    }
-
-    // 1. Folders (newer updatedAt wins)
-    const remoteFolderMap = new Map(remote.folders.map((f) => [f.id, f]));
-    const localFolderMap = new Map(localFolders.map((f) => [f.id, f]));
-    const foldersToPush: Folder[] = [];
-    const foldersToPull: Folder[] = [];
-    for (const lf of localFolders) {
-      const rf = remoteFolderMap.get(lf.id);
-      if (!rf || lf.updatedAt > rf.updatedAt) foldersToPush.push(lf);
-    }
-    for (const rf of remote.folders) {
-      const lf = localFolderMap.get(rf.id);
-      if (!lf || rf.updatedAt >= lf.updatedAt) foldersToPull.push(rf);
-    }
-
-    // 2. Notebooks (newer updatedAt wins; push individually to stay < 4.5 MB)
-    const remoteNbMap = new Map(remote.notebooks.map((n) => [n.id, n]));
-    const localNbMap = new Map(localNotebooks.map((n) => [n.id, n]));
-    const nbsToPush: Notebook[] = [];
-    const nbsToPull: Notebook[] = [];
-    for (const ln of localNotebooks) {
-      const rn = remoteNbMap.get(ln.id);
-      if (!rn || ln.updatedAt > rn.updatedAt) nbsToPush.push(ln);
-    }
-    for (const rn of remote.notebooks) {
-      const ln = localNbMap.get(rn.id);
-      if (!ln || rn.updatedAt >= ln.updatedAt) nbsToPull.push(rn);
-    }
-
-    // 3. Saved questions (newer savedAt wins)
-    const remoteSavedMap = new Map(remote.savedQuestions.map((s) => [s.key, s]));
-    const localSavedMap = new Map(localSaved.map((s) => [s.key, s]));
-    const savedToPush: SavedQuestionRecord[] = [];
-    const savedToPull: SavedQuestionRecord[] = [];
-    for (const ls of localSaved) {
-      const rs = remoteSavedMap.get(ls.key);
-      if (!rs || ls.savedAt > rs.savedAt) savedToPush.push(ls);
-    }
-    for (const rs of remote.savedQuestions) {
-      const ls = localSavedMap.get(rs.key);
-      if (!ls || rs.savedAt >= ls.savedAt) savedToPull.push(rs);
-    }
-
-    // 4. Mistakes (latest lastAttemptAt wins, preserve max wrongCount)
-    const remoteMistakeMap = new Map(remote.mistakes.map((m) => [m.key, m]));
-    const localMistakeMap = new Map(localMistakes.map((m) => [m.key, m]));
-    const mistakesToPush: MistakeRecord[] = [];
-    const mistakesToPull: MistakeRecord[] = [];
-    for (const lm of localMistakes) {
-      const rm = remoteMistakeMap.get(lm.key);
-      if (!rm || lm.lastAttemptAt > rm.lastAttemptAt) {
-        mistakesToPush.push(
-          rm
-            ? {
-                ...lm,
-                wrongCount: Math.max(lm.wrongCount, rm.wrongCount),
-                rightAfterWrongCount: Math.max(
-                  lm.rightAfterWrongCount,
-                  rm.rightAfterWrongCount
-                ),
-              }
-            : lm
-        );
-      }
-    }
-    for (const rm of remote.mistakes) {
-      const lm = localMistakeMap.get(rm.key);
-      if (!lm || rm.lastAttemptAt >= lm.lastAttemptAt) {
-        mistakesToPull.push(
-          lm
-            ? {
-                ...rm,
-                wrongCount: Math.max(rm.wrongCount, lm.wrongCount),
-                rightAfterWrongCount: Math.max(
-                  rm.rightAfterWrongCount,
-                  lm.rightAfterWrongCount
-                ),
-              }
-            : rm
-        );
-      }
-    }
-
-    // 5. Attempts (union by id)
-    const remoteAttIds = new Set(remote.attempts.map((a) => a.id));
-    const localAttIds = new Set(localAttempts.map((a) => a.id));
-    const attemptsToPush = localAttempts.filter((a) => !remoteAttIds.has(a.id));
-    const attemptsToPull = remote.attempts.filter((a) => !localAttIds.has(a.id));
-
-    // 6. Per-paper in-progress sessions (newer updatedAt wins)
-    const remoteProgMap = new Map(remote.inProgress.map((p) => [p.id, p]));
-    const localProgMap = new Map(localInProgress.map((p) => [p.id, p]));
-    const progToPush: InProgressSession[] = [];
-    const progToPull: InProgressSession[] = [];
-    for (const lp of localInProgress) {
-      const rp = remoteProgMap.get(lp.id);
-      if (!rp || lp.updatedAt > rp.updatedAt) progToPush.push(lp);
-    }
-    for (const rp of remote.inProgress) {
-      const lp = localProgMap.get(rp.id);
-      if (!lp || rp.updatedAt >= lp.updatedAt) progToPull.push(rp);
-    }
-
-    // Apply pulls into local Dexie
-    if (foldersToPull.length) await db.folders.bulkPut(foldersToPull);
-    if (nbsToPull.length) await db.notebooks.bulkPut(nbsToPull);
-    if (savedToPull.length) await db.savedQuestions.bulkPut(savedToPull);
-    if (mistakesToPull.length) await db.mistakes.bulkPut(mistakesToPull);
-    if (attemptsToPull.length) await db.attempts.bulkPut(attemptsToPull);
-    if (progToPull.length) await db.inProgress.bulkPut(progToPull);
-
-    if (remote.settings) {
-      const current = localSettings ?? DEFAULT_SETTINGS;
-      await db.settings.put({
-        ...current,
-        ...remote.settings,
-        studentName: 'Surya Nath',
-        defaultLanguage: 'en',
-        hasOnboardedName: true,
-        geminiApiKey: current.geminiApiKey,
-      });
-    }
-
-    // Push missing/newer local updates to MongoDB
-    if (foldersToPush.length || savedToPush.length || mistakesToPush.length || !remote.settings) {
-      await fetch('/api/sync/state', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          folders: foldersToPush,
-          savedQuestions: savedToPush,
-          mistakes: mistakesToPush,
-          settings:
-            !remote.settings && localSettings
-              ? { ...localSettings, geminiApiKey: '' }
-              : undefined,
-        }),
-      });
-    }
-    for (const nb of nbsToPush) {
-      await fetch(`/api/notebooks/${encodeURIComponent(nb.id)}`, {
-        method: 'PUT',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(nb),
-      });
-    }
-    for (const att of attemptsToPush) {
-      await fetch(`/api/attempts/${encodeURIComponent(att.id)}`, {
-        method: 'PUT',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(att),
-      });
-    }
-    for (const sess of progToPush) {
-      await fetch(`/api/in-progress/${encodeURIComponent(sess.id)}`, {
-        method: 'PUT',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(sess),
-      });
-    }
-
-    cachedConnected = true;
-    markDirty(false);
-  } catch {
-    markDirty(true);
+function makeTombstoneMap(deletions: SyncDeletion[] = []): Map<string, number> {
+  const map = new Map<string, number>();
+  for (const d of deletions) {
+    const k = `${d.collection}::${d.id}`;
+    const prev = map.get(k) ?? 0;
+    if (d.deletedAt > prev) map.set(k, d.deletedAt);
   }
-
-  return health;
+  return map;
 }
 
-/** Always attempts the API call (never silently drops on a cold-start blip!) */
-function sendBg(url: string, init: RequestInit) {
-  void fetch(url, init)
+/**
+ * True two-way tombstone-aware sync between local Dexie and MongoDB Atlas:
+ * - Replays any local offline deletes first
+ * - Deletes any local record killed by a remote tombstone (prevents zombie resurrection!)
+ * - Merges remaining items by timestamp (newer wins)
+ * - Syncs ALL settings including geminiApiKey, model, batchSize, and examDate
+ */
+export async function syncStartupWithMongo(): Promise<MongoHealth> {
+  if (syncInFlight) return syncInFlight;
+
+  syncInFlight = (async () => {
+    const health = await checkMongoHealth();
+    if (!health.connected) return health;
+
+    try {
+      // 1. Replay offline deletes first so deleted items aren't pulled back
+      await flushPendingDeletes();
+
+      const res = await apiFetch('/api/sync/state');
+      if (!res.ok) return health;
+      const remote = (await res.json()) as RemoteStatePayload;
+      const remoteTombstones = makeTombstoneMap(remote.deletions);
+      const localPendingDeletes = makeTombstoneMap(loadPendingDeletes());
+
+      const isDeletedRemotely = (
+        coll: SyncDeletion['collection'],
+        id: string,
+        itemTs: number
+      ) => {
+        const delTs = remoteTombstones.get(`${coll}::${id}`);
+        return delTs !== undefined && itemTs <= delTs;
+      };
+      const isPendingLocalDelete = (coll: SyncDeletion['collection'], id: string) =>
+        localPendingDeletes.has(`${coll}::${id}`);
+
+      const [
+        localNotebooks,
+        localFolders,
+        localSaved,
+        localMistakes,
+        localAttempts,
+        localInProgress,
+        localSettings,
+      ] = await Promise.all([
+        db.notebooks.toArray(),
+        db.folders.toArray(),
+        db.savedQuestions.toArray(),
+        db.mistakes.toArray(),
+        db.attempts.toArray(),
+        db.inProgress.toArray(),
+        db.settings.get('default'),
+      ]);
+
+      // Apply remote tombstones to local Dexie first
+      const foldersToDeleteLocal: string[] = [];
+      for (const f of localFolders) {
+        if (isDeletedRemotely('folders', f.id, f.updatedAt)) {
+          foldersToDeleteLocal.push(f.id);
+        }
+      }
+      const nbsToDeleteLocal: string[] = [];
+      for (const n of localNotebooks) {
+        if (isDeletedRemotely('notebooks', n.id, n.updatedAt)) {
+          nbsToDeleteLocal.push(n.id);
+        }
+      }
+      const savedToDeleteLocal: string[] = [];
+      for (const s of localSaved) {
+        if (isDeletedRemotely('saved_questions', s.key, s.savedAt)) {
+          savedToDeleteLocal.push(s.key);
+        }
+      }
+      const mistakesToDeleteLocal: string[] = [];
+      for (const m of localMistakes) {
+        if (isDeletedRemotely('mistakes', m.key, m.lastAttemptAt)) {
+          mistakesToDeleteLocal.push(m.key);
+        }
+      }
+      const attemptsToDeleteLocal: string[] = [];
+      for (const a of localAttempts) {
+        if (isDeletedRemotely('attempts', a.id, a.completedAt ?? a.startedAt)) {
+          attemptsToDeleteLocal.push(a.id);
+        }
+      }
+      const progToDeleteLocal: string[] = [];
+      for (const p of localInProgress) {
+        if (isDeletedRemotely('in_progress', p.id, p.updatedAt)) {
+          progToDeleteLocal.push(p.id);
+        }
+      }
+
+      if (foldersToDeleteLocal.length) await db.folders.bulkDelete(foldersToDeleteLocal);
+      if (nbsToDeleteLocal.length) await db.notebooks.bulkDelete(nbsToDeleteLocal);
+      if (savedToDeleteLocal.length) await db.savedQuestions.bulkDelete(savedToDeleteLocal);
+      if (mistakesToDeleteLocal.length) await db.mistakes.bulkDelete(mistakesToDeleteLocal);
+      if (attemptsToDeleteLocal.length) await db.attempts.bulkDelete(attemptsToDeleteLocal);
+      if (progToDeleteLocal.length) await db.inProgress.bulkDelete(progToDeleteLocal);
+
+      // Re-read surviving local lists after applying tombstones
+      const survFolders = localFolders.filter((f) => !foldersToDeleteLocal.includes(f.id));
+      const survNotebooks = localNotebooks.filter((n) => !nbsToDeleteLocal.includes(n.id));
+      const survSaved = localSaved.filter((s) => !savedToDeleteLocal.includes(s.key));
+      const survMistakes = localMistakes.filter((m) => !mistakesToDeleteLocal.includes(m.key));
+      const survAttempts = localAttempts.filter((a) => !attemptsToDeleteLocal.includes(a.id));
+      const survProg = localInProgress.filter((p) => !progToDeleteLocal.includes(p.id));
+
+      // First-time seed only if remote is completely empty AND has zero tombstones
+      if (
+        remote.notebooks.length === 0 &&
+        remote.folders.length === 0 &&
+        remote.savedQuestions.length === 0 &&
+        remote.mistakes.length === 0 &&
+        remote.attempts.length === 0 &&
+        (remote.deletions?.length ?? 0) === 0
+      ) {
+        await pushAllLocalToMongo();
+        onSyncedCb?.();
+        return health;
+      }
+
+      // 1. Folders
+      const remoteFolderMap = new Map(remote.folders.map((f) => [f.id, f]));
+      const localFolderMap = new Map(survFolders.map((f) => [f.id, f]));
+      const foldersToPush = survFolders.filter((lf) => {
+        if (isPendingLocalDelete('folders', lf.id)) return false;
+        const rf = remoteFolderMap.get(lf.id);
+        return !rf || lf.updatedAt > rf.updatedAt;
+      });
+      const foldersToPull = remote.folders.filter((rf) => {
+        if (isPendingLocalDelete('folders', rf.id)) return false;
+        const lf = localFolderMap.get(rf.id);
+        return !lf || rf.updatedAt > lf.updatedAt;
+      });
+
+      // 2. Notebooks
+      const remoteNbMap = new Map(remote.notebooks.map((n) => [n.id, n]));
+      const localNbMap = new Map(survNotebooks.map((n) => [n.id, n]));
+      const nbsToPush = survNotebooks.filter((ln) => {
+        if (isPendingLocalDelete('notebooks', ln.id)) return false;
+        const rn = remoteNbMap.get(ln.id);
+        return !rn || ln.updatedAt > rn.updatedAt;
+      });
+      const nbsToPull = remote.notebooks.filter((rn) => {
+        if (isPendingLocalDelete('notebooks', rn.id)) return false;
+        const ln = localNbMap.get(rn.id);
+        return !ln || rn.updatedAt > ln.updatedAt;
+      });
+
+      // 3. Saved questions
+      const remoteSavedMap = new Map(remote.savedQuestions.map((s) => [s.key, s]));
+      const localSavedMap = new Map(survSaved.map((s) => [s.key, s]));
+      const savedToPush = survSaved.filter((ls) => {
+        if (isPendingLocalDelete('saved_questions', ls.key)) return false;
+        const rs = remoteSavedMap.get(ls.key);
+        return !rs || ls.savedAt > rs.savedAt;
+      });
+      const savedToPull = remote.savedQuestions.filter((rs) => {
+        if (isPendingLocalDelete('saved_questions', rs.key)) return false;
+        const ls = localSavedMap.get(rs.key);
+        return !ls || rs.savedAt > ls.savedAt;
+      });
+
+      // 4. Mistakes (latest lastAttemptAt wins; preserve max counters)
+      const remoteMistakeMap = new Map(remote.mistakes.map((m) => [m.key, m]));
+      const localMistakeMap = new Map(survMistakes.map((m) => [m.key, m]));
+      const mistakesToPush: MistakeRecord[] = [];
+      const mistakesToPull: MistakeRecord[] = [];
+      for (const lm of survMistakes) {
+        if (isPendingLocalDelete('mistakes', lm.key)) continue;
+        const rm = remoteMistakeMap.get(lm.key);
+        if (!rm || lm.lastAttemptAt > rm.lastAttemptAt) {
+          mistakesToPush.push(
+            rm
+              ? {
+                  ...lm,
+                  wrongCount: Math.max(lm.wrongCount, rm.wrongCount),
+                  rightAfterWrongCount: Math.max(
+                    lm.rightAfterWrongCount,
+                    rm.rightAfterWrongCount
+                  ),
+                }
+              : lm
+          );
+        }
+      }
+      for (const rm of remote.mistakes) {
+        if (isPendingLocalDelete('mistakes', rm.key)) continue;
+        const lm = localMistakeMap.get(rm.key);
+        if (!lm || rm.lastAttemptAt > lm.lastAttemptAt) {
+          mistakesToPull.push(
+            lm
+              ? {
+                  ...rm,
+                  wrongCount: Math.max(rm.wrongCount, lm.wrongCount),
+                  rightAfterWrongCount: Math.max(
+                    rm.rightAfterWrongCount,
+                    lm.rightAfterWrongCount
+                  ),
+                }
+              : rm
+          );
+        }
+      }
+
+      // 5. Attempts (union by id minus tombstones)
+      const remoteAttIds = new Set(remote.attempts.map((a) => a.id));
+      const localAttIds = new Set(survAttempts.map((a) => a.id));
+      const attemptsToPush = survAttempts.filter(
+        (a) => !remoteAttIds.has(a.id) && !isPendingLocalDelete('attempts', a.id)
+      );
+      const attemptsToPull = remote.attempts.filter(
+        (a) => !localAttIds.has(a.id) && !isPendingLocalDelete('attempts', a.id)
+      );
+
+      // 6. Per-paper in-progress sessions
+      const remoteProgMap = new Map(remote.inProgress.map((p) => [p.id, p]));
+      const localProgMap = new Map(survProg.map((p) => [p.id, p]));
+      const progToPush = survProg.filter((lp) => {
+        if (isPendingLocalDelete('in_progress', lp.id)) return false;
+        const rp = remoteProgMap.get(lp.id);
+        return !rp || lp.updatedAt > rp.updatedAt;
+      });
+      const progToPull = remote.inProgress.filter((rp) => {
+        if (isPendingLocalDelete('in_progress', rp.id)) return false;
+        const lp = localProgMap.get(rp.id);
+        return !lp || rp.updatedAt > lp.updatedAt;
+      });
+
+      // Apply pulls into local Dexie
+      if (foldersToPull.length) await db.folders.bulkPut(foldersToPull);
+      if (nbsToPull.length) await db.notebooks.bulkPut(nbsToPull);
+      if (savedToPull.length) await db.savedQuestions.bulkPut(savedToPull);
+      if (mistakesToPull.length) await db.mistakes.bulkPut(mistakesToPull);
+      if (attemptsToPull.length) await db.attempts.bulkPut(attemptsToPull);
+      if (progToPull.length) await db.inProgress.bulkPut(progToPull);
+
+      // 7. Settings (syncs geminiApiKey, model, batchSize, examDate by updatedAt)
+      let settingsToPush: AppSettings | undefined;
+      const curSettings = localSettings ?? DEFAULT_SETTINGS;
+      const remSettings = remote.settings;
+      if (!remSettings) {
+        settingsToPush = {
+          ...curSettings,
+          updatedAt: curSettings.updatedAt ?? Date.now(),
+        };
+      } else {
+        const localTs = curSettings.updatedAt ?? 0;
+        const remoteTs = remSettings.updatedAt ?? 0;
+        const localHasKey = Boolean(curSettings.geminiApiKey?.trim());
+        const remoteHasKey = Boolean(remSettings.geminiApiKey?.trim());
+
+        if (remoteTs > localTs || (!localHasKey && remoteHasKey)) {
+          await db.settings.put({
+            ...curSettings,
+            ...remSettings,
+            studentName: 'Surya Nath',
+            defaultLanguage: 'en',
+            hasOnboardedName: true,
+            geminiApiKey: remSettings.geminiApiKey || curSettings.geminiApiKey,
+          });
+        } else if (localTs > remoteTs || (localHasKey && !remoteHasKey)) {
+          settingsToPush = {
+            ...curSettings,
+            updatedAt: localTs || Date.now(),
+          };
+        }
+      }
+
+      // Push missing/newer local updates to MongoDB
+      if (
+        foldersToPush.length ||
+        savedToPush.length ||
+        mistakesToPush.length ||
+        settingsToPush
+      ) {
+        await apiFetch('/api/sync/state', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            folders: foldersToPush,
+            savedQuestions: savedToPush,
+            mistakes: mistakesToPush,
+            settings: settingsToPush,
+          }),
+        });
+      }
+      for (const nb of nbsToPush) {
+        await apiFetch(`/api/notebooks/${encodeURIComponent(nb.id)}`, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(nb),
+        });
+      }
+      for (const att of attemptsToPush) {
+        await apiFetch(`/api/attempts/${encodeURIComponent(att.id)}`, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(att),
+        });
+      }
+      for (const sess of progToPush) {
+        await apiFetch(`/api/in-progress/${encodeURIComponent(sess.id)}`, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(sess),
+        });
+      }
+
+      cachedConnected = true;
+      markDirty(loadPendingDeletes().length > 0);
+      onSyncedCb?.();
+    } catch {
+      markDirty(true);
+    }
+
+    return health;
+  })().finally(() => {
+    syncInFlight = null;
+  });
+
+  return syncInFlight;
+}
+
+function sendPutBg(
+  collection: SyncDeletion['collection'] | 'settings',
+  id: string | null,
+  url: string,
+  body: unknown
+) {
+  if (collection !== 'settings' && id) {
+    removePendingDelete(collection, id);
+  }
+  void apiFetch(url, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  })
     .then((res) => {
       if (res.ok) {
         cachedConnected = true;
-        if (isDirty()) {
-          void pushAllLocalToMongo();
+        if (isDirty() || loadPendingDeletes().length > 0) {
+          void syncStartupWithMongo();
         }
-      } else {
+      } else if (res.status !== 401) {
         markDirty(true);
       }
     })
@@ -406,13 +704,29 @@ function sendBg(url: string, init: RequestInit) {
     });
 }
 
-// Auto-flush pending local changes when browser regains connectivity or focus
+function sendDeleteBg(collection: SyncDeletion['collection'], id: string, url: string) {
+  queuePendingDelete(collection, id);
+  void apiFetch(url, { method: 'DELETE' })
+    .then((res) => {
+      if (res.ok || res.status === 404) {
+        removePendingDelete(collection, id);
+        cachedConnected = true;
+      } else if (res.status !== 401) {
+        markDirty(true);
+      }
+    })
+    .catch(() => {
+      cachedConnected = false;
+      markDirty(true);
+    });
+}
+
 if (typeof window !== 'undefined') {
   window.addEventListener('online', () => {
     void syncStartupWithMongo();
   });
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible' && (!cachedConnected || isDirty())) {
+    if (document.visibilityState === 'visible') {
       void syncStartupWithMongo();
     }
   });
@@ -420,73 +734,58 @@ if (typeof window !== 'undefined') {
 
 export const mongoSync = {
   putNotebook(nb: Notebook) {
-    sendBg(`/api/notebooks/${encodeURIComponent(nb.id)}`, {
-      method: 'PUT',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(nb),
-    });
+    sendPutBg('notebooks', nb.id, `/api/notebooks/${encodeURIComponent(nb.id)}`, nb);
   },
   deleteNotebook(id: string) {
-    sendBg(`/api/notebooks/${encodeURIComponent(id)}`, { method: 'DELETE' });
+    sendDeleteBg('notebooks', id, `/api/notebooks/${encodeURIComponent(id)}`);
   },
   putFolder(folder: Folder) {
-    sendBg(`/api/folders/${encodeURIComponent(folder.id)}`, {
-      method: 'PUT',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(folder),
-    });
+    sendPutBg('folders', folder.id, `/api/folders/${encodeURIComponent(folder.id)}`, folder);
   },
   deleteFolder(id: string) {
-    sendBg(`/api/folders/${encodeURIComponent(id)}`, { method: 'DELETE' });
+    sendDeleteBg('folders', id, `/api/folders/${encodeURIComponent(id)}`);
   },
   putSaved(rec: SavedQuestionRecord) {
-    sendBg(`/api/saved/${encodeURIComponent(rec.key)}`, {
-      method: 'PUT',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(rec),
-    });
+    sendPutBg('saved_questions', rec.key, `/api/saved/${encodeURIComponent(rec.key)}`, rec);
   },
   deleteSaved(key: string) {
-    sendBg(`/api/saved/${encodeURIComponent(key)}`, { method: 'DELETE' });
+    sendDeleteBg('saved_questions', key, `/api/saved/${encodeURIComponent(key)}`);
   },
   putMistake(rec: MistakeRecord) {
-    sendBg(`/api/mistakes/${encodeURIComponent(rec.key)}`, {
-      method: 'PUT',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(rec),
-    });
+    sendPutBg('mistakes', rec.key, `/api/mistakes/${encodeURIComponent(rec.key)}`, rec);
   },
   deleteMistake(key: string) {
-    sendBg(`/api/mistakes/${encodeURIComponent(key)}`, { method: 'DELETE' });
+    sendDeleteBg('mistakes', key, `/api/mistakes/${encodeURIComponent(key)}`);
   },
   putAttempt(att: ExamAttempt) {
-    sendBg(`/api/attempts/${encodeURIComponent(att.id)}`, {
-      method: 'PUT',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(att),
-    });
+    sendPutBg('attempts', att.id, `/api/attempts/${encodeURIComponent(att.id)}`, att);
   },
   deleteAttempt(id: string) {
-    sendBg(`/api/attempts/${encodeURIComponent(id)}`, { method: 'DELETE' });
+    sendDeleteBg('attempts', id, `/api/attempts/${encodeURIComponent(id)}`);
   },
   putInProgress(sess: InProgressSession) {
-    sendBg(`/api/in-progress/${encodeURIComponent(sess.id)}`, {
-      method: 'PUT',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(sess),
-    });
+    sendPutBg(
+      'in_progress',
+      sess.id,
+      `/api/in-progress/${encodeURIComponent(sess.id)}`,
+      sess
+    );
   },
   deleteInProgress(id: string) {
-    sendBg(`/api/in-progress/${encodeURIComponent(id)}`, { method: 'DELETE' });
+    sendDeleteBg('in_progress', id, `/api/in-progress/${encodeURIComponent(id)}`);
   },
   clearInProgress() {
-    sendBg('/api/in-progress', { method: 'DELETE' });
+    void apiFetch('/api/in-progress', { method: 'DELETE' }).catch(() => {
+      markDirty(true);
+    });
   },
   putSettings(settings: AppSettings) {
-    sendBg('/api/settings', {
-      method: 'PUT',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ ...settings, geminiApiKey: '' }),
+    sendPutBg('settings', null, '/api/settings', {
+      ...settings,
+      studentName: 'Surya Nath',
+      defaultLanguage: 'en',
+      hasOnboardedName: true,
+      updatedAt: settings.updatedAt ?? Date.now(),
     });
   },
 };

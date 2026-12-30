@@ -3,6 +3,7 @@ import {
   BarChart3,
   Bookmark,
   FileText,
+  LogOut,
   Settings,
   Sparkles,
   User,
@@ -19,6 +20,7 @@ interface SidebarProps {
   daysLeft: number;
   hasApiKey: boolean;
   onOpenSettings: () => void;
+  onLogout: () => void;
   mobileOpen: boolean;
   onCloseMobile: () => void;
 }
@@ -44,6 +46,7 @@ export function Sidebar({
   daysLeft,
   hasApiKey,
   onOpenSettings,
+  onLogout,
   mobileOpen,
   onCloseMobile,
 }: SidebarProps) {
@@ -139,7 +142,7 @@ export function Sidebar({
         </button>
       </nav>
 
-      {/* Bottom minimalist student card (read-only) */}
+      {/* Bottom minimalist student card + Sign Out */}
       <div className="mt-4 pt-3">
         <div className="flex w-full items-center gap-2.5 rounded-xl bg-white/80 px-3 py-2.5 text-left ring-1 ring-slate-200/80">
           <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#e2ecf9] text-[#2f6fed]">
@@ -157,6 +160,18 @@ export function Sidebar({
                   : 'Exam date passed'}
             </div>
           </div>
+          <button
+            type="button"
+            onClick={() => {
+              onCloseMobile();
+              onLogout();
+            }}
+            className="rounded-lg p-1.5 text-slate-400 transition hover:bg-slate-100 hover:text-rose-600"
+            title="Sign Out"
+            aria-label="Sign Out"
+          >
+            <LogOut className="h-4 w-4" />
+          </button>
         </div>
       </div>
     </aside>
